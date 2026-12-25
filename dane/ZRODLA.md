@@ -1,0 +1,32 @@
+# Źródła danych
+
+## Ruszcza – parafia św. Grzegorza Wielkiego
+
+- Plan: http://www.ruszcza.parafia.info.pl/?p=main&what=129
+- Pobrano: 2026-12-25, zakres 28.12–31.12.2026.
+- Strona parafii publikuje plan zwykle tylko na kolejny tydzień; dane trzeba
+  odświeżać, gdy pojawi się nowy tydzień.
+
+### Jak przypisano numery
+
+Plan opisuje części ulic punktami orientacyjnymi („do Klubu Herkules”,
+„do figurki”). Numery domów przypisano ręcznie z adresów OpenStreetMap
+i położenia tych punktów:
+
+- Tokarzewskiego: cz. I do Klubu Herkules (nr 29) – nr nieparzyste 1–29
+  i parzyste 2–36; cz. II – nieparzyste 31–37, parzyste 38–44.
+- Rzepakowa: tylko domy przed torami kolejowymi (nieparzyste 1–29,
+  parzyste 2–14).
+- Krakowska do figurki (kapliczka przy Galicyjskiej): 1–88 i parzyste
+  90–100.
+- Plastusia „od 1g”: domy 1, 1A–1F i 2 nie są objęte.
+- Szymańskiego: bez nowych bloków 3B i 3C, z domami 72–79 (dojazd od
+  Tokarzewskiego).
+
+### Niepewne przypisania (do sprawdzenia)
+
+- Igołomska „od nr 31 do 30c” – numeru 30c nie ma w OSM; przyjęto 30–31.
+- Krakowska 98–100 – na granicy dwóch części; pokazywane są oba dni
+  (28.12 i 30.12).
+- Węgrzynowicka „15 domów” – przyjęto numery 1–16 (w OSM to domy 5–14b).
+- Bankowa, Leśna – brak adresów w OSM; przyjęto całe ulice.

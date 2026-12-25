@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kolędarium</title>
+  <meta name="description" content="Sprawdź, kiedy odbędzie się Twoja wizyta duszpasterska.">
+  <link rel="stylesheet" href="styl.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Kolędarium</h1>
+    <p class="podtytul">Sprawdź, kiedy odbędzie się Twoja wizyta duszpasterska</p>
+    <form id="formularz" autocomplete="off">
+      <label for="adres" class="ukryte">Adres</label>
+      <input id="adres" name="adres" type="text" placeholder="np. Rzepakowa 5" required>
+      <button type="submit">Sprawdź</button>
+    </form>
+  </main>
+
+  <dialog id="okienko" aria-labelledby="komunikat">
+    <p id="adres-wyniku" class="adres-wyniku"></p>
+    <div id="komunikat"></div>
+    <p id="zrodlo" class="zrodlo"></p>
+    <form method="dialog"><button class="zamknij" aria-label="Zamknij">×</button></form>
+  </dialog>
+</body>
+</html>
