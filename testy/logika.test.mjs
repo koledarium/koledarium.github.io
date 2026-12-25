@@ -5,8 +5,8 @@ import { parsujAdres, zbudujIndeks, podpowiedzi, sprawdz, stanDaty } from '../lo
 
 const wczytaj = (plik) => JSON.parse(readFileSync(new URL(`../dane/${plik}`, import.meta.url)));
 const indeks = zbudujIndeks(wczytaj('krakow.json'));
-const plany = [wczytaj('ruszcza.json')];
 const parafie = wczytaj('parafie.json').parafie;
+const plany = Object.values(parafie).filter((p) => p.plan).map((p) => wczytaj(p.plan));
 const wynik = (wpis) => sprawdz(indeks, parafie, plany, wpis);
 const daty = (wpis) => { const w = wynik(wpis); return w.rodzaj === 'terminy' ? w.daty : w.rodzaj; };
 
@@ -41,6 +41,8 @@ test('wybrany z listy adres daje termin z planu Ruszczy', () => {
 });
 
 test('plan parafii ma pierwszeństwo przed granicą z OSM', () => {
+  // Krzyżanowskiego leży w OSM w parafii 01218, ale jest w planie Opatrzności Bożej.
+  assert.deepEqual(daty('Adama Krzyżanowskiego 1, Swoszowice'), ['2027-01-11']);
   // Węgrzynowicka leży w OSM w innej parafii, ale plan Ruszczy ją obejmuje.
   assert.deepEqual(daty('Węgrzynowicka 10, Węgrzynowice'), ['2026-12-31']);
 });
@@ -53,11 +55,13 @@ test('adres w parafii z planem, ale poza opublikowanymi dniami', () => {
 
 test('statusy parafii bez planu i adresy spoza danych', () => {
   assert.equal(daty('Adama Bochenka 6, Piaski Wielkie'), 'brak_strony');
-  assert.equal(daty('Adama Krzyżanowskiego 1, Swoszowice'), 'brak_danych_koledy');
+  assert.equal(daty('Adolfa Aleksandrowicza 2, Wróblowice'), 'brak_danych_koledy');
   assert.equal(daty('Adama Chmiela 1, Łobzów'), 'brak_planu');
-  assert.equal(daty('28 Lipca 1943 11, Wola Justowska'), 'plan_na_stronie'); // plan nieprzepisany
-  assert.equal(daty('Papierni Prądnickich 48B'), 'plan_na_stronie');
-  assert.equal(daty('Krakowska 1000'), 'brak');
+  assert.equal(daty('Adama Prażmowskiego 3, Olszyny'), 'plan_na_stronie'); // plan nieprzepisany
+  assert.equal(daty('Papierni Prądnickich 48B'), 'brak_planu'); // plan Gotyku jeszcze bez tej ulicy
+  assert.equal(daty('Krakowska 1000, Dojazdów'), 'brak');
+  assert.deepEqual(daty('Bankowa 3, Dojazdów'), ['2026-12-30']); // brak w OSM, Bankowa 3 jest tylko w Zielonkach
+  assert.equal(daty('Krakowska 1000'), 'niejednoznaczny'); // kilka planów obejmuje całą Krakowską
   assert.equal(daty('Nieistniejąca 5'), 'brak');
   assert.equal(daty('Krakowska'), 'podaj-numer');
   assert.equal(daty('Krakowska 54'), 'niejednoznaczny'); // Dojazdów ma termin, Osiedle Dębowe nie

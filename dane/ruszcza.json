@@ -1,82 +1,403 @@
 {
+  "id": "01371",
   "parafia": "Parafia św. Grzegorza Wielkiego w Krakowie-Ruszczy",
   "zrodlo": "http://www.ruszcza.parafia.info.pl/?p=main&what=129",
   "pobrano": "2026-12-25",
-  "zakres": { "od": "2026-12-28", "do": "2026-12-31" },
+  "zakres": {
+    "od": "2026-12-28",
+    "do": "2026-12-31"
+  },
   "ulice": [
     {
-      "nazwa": "Rzepakowa", "miejscowosc": "Branice",
+      "nazwa": "Rzepakowa",
+      "miejscowosc": "Branice",
       "terminy": [
-        { "data": "2026-12-28", "od": 1, "do": 29, "parzystosc": "nieparzyste" },
-        { "data": "2026-12-28", "od": 2, "do": 14, "parzystosc": "parzyste" }
+        {
+          "data": "2026-12-28",
+          "od": 1,
+          "do": 29,
+          "parzystosc": "nieparzyste"
+        },
+        {
+          "data": "2026-12-28",
+          "od": 2,
+          "do": 14,
+          "parzystosc": "parzyste"
+        }
       ]
     },
     {
-      "nazwa": "Tokarzewskiego", "miejscowosc": "Branice",
-      "aliasy": ["Karaszewicza-Tokarzewskiego", "Generała Michała Karaszewicza-Tokarzewskiego"],
+      "nazwa": "Tokarzewskiego",
+      "miejscowosc": "Branice",
+      "aliasy": [
+        "Karaszewicza-Tokarzewskiego",
+        "Generała Michała Karaszewicza-Tokarzewskiego"
+      ],
       "terminy": [
-        { "data": "2026-12-28", "od": 1, "do": 29, "parzystosc": "nieparzyste" },
-        { "data": "2026-12-28", "od": 2, "do": 36, "parzystosc": "parzyste" },
-        { "data": "2026-12-29", "od": 31, "do": 37, "parzystosc": "nieparzyste" },
-        { "data": "2026-12-29", "od": 38, "do": 44, "parzystosc": "parzyste" }
+        {
+          "data": "2026-12-28",
+          "od": 1,
+          "do": 29,
+          "parzystosc": "nieparzyste"
+        },
+        {
+          "data": "2026-12-28",
+          "od": 2,
+          "do": 36,
+          "parzystosc": "parzyste"
+        },
+        {
+          "data": "2026-12-29",
+          "od": 31,
+          "do": 37,
+          "parzystosc": "nieparzyste"
+        },
+        {
+          "data": "2026-12-29",
+          "od": 38,
+          "do": 44,
+          "parzystosc": "parzyste"
+        }
       ]
     },
     {
-      "nazwa": "Krakowska", "miejscowosc": "Dojazdów",
+      "nazwa": "Krakowska",
+      "miejscowosc": "Dojazdów",
       "terminy": [
-        { "data": "2026-12-28", "od": 1, "do": 88 },
-        { "data": "2026-12-28", "od": 90, "do": 100, "parzystosc": "parzyste" },
-        { "data": "2026-12-29", "numery": ["124"] },
-        { "data": "2026-12-30", "od": 89, "do": 101, "parzystosc": "nieparzyste" },
-        { "data": "2026-12-30", "od": 98, "do": 100, "parzystosc": "parzyste" }
+        {
+          "data": "2026-12-28",
+          "od": 1,
+          "do": 88
+        },
+        {
+          "data": "2026-12-28",
+          "od": 90,
+          "do": 100,
+          "parzystosc": "parzyste"
+        },
+        {
+          "data": "2026-12-29",
+          "numery": [
+            "124"
+          ]
+        },
+        {
+          "data": "2026-12-30",
+          "od": 89,
+          "do": 101,
+          "parzystosc": "nieparzyste"
+        },
+        {
+          "data": "2026-12-30",
+          "od": 98,
+          "do": 100,
+          "parzystosc": "parzyste"
+        }
       ]
     },
-    { "nazwa": "Lawendowa", "miejscowosc": "Sulechów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Kwiatowa", "miejscowosc": "Sulechów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Willowa", "miejscowosc": "Sulechów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Chabrowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Żonkilowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Zielona", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Krótka", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Na Błonia", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Piastowska", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-28", "cala": true }] },
-    { "nazwa": "Dolna", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-28", "numery": ["6"] }] },
-    { "nazwa": "Pysońce", "miejscowosc": "Przylasek Rusiecki", "terminy": [{ "data": "2026-12-29", "cala": true }] },
-    { "nazwa": "Ubeliny", "miejscowosc": "Przylasek Rusiecki", "terminy": [{ "data": "2026-12-29", "cala": true }] },
-    { "nazwa": "Tatarakowa", "miejscowosc": "Przylasek Rusiecki", "terminy": [{ "data": "2026-12-29", "cala": true }] },
-    { "nazwa": "Dworska", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-29", "cala": true }] },
-    { "nazwa": "Lipowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-29", "cala": true }] },
-    { "nazwa": "Stadionowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-29", "cala": true }] },
     {
-      "nazwa": "Igołomska", "miejscowosc": "Kombinat",
-      "terminy": [{ "data": "2026-12-30", "od": 30, "do": 31 }]
-    },
-    {
-      "nazwa": "Szymańskiego", "miejscowosc": "Branice",
-      "aliasy": ["Wacława Szymańskiego"],
+      "nazwa": "Lawendowa",
+      "miejscowosc": "Sulechów",
       "terminy": [
-        { "data": "2026-12-30", "od": 1, "do": 36, "oprocz": ["3B", "3C"] },
-        { "data": "2026-12-30", "od": 72, "do": 79 }
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
       ]
     },
-    { "nazwa": "Sasanek", "miejscowosc": "Branice", "terminy": [{ "data": "2026-12-30", "cala": true }] },
-    { "nazwa": "Deszczowa", "miejscowosc": "Branice", "terminy": [{ "data": "2026-12-30", "cala": true }] },
     {
-      "nazwa": "Plastusia", "miejscowosc": "Branice",
+      "nazwa": "Kwiatowa",
+      "miejscowosc": "Sulechów",
       "terminy": [
-        { "data": "2026-12-30", "numery": ["1G"] },
-        { "data": "2026-12-30", "od": 3, "do": 999 }
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
       ]
     },
-    { "nazwa": "Galicyjska", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-30", "cala": true }] },
-    { "nazwa": "Prywatna", "miejscowosc": "Sulechów", "terminy": [{ "data": "2026-12-30", "cala": true }] },
-    { "nazwa": "Bankowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-30", "cala": true }] },
-    { "nazwa": "Leśna", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-30", "cala": true }] },
-    { "nazwa": "Wierzbowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-30", "cala": true }] },
     {
-      "nazwa": "Węgrzynowicka", "miejscowosc": "Węgrzynowice",
-      "terminy": [{ "data": "2026-12-31", "od": 1, "do": 16 }]
+      "nazwa": "Willowa",
+      "miejscowosc": "Sulechów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
+      ]
     },
-    { "nazwa": "Spławy", "miejscowosc": "Węgrzynowice", "terminy": [{ "data": "2026-12-31", "cala": true }] }
+    {
+      "nazwa": "Chabrowa",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Żonkilowa",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Zielona",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Krótka",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Na Błonia",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Piastowska",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Dolna",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-28",
+          "numery": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "nazwa": "Pysońce",
+      "miejscowosc": "Przylasek Rusiecki",
+      "terminy": [
+        {
+          "data": "2026-12-29",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Ubeliny",
+      "miejscowosc": "Przylasek Rusiecki",
+      "terminy": [
+        {
+          "data": "2026-12-29",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Tatarakowa",
+      "miejscowosc": "Przylasek Rusiecki",
+      "terminy": [
+        {
+          "data": "2026-12-29",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Dworska",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-29",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Lipowa",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-29",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Stadionowa",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-29",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Igołomska",
+      "miejscowosc": "Kombinat",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "od": 30,
+          "do": 31
+        }
+      ]
+    },
+    {
+      "nazwa": "Szymańskiego",
+      "miejscowosc": "Branice",
+      "aliasy": [
+        "Wacława Szymańskiego"
+      ],
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "od": 1,
+          "do": 36,
+          "oprocz": [
+            "3B",
+            "3C"
+          ]
+        },
+        {
+          "data": "2026-12-30",
+          "od": 72,
+          "do": 79
+        }
+      ]
+    },
+    {
+      "nazwa": "Sasanek",
+      "miejscowosc": "Branice",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Deszczowa",
+      "miejscowosc": "Branice",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Plastusia",
+      "miejscowosc": "Branice",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "numery": [
+            "1G"
+          ]
+        },
+        {
+          "data": "2026-12-30",
+          "od": 3,
+          "do": 999
+        }
+      ]
+    },
+    {
+      "nazwa": "Galicyjska",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Prywatna",
+      "miejscowosc": "Sulechów",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Bankowa",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Leśna",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Wierzbowa",
+      "miejscowosc": "Dojazdów",
+      "terminy": [
+        {
+          "data": "2026-12-30",
+          "cala": true
+        }
+      ]
+    },
+    {
+      "nazwa": "Węgrzynowicka",
+      "miejscowosc": "Węgrzynowice",
+      "terminy": [
+        {
+          "data": "2026-12-31",
+          "od": 1,
+          "do": 16
+        }
+      ]
+    },
+    {
+      "nazwa": "Spławy",
+      "miejscowosc": "Węgrzynowice",
+      "terminy": [
+        {
+          "data": "2026-12-31",
+          "cala": true
+        }
+      ]
+    }
   ]
 }

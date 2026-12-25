@@ -31,9 +31,11 @@ npm test
   i ewentualny plik z planem. Statusy: `jest_plan` (plan opublikowany;
   bez przepisanego pliku okienko odsyła na stronę parafii),
   `jest_zakladka_bez_planu`, `brak_danych_koledy`, `brak_strony`.
-- `dane/<parafia>.json` – plan kolędy przepisany z ogłoszeń parafii na
+- `dane/ruszcza.json`, `dane/plany/<id>.json` – plan kolędy przepisany z ogłoszeń parafii na
   reguły: cała ulica, lista numerów albo zakres (z parzystością i wyjątkami).
-  Plan ma pierwszeństwo przed granicą parafii z OSM.
+  Plan ma pierwszeństwo przed granicą parafii z OSM; najpierw sprawdzany
+  jest plan parafii adresu, potem plany sąsiednich parafii. Założenia przy
+  przepisywaniu są w polu `niepewne` każdego planu.
 Skąd pochodzą dane i co jest niepewne: [`dane/ZRODLA.md`](dane/ZRODLA.md).
 
 Autor: Karol Moryc

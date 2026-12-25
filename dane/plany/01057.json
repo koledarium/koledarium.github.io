@@ -1,0 +1,25 @@
+{
+ "id": "01057",
+ "parafia": "Parafia Matki Bożej Różańcowej",
+ "zrodlo": "https://parafiapiaskinowe.pl/index.php/2026/12/21/wizyta-duszpasterska-2025-2026/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-27",
+  "do": "2027-01-29"
+ },
+ "niepewne": [
+  "Tytuł wpisu błędnie '2025/2026', daty dotyczą sezonu 2026/27; data '07.01.20267' odczytana jako 2027-01-07.",
+  "Nowosądecka '(domy)' 14.01 – przyjęto wszystkie numery poza blokiem 31 (9.01).",
+  "Łużycka 53G, 53H, 93 oraz Włoska 12 nie występują w OSM – przepisane wg planu."
+ ],
+ "ulice":[
+ {"nazwa":"Łużycka","miejscowosc":"Piaski Wielkie","terminy":[{"data":"2026-12-27","numery":["49"]},{"data":"2027-01-02","numery":["53A","53B","53C"]},{"data":"2027-01-04","numery":["53D","53G","53H"]},{"data":"2027-01-05","numery":["53E","53F"]},{"data":"2027-01-08","numery":["69"]},{"data":"2027-01-09","numery":["63A","63B","63C"]},{"data":"2027-01-10","numery":["45"]},{"data":"2027-01-11","numery":["65A","65B","65C"]},{"data":"2027-01-12","numery":["63D","63E","63F","65D","65E","65F"]},{"data":"2027-01-13","numery":["71B","71C","73C"]},{"data":"2027-01-16","numery":["67","51A","51B","51C","51D","51E"]},{"data":"2027-01-19","numery":["51F","51G"]},{"data":"2027-01-20","numery":["47"]},{"data":"2027-01-21","numery":["51H","93"]},{"data":"2027-01-22","numery":["57A","57B","43"]},{"data":"2027-01-26","numery":["57C","57D"]}]},
+ {"nazwa":"Białoruska","miejscowosc":"Wola Duchacka","terminy":[{"data":"2026-12-29","numery":["8"]},{"data":"2027-01-17","numery":["10"]},{"data":"2027-01-26","numery":["6"]}]},
+ {"nazwa":"Podedworze","miejscowosc":"Piaski Wielkie","terminy":[{"data":"2026-12-30","numery":["4"]},{"data":"2027-01-03","numery":["13B"]},{"data":"2027-01-06","numery":["12"]},{"data":"2027-01-07","numery":["8","20A"]},{"data":"2027-01-13","numery":["10"]},{"data":"2027-01-15","numery":["9"]},{"data":"2027-01-17","numery":["6"]},{"data":"2027-01-20","numery":["13A"]},{"data":"2027-01-25","numery":["2"]}]},
+ {"nazwa":"Adama Bochenka","miejscowosc":"Piaski Wielkie","aliasy":["Bochenka"],"terminy":[{"data":"2026-12-30","numery":["14"]},{"data":"2027-01-02","numery":["25","25A","25B"]},{"data":"2027-01-03","numery":["12C"]},{"data":"2027-01-05","numery":["25C","25D"]},{"data":"2027-01-08","numery":["24"]},{"data":"2027-01-09","numery":["12A"]},{"data":"2027-01-19","numery":["20","22"]},{"data":"2027-01-21","numery":["18","16"]},{"data":"2027-01-22","numery":["7","9"]},{"data":"2027-01-23","numery":["12B"]},{"data":"2027-01-28","numery":["10"]},{"data":"2027-01-29","numery":["14A","14B"]}]},
+ {"nazwa":"Włoska","miejscowosc":"Wola Duchacka","terminy":[{"data":"2027-01-02","numery":["17"]},{"data":"2027-01-06","numery":["19"]},{"data":"2027-01-14","numery":["12"]}]},
+ {"nazwa":"Szpakowa","miejscowosc":"Piaski Wielkie","terminy":[{"data":"2027-01-07","numery":["10A"]},{"data":"2027-01-15","numery":["10"]}]},
+ {"nazwa":"Nowosądecka","miejscowosc":"Kozłówka","terminy":[{"data":"2027-01-09","numery":["31"]},{"data":"2027-01-14","od":1,"do":999,"oprocz":["31"]}]},
+ {"nazwa":"Spółdzielców","miejscowosc":"Kozłówka","terminy":[{"data":"2027-01-09","numery":["15"]},{"data":"2027-01-16","numery":["12","17"]}]}
+ ]
+}

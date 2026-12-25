@@ -1,0 +1,42 @@
+{
+ "id": "01021",
+ "parafia": "Parafia Matki Bożej Nieustającej Pomocy",
+ "zrodlo": "https://mydlniki.diecezja.pl/koleda/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-28",
+  "do": "2027-01-25"
+ },
+ "niepewne": [
+  "Balicka 28.12 'od nr 2 prawą stroną' bez końca – przyjęto parzyste 2–104 (kolejne parzyste w planie: 116, 126–144); lewa strona 5–31 nieparzyste. Nieparzyste 33–229 (poza planem) bez terminu.",
+  "Balicka 'Rząska: ul. Balicka' (2.01) – poza Mydlnikami, brak w OSM parafii; pominięto. Pominięto też Szczyglice ul. Krakowska 2,4,6, ul. Pięciu Stawów, Rząska ul. Topolowa 47,49 (brak w OSM parafii).",
+  "Wierzyńskiego 30.12 'domy od nr 5 lewą stroną, bl. 16 A i do 6' – przyjęto 5, 7, 16A oraz parzyste 6–16.",
+  "Wierzyńskiego 8.01 'domy od nr 11 do 31' – przyjęto nieparzyste (parzyste 18, 20, 22 to bloki z innymi terminami).",
+  "Wierzyńskiego blok 33 i 22 odwiedzane częściami (mieszkania/klatki) – cały blok przypisano do jednego dnia.",
+  "Krzyżowa 'od nr 60', Długoszowskiego 'od nr 114', Dolińskiego 'od nr 4' – zakres do 999.",
+  "Myczkowskiego 12.01 'domy 5–63' – bez bloków 15, 17 (11.01); blok 19 tego samego dnia.",
+  "Brzezińskiego 22.01 obie strony – cała ulica. Dyżury 'kolęda uzupełniająca' pominięte.",
+  "Brak w planie: Brzegowa, Zygmunta Starego, Spiczakowa, Nad Zalewem, Podkamyk."
+ ],
+ "ulice":[
+ {"nazwa":"Krzyżowa","miejscowosc":"Rząska","terminy":[{"data":"2026-12-28","od":60,"do":999}]},
+ {"nazwa":"Kamienna","miejscowosc":"Mydlniki","terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Balicka","miejscowosc":"Mydlniki","terminy":[{"data":"2026-12-28","od":2,"do":104,"parzystosc":"parzyste"},{"data":"2026-12-28","od":5,"do":31,"parzystosc":"nieparzyste"},{"data":"2026-12-29","od":240,"do":276},{"data":"2026-12-30","od":150,"do":238},{"data":"2027-01-09","od":233,"do":241,"parzystosc":"nieparzyste"},{"data":"2027-01-16","od":292,"do":326,"parzystosc":"parzyste"},{"data":"2027-01-16","od":267,"do":287},{"data":"2027-01-16","od":291,"do":331},{"data":"2027-01-23","od":126,"do":144},{"data":"2027-01-23","numery":["116","116a"]}]},
+ {"nazwa":"Mariana Hemara","miejscowosc":"Mydlniki","aliasy":["Hemara"],"terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Zakliki z Mydlnik","miejscowosc":"Mydlniki","aliasy":["Zakliki"],"terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Kazimierza Wierzyńskiego","miejscowosc":"Mydlniki","aliasy":["Wierzyńskiego"],"terminy":[{"data":"2026-12-30","numery":["5","7","16A"]},{"data":"2026-12-30","od":6,"do":16,"parzystosc":"parzyste"},{"data":"2027-01-04","numery":["39","18","20"]},{"data":"2027-01-05","numery":["33"]},{"data":"2027-01-07","numery":["43","55"]},{"data":"2027-01-08","od":11,"do":31,"parzystosc":"nieparzyste"},{"data":"2027-01-08","numery":["57","59"]},{"data":"2027-01-11","numery":["41"]},{"data":"2027-01-19","numery":["9"]},{"data":"2027-01-20","numery":["22"]},{"data":"2027-01-21","numery":["53"]}]},
+ {"nazwa":"Przy Młynówce","miejscowosc":"Mydlniki","terminy":[{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Generała Bolesława Wieniawy-Długoszowskiego","miejscowosc":"Mydlniki","aliasy":["Długoszowskiego","Wieniawy-Długoszowskiego"],"terminy":[{"data":"2026-12-31","od":114,"do":999}]},
+ {"nazwa":"Na Nowinach","miejscowosc":"Mydlniki","terminy":[{"data":"2026-12-31","cala":true}]},
+ {"nazwa":"Podkamycze","miejscowosc":"","terminy":[{"data":"2027-01-02","cala":true}]},
+ {"nazwa":"Dobiesława Kurozwęckiego","miejscowosc":"Mydlniki","aliasy":["Kurozwęckiego"],"terminy":[{"data":"2027-01-02","cala":true}]},
+ {"nazwa":"Gradowa","miejscowosc":"Mydlniki","terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Emila Godlewskiego","miejscowosc":"Mydlniki","aliasy":["Godlewskiego"],"terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Profesora Stefana Myczkowskiego","miejscowosc":"Mydlniki","aliasy":["Myczkowskiego"],"terminy":[{"data":"2027-01-11","numery":["15","17"]},{"data":"2027-01-12","od":5,"do":63,"oprocz":["15","17","19"]},{"data":"2027-01-12","numery":["4","6","8","19"]},{"data":"2027-01-13","numery":["65"]}]},
+ {"nazwa":"Majora Łupaszki","miejscowosc":"Mydlniki","aliasy":["Łupaszki"],"terminy":[{"data":"2027-01-13","numery":["11","13"]},{"data":"2027-01-15","numery":["5","7","9"]},{"data":"2027-01-18","numery":["15","17"]}]},
+ {"nazwa":"Wapiennik","miejscowosc":"Mydlniki","terminy":[{"data":"2027-01-14","numery":["18D"]},{"data":"2027-01-21","od":2,"do":18,"oprocz":["18D"]}]},
+ {"nazwa":"Wincentego Weryhy-Darowskiego","miejscowosc":"Mydlniki","aliasy":["Darowskiego","Weryhy-Darowskiego"],"terminy":[{"data":"2027-01-15","numery":["9","15","17"]},{"data":"2027-01-18","numery":["11","13"]},{"data":"2027-01-19","numery":["18","20"]},{"data":"2027-01-20","numery":["12a","12","14"]},{"data":"2027-01-21","numery":["3"]},{"data":"2027-01-25","numery":["19","21","23","25","33"]}]},
+ {"nazwa":"Jarosława Dolińskiego","miejscowosc":"Mydlniki","aliasy":["Dolińskiego"],"terminy":[{"data":"2027-01-16","od":4,"do":999}]},
+ {"nazwa":"Piotra Brzezińskiego","miejscowosc":"Mydlniki","aliasy":["Brzezińskiego"],"terminy":[{"data":"2027-01-22","cala":true}]}
+ ]
+}

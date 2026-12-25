@@ -1,0 +1,32 @@
+{
+ "id": "01048",
+ "parafia": "Parafia św. Józefa (Sanktuarium św. Józefa)",
+ "zrodlo": "https://jozef.diecezja.pl/plan-koledy-wizyta-duszpasterska/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-28",
+  "do": "2027-01-03"
+ },
+ "niepewne": [
+  "Opublikowano tylko plan na pierwszy tydzień (28.12–3.01); pozostałe ulice będą dopisywane na bieżąco.",
+  "Poza Limanowskiego ('cała') plan nie podaje numerów – przyjęto całe ulice.",
+  "'Potiebni' w ogłoszeniu = Andrzeja Potebni (OSM)."
+ ],
+ "ulice":[
+ {"nazwa":"Jana Zamoyskiego","miejscowosc":"Stare Podgórze","aliasy":["Zamoyskiego"],"terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Legionów Józefa Piłsudskiego","miejscowosc":"Stare Podgórze","aliasy":["Legionów Piłsudskiego"],"terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Kalwaryjska","miejscowosc":"Stare Podgórze","terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Rynek Podgórski","miejscowosc":"Stare Podgórze","terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Węgierska","miejscowosc":"Stare Podgórze","terminy":[{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Krakusa","miejscowosc":"Stare Podgórze","terminy":[{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Celna","miejscowosc":"Stare Podgórze","terminy":[{"data":"2026-12-31","cala":true}]},
+ {"nazwa":"Staromostowa","miejscowosc":"Stare Podgórze","terminy":[{"data":"2026-12-31","cala":true}]},
+ {"nazwa":"Kazimierza Brodzińskiego","miejscowosc":"Stare Podgórze","aliasy":["Brodzińskiego"],"terminy":[{"data":"2026-12-31","cala":true}]},
+ {"nazwa":"Świętego Benedykta","miejscowosc":"Stare Podgórze","aliasy":["św. Benedykta"],"terminy":[{"data":"2027-01-01","cala":true}]},
+ {"nazwa":"Stefana Czarnieckiego","miejscowosc":"Stare Podgórze","aliasy":["Czarnieckiego"],"terminy":[{"data":"2027-01-01","cala":true}]},
+ {"nazwa":"Rękawka","miejscowosc":"Stare Podgórze","terminy":[{"data":"2027-01-01","cala":true}]},
+ {"nazwa":"Andrzeja Potebni","miejscowosc":"Stare Podgórze","aliasy":["Potiebni","Potebni"],"terminy":[{"data":"2027-01-02","cala":true}]},
+ {"nazwa":"Parkowa","miejscowosc":"Stare Podgórze","terminy":[{"data":"2027-01-02","cala":true}]},
+ {"nazwa":"Bolesława Limanowskiego","miejscowosc":"Stare Podgórze","aliasy":["Limanowskiego"],"terminy":[{"data":"2027-01-03","cala":true}]}
+ ]
+}

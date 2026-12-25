@@ -1,0 +1,47 @@
+{
+ "id": "01366",
+ "parafia": "Parafia Świętego Mikołaja w Czulicach",
+ "zrodlo": "https://parafiaczulice.pl/ogloszenia/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-28",
+  "do": "2027-01-14"
+ },
+ "niepewne": [
+  "Plan (ogłoszenia 20.12.2026) podaje tylko miejscowości i odcinki 'od p. X do p. Y' (nazwiska rodzin), bez ulic i numerów – nie da się przypisać ulicy do jednego dnia. Każdej ulicy przypisano wszystkie dni jej miejscowości: Karniów 28–30.12, Wróżenice 4–5.01, Głęboka 7, 9, 11.01, Czulice 12–14.01.",
+  "Wróżenice: 'Pod Gajem i Ostrówka' wymienione wprost 4.01 – tylko ta data; pozostałe ulice Wróżenic 4.01 lub 5.01.",
+  "Pominięto ulice z OSM o miejscowościach nie wymienionych w planie: Kolonia, Kroski, Na Błoniu, Pietrzejowice, Kościelniki (mogą należeć do odcinków Karniowa/Czulic opisanych nazwiskami).",
+  "Rodziny nieobecne w danym dniu umawiają termin w zakrystii/telefonicznie."
+ ],
+ "ulice":[
+ {"nazwa":"Akacjowa","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Centralna","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Czulice","miejscowosc":"","terminy":[{"data":"2027-01-12","cala":true},{"data":"2027-01-13","cala":true},{"data":"2027-01-14","cala":true}]},
+ {"nazwa":"Dobra","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Kameralna","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Karniów","miejscowosc":"","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Kasztanowa","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Kasztanowa","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Królowej Jadwigi","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Malinowa","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Na Niwę","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Nowa","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Ostrówka","miejscowosc":"Wróżenice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Pod Gajem","miejscowosc":"Wróżenice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Pogodna","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Przyjazna","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Równa","miejscowosc":"Wróżenice","terminy":[{"data":"2027-01-04","cala":true},{"data":"2027-01-05","cala":true}]},
+ {"nazwa":"Spokojna","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Stokrotkowa","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Szkolna","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Słoneczna","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Widokowa","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Witolda Pileckiego","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Wiśniowa","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Wróżenicka","miejscowosc":"Wróżenice","terminy":[{"data":"2027-01-04","cala":true},{"data":"2027-01-05","cala":true}]},
+ {"nazwa":"Wspólna","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Wysoka","miejscowosc":"Głęboka","terminy":[{"data":"2027-01-07","cala":true},{"data":"2027-01-09","cala":true},{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Śmietankowa","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Żniwna","miejscowosc":"Karniów","terminy":[{"data":"2026-12-28","cala":true},{"data":"2026-12-29","cala":true},{"data":"2026-12-30","cala":true}]}
+ ]
+}

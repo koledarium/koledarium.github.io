@@ -1,0 +1,44 @@
+{
+ "id": "00997",
+ "parafia": "Parafia Nawiedzenia Najświętszej Maryi Panny („Na Piasku”)",
+ "zrodlo": "https://krakow.karmelici.pl/aktualnosci/wizyta-duszpasterska-2027,747",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2027-01-07",
+  "do": "2027-01-13"
+ },
+ "niepewne": [
+  "Plan nie podaje numerów – każda ulica przyjęta jako cała (w granicach parafii; Czarnowiejska, Al. Mickiewicza, Basztowa, Krowoderska itd. leżą tylko częściowo w parafii).",
+  "Wizyta tylko po zapisie (furta lub formularz do 31.12.2026).",
+  "14.01.2027 – wizyta duszpasterska dodatkowa (bez ulic) – nieuwzględniona."
+ ],
+ "ulice":[
+ {"nazwa":"Józefa Szujskiego","miejscowosc":"Piasek","aliasy":["Szujskiego"],"terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Rajska","miejscowosc":"Piasek","terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Czysta","miejscowosc":"Piasek","terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Krupnicza","miejscowosc":"Piasek","terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Dolnych Młynów","miejscowosc":"Piasek","terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Czarnowiejska","miejscowosc":"Nowa Wieś","terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Krowoderska","miejscowosc":"Kleparz","terminy":[{"data":"2027-01-08","cala":true}]},
+ {"nazwa":"Szlak","miejscowosc":"Kleparz","terminy":[{"data":"2027-01-08","cala":true}]},
+ {"nazwa":"Łobzowska","miejscowosc":"Piasek","terminy":[{"data":"2027-01-08","cala":true}]},
+ {"nazwa":"Henryka Siemiradzkiego","miejscowosc":"Piasek","aliasy":["Siemiradzkiego"],"terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Sereno Fenn'a","miejscowosc":"Piasek","aliasy":["Sereno Fenna"],"terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Adama Asnyka","miejscowosc":"Piasek","aliasy":["Asnyka"],"terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Juliana Dunajewskiego","miejscowosc":"Stare Miasto","aliasy":["Dunajewskiego"],"terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Basztowa","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Biskupia","miejscowosc":"Piasek","terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Władysława Spasowskiego","miejscowosc":"Piasek","aliasy":["Spasowskiego"],"terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Garbarska","miejscowosc":"Piasek","terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Karmelicka","miejscowosc":"Piasek","terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Kremerowska","miejscowosc":"Piasek","terminy":[{"data":"2027-01-12","cala":true}]},
+ {"nazwa":"Jana Sobieskiego","miejscowosc":"Piasek","aliasy":["Sobieskiego"],"terminy":[{"data":"2027-01-12","cala":true}]},
+ {"nazwa":"Stefana Batorego","miejscowosc":"Piasek","aliasy":["Batorego"],"terminy":[{"data":"2027-01-12","cala":true}]},
+ {"nazwa":"Piotra Michałowskiego","miejscowosc":"Piasek","aliasy":["Michałowskiego"],"terminy":[{"data":"2027-01-13","cala":true}]},
+ {"nazwa":"Ambrożego Grabowskiego","miejscowosc":"Piasek","aliasy":["Grabowskiego"],"terminy":[{"data":"2027-01-13","cala":true}]},
+ {"nazwa":"Jana Kochanowskiego","miejscowosc":"Piasek","aliasy":["Kochanowskiego"],"terminy":[{"data":"2027-01-13","cala":true}]},
+ {"nazwa":"Tadeusza Pawlikowskiego","miejscowosc":"Piasek","aliasy":["Pawlikowskiego"],"terminy":[{"data":"2027-01-13","cala":true}]},
+ {"nazwa":"Wilhelma Feldmana","miejscowosc":"Piasek","aliasy":["Feldmana"],"terminy":[{"data":"2027-01-13","cala":true}]},
+ {"nazwa":"Aleja Adama Mickiewicza","miejscowosc":"Czarna Wieś","aliasy":["Al. Mickiewicza","Mickiewicza"],"terminy":[{"data":"2027-01-13","cala":true}]}
+ ]
+}

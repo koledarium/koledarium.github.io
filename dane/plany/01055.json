@@ -1,0 +1,20 @@
+{
+ "id": "01055",
+ "parafia": "Parafia Najświętszej Rodziny",
+ "zrodlo": "https://najswietszarodzina.pl/ogloszenia",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-27",
+  "do": "2027-01-02"
+ },
+ "niepewne": [
+  "Źródło: ogłoszenia parafialne z 27.12.2026 (SPA, treść po otwarciu wpisu) – \"Plan kolędy w najbliższym tygodniu\", tylko 27.12–2.01; dalsze terminy będą w kolejnych ogłoszeniach.",
+  "Bloki podzielone na klatki w różnych dniach: Heleny 20 (kl. I–III 27.12, IV–VI 28.12), Heleny 10 (kl. I–VI 27.12, VII–XII 28.12), Heleny 22 (kl. I–III 29.12, IV–VI 30.12) – numer zapisany w obu terminach.",
+  "Podłęska 11C (kl. IV–VI) i 11D (kl. VIII–IX) 30.12 – w planie tylko wybrane klatki; pozostałe klatki bez terminu."
+ ],
+ "ulice":[
+ {"nazwa":"Heleny","miejscowosc":"Bieżanów","terminy":[{"data":"2026-12-27","numery":["20","10"]},{"data":"2026-12-28","numery":["20","10"]},{"data":"2026-12-29","numery":["22"]},{"data":"2026-12-30","numery":["22"]},{"data":"2027-01-02","numery":["24","14"]}]},
+ {"nazwa":"Podłęska","miejscowosc":"Bieżanów","terminy":[{"data":"2026-12-29","numery":["17A","17B","17C","17D"]},{"data":"2026-12-30","numery":["11C","11D","1","1a","3","3a"]}]},
+ {"nazwa":"Aleksandry","miejscowosc":"Bieżanów","terminy":[{"data":"2026-12-30","numery":["5"]},{"data":"2027-01-02","numery":["7"]}]}
+ ]
+}

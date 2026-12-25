@@ -1,0 +1,26 @@
+{
+ "id": "01018",
+ "parafia": "Parafia bł. Anieli Salawy",
+ "zrodlo": "https://anielasalawa.pl/2026/12/20/ogloszenia-duszpasterskie-iv-niedziela-adwentu-20-12-2026-r/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-28",
+  "do": "2027-01-04"
+ },
+ "niepewne": [
+  "Tylko plan pierwszego tygodnia z ogłoszeń 20.12.2026; pełnego planu jeszcze nie opublikowano",
+  "Wrocławska 66 i 79: ogłoszenie podaje 'w niedzielę 4 stycznia', a 4.01.2027 to poniedziałek (niedziela = 3.01); zapisano datę 2027-01-04",
+  "Rydla, Grenadierów, Halczyna, Czeladnicza, Bronowicka, Zaczarowane Koło, Głowackiego – w OSM poza granicą parafii (Bronowice/Łobzów); zapisano całe ulice, bo ogłoszenie nie podaje numerów",
+  "Bronowicka – cała ulica wg ogłoszenia, choć jest długa i dzielona między parafie"
+ ],
+ "ulice":[
+ {"nazwa":"Lucjana Rydla","miejscowosc":"Bronowice","aliasy":["Rydla"],"terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Grenadierów","miejscowosc":"Bronowice","terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Wojciecha Halczyna","miejscowosc":"Bronowice","aliasy":["Halczyna"],"terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Czeladnicza","miejscowosc":"Bronowice","terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Bronowicka","miejscowosc":"Bronowice","terminy":[{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Zaczarowane Koło","miejscowosc":"Bronowice","terminy":[{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Bartosza Głowackiego","miejscowosc":"Łobzów","aliasy":["Głowackiego"],"terminy":[{"data":"2027-01-02","cala":true}]},
+ {"nazwa":"Wrocławska","miejscowosc":"Krowodrza","terminy":[{"data":"2027-01-04","numery":["66","79"]}]}
+ ]
+}

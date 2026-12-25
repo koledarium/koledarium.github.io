@@ -1,0 +1,25 @@
+{
+ "id": "00998",
+ "parafia": "Parafia Wszystkich Świętych",
+ "zrodlo": "https://apostolowie.pl/2026/12/24/ogloszenia-parafialne-uroczystosc-narodzenia-panskiego-25-grudnia-2026-roku/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-28",
+  "do": "2026-12-30"
+ },
+ "niepewne": [
+  "Brak granicy parafii w OSM – ulice dopasowane po nazwie z krakow.json.",
+  "Grodzka: plan podaje całą ulicę, ale nr 1–22 leżą w parafii Mariackiej (OSM) – przyjęto numery nieprzypisane do innej parafii (21–67).",
+  "Kanonicza: istnieje też wpis 'Kanonicza, Pod Zastowem' – przyjęto Stare Miasto.",
+  "Ogłoszenia z 25.12 obejmują tylko 28–30.12; dalszy plan zapewne w kolejnych ogłoszeniach."
+ ],
+ "ulice":[
+ {"nazwa":"Grodzka","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-28","numery":["21","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","45","46","47","48","49","50","50/1","50/7","51","52","52a","53","54","56","58","59","60","60a","60b","60c","61","62","63","64","67"]}]},
+ {"nazwa":"Dominikańska","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Kanonicza","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Poselska","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Wojciecha Bogusławskiego","miejscowosc":"Stradom","aliasy":["Bogusławskiego"],"terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Bernardyńska","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-30","cala":true}]},
+ {"nazwa":"Smocza","miejscowosc":"Stradom","terminy":[{"data":"2026-12-30","cala":true}]}
+ ]
+}

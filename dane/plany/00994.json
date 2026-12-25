@@ -1,0 +1,40 @@
+{
+ "id": "00994",
+ "parafia": "Parafia Wniebowzięcia Najświętszej Maryi Panny (Kościół Mariacki)",
+ "zrodlo": "https://mariacki.com/koleda-w-parafii-mariackiej-2027/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2026-12-28",
+  "do": "2027-01-21"
+ },
+ "niepewne": [
+  "Plan podaje tylko nazwy ulic bez numerów – przyjęto całe ulice (w granicach parafii).",
+  "Ulice z OSM nieujęte w planie: Franciszkańska, Jagiellońska, Reformacka."
+ ],
+ "ulice":[
+ {"nazwa":"Bracka","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Plac Mariacki","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-28","cala":true}]},
+ {"nazwa":"Mały Rynek","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Sienna","miejscowosc":"Stare Miasto","terminy":[{"data":"2026-12-29","cala":true}]},
+ {"nazwa":"Floriańska","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-05","cala":true}]},
+ {"nazwa":"Szpitalna","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Świętego Tomasza","miejscowosc":"Stare Miasto","aliasy":["Św. Tomasza"],"terminy":[{"data":"2027-01-07","cala":true}]},
+ {"nazwa":"Świętego Marka","miejscowosc":"Stare Miasto","aliasy":["Św. Marka"],"terminy":[{"data":"2027-01-08","cala":true}]},
+ {"nazwa":"Mikołajska","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-09","cala":true}]},
+ {"nazwa":"Świętego Jana","miejscowosc":"Stare Miasto","aliasy":["Św. Jana"],"terminy":[{"data":"2027-01-13","cala":true}]},
+ {"nazwa":"Rynek Główny","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-14","cala":true}]},
+ {"nazwa":"Grodzka","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-14","cala":true}]},
+ {"nazwa":"Świętego Krzyża","miejscowosc":"Stare Miasto","aliasy":["Św. Krzyża"],"terminy":[{"data":"2027-01-16","cala":true}]},
+ {"nazwa":"Na Gródku","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-16","cala":true}]},
+ {"nazwa":"Sławkowska","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-20","cala":true}]},
+ {"nazwa":"Plac Dominikański","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Plac Wszystkich Świętych","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Pijarska","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Szczepańska","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Plac Szczepański","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Szewska","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Wiślna","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Stolarska","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]},
+ {"nazwa":"Gołębia","miejscowosc":"Stare Miasto","terminy":[{"data":"2027-01-21","cala":true}]}
+ ]
+}

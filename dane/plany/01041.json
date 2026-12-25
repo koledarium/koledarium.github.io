@@ -1,0 +1,46 @@
+{
+ "id": "01041",
+ "parafia": "Parafia Matki Bożej Ostrobramskiej",
+ "zrodlo": "https://www.mbostrobramska.pl/index.php/informator/kalendarium-i-ogloszenia-parafialne/1958-koleda-2026-27",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2027-01-04",
+  "do": "2027-01-21"
+ },
+ "niepewne": [
+  "Kolęda w połowie parafii; 22, 25, 26 i 27.01.2027 – 'uzupełnienia i możliwość kolędy u pozostałych parafian' (bez ulic, nie przypisano)",
+  "'(domy)' przepisano jako zakres całej ulicy z wyłączeniem bloków wymienionych osobno: Żwirki i Wigury (5.01 bez 18, 28, 36), Ostatnia (11.01 bez 1E–1G, 2D–2H), Śliczna (11.01 bez bloków z 14–19.01; Śliczna 26 w 11.01), Meissnera (11.01 bez 4, 6), Czyżyńska (11.01 – 1–20, nr 21 w 8.01)",
+  "Pilotów (domy), Chałupnika (domy + 4 i 12), Jana Pawła II (domy + 52) – przyjęto całe ulice",
+  "Lema – wg OSM poza granicą parafii (Czyżyny), przepisano numery z planu"
+ ],
+ "ulice":[
+ {"nazwa":"Profesora Henryka Wereszyckiego","miejscowosc":"Rakowice","aliasy":["Wereszyckiego"],"terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Mariana Raciborskiego","miejscowosc":"Rakowice","aliasy":["Raciborskiego"],"terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Rozmarynowa","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Podmiejska","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Majowa","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Widna","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Swojska","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Jerzego Bajana","miejscowosc":"Rakowice","aliasy":["Bajana"],"terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Startowa","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Wiejska","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Nieznana","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-04","cala":true}]},
+ {"nazwa":"Pilotów","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-05","cala":true}]},
+ {"nazwa":"Anieli Krzywoń","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-05","cala":true}]},
+ {"nazwa":"Kazimierza Chałupnika","miejscowosc":"Rakowice","aliasy":["Chałupnika"],"terminy":[{"data":"2027-01-05","cala":true}]},
+ {"nazwa":"Żwirki i Wigury","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-05","od":1,"do":36,"oprocz":["18","28","36"]},{"data":"2027-01-08","numery":["18","28","36"]}]},
+ {"nazwa":"Janusza Meissnera","miejscowosc":"Rakowice","aliasy":["Meissnera"],"terminy":[{"data":"2027-01-07","numery":["4","6"]},{"data":"2027-01-11","od":1,"do":48,"oprocz":["4","6"]}]},
+ {"nazwa":"Czyżyńska","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-08","numery":["21"]},{"data":"2027-01-11","od":1,"do":20}]},
+ {"nazwa":"Ostatnia","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-11","od":1,"do":24,"oprocz":["1E","1F","1G","2D","2E","2F","2G","2H"]},{"data":"2027-01-14","numery":["1E","1F","1G","2D","2E","2F","2G","2H"]}]},
+ {"nazwa":"Ogrodnicza","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Szkółkowa","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Ładna","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Śliczna","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-11","od":1,"do":36,"oprocz":["36","36A","12","12A","28","30","30A","30B","30C","32","32A","32B","32C","34A","34B"]},{"data":"2027-01-14","numery":["36","36A"]},{"data":"2027-01-15","numery":["12","12A","28"]},{"data":"2027-01-18","numery":["30","30A","30B","30C"]},{"data":"2027-01-19","numery":["32","32A","32B","32C","34A","34B"]}]},
+ {"nazwa":"Aleja Jana Pawła II","miejscowosc":"Czyżyny","aliasy":["Jana Pawła II"],"terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Majora Pilota Stefana Janusa","miejscowosc":"Rakowice","aliasy":["Janusa"],"terminy":[{"data":"2027-01-11","cala":true}]},
+ {"nazwa":"Stanisława Lema","miejscowosc":"Czyżyny","aliasy":["Lema"],"terminy":[{"data":"2027-01-12","numery":["5","5A","17","19"]}]},
+ {"nazwa":"Mogilska","miejscowosc":"Rakowice","terminy":[{"data":"2027-01-12","numery":["121","123"]},{"data":"2027-01-13","numery":["120B","120C","120D","120E","130","132","134","136"]}]},
+ {"nazwa":"Pułkownika pilota Stefana Łaszkiewicza","miejscowosc":"Rakowice","aliasy":["Łaszkiewicza"],"terminy":[{"data":"2027-01-20","numery":["2","4","8","8A","8B"]}]},
+ {"nazwa":"Tadeusza Kantora","miejscowosc":"Rakowice","aliasy":["Kantora"],"terminy":[{"data":"2027-01-21","numery":["1","2","3","4","5","6","7"]}]}
+ ]
+}

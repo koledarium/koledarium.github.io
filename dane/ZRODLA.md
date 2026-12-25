@@ -52,3 +52,17 @@ odczytać automatycznie:
 - Dębniki (salezjanie) – kolęda na zgłoszenie, bez planu ulic.
 - NSJ Łagiewniki – plan na cały sezon, kolęda na zaproszenie.
 - Złocień – plan opublikowany tylko jako obrazek, kolęda na zgłoszenie.
+
+## Plany w `dane/plany/`
+
+Plany 44 parafii przepisano 25.12.2026 ze stron parafii (tekst, PDF,
+obrazki) na reguły ulic i numerów. Gdy plan opisuje odcinki słownie
+(„do kapliczki”, „domy prywatne”, części I/II bez numerów), numery
+przyjęto z OSM, a ulica może mieć kilka możliwych dat. Każde takie
+założenie jest w polu `niepewne` danego pliku. Część parafii opublikowała
+dopiero pierwszy tydzień kolędy.
+
+Pominięto plany św. Wojciecha (01022) i Sidziny (01312), bo podają
+terminy spotkań kolędowych w kościele, a nie wizyt w domach.
+
+Stan 25.12.2026: termin ma 30 453 z 81 904 adresów (37%).

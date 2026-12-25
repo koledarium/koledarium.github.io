@@ -100,17 +100,20 @@ function obejmujeNumer(termin, numer) {
 }
 
 // Daty z opublikowanych planów. Plan ma pierwszeństwo przed granicą parafii z OSM.
-function terminyZPlanow(plany, ulicaNorm, miejscowoscNorm, numer) {
+function* terminyWPlanach(plany, ulicaNorm, miejscowoscNorm, numer) {
   for (const plan of plany) {
     for (const u of plan.ulice) {
       if (miejscowoscNorm && normalizuj(u.miejscowosc) !== miejscowoscNorm) continue;
       const nazwy = [u.nazwa, ...(u.aliasy ?? [])].map((n) => bezPrefiksow(normalizuj(n)));
       if (!nazwy.some((n) => pasujeNazwa(n, ulicaNorm))) continue;
       const daty = [...new Set(u.terminy.filter((t) => obejmujeNumer(t, numer)).map((t) => t.data))].sort();
-      if (daty.length) return { plan, daty };
+      if (daty.length) yield { plan, daty };
     }
   }
-  return null;
+}
+
+function terminyZPlanow(plany, ulicaNorm, miejscowoscNorm, numer) {
+  return terminyWPlanach(plany, ulicaNorm, miejscowoscNorm, numer).next().value ?? null;
 }
 
 const STAN_PARAFII = {
@@ -121,7 +124,9 @@ const STAN_PARAFII = {
 };
 
 function ocenAdres(adres, parafie, plany) {
-  const z = terminyZPlanow(plany, adres.ulica.norm, adres.ulica.miejscowoscNorm, adres.nr.toLowerCase());
+  // Najpierw plan parafii adresu z OSM, potem plany sąsiednich parafii.
+  const wlasne = (p) => (adres.parafie.includes(p.id) ? 0 : 1);
+  const z = terminyZPlanow([...plany].sort((a, b) => wlasne(a) - wlasne(b)), adres.ulica.norm, adres.ulica.miejscowoscNorm, adres.nr.toLowerCase());
   if (z) return { rodzaj: 'terminy', adres, daty: z.daty, parafia: { nazwa: z.plan.parafia, zrodlo: z.plan.zrodlo } };
   const id = adres.parafie.find((p) => parafie[p]) ?? null;
   if (!id) return { rodzaj: 'brak', adres };
@@ -143,12 +148,22 @@ export function sprawdz(indeks, parafie, plany, wpis) {
 
   if (!numer) return { rodzaj: ulice.length ? 'podaj-numer' : 'brak' };
 
-  const adresy = ulice.flatMap((u) => u.numery.filter((n) => n.nr.toLowerCase() === numer).map((n) => ({ ulica: u, ...n })));
-  if (!adresy.length) {
-    // Adres spoza danych OSM, ale wprost w planie parafii (np. ulica bez adresów w OSM).
+  if (miejscowosc && !ulice.some((u) => u.miejscowoscNorm === miejscowosc)) {
+    // Ulica bez adresów OSM w podanej miejscowości (np. Bankowa w Dojazdowie), ale obecna w planie.
     const z = terminyZPlanow(plany, ulica, miejscowosc, numer);
     if (z) return { rodzaj: 'terminy', daty: z.daty, parafia: { nazwa: z.plan.parafia, zrodlo: z.plan.zrodlo } };
-    return { rodzaj: 'brak' };
+  }
+
+  const adresy = ulice.flatMap((u) => u.numery.filter((n) => n.nr.toLowerCase() === numer).map((n) => ({ ulica: u, ...n })));
+  if (!adresy.length) {
+    // Numer spoza OSM: szukamy wprost w planach, ale tylko w miejscowościach, w których ta ulica leży.
+    const wMiejscowosci = miejscowosc ? ulice.filter((u) => u.miejscowoscNorm === miejscowosc) : ulice;
+    const miejsca = wMiejscowosci.length ? [...new Set(wMiejscowosci.map((u) => u.miejscowoscNorm))] : [miejscowosc];
+    const z = miejsca
+      .flatMap((m) => [...terminyWPlanach(plany, ulica, m, numer)])
+      .map(({ plan, daty }) => ({ rodzaj: 'terminy', daty, parafia: { nazwa: plan.parafia, zrodlo: plan.zrodlo } }));
+    if (new Set(z.map(klucz)).size > 1) return { rodzaj: 'niejednoznaczny' };
+    return z[0] ?? { rodzaj: 'brak' };
   }
   const wyniki = adresy.map((a) => ocenAdres(a, parafie, plany));
   if (new Set(wyniki.map(klucz)).size > 1) return { rodzaj: 'niejednoznaczny' };

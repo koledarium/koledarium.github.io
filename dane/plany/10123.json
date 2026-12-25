@@ -1,0 +1,32 @@
+{
+ "id": "10123",
+ "parafia": "Parafia św. Jana Pawła II",
+ "zrodlo": "https://jp2nowyruczaj.pl/poswiecenie-dzwonu-sw-jan-pawel-ii/",
+ "pobrano": "2026-12-25",
+ "zakres": {
+  "od": "2027-01-02",
+  "do": "2027-01-26"
+ },
+ "niepewne": [
+  "2.01.2027 „domy prywatne” przy Przemiarki, Raciborskiej, Zalesie: przyjęto numery z OSM nie wymienione w planie przy blokach (Przemiarki: 1, 1a, 3, 4, 5, 6, 6A, 7, 7a, 8, 9, 10, 10A, 12, 12A, 12B, 12C, 18, 20, 20b, 20C, 20E, 20F; Raciborska: 3, 3A, 3B, 3C, 3D, 3E, 3F, 5; Zalesie: 18, 20, 22, 24, 26, 28, 34, 36, 38, 39, 40, 42, 42A, 43, 43a, 43b, 45, 47, 53, 55, 55A, 55B, 55C, 55D, 55E, 57, 57a, 58, 59, 59a, 61A). Wiśniewskiego – cała ulica.",
+  "25.01.2027 „ul. Kobierzyńska … domy prywatne”: przyjęto pozostałe numery Kobierzyńskiej z OSM w granicy parafii (113, 115, 121, 123, 125, 125a, 127, 129, 129A, 131, 133, 133a, 135, 137, 139, 139A, 139B, 143, 145, 147, 149, 151, 157, 159, 163), w tym 145 (plan wymienia 5.01 tylko 145a,b,c).",
+  "Raciborska „7-11” (20.01) przyjęto jako 7, 9, 11 (10 jest 4.01).",
+  "Podole 109 (Skotniki) leży poza granicą parafii w OSM – dodano, bo plan ją wymienia.",
+  "Wizyta na zgłoszenie (formularz / zakrystia / telefon)."
+ ],
+ "ulice":[
+ {"nazwa":"Raciborska","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-02","numery":["3","3A","3B","3C","3D","3E","3F","5"]},{"data":"2027-01-04","numery":["1","2","4","6","10","10b","12","14","16","17","18","20"]},{"data":"2027-01-19","numery":["15a","15b","15c","15d","15e"]},{"data":"2027-01-20","numery":["7","9","11","13"]}]},
+ {"nazwa":"Kobierzyńska","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-05","numery":["145a","145b","145c"]},{"data":"2027-01-25","numery":["113","115","117a","117b","121","123","125","125a","127","129","129A","131","133","133a","135","137","139","139A","139B","143","145","147","149","151","157","159","163","165"]}]},
+ {"nazwa":"Zalesie","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-02","numery":["18","20","22","24","26","28","34","36","38","39","40","42","42A","43","43a","43b","45","47","53","55","55A","55B","55C","55D","55E","57","57a","58","59","59a","61A"]},{"data":"2027-01-05","numery":["2","4","6","42b","44","46","48","50"]}]},
+ {"nazwa":"Profesora Michała Bobrzyńskiego","miejscowosc":"Ruczaj","aliasy":["Bobrzyńskiego"],"terminy":[{"data":"2027-01-07","numery":["11","19","23","23a","27","29","31a","31b"]},{"data":"2027-01-25","numery":["21","25","31"]}]},
+ {"nazwa":"Drukarska","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-08","numery":["1","3","4","5","5a","6","7","7a","8","11"]},{"data":"2027-01-14","numery":["9","9a","10","13","13a"]}]},
+ {"nazwa":"Zachodnia","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-09","numery":["5","7","9","11","15","21"]},{"data":"2027-01-26","numery":["25"]}]},
+ {"nazwa":"Jana Gutenberga","miejscowosc":"Ruczaj","aliasy":["Gutenberga"],"terminy":[{"data":"2027-01-11","numery":["1","2","4","6"]}]},
+ {"nazwa":"Roberta Jahody","miejscowosc":"Ruczaj","aliasy":["Jahody"],"terminy":[{"data":"2027-01-11","numery":["2","4","6","8","10"]}]},
+ {"nazwa":"Szuwarowa","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-12","numery":["1","4"]},{"data":"2027-01-21","numery":["6","7","8"]},{"data":"2027-01-22","numery":["3","5"]}]},
+ {"nazwa":"Przemiarki","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-02","numery":["1","1a","3","4","5","6","6A","7","7a","8","9","10","10A","12","12A","12B","12C","18","20","20b","20C","20E","20F"]},{"data":"2027-01-13","numery":["14","15","21","22","23","23a","24"]}]},
+ {"nazwa":"Chmieleniec","miejscowosc":"Ruczaj","terminy":[{"data":"2027-01-15","numery":["19","19a","21","23","25","27","29","41"]},{"data":"2027-01-16","numery":["12","13","14","15","16","17","18"]},{"data":"2027-01-18","numery":["4","5","6","7","9","10"]},{"data":"2027-01-23","numery":["2","2a","2b","8","11","31","33","35","37","39"]}]},
+ {"nazwa":"Podole","miejscowosc":"Skotniki","terminy":[{"data":"2027-01-22","numery":["109"]}]},
+ {"nazwa":"Profesora Jerzego Wiśniewskiego","miejscowosc":"Ruczaj","aliasy":["Wiśniewskiego"],"terminy":[{"data":"2027-01-02","cala":true}]}
+ ]
+}
