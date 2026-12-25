@@ -37,5 +37,3 @@ npm test
   jest plan parafii adresu, potem plany sąsiednich parafii. Założenia przy
   przepisywaniu są w polu `niepewne` każdego planu.
 Skąd pochodzą dane i co jest niepewne: [`dane/ZRODLA.md`](dane/ZRODLA.md).
-
-Autor: Karol Moryc
