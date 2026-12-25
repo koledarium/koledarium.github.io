@@ -24,10 +24,11 @@ main {
 h1 { font-size: clamp(2.2rem, 7vw, 3.5rem); font-weight: 600; margin: 0; letter-spacing: 0.02em; }
 .podtytul { margin: 0.6rem 0 2rem; color: #555; font-size: 1.1rem; }
 
-#formularz { display: flex; gap: 0.5rem; width: min(100%, 28rem); }
+#formularz { display: flex; gap: 0.5rem; width: min(100%, 30rem); }
+.pole { position: relative; flex: 1; min-width: 0; }
 #adres {
-  flex: 1;
-  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
   font: inherit;
   padding: 0.75rem 1rem;
   border: 1px solid #ccc;
@@ -35,6 +36,28 @@ h1 { font-size: clamp(2.2rem, 7vw, 3.5rem); font-weight: 600; margin: 0; letter-
   background: #fff;
 }
 #adres:focus { outline: 2px solid var(--akcent); outline-offset: 1px; border-color: transparent; }
+
+#podpowiedzi {
+  position: absolute;
+  top: calc(100% + 0.3rem);
+  left: 0;
+  right: 0;
+  z-index: 10;
+  max-height: 18rem;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.3rem 0;
+  list-style: none;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+#podpowiedzi li { padding: 0.45rem 1rem; cursor: pointer; }
+#podpowiedzi li:hover, #podpowiedzi li.aktywna { background: #f3ece9; }
+#podpowiedzi li.wiecej { color: var(--szary); font-size: 0.85rem; cursor: default; background: none; }
+
 button[type="submit"] {
   font: inherit;
   padding: 0.75rem 1.2rem;
@@ -46,6 +69,17 @@ button[type="submit"] {
 }
 button[type="submit"]:hover { filter: brightness(1.1); }
 
+footer {
+  position: fixed;
+  bottom: 0.5rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--szary);
+}
+footer a { color: inherit; }
+
 dialog {
   width: min(90vw, 26rem);
   box-sizing: border-box;
@@ -54,12 +88,15 @@ dialog {
   padding: 2rem 1.5rem 1rem;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
   text-align: center;
+  color: var(--tekst);
 }
 dialog::backdrop { background: rgba(0, 0, 0, 0.25); }
 .adres-wyniku { margin: 0 0 1rem; color: var(--szary); font-size: 0.9rem; }
-#komunikat p { margin: 0.4rem 0; font-size: 1.2rem; line-height: 1.4; }
+.adres-wyniku:empty { display: none; }
+#komunikat .tekst { margin: 0.4rem 0; font-size: 1.2rem; line-height: 1.4; }
+#komunikat .termin + .termin { margin-top: 1rem; }
+#komunikat .data { margin: 0.2rem 0 0.4rem; font-size: 2rem; font-weight: 700; }
 #komunikat .odbyla { color: var(--szary); }
-#komunikat .dzis { color: var(--akcent); font-weight: 600; }
 #komunikat .uwaga { font-size: 0.85rem; color: var(--szary); }
 .zrodlo { margin: 1.5rem 0 0; font-size: 0.7rem; color: var(--szary); }
 .zrodlo a { color: inherit; }
@@ -68,6 +105,5 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.25); }
   position: absolute; top: 0.4rem; right: 0.6rem;
   border: 0; background: none; font-size: 1.5rem; color: var(--szary); cursor: pointer;
 }
-
 
 .ukryte { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

@@ -1,5 +1,16 @@
 # Źródła danych
 
+## Adresy i granice parafii – `krakow.json`
+
+- © autorzy OpenStreetMap, licencja ODbL; zrzut Geofabrik (małopolskie)
+  z 2026-12-24, przetworzony przez wcześniejszą wersję projektu.
+- Adres jest przypisany do parafii, w której granicy (relacja OSM) leży.
+  Część parafii nie ma poprawnej granicy w OSM – ich adresy mają parafię
+  nieznaną i strona pokazuje „Brak danych dla podanego adresu”.
+- Granice z OSM bywają niedokładne (np. Węgrzynowicka leży w OSM w innej
+  parafii niż Ruszcza, a plan Ruszczy ją obejmuje), dlatego opublikowany plan
+  parafii ma pierwszeństwo.
+
 ## Ruszcza – parafia św. Grzegorza Wielkiego
 
 - Plan: http://www.ruszcza.parafia.info.pl/?p=main&what=129

@@ -1,0 +1,12 @@
+{
+  "opis": "Parafie według id z katalogu diecezja.pl. status: jest_plan | jest_zakladka_bez_planu | brak_danych_koledy | brak_strony. plan: plik z terminami kolędy w dane/.",
+  "parafie": {
+    "01371": {
+      "nazwa": "Parafia św. Grzegorza Wielkiego w Krakowie-Ruszczy",
+      "strona": "http://www.ruszcza.parafia.info.pl/",
+      "koleda_url": "http://www.ruszcza.parafia.info.pl/?p=main&what=129",
+      "status": "jest_plan",
+      "plan": "ruszcza.json"
+    }
+  }
+}

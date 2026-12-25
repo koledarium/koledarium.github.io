@@ -1,57 +1,69 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parsujAdres, znajdzWizyte, stanDaty } from '../logika.js';
+import { parsujAdres, zbudujIndeks, podpowiedzi, sprawdz, stanDaty } from '../logika.js';
 
-const ruszcza = JSON.parse(readFileSync(new URL('../dane/ruszcza.json', import.meta.url)));
-const daty = (wpis) => {
-  const w = znajdzWizyte([ruszcza], wpis);
-  return w.rodzaj === 'terminy' ? w.trafienia[0].daty : w.rodzaj;
+const wczytaj = (plik) => JSON.parse(readFileSync(new URL(`../dane/${plik}`, import.meta.url)));
+const indeks = zbudujIndeks(wczytaj('krakow.json'));
+const plany = [wczytaj('ruszcza.json')];
+const parafie = {
+  ...wczytaj('parafie.json').parafie,
+  // Statusy testowe dla parafii bez planu (Pleszów, Wola Justowska, Nowa Huta).
+  '01067': { nazwa: 'Parafia A', strona: null, koleda_url: null, status: 'brak_strony' },
+  '01017': { nazwa: 'Parafia B', strona: 'https://b.example', koleda_url: null, status: 'brak_danych_koledy' },
 };
+const wynik = (wpis) => sprawdz(indeks, parafie, plany, wpis);
+const daty = (wpis) => { const w = wynik(wpis); return w.rodzaj === 'terminy' ? w.daty : w.rodzaj; };
 
-test('parsowanie adresu: prefiksy, litery, mieszkanie, miasto', () => {
-  assert.deepEqual(parsujAdres('ul. Tokarzewskiego 23 a/4, Kraków'), { ulica: 'tokarzewskiego', numer: '23a' });
-  assert.deepEqual(parsujAdres('Na Błonia 5'), { ulica: 'na blonia', numer: '5' });
-  assert.deepEqual(parsujAdres('Żonkilowa'), { ulica: 'zonkilowa', numer: null });
+test('parsowanie adresu: prefiksy, litery, mieszkanie, dzielnica', () => {
+  assert.deepEqual(parsujAdres('ul. Tokarzewskiego 23 a/4, Branice'), { ulica: 'tokarzewskiego', numer: '23a', miejscowosc: 'branice' });
+  assert.deepEqual(parsujAdres('Na Błonia 5, Kraków'), { ulica: 'na blonia', numer: '5', miejscowosc: null });
 });
 
-test('Tokarzewskiego: cz. I (28.12) i cz. II (29.12) rozdzielone Klubem Herkules', () => {
-  assert.deepEqual(daty('Tokarzewskiego 8'), ['2026-12-28']);
-  assert.deepEqual(daty('Tokarzewskiego 23k'), ['2026-12-28']);
-  assert.deepEqual(daty('Tokarzewskiego 37HA'), ['2026-12-29']);
-  assert.deepEqual(daty('Tokarzewskiego 42'), ['2026-12-29']);
-  assert.equal(daty('Tokarzewskiego 48'), 'brak');
-  assert.deepEqual(daty('gen. Michała Karaszewicza-Tokarzewskiego 31'), ['2026-12-29']);
+test('podpowiedzi: początek nazwy ulicy pokazuje wszystkie jej adresy', () => {
+  const { pozycje } = podpowiedzi(indeks, 'krak', 5000);
+  const dojazdow = pozycje.filter((p) => p.etykieta.endsWith(', Dojazdów'));
+  assert.ok(dojazdow.length > 50);
+  assert.ok(pozycje.every((p) => p.ulica.norm.startsWith('krak') || p.ulica.pelna.includes(' krak')));
+  assert.equal(pozycje.find((p) => p.ulica.miejscowosc === 'Dojazdów').etykieta, 'Krakowska 1, Dojazdów');
 });
 
-test('Rzepakowa: tylko domy przed torami', () => {
-  assert.deepEqual(daty('Rzepakowa 13a'), ['2026-12-28']);
-  assert.equal(daty('Rzepakowa 16'), 'brak');
-  assert.equal(daty('Rzepakowa 31'), 'brak');
+test('podpowiedzi: numer zawęża listę, słowo w środku nazwy też pasuje', () => {
+  const { pozycje } = podpowiedzi(indeks, 'tokarzewskiego 37h');
+  assert.equal(pozycje[0].etykieta, 'Generała Michała Karaszewicza-Tokarzewskiego 37H, Branice');
+  assert.ok(pozycje.length > 5 && pozycje.every((p) => p.nr.toLowerCase().startsWith('37h')));
+  assert.equal(podpowiedzi(indeks, 'k').pozycje.length, 0);
+  assert.equal(podpowiedzi(indeks, 'krakowska', 10).wiecej, true);
 });
 
-test('Krakowska: trzy dni, a dom przy figurce w dwóch', () => {
-  assert.deepEqual(daty('Krakowska 54'), ['2026-12-28']);
-  assert.deepEqual(daty('Krakowska 124'), ['2026-12-29']);
-  assert.deepEqual(daty('Krakowska 97'), ['2026-12-30']);
-  assert.deepEqual(daty('Krakowska 100'), ['2026-12-28', '2026-12-30']);
-  assert.equal(daty('Krakowska 107'), 'brak');
+test('wybrany z listy adres daje termin z planu Ruszczy', () => {
+  assert.deepEqual(daty('Krakowska 54, Dojazdów'), ['2026-12-28']);
+  assert.deepEqual(daty('Krakowska 100, Dojazdów'), ['2026-12-28', '2026-12-30']);
+  assert.deepEqual(daty('gen. Michała Karaszewicza-Tokarzewskiego 37HA, Branice'), ['2026-12-29']);
+  assert.deepEqual(daty('Tokarzewskiego 8, Branice'), ['2026-12-28']);
+  assert.deepEqual(daty('Edwarda Szymańskiego 4A, Branice'), ['2026-12-30']);
+  assert.deepEqual(daty('Rzepakowa 13A, Branice'), ['2026-12-28']);
 });
 
-test('Szymańskiego bez nowych bloków 3b i 3c; Plastusia od 1g', () => {
-  assert.deepEqual(daty('Szymańskiego 4A'), ['2026-12-30']);
-  assert.equal(daty('Szymańskiego 3c'), 'brak');
-  assert.deepEqual(daty('Szymanskiego 75'), ['2026-12-30']);
-  assert.deepEqual(daty('Plastusia 1g'), ['2026-12-30']);
-  assert.equal(daty('Plastusia 1b'), 'brak');
+test('plan parafii ma pierwszeństwo przed granicą z OSM', () => {
+  // Węgrzynowicka leży w OSM w innej parafii, ale plan Ruszczy ją obejmuje.
+  assert.deepEqual(daty('Węgrzynowicka 10, Węgrzynowice'), ['2026-12-31']);
 });
 
-test('cała ulica, brak numeru i ulica spoza planu', () => {
-  assert.deepEqual(daty('Spławy 2'), ['2026-12-31']);
-  assert.deepEqual(daty('Żonkilowa'), ['2026-12-28']);
+test('adres w parafii z planem, ale poza opublikowanymi dniami', () => {
+  assert.equal(daty('Rzepakowa 16, Branice'), 'brak_planu');
+  assert.equal(daty('Edwarda Szymańskiego 3C, Branice'), 'brak_planu');
+  assert.equal(wynik('Rzepakowa 16, Branice').parafia.zrodlo, 'http://www.ruszcza.parafia.info.pl/?p=main&what=129');
+});
+
+test('statusy parafii bez planu i adresy spoza danych', () => {
+  assert.equal(daty('Igołomska 100, Kombinat'), 'brak'); // nieznana parafia (01367) – brak w parafie.json
+  assert.equal(daty('28 Lipca 1943 11, Wola Justowska'), 'brak_danych_koledy');
+  assert.equal(daty('Krakowska 1000'), 'brak');
+  assert.equal(daty('Nieistniejąca 5'), 'brak');
   assert.equal(daty('Krakowska'), 'podaj-numer');
-  assert.equal(daty('Papierni Prądnickich 48B'), 'brak');
-  assert.equal(daty(''), 'brak');
+  assert.equal(daty('Krakowska 54'), 'niejednoznaczny'); // Dojazdów ma termin, Osiedle Dębowe nie
+  assert.deepEqual(daty('ul. Rzepakowa 5'), ['2026-12-28']); // jedyna Rzepakowa w danych
 });
 
 test('stan terminu względem dzisiejszej daty', () => {

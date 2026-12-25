@@ -5,7 +5,7 @@
   "zakres": { "od": "2026-12-28", "do": "2026-12-31" },
   "ulice": [
     {
-      "nazwa": "Rzepakowa", "miejscowosc": "Przylasek Rusiecki",
+      "nazwa": "Rzepakowa", "miejscowosc": "Branice",
       "terminy": [
         { "data": "2026-12-28", "od": 1, "do": 29, "parzystosc": "nieparzyste" },
         { "data": "2026-12-28", "od": 2, "do": 14, "parzystosc": "parzyste" }
@@ -48,7 +48,7 @@
     { "nazwa": "Lipowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-29", "cala": true }] },
     { "nazwa": "Stadionowa", "miejscowosc": "Dojazdów", "terminy": [{ "data": "2026-12-29", "cala": true }] },
     {
-      "nazwa": "Igołomska", "miejscowosc": "Branice",
+      "nazwa": "Igołomska", "miejscowosc": "Kombinat",
       "terminy": [{ "data": "2026-12-30", "od": 30, "do": 31 }]
     },
     {

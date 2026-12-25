@@ -1,7 +1,9 @@
 # Kolędarium
 
-Prosta strona: wpisujesz adres i widzisz, kiedy dotrze do Ciebie wizyta
-duszpasterska (kolęda). Pilotaż obejmuje jedną parafię: Ruszcza w Krakowie.
+Prosta strona: wpisujesz adres (z podpowiedziami z listy) i widzisz, kiedy
+dotrze do Ciebie wizyta duszpasterska (kolęda). Plany kolędy są na razie
+przepisane dla parafii Ruszcza; dla pozostałych parafii strona mówi, czy
+parafia ma stronę WWW i czy opublikowała plan.
 
 ## Uruchomienie lokalne
 
@@ -22,9 +24,14 @@ npm test
 
 ## Dane
 
-Każda parafia to jeden plik w `dane/`, dopisany do listy `PLIKI_PARAFII`
-w `app.js`. Plan kolędy z ogłoszeń parafii jest przepisywany ręcznie na
-reguły: cała ulica, lista numerów albo zakres (z parzystością i wyjątkami).
+- `dane/krakow.json` – adresy Krakowa i okolic z OpenStreetMap, przy każdej
+  ulicy numery pogrupowane według parafii (granice parafii z OSM). Budowany
+  skryptem `narzedzia/zbuduj_krakow.py`.
+- `dane/parafie.json` – parafie: strona WWW, podstrona z kolędą, status
+  i ewentualny plik z planem.
+- `dane/<parafia>.json` – plan kolędy przepisany z ogłoszeń parafii na
+  reguły: cała ulica, lista numerów albo zakres (z parzystością i wyjątkami).
+  Plan ma pierwszeństwo przed granicą parafii z OSM.
 Skąd pochodzą dane i co jest niepewne: [`dane/ZRODLA.md`](dane/ZRODLA.md).
 
 Autor: Karol Moryc
