@@ -6,12 +6,7 @@ import { parsujAdres, zbudujIndeks, podpowiedzi, sprawdz, stanDaty } from '../lo
 const wczytaj = (plik) => JSON.parse(readFileSync(new URL(`../dane/${plik}`, import.meta.url)));
 const indeks = zbudujIndeks(wczytaj('krakow.json'));
 const plany = [wczytaj('ruszcza.json')];
-const parafie = {
-  ...wczytaj('parafie.json').parafie,
-  // Statusy testowe dla parafii bez planu (Pleszów, Wola Justowska, Nowa Huta).
-  '01067': { nazwa: 'Parafia A', strona: null, koleda_url: null, status: 'brak_strony' },
-  '01017': { nazwa: 'Parafia B', strona: 'https://b.example', koleda_url: null, status: 'brak_danych_koledy' },
-};
+const parafie = wczytaj('parafie.json').parafie;
 const wynik = (wpis) => sprawdz(indeks, parafie, plany, wpis);
 const daty = (wpis) => { const w = wynik(wpis); return w.rodzaj === 'terminy' ? w.daty : w.rodzaj; };
 
@@ -57,8 +52,11 @@ test('adres w parafii z planem, ale poza opublikowanymi dniami', () => {
 });
 
 test('statusy parafii bez planu i adresy spoza danych', () => {
-  assert.equal(daty('Igołomska 100, Kombinat'), 'brak'); // nieznana parafia (01367) – brak w parafie.json
-  assert.equal(daty('28 Lipca 1943 11, Wola Justowska'), 'brak_danych_koledy');
+  assert.equal(daty('Adama Bochenka 6, Piaski Wielkie'), 'brak_strony');
+  assert.equal(daty('Adama Krzyżanowskiego 1, Swoszowice'), 'brak_danych_koledy');
+  assert.equal(daty('Adama Chmiela 1, Łobzów'), 'brak_planu');
+  assert.equal(daty('28 Lipca 1943 11, Wola Justowska'), 'plan_na_stronie'); // plan nieprzepisany
+  assert.equal(daty('Papierni Prądnickich 48B'), 'plan_na_stronie');
   assert.equal(daty('Krakowska 1000'), 'brak');
   assert.equal(daty('Nieistniejąca 5'), 'brak');
   assert.equal(daty('Krakowska'), 'podaj-numer');

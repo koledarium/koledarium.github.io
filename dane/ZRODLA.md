@@ -41,3 +41,14 @@ i położenia tych punktów:
   (28.12 i 30.12).
 - Węgrzynowicka „15 domów” – przyjęto numery 1–16 (w OSM to domy 5–14b).
 - Bankowa, Leśna – brak adresów w OSM; przyjęto całe ulice.
+
+## Statusy parafii (`parafie.json`)
+
+Stan stron parafii sprawdzono 25.12.2026 (95 parafii, których granice
+obejmują adresy z `krakow.json`). Pominięto rektoraty, kapelanie i parafię
+wojskową. Ręcznie, w przeglądarce, sprawdzono strony, których nie dało się
+odczytać automatycznie:
+
+- Dębniki (salezjanie) – kolęda na zgłoszenie, bez planu ulic.
+- NSJ Łagiewniki – plan na cały sezon, kolęda na zaproszenie.
+- Złocień – plan opublikowany tylko jako obrazek, kolęda na zgłoszenie.

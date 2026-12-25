@@ -100,6 +100,7 @@ const KOMUNIKATY = {
   brak_strony: 'Nie znaleziono strony internetowej Twojej parafii',
   brak_danych_koledy: 'Na stronie internetowej Twojej parafii nie znaleziono danych o wizycie duszpasterskiej',
   brak_planu: 'Na stronie internetowej Twojej parafii nie opublikowano jeszcze planu wizyty duszpasterskiej dla Twojego adresu',
+  plan_na_stronie: 'Twoja parafia opublikowała plan wizyty duszpasterskiej – sprawdź termin na stronie parafii',
   'podaj-numer': 'Podaj numer domu, aby sprawdzić termin',
   niejednoznaczny: 'Ten adres występuje w kilku miejscach Krakowa – wybierz go z listy podpowiedzi',
 };

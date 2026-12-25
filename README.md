@@ -28,7 +28,9 @@ npm test
   ulicy numery pogrupowane według parafii (granice parafii z OSM). Budowany
   skryptem `narzedzia/zbuduj_krakow.py`.
 - `dane/parafie.json` – parafie: strona WWW, podstrona z kolędą, status
-  i ewentualny plik z planem.
+  i ewentualny plik z planem. Statusy: `jest_plan` (plan opublikowany;
+  bez przepisanego pliku okienko odsyła na stronę parafii),
+  `jest_zakladka_bez_planu`, `brak_danych_koledy`, `brak_strony`.
 - `dane/<parafia>.json` – plan kolędy przepisany z ogłoszeń parafii na
   reguły: cała ulica, lista numerów albo zakres (z parzystością i wyjątkami).
   Plan ma pierwszeństwo przed granicą parafii z OSM.

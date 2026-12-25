@@ -126,12 +126,14 @@ function ocenAdres(adres, parafie, plany) {
   const id = adres.parafie.find((p) => parafie[p]) ?? null;
   if (!id) return { rodzaj: 'brak', adres };
   const p = parafie[id];
-  return { rodzaj: STAN_PARAFII[p.status] ?? 'brak', adres, parafia: { nazwa: p.nazwa, zrodlo: p.koleda_url ?? p.strona } };
+  // Plan opublikowany, ale jeszcze nieprzepisany do danych: odsyłamy na stronę parafii.
+  const rodzaj = p.status === 'jest_plan' && !p.plan ? 'plan_na_stronie' : STAN_PARAFII[p.status] ?? 'brak';
+  return { rodzaj, adres, parafia: { nazwa: p.nazwa, zrodlo: p.koleda_url ?? p.strona } };
 }
 
 const klucz = (w) => [w.rodzaj, ...(w.daty ?? []), w.parafia?.nazwa ?? ''].join('|');
 
-// Wynik: { rodzaj: 'terminy' | 'brak_planu' | 'brak_danych_koledy' | 'brak_strony' | 'brak'
+// Wynik: { rodzaj: 'terminy' | 'brak_planu' | 'plan_na_stronie' | 'brak_danych_koledy' | 'brak_strony' | 'brak'
 //          | 'podaj-numer' | 'niejednoznaczny', adres?, daty?, parafia? }
 export function sprawdz(indeks, parafie, plany, wpis) {
   const { ulica, numer, miejscowosc } = parsujAdres(wpis);
