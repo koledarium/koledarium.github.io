@@ -1,0 +1,31 @@
+{
+ "id": "01070",
+ "parish": "Parafia Matki Bożej Królowej Polski",
+ "source": "https://www.arkapana.pl/ftp/koleda-2026.pdf",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-27"
+ },
+ "uncertain": [
+  "Plan podaje bloki z zakresami numerów MIESZKAŃ (np. P.A. 2,67-132); bloki dzielone na kilka dni mają wszystkie te daty (aplikacja nie rozróżnia mieszkań).",
+  "Osiedla Przy Arce, Kazimierzowskie, Jagiellońskie nie występują w krakow.json (adresy OSM jako addr:place?) – zapisane z miejscowością pustą jak inne osiedla Nowej Huty.",
+  "Fatimska 'Domy I' i 'Domy II' oraz Cienista 'Domy' (9.01) – przyjęto wszystkie numery poza blokami wymienionymi w planie; Kaczeńcowa, Podrzecze, Kocmyrzowska, Szybka całe (9.01).",
+  "Fatimska 182 i 184 (8.01) – w tabeli przy F., przyjęto jako numery bloków przy Fatimskiej."
+ ],
+ "streets":[
+{"name":"Osiedle Przy Arce","locality":"","aliases":["os. Przy Arce","P.A."],"visits":[{"date":"2026-12-28","numbers":["9","12","16","14","18"]},{"date":"2026-12-29","numbers":["10","22","20","24","25","21","23","2"]},{"date":"2026-12-30","numbers":["2","19"]},{"date":"2027-01-02","numbers":["15","13"]},{"date":"2027-01-04","numbers":["11","17","5"]},{"date":"2027-01-05","numbers":["5"]}]},
+{"name":"Cienista","locality":"Bieńczyce","aliases":["C."],"visits":[{"date":"2027-01-05","numbers":["57","61","90","92"]},{"date":"2027-01-07","numbers":["59","88"]},{"date":"2027-01-09","from":1,"to":999,"except":["57","61","90","92","59","88"]}]},
+{"name":"Fatimska","locality":"Bieńczyce","aliases":["F."],"visits":[{"date":"2027-01-07","numbers":["14","59","12","61","16","18"]},{"date":"2027-01-08","numbers":["10","4","4a","20","21a","182","21c","184"]},{"date":"2027-01-09","from":1,"to":999,"except":["14","59","12","61","16","18","10","4","4a","20","21a","182","21c","184"]}]},
+{"name":"Osiedle Złotej Jesieni","locality":"","aliases":["os. Złotej Jesieni","Z.J."],"visits":[{"date":"2027-01-08","numbers":["9","2c","10","3b"]}]},
+{"name":"Generała Leopolda Okulickiego","locality":"Bieńczyce","aliases":["Okulickiego","O."],"visits":[{"date":"2027-01-09","numbers":["49","59","51a","51c","51b","51d"]},{"date":"2027-01-11","numbers":["51","57","53"]},{"date":"2027-01-12","numbers":["55"]}]},
+{"name":"Osiedle Albertyńskie","locality":"","aliases":["os. Albertyńskie","A."],"visits":[{"date":"2027-01-12","numbers":["13","15","14"]}]},
+{"name":"Osiedle Niepodległości","locality":"","aliases":["os. Niepodległości","N."],"visits":[{"date":"2027-01-12","numbers":["3a","13","14"]},{"date":"2027-01-13","numbers":["10","11","16","17","18","5"]},{"date":"2027-01-14","numbers":["12","5","15","6"]},{"date":"2027-01-15","numbers":["7","9","8"]}]},
+{"name":"Osiedle Kazimierzowskie","locality":"","aliases":["os. Kazimierzowskie","K."],"visits":[{"date":"2027-01-15","numbers":["3","4"]},{"date":"2027-01-16","numbers":["2","5","6","7","8","14","15","19"]},{"date":"2027-01-18","numbers":["9","10","21","24","26"]},{"date":"2027-01-19","numbers":["20","18","27"]},{"date":"2027-01-20","numbers":["18","29","31"]},{"date":"2027-01-21","numbers":["13","25","33","32","29"]}]},
+{"name":"Osiedle Jagiellońskie","locality":"","aliases":["os. Jagiellońskie","J."],"visits":[{"date":"2027-01-21","numbers":["3"]},{"date":"2027-01-22","numbers":["4","3","28","29","30"]},{"date":"2027-01-23","numbers":["5","10","17","6","12","21","13","22","23","24","25","26"]},{"date":"2027-01-25","numbers":["6","11","31","32"]},{"date":"2027-01-26","numbers":["27","34","35"]},{"date":"2027-01-27","numbers":["36","37"]}]},
+{"name":"Kaczeńcowa","locality":"Bieńczyce","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Podrzecze","locality":"Bieńczyce","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Kocmyrzowska","locality":"Bieńczyce","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Szybka","locality":"Bieńczyce","visits":[{"date":"2027-01-09","whole":true}]}
+ ]
+}

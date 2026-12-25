@@ -1,0 +1,623 @@
+{
+ "description": "Parishes keyed by id from the diecezja.pl directory. status: plan_published | page_without_plan | no_visit_info | no_website. plan: file with visit dates, relative to data/.",
+ "checked": "2026-12-25",
+ "parishes": {
+  "00990": {
+   "name": "Parafia archikatedralna św. Stanisława Biskupa Męczennika i św. Wacława",
+   "website": "https://www.katedra-wawelska.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "00991": {
+   "name": "Parafia św. Anny",
+   "website": "https://kolegiata-anna.pl/",
+   "visit_url": "https://kolegiata-anna.pl/aktualnosci/formularz-do-zapisow-na-kolede/",
+   "status": "page_without_plan"
+  },
+  "00993": {
+   "name": "Parafia Świętego Krzyża",
+   "website": "https://www.krzyzkrakow.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "00994": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny (Kościół Mariacki)",
+   "website": "https://mariacki.com/",
+   "visit_url": "https://mariacki.com/koleda-w-parafii-mariackiej-2027/",
+   "status": "plan_published",
+   "plan": "plans/00994.json"
+  },
+  "00997": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny („Na Piasku”)",
+   "website": "https://krakow.karmelici.pl/",
+   "visit_url": "https://krakow.karmelici.pl/aktualnosci/wizyta-duszpasterska-2027,747",
+   "status": "plan_published",
+   "plan": "plans/00997.json"
+  },
+  "00998": {
+   "name": "Parafia Wszystkich Świętych",
+   "website": "https://apostolowie.pl/",
+   "visit_url": "https://apostolowie.pl/2026/12/24/ogloszenia-parafialne-uroczystosc-narodzenia-panskiego-25-grudnia-2026-roku/",
+   "status": "plan_published",
+   "plan": "plans/00998.json"
+  },
+  "00999": {
+   "name": "Parafia Bożego Ciała",
+   "website": "https://bozecialo.net/",
+   "visit_url": "https://bozecialo.net/wizyta-duszpasterska/",
+   "status": "page_without_plan"
+  },
+  "01000": {
+   "name": "Parafia św. Stanisława Biskupa Męczennika",
+   "website": "https://www.parafia.dabiekrakow.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01001": {
+   "name": "Parafia św. Katarzyny Aleksandryjskiej",
+   "website": "https://www.kazimierz.augustianie.pl/",
+   "visit_url": "https://www.kazimierz.augustianie.pl/wizyta-duszpasterska-koleda-2027-augustianie-na-krakowskim-kazimierzu/",
+   "status": "page_without_plan"
+  },
+  "01002": {
+   "name": "Parafia św. Kazimierza",
+   "website": "https://grzegorzki.org/",
+   "visit_url": "https://grzegorzki.org/koleda/",
+   "status": "page_without_plan"
+  },
+  "01003": {
+   "name": "Parafia św. Mikołaja",
+   "website": "https://parafiamikolaj-krakow.pl/",
+   "visit_url": "https://parafiamikolaj-krakow.pl/wp-content/uploads/2026/12/Koleda-2026_2027.pdf",
+   "status": "plan_published",
+   "plan": "plans/01003.json"
+  },
+  "01004": {
+   "name": "Parafia Miłosierdzia Bożego",
+   "website": "https://www.oficerskie.online/",
+   "visit_url": "https://www.oficerskie.online/koleda/",
+   "status": "page_without_plan"
+  },
+  "01006": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy",
+   "website": "https://www.parafiabielany.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01007": {
+   "name": "Parafia św. Stanisława Kostki",
+   "website": "https://debniki.sdb.org.pl/",
+   "visit_url": "https://debniki.sdb.org.pl/",
+   "status": "page_without_plan"
+  },
+  "01008": {
+   "name": "Parafia Matki Bożej Królowej Polski",
+   "website": "https://mbkp.eu/",
+   "visit_url": "https://mbkp.eu/koleda-2026-27/",
+   "status": "plan_published",
+   "plan": "plans/01008.json"
+  },
+  "01009": {
+   "name": "Parafia Najświętszego Salwatora",
+   "website": "http://www.parafiasalwator.pl/",
+   "visit_url": "http://www.parafiasalwator.pl/index.php/ogloszenia/",
+   "status": "page_without_plan"
+  },
+  "01010": {
+   "name": "Parafia Matki Bożej Częstochowskiej",
+   "website": "https://parafiaolszanica.kapucyni.pl/",
+   "visit_url": "https://parafiaolszanica.kapucyni.pl/ogloszenia-duszpasterskie-iv-niedziela-adwentu-20-grudnia-2026-r/",
+   "status": "page_without_plan"
+  },
+  "01011": {
+   "name": "Parafia Matki Boskiej Fatimskiej",
+   "website": "https://www.podwawelskie.pl/",
+   "visit_url": "https://www.podwawelskie.pl/duszpasterstwo/2026-27-wizyta-duszpasterska.html",
+   "status": "page_without_plan"
+  },
+  "01012": {
+   "name": "Parafia Zesłania Ducha Świętego",
+   "website": "https://www.ruczaj.diecezja.pl/",
+   "visit_url": "https://www.ruczaj.diecezja.pl/index.php/aktualnosci/wydarzenia/156-prognoza-wizyty-duszpasterskiej-2025-26",
+   "status": "plan_published",
+   "plan": "plans/01012.json"
+  },
+  "01013": {
+   "name": "Parafia Chrystusa Króla",
+   "website": "https://przegorzaly.pl/",
+   "visit_url": "https://przegorzaly.pl/2026/12/20/iv-niedziela-adwentu-20-grudnia-2026r/",
+   "status": "page_without_plan"
+  },
+  "01014": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa",
+   "website": "https://pychowicesdb.pl/",
+   "visit_url": "https://pychowicesdb.pl/pdf/koleda-2026-2027-informacje-szczegolowe.pdf",
+   "status": "plan_published",
+   "plan": "plans/01014.json"
+  },
+  "01015": {
+   "name": "Parafia Matki Bożej Różańcowej",
+   "website": "http://parafiaskotniki.pl/",
+   "visit_url": "http://parafiaskotniki.pl/2026/12/18/koleda-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/01015.json"
+  },
+  "01016": {
+   "name": "Parafia Świętych Apostołów Piotra i Pawła",
+   "website": "https://www.parafiatyniecka.pl/",
+   "visit_url": "https://www.parafiatyniecka.pl/Parafia/Plan_koledy.pdf",
+   "status": "plan_published",
+   "plan": "plans/01016.json"
+  },
+  "01017": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski",
+   "website": "https://parafiajustowska.diecezja.pl/",
+   "visit_url": "https://parafiajustowska.diecezja.pl/aktualnosci/wizyta-duszpasterska-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/01017.json"
+  },
+  "01018": {
+   "name": "Parafia bł. Anieli Salawy",
+   "website": "https://anielasalawa.pl/",
+   "visit_url": "https://anielasalawa.pl/2026/12/20/ogloszenia-duszpasterskie-iv-niedziela-adwentu-20-12-2026-r/",
+   "status": "plan_published",
+   "plan": "plans/01018.json"
+  },
+  "01019": {
+   "name": "Parafia św. Antoniego z Padwy",
+   "website": "https://parafia.bronowicemale.pl/",
+   "visit_url": "http://parafia.bronowicemale.pl/wp-content/uploads/2026/11/WIZYTA-DUSZPASTERSKA-2026-2027.pdf",
+   "status": "plan_published",
+   "plan": "plans/01019.json"
+  },
+  "01020": {
+   "name": "Parafia Najświętszej Maryi Panny z Lourdes",
+   "website": "https://misjonarska.pl/",
+   "visit_url": "https://misjonarska.pl/2026/12/24/ogloszenia-duszpasterskie-na-uroczystosc-narodzenia-panskiego-25-12-2026/",
+   "status": "page_without_plan"
+  },
+  "01021": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy",
+   "website": "https://mydlniki.diecezja.pl/",
+   "visit_url": "https://mydlniki.diecezja.pl/koleda/",
+   "status": "plan_published",
+   "plan": "plans/01021.json"
+  },
+  "01022": {
+   "name": "Parafia św. Wojciecha",
+   "website": "https://swwojciech.com/",
+   "visit_url": "https://swwojciech.com/wydarzenia/msze-swiete-koledowe-2026-2027/",
+   "status": "plan_published",
+   "notes": "plan to terminy spotkań kolędowych w kościele, nie wizyt w domach"
+  },
+  "01023": {
+   "name": "Parafia św. Jana Kantego",
+   "website": "https://www.jankanty.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01024": {
+   "name": "Rząska, Parafia św. Antoniego z Padwy",
+   "website": "https://antonirzaska.pl/",
+   "visit_url": "https://antonirzaska.pl/koleda-2027",
+   "status": "plan_published"
+  },
+  "01025": {
+   "name": "Parafia św. Szczepana",
+   "website": "https://swszczepan.org/",
+   "visit_url": "https://swszczepan.org/iv-niedziela-adwentu/",
+   "status": "page_without_plan"
+  },
+  "01026": {
+   "name": "Parafia Niepokalanego Poczęcia Najświętszej Maryi Panny",
+   "website": "https://parafia-azory.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01027": {
+   "name": "Parafia Stygmatów św. Franciszka z Asyżu",
+   "website": "https://franciszkaniebronowice.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01029": {
+   "name": "Parafia św. Jadwigi Królowej",
+   "website": "https://jadwiga.eparafia.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01030": {
+   "name": "Parafia Najświętszej Maryi Panny Matki Kościoła",
+   "website": "https://www.matkakosciola.org/",
+   "visit_url": "https://www.matkakosciola.org/index.php/aktualnosci/koleda-2026-27.html",
+   "status": "plan_published",
+   "plan": "plans/01030.json"
+  },
+  "01031": {
+   "name": "Parafia św. Karola Boromeusza",
+   "website": "https://karolboromeusz.diecezja.pl/",
+   "visit_url": "https://karolboromeusz.diecezja.pl/ogloszenia/uroczystosc-bozego-narodzenia-25-12-2026-r/",
+   "status": "plan_published",
+   "plan": "plans/01031.json"
+  },
+  "01032": {
+   "name": "Parafia św. Stanisława Biskupa Męczennika",
+   "website": "https://parafiatonie.pl/",
+   "visit_url": "https://parafiatonie.pl/?page_id=191",
+   "status": "no_visit_info"
+  },
+  "01036": {
+   "name": "Parafia Pana Jezusa Dobrego Pasterza",
+   "website": "https://www.dobrypasterz.krakow.pl/",
+   "visit_url": "https://www.dobrypasterz.krakow.pl/index.php/ogloszenia-parafialne/koleda-2023-24.html",
+   "status": "page_without_plan"
+  },
+  "01037": {
+   "name": "Parafia św. Jana Chrzciciela",
+   "website": "https://www.janchrzciciel.eu/",
+   "visit_url": "https://www.janchrzciciel.eu/?page_id=32464",
+   "status": "plan_published",
+   "plan": "plans/01037.json"
+  },
+  "01039": {
+   "name": "Parafia Najświętszego Imienia Maryi",
+   "website": "https://rakowice.pijarzy.pl/",
+   "visit_url": "https://rakowice.pijarzy.pl/plan-koledy?ref=2&e=5",
+   "status": "plan_published",
+   "plan": "plans/01039.json"
+  },
+  "01040": {
+   "name": "Parafia Świętego Andrzeja Boboli w Węgrzcach",
+   "website": "https://parafia.wegrzce.pl/",
+   "visit_url": "https://parafia.wegrzce.pl/informacje/wizyta-duszpasterska/",
+   "status": "plan_published",
+   "plan": "plans/01040.json"
+  },
+  "01041": {
+   "name": "Parafia Matki Bożej Ostrobramskiej",
+   "website": "https://www.mbostrobramska.pl/",
+   "visit_url": "https://www.mbostrobramska.pl/index.php/informator/kalendarium-i-ogloszenia-parafialne/1958-koleda-2026-27",
+   "status": "plan_published",
+   "plan": "plans/01041.json"
+  },
+  "01043": {
+   "name": "Parafia Matki Bożej Zwycięskiej",
+   "website": "https://zwycieska.eparafia.pl/",
+   "visit_url": "https://zwycieska.eparafia.pl/wizyta-duszpasterska-2026-27",
+   "status": "plan_published",
+   "plan": "plans/01043.json"
+  },
+  "01044": {
+   "name": "Parafia Matki Bożej Saletyńskiej",
+   "website": "https://krakow.saletyni.pl/",
+   "visit_url": "https://krakow.saletyni.pl/ogloszenia-iv-niedziele-adwentu/",
+   "status": "page_without_plan"
+  },
+  "01045": {
+   "name": "Parafia Podwyższenia Krzyża Świętego",
+   "website": "https://parafiakurdwanow.pl/",
+   "visit_url": "https://parafiakurdwanow.pl/wp-content/uploads/2026/12/koleda2027.pdf",
+   "status": "plan_published",
+   "plan": "plans/01045.json"
+  },
+  "01046": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa",
+   "website": "https://najswietszesercejezusa.pl/",
+   "visit_url": "https://najswietszesercejezusa.pl/#/article/623-wizyta-duszpasterska-2026-27",
+   "status": "plan_published",
+   "plan": "plans/01046.json"
+  },
+  "01047": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa",
+   "website": "https://www.krakow.sercanie.pl/",
+   "visit_url": "https://www.krakow.sercanie.pl/parafia/aktualnosci/6877-program-koledy-2026-27-parafia-sercanow-krakow-plaszow-26",
+   "status": "plan_published",
+   "plan": "plans/01047.json"
+  },
+  "01048": {
+   "name": "Parafia św. Józefa (Sanktuarium św. Józefa)",
+   "website": "https://jozef.diecezja.pl/",
+   "visit_url": "https://jozef.diecezja.pl/plan-koledy-wizyta-duszpasterska/",
+   "status": "plan_published",
+   "plan": "plans/01048.json"
+  },
+  "01049": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "01051": {
+   "name": "Parafia Opatrzności Bożej",
+   "website": "https://opatrznosc.net/",
+   "visit_url": "https://opatrznosc.net/index.php/aktualnosci/plan-koledy.html",
+   "status": "plan_published",
+   "plan": "plans/01051.json"
+  },
+  "01052": {
+   "name": "Parafia Zmartwychwstania Pańskiego",
+   "website": "http://wola1.xcr.pl/",
+   "visit_url": "http://wola1.xcr.pl/ogloszenia.html",
+   "status": "page_without_plan"
+  },
+  "01053": {
+   "name": "Parafia Przemienienia Pańskiego",
+   "website": "https://parafiakrakow-wroblowice.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01054": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny",
+   "website": "http://www.biezanow.diecezja-krakow.pl/",
+   "visit_url": "http://www.biezanow.diecezja-krakow.pl/index.php?option=com_content&view=category&layout=blog&id=3&Itemid=3",
+   "status": "plan_published",
+   "plan": "plans/01054.json"
+  },
+  "01055": {
+   "name": "Parafia Najświętszej Rodziny",
+   "website": "https://najswietszarodzina.pl/",
+   "visit_url": "https://najswietszarodzina.pl/ogloszenia",
+   "status": "plan_published",
+   "plan": "plans/01055.json"
+  },
+  "01056": {
+   "name": "Parafia św. Marii Magdaleny",
+   "website": "http://www.parafia-kosocice.pl/",
+   "visit_url": "http://www.parafia-kosocice.pl/ogloszenia.php",
+   "status": "plan_published",
+   "plan": "plans/01056.json"
+  },
+  "01057": {
+   "name": "Parafia Matki Bożej Różańcowej",
+   "website": "https://parafiapiaskinowe.pl/",
+   "visit_url": "https://parafiapiaskinowe.pl/index.php/2026/12/21/wizyta-duszpasterska-2025-2026/",
+   "status": "plan_published",
+   "plan": "plans/01057.json"
+  },
+  "01058": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "01059": {
+   "name": "Parafia Matki Bożej Dobrej Rady",
+   "website": "https://www.parafiaprokocim.pl/",
+   "visit_url": "https://www.parafiaprokocim.pl/wizyta-duszpasterska-2026/",
+   "status": "page_without_plan"
+  },
+  "01060": {
+   "name": "Parafia Miłosierdzia Bożego",
+   "website": "http://www.parafianprokocim.parafia.info.pl/",
+   "visit_url": "http://www.parafianprokocim.parafia.info.pl/?p=main&what=2",
+   "status": "page_without_plan"
+  },
+  "01061": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny",
+   "website": "http://www.niepokalanesercemaryi.diecezja-krakow.pl/",
+   "visit_url": "http://www.niepokalanesercemaryi.diecezja-krakow.pl/index.php?option=com_content&view=category&layout=blog&id=1&Itemid=32",
+   "status": "plan_published",
+   "plan": "plans/01061.json"
+  },
+  "01062": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny",
+   "website": "https://www.parafia-nawiedzenia.info/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01063": {
+   "name": "Parafia św. Brata Alberta Chmielowskiego",
+   "website": "https://www.ebrat.eu/",
+   "visit_url": "https://www.ebrat.eu/index.php/aktualnosci-i-ogloszenia/ogloszenia-parafialne/1178-4-niedziela-adwentu-9.html",
+   "status": "page_without_plan"
+  },
+  "01064": {
+   "name": "Parafia św. Judy Tadeusza",
+   "website": "https://www.parafiaczyzyny.pl/",
+   "visit_url": "https://www.parafiaczyzyny.pl/aktualnosci/ogloszenia-parafialne/ee21b909-57ce-4462-b772-d3ac235a5237",
+   "status": "page_without_plan"
+  },
+  "01065": {
+   "name": "Parafia św. Maksymiliana Marii Kolbego",
+   "website": "https://parafiamistrzejowice.pl/",
+   "visit_url": "https://parafiamistrzejowice.pl/koleda27/",
+   "status": "plan_published",
+   "plan": "plans/01065.json"
+  },
+  "01066": {
+   "name": "Parafia św. Bartłomieja Apostoła",
+   "website": "https://mogila.cystersi.pl/",
+   "visit_url": "https://mogila.cystersi.pl/index.php?option=com_content&view=article&id=1689:wizyta-duszpasterska-20262027&catid=52:ogoszenia-parafialne&Itemid=153",
+   "status": "page_without_plan"
+  },
+  "01067": {
+   "name": "Parafia św. Wincentego",
+   "website": "https://parafiapleszow.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01068": {
+   "name": "Parafia Matki Bożej Częstochowskiej",
+   "website": "http://www.szklanedomy.cystersi.pl/",
+   "visit_url": "http://www.szklanedomy.cystersi.pl/2026/12/ogloszenia-parafialne-4-niedziela-adwentu-20-grudnia-2026r/",
+   "status": "page_without_plan"
+  },
+  "01069": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa",
+   "website": "https://sercepanajezusa.pl/",
+   "visit_url": "https://sercepanajezusa.pl/2026/12/16/harmonogram-koledy-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/01069.json"
+  },
+  "01070": {
+   "name": "Parafia Matki Bożej Królowej Polski",
+   "website": "https://www.arkapana.pl/",
+   "visit_url": "https://www.arkapana.pl/ftp/koleda-2026.pdf",
+   "status": "plan_published",
+   "plan": "plans/01070.json"
+  },
+  "01071": {
+   "name": "Parafia św. Józefa",
+   "website": "http://parafia.kalinowe.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01072": {
+   "name": "Parafia św. Stanisława Biskupa Męczennika",
+   "website": "https://kantorowice.pl/",
+   "visit_url": "https://kantorowice.pl/porzadek-odwiedzin-duszpasterskich-2026-27/",
+   "status": "plan_published",
+   "plan": "plans/01072.json"
+  },
+  "01073": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "01074": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy",
+   "website": "https://maryja-mistrzejowice.pl/",
+   "visit_url": "https://maryja-mistrzejowice.pl/aktualnosci/wizyta-duszpasterska-koleda-202627,161",
+   "status": "plan_published",
+   "plan": "plans/01074.json"
+  },
+  "01076": {
+   "name": "Parafia Miłosierdzia Bożego",
+   "website": "https://wzgorza.diecezja.krakow.pl/",
+   "visit_url": "https://wzgorza.diecezja.krakow.pl/plan-koledy-2027/",
+   "status": "plan_published",
+   "plan": "plans/01076.json"
+  },
+  "01213": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Gaju",
+   "website": "https://parafiagaj.pl/",
+   "visit_url": "http://parafiagaj.pl/wp-content/uploads/2026/12/Koleda_2026_27_calosc_internet.pdf",
+   "status": "plan_published",
+   "plan": "plans/01213.json"
+  },
+  "01216": {
+   "name": "Libertów, Parafia św. Brata Alberta",
+   "website": "https://parafia-libertow.pl/",
+   "visit_url": "https://parafia-libertow.pl/ogloszenia/koleda/",
+   "status": "plan_published"
+  },
+  "01218": {
+   "name": "Parafia św. Maksymiliana Kolbego",
+   "website": "https://www.parafiaopatkowice.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01312": {
+   "name": "Parafia Podwyższenia Krzyża Świętego",
+   "website": "https://krakow-sidzina.pl/",
+   "visit_url": "https://krakow-sidzina.pl/spotkania-koledowe-w-kosciele/",
+   "status": "plan_published",
+   "notes": "plan to terminy spotkań kolędowych w kościele, nie wizyt w domach"
+  },
+  "01366": {
+   "name": "Parafia Świętego Mikołaja w Czulicach",
+   "website": "https://parafiaczulice.pl/",
+   "visit_url": "https://parafiaczulice.pl/ogloszenia/",
+   "status": "plan_published",
+   "plan": "plans/01366.json"
+  },
+  "01367": {
+   "name": "Parafia Wszystkich Świętych",
+   "website": "https://gorkakoscielnicka.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "01371": {
+   "name": "Parafia św. Grzegorza Wielkiego w Krakowie-Ruszczy",
+   "website": "http://www.ruszcza.parafia.info.pl/",
+   "visit_url": "http://www.ruszcza.parafia.info.pl/?p=main&what=129",
+   "status": "plan_published",
+   "plan": "plans/01371.json"
+  },
+  "06415": {
+   "name": "Golkowice, Parafia Matki Bożej Fatimskiej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "06416": {
+   "name": "Parafia Matki Bożej Pocieszenia",
+   "website": "https://parafia.nowohuckie.pl/",
+   "visit_url": "https://parafia.nowohuckie.pl/ogloszenia-parafialne-20-12-2026-r/",
+   "status": "page_without_plan"
+  },
+  "09925": {
+   "name": "Parafia św. Rafała Kalinowskiego",
+   "website": "https://www.kalinowski.malopolska.pl/",
+   "visit_url": "https://www.kalinowski.malopolska.pl/2026/12/koleda-2026-27/",
+   "status": "plan_published",
+   "plan": "plans/09925.json"
+  },
+  "09926": {
+   "name": "Parafia Chrystusa Odkupiciela Człowieka – Redemptor Hominis",
+   "website": "https://www.parafiaredemptor.diecezja.pl/",
+   "visit_url": "https://www.parafiaredemptor.diecezja.pl/index.php?id=ogloszenia",
+   "status": "page_without_plan"
+  },
+  "09927": {
+   "name": "Parafia św. Marii Magdaleny",
+   "website": "http://parafiawitkowice.krakow.pl/",
+   "visit_url": "http://parafiawitkowice.krakow.pl/?cat=4",
+   "status": "page_without_plan"
+  },
+  "09928": {
+   "name": "Parafia Chrystusa Króla",
+   "website": "https://chrystuskrol-gotyk.pl/",
+   "visit_url": "https://chrystuskrol-gotyk.pl/adwent-iv-niedziela/",
+   "status": "plan_published",
+   "plan": "plans/09928.json"
+  },
+  "09929": {
+   "name": "Parafia św. Jadwigi Królowej",
+   "website": "http://www.kliny.katolicki.eu/",
+   "visit_url": "http://www.kliny.katolicki.eu/index.php/aktualnosci/wydarzenia/koleda-2026-2027.html",
+   "status": "plan_published",
+   "plan": "plans/09929.json"
+  },
+  "09931": {
+   "name": "Parafia św. Kingi",
+   "website": "https://kinga.diecezja.krakow.pl/",
+   "visit_url": "https://kinga.diecezja.krakow.pl/koleda-2027/",
+   "status": "plan_published",
+   "plan": "plans/09931.json"
+  },
+  "10123": {
+   "name": "Parafia św. Jana Pawła II",
+   "website": "https://jp2nowyruczaj.pl/",
+   "visit_url": "https://jp2nowyruczaj.pl/poswiecenie-dzwonu-sw-jan-pawel-ii/",
+   "status": "plan_published",
+   "plan": "plans/10123.json"
+  },
+  "10124": {
+   "name": "Parafia bł. Jerzego Popiełuszki prezbitera i męczennika",
+   "website": "https://parafiazlocien.pl/",
+   "visit_url": "https://parafiazlocien.pl/article/16807/view",
+   "status": "plan_published",
+   "plan": "plans/10124.json"
+  },
+  "10125": {
+   "name": "Parafia Matki Bożej Fatimskiej",
+   "website": "https://www.fatimska.sercanie.pl/",
+   "visit_url": "https://www.fatimska.sercanie.pl/parafia/ogloszenia",
+   "status": "page_without_plan"
+  },
+  "10162": {
+   "name": "Parafia św. Jacka",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "x-950": {
+   "name": "Parafia św. Floriana",
+   "website": "https://swflorian.net/",
+   "visit_url": "https://swflorian.net/ogloszenia-parafialne-iv-niedziela-wielkiego-postu-3/",
+   "status": "page_without_plan"
+  }
+ }
+}

@@ -5,30 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kolędarium</title>
   <meta name="description" content="Sprawdź, kiedy odbędzie się Twoja wizyta duszpasterska.">
-  <link rel="stylesheet" href="styl.css">
+  <link rel="stylesheet" href="style.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
   <main>
     <h1>Kolędarium</h1>
-    <p class="podtytul">Sprawdź, kiedy odbędzie się Twoja wizyta duszpasterska</p>
-    <form id="formularz" autocomplete="off">
-      <div class="pole">
-        <label for="adres" class="ukryte">Adres</label>
-        <input id="adres" name="adres" type="text" placeholder="Wpisz ulicę i numer domu" required
-               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="podpowiedzi">
-        <ul id="podpowiedzi" role="listbox" aria-label="Proponowane adresy" hidden></ul>
+    <p class="subtitle">Sprawdź, kiedy odbędzie się Twoja wizyta duszpasterska</p>
+    <form id="address-form" autocomplete="off">
+      <div class="field">
+        <label for="address" class="visually-hidden">Adres</label>
+        <input id="address" name="address" type="text" placeholder="Wpisz ulicę i numer domu" required
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions">
+        <ul id="suggestions" role="listbox" aria-label="Proponowane adresy" hidden></ul>
       </div>
       <button type="submit">Sprawdź</button>
     </form>
   </main>
   <footer>Adresy: © autorzy <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></footer>
 
-  <dialog id="okienko" aria-labelledby="komunikat">
-    <p id="adres-wyniku" class="adres-wyniku"></p>
-    <div id="komunikat"></div>
-    <p id="zrodlo" class="zrodlo"></p>
-    <form method="dialog"><button class="zamknij" aria-label="Zamknij" autofocus>×</button></form>
+  <dialog id="result" aria-labelledby="message">
+    <p id="result-address" class="result-address"></p>
+    <div id="message"></div>
+    <p id="source" class="source"></p>
+    <form method="dialog"><button class="close" aria-label="Zamknij" autofocus>×</button></form>
   </dialog>
 </body>
 </html>

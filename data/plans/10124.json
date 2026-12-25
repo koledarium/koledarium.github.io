@@ -1,0 +1,32 @@
+{
+ "id": "10124",
+ "parish": "Parafia bł. Jerzego Popiełuszki prezbitera i męczennika",
+ "source": "https://parafiazlocien.pl/article/16807/view",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-30"
+ },
+ "uncertain": [
+  "Plan odczytany z obrazka PNG osadzonego w artykule (treść przez API https://parafiazlocien.pl/api/articles/16807)",
+  "Kolęda wyłącznie dla zgłoszonych (zgłoszenia do 20.12)",
+  "Złocieniowa 5.01 'domy jednorodzinne, Złocieniowa 29-37' – zapisano jako nr 1–37 (38–44 mają osobne terminy)",
+  "Nefrytowa 8.01 '27 i 29' oraz 'domy jednorodzinne' – zapisano jako 2–29 (nr 1 – 5.01)",
+  "Danalówka 23.01 'od ostatniego numeru' – cała ulica",
+  "Taborowa 23.01 – w OSM poza granicą parafii, zapisano jako całą",
+  "Zakresy literowe Domagały (np. 33b-d, 29f-g, 31d-g) rozpisano na pojedyncze numery"
+ ],
+ "streets":[
+{"name":"Agatowa","locality":"Złocień","visits":[{"date":"2027-01-02","numbers":["18","33","35"]},{"date":"2027-01-07","numbers":["25","23","27","37","37A"]}]},
+{"name":"Henryka i Karola Czeczów","locality":"Złocień","aliases":["Czeczów"],"visits":[{"date":"2027-01-02","numbers":["10","12","14","16","18"]},{"date":"2027-01-15","numbers":["20","22","24","26"]},{"date":"2027-01-16","numbers":["46","48","50","52","54","56","28","30","34"]},{"date":"2027-01-18","numbers":["42","36","38"]},{"date":"2027-01-19","numbers":["40","44"]},{"date":"2027-01-21","numbers":["32"]}]},
+{"name":"Mariana Domagały","locality":"Złocień","aliases":["Domagały"],"visits":[{"date":"2027-01-04","numbers":["33B","33C","33D","33E","33F","33G","33H"]},{"date":"2027-01-09","numbers":["29","29A","29B","29C","29D","29E","29F","29G"]},{"date":"2027-01-11","numbers":["45","45B","45D","45C"]},{"date":"2027-01-12","numbers":["45A","45G","45H","45J"]},{"date":"2027-01-22","numbers":["27","27A","27B","27C","31"]},{"date":"2027-01-23","numbers":["31A","31B","31C","31D","31E","31F","31G"]},{"date":"2027-01-30","numbers":["39","41","41A","41B","41C","41D"]}]},
+{"name":"Malachitowa","locality":"Złocień","visits":[{"date":"2027-01-04","numbers":["7","8"]},{"date":"2027-01-05","numbers":["12"]},{"date":"2027-01-14","numbers":["10","9","13","11"]},{"date":"2027-01-18","numbers":["5"]}]},
+{"name":"Złocieniowa","locality":"Złocień","visits":[{"date":"2027-01-05","from":1,"to":37},{"date":"2027-01-20","numbers":["38","38A","38B","40"]},{"date":"2027-01-21","numbers":["42","44"]}]},
+{"name":"Nefrytowa","locality":"Złocień","visits":[{"date":"2027-01-05","numbers":["1"]},{"date":"2027-01-08","from":2,"to":29}]},
+{"name":"Topazowa","locality":"Złocień","visits":[{"date":"2027-01-08","numbers":["5"]},{"date":"2027-01-13","numbers":["7"]},{"date":"2027-01-19","numbers":["8"]},{"date":"2027-01-25","numbers":["3","6"]}]},
+{"name":"Opalowa","locality":"Złocień","visits":[{"date":"2027-01-08","whole":true}]},
+{"name":"Taborowa","locality":"Złocień","visits":[{"date":"2027-01-23","whole":true}]},
+{"name":"Półłanki","locality":"Złocień","visits":[{"date":"2027-01-23","numbers":["17","19","29"]}]},
+{"name":"Danalówka","locality":"Złocień","visits":[{"date":"2027-01-23","whole":true}]}
+ ]
+}

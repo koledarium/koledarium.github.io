@@ -1,0 +1,52 @@
+{
+ "id": "01030",
+ "parish": "Parafia Najświętszej Maryi Panny Matki Kościoła",
+ "source": "https://www.matkakosciola.org/index.php/aktualnosci/koleda-2026-27.html",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-27"
+ },
+ "uncertain": [
+  "'Domy jednorodzinne' / ulica bez numerów obok bloków (Białoprądnicka 28.12, Piaszczysta 30.12, Pigonia 30.12, Kluzeka 30.12, Vetulaniego 21.01, Jasna 21.01) – przyjęto numery z OSM z wyłączeniem numerów wymienionych w innych terminach.",
+  "30.12 'Piaszczysta, Żwirowa, blok nr 4, Malinowa' – przyjęto całą Żwirową (blok nr 4 zawiera się w niej).",
+  "31.12 'Bularnia, blok 11a, Zielińska nr 2' – przyjęto całą Bularnię oraz Zielińska 11a i 2 (OSM ma Zielińska 11a, nie ma Bularnia 11a).",
+  "Klatki: Pachońskiego 6 (8.01 kl. I–V, 9.01 kl. VI–XI), 18 (9.01 dwie tury), 14 (18.01 kl. I–II, 19.01 kl. III–IV), Nad Sudołem 12 (22.01 kl. I–IV, 27.01 kl. V–VI) – numer ma dwie daty.",
+  "Białoprądnicka 24d występuje 13.01 i 15.01 – przepisano obie daty.",
+  "Górnickiego – przyjęto oba odcinki z OSM (Prądnik Biały i Witkowice).",
+  "Wizyty tylko u osób, które potwierdziły kolędę w poprzednim roku (pozostali zgłaszają się w kancelarii)."
+ ],
+ "streets":[
+{"name":"Pleszowska","locality":"Prądnik Biały","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Białoprądnicka","locality":"Prądnik Biały","visits":[{"date":"2026-12-28","numbers":["7B","10","38"]},{"date":"2026-12-28","numbers":["1a","3","4","4a","4b","5","5b","5c","5d","7","7A","7d","7e","7f","7g","7h","9","9a","11","15","15a","15b","16a","18","20","20a","20b","22","23","23a","24","25","25a","26","26a","26B-A","26B-B","26B-C","26B-D","27","28","29","30a","30b","31","31b","31c","31d","33","33a","33b","33c","35","37","39","40","41","42","43"]},{"date":"2027-01-09","numbers":["32","32A"]},{"date":"2027-01-12","numbers":["28d","28e","32C","32D"]},{"date":"2027-01-13","numbers":["24B","24C","24D"]},{"date":"2027-01-15","numbers":["22B","24A","24D","26B","34A"]},{"date":"2027-01-23","numbers":["17"]},{"date":"2027-01-25","numbers":["32B","34","34B","34C"]}]},
+{"name":"Rybałtowska","locality":"Prądnik Biały","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Szymona Zimorowicza","locality":"Prądnik Biały","aliases":["Zimorowicza"],"visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Wincentego Danka","locality":"Prądnik Biały","aliases":["Danka"],"visits":[{"date":"2026-12-29","numbers":["5","7"]},{"date":"2026-12-30","numbers":["8","9","10"]},{"date":"2027-01-16","numbers":["4"]}]},
+{"name":"Jana Lechonia","locality":"Prądnik Biały","aliases":["Lechonia"],"visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Łukasza Górnickiego","locality":"Prądnik Biały","aliases":["Górnickiego"],"visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Łukasza Górnickiego","locality":"Witkowice","aliases":["Górnickiego"],"visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Henryka Pachońskiego","locality":"Prądnik Biały","aliases":["Pachońskiego"],"visits":[{"date":"2026-12-29","numbers":["32A"]},{"date":"2027-01-02","numbers":["32","6A","5C","5E"]},{"date":"2027-01-04","numbers":["30","5F","5G","5H","5J"]},{"date":"2027-01-05","numbers":["69"]},{"date":"2027-01-07","numbers":["16"]},{"date":"2027-01-08","numbers":["6"]},{"date":"2027-01-09","numbers":["6","18"]},{"date":"2027-01-11","numbers":["4A","5D"]},{"date":"2027-01-12","numbers":["7","7A"]},{"date":"2027-01-13","numbers":["7B"]},{"date":"2027-01-15","numbers":["34"]},{"date":"2027-01-16","numbers":["14A"]},{"date":"2027-01-18","numbers":["14"]},{"date":"2027-01-19","numbers":["5","14"]},{"date":"2027-01-21","numbers":["32B","28"]},{"date":"2027-01-23","numbers":["4"]}]},
+{"name":"Piaszczysta","locality":"Prądnik Biały","visits":[{"date":"2026-12-30","numbers":["2","3","4","7","8","10","12","17","20A","20B","20C","20D","20E","20F","20G","21","22","22A","23","25","35","37","39","41","43","45","47","49","51"]},{"date":"2027-01-13","numbers":["20"]},{"date":"2027-01-26","numbers":["29","31","33"]}]},
+{"name":"Żwirowa","locality":"Prądnik Biały","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Malinowa","locality":"Prądnik Biały","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Stanisława Pigonia","locality":"Prądnik Biały","aliases":["Pigonia"],"visits":[{"date":"2026-12-30","numbers":["1","2","2a","3","5","7","9","11"]},{"date":"2027-01-14","numbers":["4"]}]},
+{"name":"Piotra Kluzeka","locality":"Prądnik Biały","aliases":["Kluzeka"],"visits":[{"date":"2026-12-30","numbers":["1","3"]},{"date":"2026-12-31","numbers":["6"]},{"date":"2027-01-08","numbers":["5"]}]},
+{"name":"Gabriela Narutowicza","locality":"Prądnik Biały","aliases":["Narutowicza"],"visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Papiernicza","locality":"Prądnik Biały","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Nad Sudołem","locality":"Prądnik Biały","visits":[{"date":"2026-12-31","numbers":["32","10"]},{"date":"2027-01-04","numbers":["24"]},{"date":"2027-01-16","numbers":["14"]},{"date":"2027-01-22","numbers":["12"]},{"date":"2027-01-23","numbers":["18"]},{"date":"2027-01-26","numbers":["22"]},{"date":"2027-01-27","numbers":["12"]}]},
+{"name":"Bularnia","locality":"Prądnik Biały","visits":[{"date":"2026-12-31","whole":true}]},
+{"name":"Zielińska","locality":"Prądnik Biały","visits":[{"date":"2026-12-31","numbers":["11a","2"]},{"date":"2027-01-05","numbers":["22"]},{"date":"2027-01-07","numbers":["20"]}]},
+{"name":"Jarzynowa","locality":"Prądnik Biały","visits":[{"date":"2026-12-31","whole":true}]},
+{"name":"Kazimierza Wyki","locality":"Prądnik Biały","aliases":["Wyki"],"visits":[{"date":"2026-12-31","numbers":["12"]},{"date":"2027-01-18","numbers":["10"]}]},
+{"name":"Józefa Mackiewicza","locality":"Prądnik Biały","aliases":["Mackiewicza"],"visits":[{"date":"2027-01-02","numbers":["16"]},{"date":"2027-01-07","numbers":["20","2"]},{"date":"2027-01-08","numbers":["22"]},{"date":"2027-01-22","numbers":["18"]}]},
+{"name":"Szopkarzy","locality":"Prądnik Biały","visits":[{"date":"2027-01-05","numbers":["2"]},{"date":"2027-01-15","numbers":["4"]},{"date":"2027-01-20","numbers":["6"]}]},
+{"name":"Kazimierza Herwina-Piątka","locality":"Prądnik Biały","aliases":["Piątka"],"visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Stanisława Rokosza","locality":"Prądnik Biały","aliases":["Rokosza"],"visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Zygmunta Glogera","locality":"Prądnik Biały","aliases":["Glogera"],"visits":[{"date":"2027-01-11","numbers":["39","39A","39B"]},{"date":"2027-01-12","numbers":["41A","41B","41C","41D","41E","41F","41G","41H","43A","43B","43C","43D","43E","43F","43G"]},{"date":"2027-01-13","numbers":["39C","39D","39E","36","36a"]},{"date":"2027-01-14","numbers":["7","9","11","21","23","25","27","29"]},{"date":"2027-01-19","numbers":["53","55","57a","57b"]},{"date":"2027-01-20","numbers":["65"]},{"date":"2027-01-25","numbers":["67","2"]}]},
+{"name":"Adama Vetulaniego","locality":"Prądnik Biały","aliases":["Vetulaniego"],"visits":[{"date":"2027-01-14","numbers":["5A","5b","5C","5D"]},{"date":"2027-01-21","numbers":["1","1A","2","3","5","5/104","5/B","8","14","16"]}]},
+{"name":"Proszowicka","locality":"Prądnik Biały","visits":[{"date":"2027-01-18","whole":true}]},
+{"name":"Ludwika Pasteura","locality":"Prądnik Biały","aliases":["Pasteura"],"visits":[{"date":"2027-01-20","numbers":["18","22","24"]},{"date":"2027-01-21","numbers":["4"]},{"date":"2027-01-26","numbers":["6","6a","6b","6c"]},{"date":"2027-01-27","numbers":["8","10","12","14"]}]},
+{"name":"Stanisława Zaremby","locality":"Prądnik Biały","aliases":["Zaremby"],"visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Jasna","locality":"Prądnik Biały","visits":[{"date":"2027-01-21","numbers":["1a","2","3","3A","4","5","6","7","8","10","14","16","18","19","20","22","24","25","26","27","28","29","30","31","32","32A","32B","33","35","39","41","43"]},{"date":"2027-01-22","numbers":["1"]}]}
+ ]
+}

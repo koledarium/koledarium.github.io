@@ -1,0 +1,33 @@
+{
+ "id": "01072",
+ "parish": "Parafia św. Stanisława Biskupa Męczennika",
+ "source": "https://kantorowice.pl/porzadek-odwiedzin-duszpasterskich-2026-27/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "uncertain": [
+  "Kantorowicka: plan opisuje odcinki nazwiskami rodzin (28.XII 'od Hutyrów do Węgrzeckich nr 143', 29.XII 'od Dżułów nr 145 do Raźnych nr 171', 30.XII 'od Bieroniów, bloki inter. i socjalny do kościoła') – przyjęto 1–143 (bez bloków 125/127), 145–171, 172–213 (do bloków 215+); kościół ma adres Kantorowicka 122, więc podział może być inny.",
+  "Kantorowicka 30.I 'tzw. Pole Wróblowe (od fortu)' – przyjęto numery 230–299 (OSM: 253–279).",
+  "Petőfiego: występuje 2.I (Dłubnia) i 30.I (Pole Wróblowe) bez podziału numerów – obie daty dla całej ulicy w granicy parafii.",
+  "Piotrusia Pana i Zakładowa (Dłubnia, 2.I) – wg OSM poza granicą parafii (01076), dodane bo są w planie.",
+  "G. Morcinka 3.I 'domy od Baranówki w górę' – przyjęto wszystkie numery 1–99 oprócz bloków wymienionych w planie.",
+  "Zakole 8.I (od Zyburów do Brosiów) i 9.I (od Brosiów do Bielów) – brak numerów, obie daty dla całej ulicy.",
+  "Stary Gościniec 15.I (osiedle bliźniaków) i 16.I (reszta) – brak numerów, obie daty dla całej ulicy.",
+  "23.I 'Zesławice – domy jednorodzinne (od góry ul. Jeziorany)' – przyjęto całe Jeziorany i Nad Baranówką.",
+  "Zastów, Wiktorowice, Maciejowice, Niebyła, Gerlaha nie występują w planie."
+ ],
+ "streets":[
+{"name":"Kantorowicka","locality":"Kantorowice","visits":[{"date":"2026-12-28","from":1,"to":143,"except":["125","125A","125B","125C","125D","125E","125F","125G","125H","125J","127","127A","127B","127C","127D","127E","127F","127G","127H","127J"]},{"date":"2026-12-29","from":145,"to":171},{"date":"2026-12-30","from":172,"to":213},{"date":"2027-01-04","numbers":["125","125A","125B","125C","125D","125E","125F","125G","125H","125J","127","127A","127B","127C","127D","127E","127F","127G","127H","127J"]},{"date":"2027-01-10","numbers":["229"]},{"date":"2027-01-18","numbers":["219","221","223"]},{"date":"2027-01-19","numbers":["217","217a"]},{"date":"2027-01-20","numbers":["215","215a","215b"]},{"date":"2027-01-30","from":230,"to":299}]},
+{"name":"Sándora Petőfiego","locality":"Wzgórza Krzesławickie","aliases":["Petofiego","Petőfiego"],"visits":[{"date":"2027-01-02","whole":true},{"date":"2027-01-30","whole":true}]},
+{"name":"Piotrusia Pana","locality":"Zesławice","visits":[{"date":"2027-01-02","whole":true}]},
+{"name":"Zakładowa","locality":"Zesławice","visits":[{"date":"2027-01-02","whole":true}]},
+{"name":"Gustawa Morcinka","locality":"Zesławice","aliases":["G. Morcinka","Morcinka"],"visits":[{"date":"2027-01-03","from":1,"to":99,"except":["7","9","11","13","13c","13d","13e","13f","13g","13h","13j","13k","15","17","19","21","23","23a","23b","80","80a","80b","80c","86","86a","86b","92","92a"]},{"date":"2027-01-05","numbers":["9","11"]},{"date":"2027-01-07","numbers":["13","15"]},{"date":"2027-01-11","numbers":["17","21"]},{"date":"2027-01-12","numbers":["19"]},{"date":"2027-01-13","numbers":["23"]},{"date":"2027-01-14","numbers":["23a","23b"]},{"date":"2027-01-21","numbers":["80","80a","80b","80c"]},{"date":"2027-01-22","numbers":["86","86a","86b"]},{"date":"2027-01-25","numbers":["92","92a"]},{"date":"2027-01-26","numbers":["7","13c"]},{"date":"2027-01-27","numbers":["13d","13e"]},{"date":"2027-01-28","numbers":["13f","13g","13h"]},{"date":"2027-01-29","numbers":["13j","13k"]}]},
+{"name":"Zakole","locality":"Kantorowice","visits":[{"date":"2027-01-08","whole":true},{"date":"2027-01-09","whole":true}]},
+{"name":"Stary Gościniec","locality":"Kantorowice","visits":[{"date":"2027-01-15","whole":true},{"date":"2027-01-16","whole":true}]},
+{"name":"Wielkie Pola","locality":"Kantorowice","visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Jeziorany","locality":"Zesławice","visits":[{"date":"2027-01-23","whole":true}]},
+{"name":"Nad Baranówką","locality":"Zesławice","visits":[{"date":"2027-01-23","whole":true}]}
+ ]
+}

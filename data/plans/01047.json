@@ -1,0 +1,51 @@
+{
+ "id": "01047",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa",
+ "source": "https://www.krakow.sercanie.pl/parafia/aktualnosci/6877-program-koledy-2026-27-parafia-sercanow-krakow-plaszow-26",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-14",
+  "to": "2027-01-30"
+ },
+ "uncertain": [
+  "Kolęda tylko u rodzin, które potwierdzą chęć spotkania.",
+  "Lasówka: 26.01 'stare bloki', 27.01 'nowe bloki i domki' – plan nie podaje numerów, cała ulica ma oba terminy.",
+  "Koszykarska 7.01 = pozostałe numery (bez 30, 31, 31A – te 8.01); Myśliwska 21.01 = pozostałe poza 3,3A,3b,5,5A,5b.",
+  "Portowa: 'Działki przy Portowej' (16.12) – bez numerów, nie przypisano.",
+  "29–30.01: kolęda uzupełniająca (bez ulic).",
+  "Część terminów (14–19.12) już minęła."
+ ],
+ "streets":[
+{"name":"Romana Kiełkowskiego","locality":"Zabłocie","aliases":["Kiełkowskiego"],"visits":[{"date":"2026-12-14","whole":true}]},
+{"name":"Stanisława Klimeckiego","locality":"Zabłocie","aliases":["Klimeckiego"],"visits":[{"date":"2026-12-14","whole":true}]},
+{"name":"Pułkownika Ryszarda Kuklińskiego","locality":"Płaszów","aliases":["Kuklińskiego"],"visits":[{"date":"2026-12-14","whole":true}]},
+{"name":"Pana Tadeusza","locality":"Zabłocie","visits":[{"date":"2026-12-14","whole":true}]},
+{"name":"Na Zakolu Wisły","locality":"Płaszów","visits":[{"date":"2026-12-15","whole":true}]},
+{"name":"Niwy","locality":"Zabłocie","visits":[{"date":"2026-12-16","whole":true}]},
+{"name":"Powstańców Wielkopolskich","locality":"Zabłocie","visits":[{"date":"2026-12-16","whole":true}]},
+{"name":"Portowa","locality":"Zabłocie","visits":[{"date":"2026-12-16","numbers":["43","45","45A"]}]},
+{"name":"Gumniska","locality":"Płaszów","visits":[{"date":"2026-12-17","whole":true}]},
+{"name":"Zadworze","locality":"Płaszów","visits":[{"date":"2026-12-17","whole":true}]},
+{"name":"Saska","locality":"Płaszów","visits":[{"date":"2026-12-18","whole":true}]},
+{"name":"Księdza Wincentego Turka","locality":"Płaszów","aliases":["Turka"],"visits":[{"date":"2026-12-19","whole":true}]},
+{"name":"Koszykarska","locality":"Płaszów","visits":[{"date":"2027-01-07","from":1,"to":999,"except":["30","31","31A"]},{"date":"2027-01-08","numbers":["30","31","31A"]}]},
+{"name":"Nowohucka","locality":"Płaszów","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Księdza Ignacego Stoszki","locality":"Płaszów","aliases":["Stoszki"],"visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Szczecińska","locality":"Płaszów","visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Wodna","locality":"Płaszów","visits":[{"date":"2027-01-12","whole":true}]},
+{"name":"Krzywda","locality":"Płaszów","visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Szklarska","locality":"Płaszów","visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Koźlarska","locality":"Płaszów","visits":[{"date":"2027-01-14","whole":true}]},
+{"name":"Jana Heweliusza","locality":"Płaszów","aliases":["Heweliusza"],"visits":[{"date":"2027-01-14","whole":true}]},
+{"name":"Sarmacka","locality":"Płaszów","visits":[{"date":"2027-01-15","whole":true}]},
+{"name":"Strycharska","locality":"Płaszów","visits":[{"date":"2027-01-15","whole":true}]},
+{"name":"Przewóz","locality":"Płaszów","visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Szczygla","locality":"Płaszów","visits":[{"date":"2027-01-18","whole":true}]},
+{"name":"Myśliwska","locality":"Płaszów","visits":[{"date":"2027-01-19","numbers":["5","5A","5b"]},{"date":"2027-01-20","numbers":["3","3A","3b"]},{"date":"2027-01-21","from":1,"to":999,"except":["3","3A","3b","5","5A","5b"]}]},
+{"name":"Płaszowska","locality":"Płaszów","visits":[{"date":"2027-01-22","from":1,"to":999,"parity":"odd"},{"date":"2027-01-25","from":2,"to":998,"parity":"even"}]},
+{"name":"Stróża Rybna","locality":"Płaszów","visits":[{"date":"2027-01-23","whole":true}]},
+{"name":"Lasówka","locality":"Płaszów","visits":[{"date":"2027-01-26","whole":true},{"date":"2027-01-27","whole":true}]},
+{"name":"Gromadzka","locality":"Płaszów","visits":[{"date":"2027-01-28","whole":true}]},
+{"name":"Paproci","locality":"Płaszów","visits":[{"date":"2027-01-28","whole":true}]}
+ ]
+}

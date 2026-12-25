@@ -1,0 +1,82 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { parseAddress, buildIndex, suggest, check, dateState } from '../logic.js';
+
+const load = (file) => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url)));
+const index = buildIndex(load('krakow.json'));
+const { parishes } = load('parishes.json');
+const plans = Object.values(parishes).filter((p) => p.plan).map((p) => load(p.plan));
+const result = (input) => check(index, parishes, plans, input);
+const dates = (input) => { const r = result(input); return r.kind === 'dates' ? r.dates : r.kind; };
+
+test('address parsing: prefixes, letters, flat number, places', () => {
+  assert.deepEqual(parseAddress('ul. Tokarzewskiego 23 a/4, Branice'), { street: 'tokarzewskiego', number: '23a', places: ['branice'] });
+  assert.deepEqual(parseAddress('Na Błonia 5, Kraków'), { street: 'na blonia', number: '5', places: ['krakow'] });
+});
+
+test('suggestions: the start of a street name lists all its addresses', () => {
+  const { items } = suggest(index, 'krak', 5000);
+  assert.ok(items.filter((i) => i.label.endsWith(', Dojazdów')).length > 50);
+  assert.ok(items.every((i) => i.street.norm.startsWith('krak') || i.street.full.includes(' krak')));
+  assert.equal(items.find((i) => i.street.locality === 'Dojazdów').label, 'Krakowska 1, Dojazdów');
+});
+
+test('suggestions: labels end with the city, without repeating names', () => {
+  assert.equal(suggest(index, 'tokarzewskiego 37h').items[0].label, 'Generała Michała Karaszewicza-Tokarzewskiego 37H, Branice, Kraków');
+  assert.equal(suggest(index, 'czulice 12').items[0].label, 'Czulice 12');
+  assert.ok(suggest(index, 'myslenicka', 500).items.some((i) => i.label.endsWith(', Pod Górą, Gaj')));
+  // A full label typed back narrows the list by district and city.
+  const { items } = suggest(index, 'tokarzewskiego 3, branice, krak');
+  assert.ok(items.length && items.every((i) => i.label.endsWith(', Branice, Kraków')));
+});
+
+test('suggestions: the number narrows the list, a word inside the name matches too', () => {
+  const { items } = suggest(index, 'tokarzewskiego 37h');
+  assert.ok(items.length > 5 && items.every((i) => i.nr.toLowerCase().startsWith('37h')));
+  assert.equal(suggest(index, 'k').items.length, 0);
+  assert.equal(suggest(index, 'krakowska', 10).more, true);
+});
+
+test('an address picked from the list gets the date from the Ruszcza plan', () => {
+  assert.deepEqual(dates('Krakowska 54, Dojazdów'), ['2026-12-28']);
+  assert.deepEqual(dates('Krakowska 100, Dojazdów'), ['2026-12-28', '2026-12-30']);
+  assert.deepEqual(dates('Generała Michała Karaszewicza-Tokarzewskiego 37HA, Branice, Kraków'), ['2026-12-29']);
+  assert.deepEqual(dates('Tokarzewskiego 8, Branice'), ['2026-12-28']);
+  assert.deepEqual(dates('Edwarda Szymańskiego 4A, Branice, Kraków'), ['2026-12-30']);
+  assert.deepEqual(dates('Rzepakowa 13A, Branice, Kraków'), ['2026-12-28']);
+});
+
+test('a parish plan takes precedence over the OSM boundary', () => {
+  // OSM puts Krzyżanowskiego in parish 01218, but the Divine Providence plan covers it.
+  assert.deepEqual(dates('Adama Krzyżanowskiego 1, Swoszowice, Kraków'), ['2027-01-11']);
+  // OSM puts Węgrzynowicka in another parish, but the Ruszcza plan covers it.
+  assert.deepEqual(dates('Węgrzynowicka 10, Węgrzynowice, Kraków'), ['2026-12-31']);
+});
+
+test('an address in a parish with a plan, but outside the published days', () => {
+  assert.equal(dates('Rzepakowa 16, Branice, Kraków'), 'no_plan');
+  assert.equal(dates('Edwarda Szymańskiego 3C, Branice'), 'no_plan');
+  assert.equal(result('Rzepakowa 16, Branice').parish.source, 'http://www.ruszcza.parafia.info.pl/?p=main&what=129');
+});
+
+test('statuses of parishes without a plan and addresses outside the data', () => {
+  assert.equal(dates('Adama Bochenka 6, Piaski Wielkie, Kraków'), 'no_website');
+  assert.equal(dates('Adolfa Aleksandrowicza 2, Wróblowice, Kraków'), 'no_visit_info');
+  assert.equal(dates('Adama Chmiela 1, Łobzów, Kraków'), 'no_plan');
+  assert.equal(dates('Adama Prażmowskiego 3, Olszyny, Kraków'), 'plan_on_website'); // plan not transcribed
+  assert.equal(dates('Papierni Prądnickich 48B'), 'no_plan'); // the Gotyk plan does not list this street yet
+  assert.equal(dates('Krakowska 1000, Dojazdów'), 'none');
+  assert.deepEqual(dates('Bankowa 3, Dojazdów'), ['2026-12-30']); // not in OSM, the only Bankowa 3 is in Zielonki
+  assert.equal(dates('Krakowska 1000'), 'ambiguous'); // several plans cover the whole Krakowska
+  assert.equal(dates('Nieistniejąca 5'), 'none');
+  assert.equal(dates('Krakowska'), 'need_number');
+  assert.equal(dates('Krakowska 54'), 'ambiguous'); // Dojazdów has a date, Osiedle Dębowe does not
+  assert.deepEqual(dates('ul. Rzepakowa 5'), ['2026-12-28']); // the only Rzepakowa in the data
+});
+
+test('visit date state relative to today', () => {
+  assert.equal(dateState('2026-12-28', '2026-12-29'), 'past');
+  assert.equal(dateState('2026-12-29', '2026-12-29'), 'today');
+  assert.equal(dateState('2026-12-30', '2026-12-29'), 'upcoming');
+});

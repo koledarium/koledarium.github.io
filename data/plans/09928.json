@@ -1,0 +1,27 @@
+{
+ "id": "09928",
+ "parish": "Parafia Chrystusa Króla",
+ "source": "https://chrystuskrol-gotyk.pl/adwent-iv-niedziela/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "uncertain": [
+  "Witkowicka: plan mówi 'Witkowicka z nowymi osiedlami' bez numerów – przyjęto całą ulicę.",
+  "Belwederczyków: plan mówi '/domki/' – przyjęto całą ulicę (OSM ma też numery z literami 6A–6F, mogą to być bloki).",
+  "Kuźnicy Kołłątajowskiej 3.01: w planie 'bl. nr 17 i' oraz '17 k' – odczytano jako 17I i 17K (takie numery są w OSM).",
+  "Plan obejmuje tylko 28.12–3.01; pozostałe ulice parafii (m.in. Kuźnicy Kołłątajowskiej pozostałe bloki, Banacha, Felińskiego, Meiera) nie mają jeszcze terminów."
+ ],
+ "streets":[
+{"name":"Parkowa","locality":"Łysa Góra","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Kwiatowa","locality":"Łysa Góra","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Krakowska","locality":"Łysa Góra","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Trzecia Góra","locality":"Łysa Góra","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Witkowicka","locality":"Witkowice","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Urodzajna","locality":"Górka Narodowa","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Belwederczyków","locality":"Górka Narodowa","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Adama Marczyńskiego","locality":"Górka Narodowa","aliases":["Marczyńskiego"],"visits":[{"date":"2026-12-29","numbers":["1","2","3","4","5","6","7","8"]}]},
+{"name":"Kuźnicy Kołłątajowskiej","locality":"Górka Narodowa","aliases":["K. Kołł.","Kuźnicy Kołłątajowskiej"],"visits":[{"date":"2026-12-30","numbers":["2","4","6","6A","6B","15","15A","15B","15C"]},{"date":"2027-01-02","numbers":["16","16A","16B","16C","16D","17E"]},{"date":"2027-01-03","numbers":["17I","17K"]}]}
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "00997",
+ "parish": "Parafia Nawiedzenia Najświętszej Maryi Panny („Na Piasku”)",
+ "source": "https://krakow.karmelici.pl/aktualnosci/wizyta-duszpasterska-2027,747",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2027-01-07",
+  "to": "2027-01-13"
+ },
+ "uncertain": [
+  "Plan nie podaje numerów – każda ulica przyjęta jako cała (w granicach parafii; Czarnowiejska, Al. Mickiewicza, Basztowa, Krowoderska itd. leżą tylko częściowo w parafii).",
+  "Wizyta tylko po zapisie (furta lub formularz do 31.12.2026).",
+  "14.01.2027 – wizyta duszpasterska dodatkowa (bez ulic) – nieuwzględniona."
+ ],
+ "streets":[
+{"name":"Józefa Szujskiego","locality":"Piasek","aliases":["Szujskiego"],"visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Rajska","locality":"Piasek","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Czysta","locality":"Piasek","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Krupnicza","locality":"Piasek","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Dolnych Młynów","locality":"Piasek","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Czarnowiejska","locality":"Nowa Wieś","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Krowoderska","locality":"Kleparz","visits":[{"date":"2027-01-08","whole":true}]},
+{"name":"Szlak","locality":"Kleparz","visits":[{"date":"2027-01-08","whole":true}]},
+{"name":"Łobzowska","locality":"Piasek","visits":[{"date":"2027-01-08","whole":true}]},
+{"name":"Henryka Siemiradzkiego","locality":"Piasek","aliases":["Siemiradzkiego"],"visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Sereno Fenn'a","locality":"Piasek","aliases":["Sereno Fenna"],"visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Adama Asnyka","locality":"Piasek","aliases":["Asnyka"],"visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Juliana Dunajewskiego","locality":"Stare Miasto","aliases":["Dunajewskiego"],"visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Basztowa","locality":"Stare Miasto","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Biskupia","locality":"Piasek","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Władysława Spasowskiego","locality":"Piasek","aliases":["Spasowskiego"],"visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Garbarska","locality":"Piasek","visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Karmelicka","locality":"Piasek","visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Kremerowska","locality":"Piasek","visits":[{"date":"2027-01-12","whole":true}]},
+{"name":"Jana Sobieskiego","locality":"Piasek","aliases":["Sobieskiego"],"visits":[{"date":"2027-01-12","whole":true}]},
+{"name":"Stefana Batorego","locality":"Piasek","aliases":["Batorego"],"visits":[{"date":"2027-01-12","whole":true}]},
+{"name":"Piotra Michałowskiego","locality":"Piasek","aliases":["Michałowskiego"],"visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Ambrożego Grabowskiego","locality":"Piasek","aliases":["Grabowskiego"],"visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Jana Kochanowskiego","locality":"Piasek","aliases":["Kochanowskiego"],"visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Tadeusza Pawlikowskiego","locality":"Piasek","aliases":["Pawlikowskiego"],"visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Wilhelma Feldmana","locality":"Piasek","aliases":["Feldmana"],"visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Aleja Adama Mickiewicza","locality":"Czarna Wieś","aliases":["Al. Mickiewicza","Mickiewicza"],"visits":[{"date":"2027-01-13","whole":true}]}
+ ]
+}

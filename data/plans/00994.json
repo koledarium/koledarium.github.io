@@ -1,0 +1,40 @@
+{
+ "id": "00994",
+ "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny (Kościół Mariacki)",
+ "source": "https://mariacki.com/koleda-w-parafii-mariackiej-2027/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-21"
+ },
+ "uncertain": [
+  "Plan podaje tylko nazwy ulic bez numerów – przyjęto całe ulice (w granicach parafii).",
+  "Ulice z OSM nieujęte w planie: Franciszkańska, Jagiellońska, Reformacka."
+ ],
+ "streets":[
+{"name":"Bracka","locality":"Stare Miasto","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Plac Mariacki","locality":"Stare Miasto","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Mały Rynek","locality":"Stare Miasto","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Sienna","locality":"Stare Miasto","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Floriańska","locality":"Stare Miasto","visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Szpitalna","locality":"Stare Miasto","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Świętego Tomasza","locality":"Stare Miasto","aliases":["Św. Tomasza"],"visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Świętego Marka","locality":"Stare Miasto","aliases":["Św. Marka"],"visits":[{"date":"2027-01-08","whole":true}]},
+{"name":"Mikołajska","locality":"Stare Miasto","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Świętego Jana","locality":"Stare Miasto","aliases":["Św. Jana"],"visits":[{"date":"2027-01-13","whole":true}]},
+{"name":"Rynek Główny","locality":"Stare Miasto","visits":[{"date":"2027-01-14","whole":true}]},
+{"name":"Grodzka","locality":"Stare Miasto","visits":[{"date":"2027-01-14","whole":true}]},
+{"name":"Świętego Krzyża","locality":"Stare Miasto","aliases":["Św. Krzyża"],"visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Na Gródku","locality":"Stare Miasto","visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Sławkowska","locality":"Stare Miasto","visits":[{"date":"2027-01-20","whole":true}]},
+{"name":"Plac Dominikański","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Plac Wszystkich Świętych","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Pijarska","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Szczepańska","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Plac Szczepański","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Szewska","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Wiślna","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Stolarska","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Gołębia","locality":"Stare Miasto","visits":[{"date":"2027-01-21","whole":true}]}
+ ]
+}

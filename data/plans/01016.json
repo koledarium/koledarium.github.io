@@ -1,0 +1,53 @@
+{
+ "id": "01016",
+ "parish": "Parafia Świętych Apostołów Piotra i Pawła",
+ "source": "https://www.parafiatyniecka.pl/Parafia/Plan_koledy.pdf",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "uncertain": [
+  "Str. 1 PDF (Tyniec) to obraz – przepisany ręcznie z renderu; str. 2 (Podgórki Tynieckie) tekst.",
+  "Kozienicka 70B–70PJ (7.I) i 70R–70SK (8.I): w PDF rok 2026 (literówka), przyjęto 2027; numery literowe wzięte z OSM w kolejności alfabetycznej.",
+  "Fedkowicza 4.I '6-7' przyjęto jako zakres 6–7 (z 6a); 8–8K i 10–10I (5.I) wypisane literami a–k / a–i.",
+  "Podgórki Tynieckie 30.XII '106A-120' przyjęto jako zakres 106–120; 28.XII '60-74C' jako 60–74.",
+  "13.I 'Janasówka' – brak takiej ulicy w OSM/krakow.json, pominięta; 'Bogucianka – osiedla mieszkalne' (13.I) bez numerów – nieprzypisane (numery osiedli mogą mieć inną datę niż wynika z zakresów 11–12.I).",
+  "Obrony Tyńca 2.I '29-49a' i 9.I '64-70a' – przyjęto do 49 / do 70 (litery z numerem bazowym).",
+  "Nieujęte w planie: Kryspinów, Grzesiaka, Trockiego, Spacerowa, Skotnicka, Wody, Działowskiego, Toporczyków spoza 3–29 itd."
+ ],
+ "streets":[
+{"name":"Kolna","locality":"Kostrze","visits":[{"date":"2026-12-28","from":11,"to":31}]},
+{"name":"Tyniecka","locality":"Kostrze","visits":[{"date":"2026-12-28","from":150,"to":203}]},
+{"name":"Juranda ze Spychowa","locality":"Tyniec","visits":[{"date":"2026-12-29","from":1,"to":27}]},
+{"name":"Stępice","locality":"Tyniec","visits":[{"date":"2026-12-29","from":3,"to":5},{"date":"2026-12-29","from":16,"to":45}]},
+{"name":"Zakleśnie","locality":"Tyniec","visits":[{"date":"2026-12-29","from":2,"to":26}]},
+{"name":"Danusi Jurandówny","locality":"Tyniec","visits":[{"date":"2026-12-30","from":4,"to":47}]},
+{"name":"Obrony Tyńca","locality":"Tyniec","visits":[{"date":"2026-12-30","from":50,"to":62},{"date":"2026-12-30","from":63,"to":71,"parity":"odd"},{"date":"2027-01-02","from":2,"to":26},{"date":"2027-01-02","from":29,"to":49},{"date":"2027-01-09","from":64,"to":70,"parity":"even"},{"date":"2027-01-09","from":72,"to":87}]},
+{"name":"Toporczyków","locality":"Tyniec","visits":[{"date":"2027-01-02","from":3,"to":29}]},
+{"name":"Bolesława Śmiałego","locality":"Tyniec","visits":[{"date":"2027-01-04","from":1,"to":57,"parity":"odd"},{"date":"2027-01-04","from":4,"to":42,"parity":"even"}]},
+{"name":"Stanisława Szczygielskiego","locality":"Tyniec","aliases":["Szczygielskiego"],"visits":[{"date":"2027-01-04","from":3,"to":15}]},
+{"name":"Dziewiarzy","locality":"Tyniec","visits":[{"date":"2027-01-05","from":2,"to":16}]},
+{"name":"Benedyktyńska","locality":"Tyniec","visits":[{"date":"2027-01-07","from":1,"to":33},{"date":"2027-01-07","from":36,"to":48}]},
+{"name":"Kąty","locality":"","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Promowa","locality":"Tyniec","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Grodzisko","locality":"Tyniec","visits":[{"date":"2027-01-08","from":1,"to":55,"parity":"odd"},{"date":"2027-01-08","from":2,"to":44,"parity":"even"}]},
+{"name":"Maćka z Bogdańca","locality":"Tyniec","visits":[{"date":"2027-01-09","from":4,"to":29}]},
+{"name":"Bagienna","locality":"Tyniec","visits":[{"date":"2027-01-02","from":4,"to":11},{"date":"2027-01-09","from":27,"to":35}]},
+{"name":"Skołczanka","locality":"Tyniec","visits":[{"date":"2027-01-09","from":2,"to":28}]},
+{"name":"Bór","locality":"Tyniec","visits":[{"date":"2027-01-09","from":4,"to":14}]},
+{"name":"Bogucianka","locality":"Tyniec","visits":[{"date":"2027-01-11","from":3,"to":45},{"date":"2027-01-11","numbers":["48","48b","52b"]},{"date":"2027-01-12","from":46,"to":62,"except":["48","48b","52b"]},{"date":"2027-01-12","from":63,"to":93},{"date":"2027-01-13","from":125,"to":198}]},
+{"name":"Zagórze","locality":"Tyniec","visits":[{"date":"2027-01-13","from":1,"to":21}]},
+{"name":"Wielogórska","locality":"Tyniec","visits":[{"date":"2027-01-14","from":28,"to":46},{"date":"2027-01-14","from":48,"to":62,"parity":"even"},{"date":"2027-01-14","from":63,"to":109},{"date":"2027-01-14","from":115,"to":127}]},
+{"name":"Walgierza Wdałego","locality":"Tyniec","visits":[{"date":"2027-01-15","from":2,"to":60}]},
+{"name":"Browarniana","locality":"Tyniec","visits":[{"date":"2027-01-16","from":1,"to":25}]},
+{"name":"Lutego Tura","locality":"Tyniec","visits":[{"date":"2027-01-16","from":3,"to":23}]},
+{"name":"Heligundy","locality":"Tyniec","visits":[{"date":"2027-01-16","from":3,"to":8},{"date":"2027-01-16","from":10,"to":12,"parity":"even"},{"date":"2027-01-16","from":9,"to":45}]},
+{"name":"Nad Czerną","locality":"Tyniec","visits":[{"date":"2027-01-18","from":25,"to":51,"parity":"odd"},{"date":"2027-01-18","from":1,"to":19}]},
+{"name":"Świętojańska","locality":"Tyniec","visits":[{"date":"2027-01-18","from":2,"to":20}]},
+{"name":"Podgórki Tynieckie","locality":"Tyniec","visits":[{"date":"2026-12-28","from":60,"to":74},{"date":"2026-12-29","from":76,"to":88},{"date":"2026-12-29","numbers":["91","93","93a","93A","95"]},{"date":"2026-12-30","numbers":["100","100a","100A","100b","100B","102"]},{"date":"2026-12-30","from":106,"to":120},{"date":"2027-01-02","numbers":["97","99","101","103","105","92","94","90a","90b","90c","90d","90e","94a","94b","94c","94d","94e","98a","98b","98c","98d","98e","98f"]}]},
+{"name":"Kozienicka","locality":"Skotniki","visits":[{"date":"2026-12-28","from":76,"to":109},{"date":"2027-01-07","numbers":["70B","70C","70D","70E","70EA","70EB","70EC","70G","70H","70J","70K","70L","70M","70N","70NA","70NB","70NC","70P","70PA","70PB","70PC","70PD","70PE","70PF","70PG","70PH","70PJ"]},{"date":"2027-01-08","numbers":["70R","70RA","70RB","70S","70SA","70SB","70SC","70SD","70SE","70SF","70SG","70SH","70SJ","70SK"]}]},
+{"name":"Dąbrowa","locality":"Kostrze","visits":[{"date":"2027-01-04","from":53,"to":59}]},
+{"name":"Jerzego Fedkowicza","locality":"Kostrze","aliases":["Fedkowicza"],"visits":[{"date":"2027-01-04","from":6,"to":7},{"date":"2027-01-04","numbers":["9","11"]},{"date":"2027-01-04","from":12,"to":30},{"date":"2027-01-05","numbers":["8","8a","8b","8c","8d","8e","8f","8g","8h","8i","8j","8k"]},{"date":"2027-01-05","numbers":["10","10a","10b","10c","10d","10e","10f","10g","10h","10i"]}]}
+ ]
+}

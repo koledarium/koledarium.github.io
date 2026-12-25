@@ -1,0 +1,32 @@
+{
+ "id": "01048",
+ "parish": "Parafia św. Józefa (Sanktuarium św. Józefa)",
+ "source": "https://jozef.diecezja.pl/plan-koledy-wizyta-duszpasterska/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "uncertain": [
+  "Opublikowano tylko plan na pierwszy tydzień (28.12–3.01); pozostałe ulice będą dopisywane na bieżąco.",
+  "Poza Limanowskiego ('cała') plan nie podaje numerów – przyjęto całe ulice.",
+  "'Potiebni' w ogłoszeniu = Andrzeja Potebni (OSM)."
+ ],
+ "streets":[
+{"name":"Jana Zamoyskiego","locality":"Stare Podgórze","aliases":["Zamoyskiego"],"visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Legionów Józefa Piłsudskiego","locality":"Stare Podgórze","aliases":["Legionów Piłsudskiego"],"visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Kalwaryjska","locality":"Stare Podgórze","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Rynek Podgórski","locality":"Stare Podgórze","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Węgierska","locality":"Stare Podgórze","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Krakusa","locality":"Stare Podgórze","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Celna","locality":"Stare Podgórze","visits":[{"date":"2026-12-31","whole":true}]},
+{"name":"Staromostowa","locality":"Stare Podgórze","visits":[{"date":"2026-12-31","whole":true}]},
+{"name":"Kazimierza Brodzińskiego","locality":"Stare Podgórze","aliases":["Brodzińskiego"],"visits":[{"date":"2026-12-31","whole":true}]},
+{"name":"Świętego Benedykta","locality":"Stare Podgórze","aliases":["św. Benedykta"],"visits":[{"date":"2027-01-01","whole":true}]},
+{"name":"Stefana Czarnieckiego","locality":"Stare Podgórze","aliases":["Czarnieckiego"],"visits":[{"date":"2027-01-01","whole":true}]},
+{"name":"Rękawka","locality":"Stare Podgórze","visits":[{"date":"2027-01-01","whole":true}]},
+{"name":"Andrzeja Potebni","locality":"Stare Podgórze","aliases":["Potiebni","Potebni"],"visits":[{"date":"2027-01-02","whole":true}]},
+{"name":"Parkowa","locality":"Stare Podgórze","visits":[{"date":"2027-01-02","whole":true}]},
+{"name":"Bolesława Limanowskiego","locality":"Stare Podgórze","aliases":["Limanowskiego"],"visits":[{"date":"2027-01-03","whole":true}]}
+ ]
+}

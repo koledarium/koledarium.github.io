@@ -1,0 +1,45 @@
+{
+ "id": "01012",
+ "parish": "Parafia Zesłania Ducha Świętego",
+ "source": "https://www.ruczaj.diecezja.pl/index.php/aktualnosci/wydarzenia/156-prognoza-wizyty-duszpasterskiej-2025-26",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-02-06"
+ },
+ "uncertain": [
+  "Źródło to 'Prognoza wizyty duszpasterskiej 2026/27' – orientacyjna; wiążący jest plan tygodniowy w ogłoszeniach (28.12 zgodny z ogłoszeniami z 20.12)",
+  "Kolęda wyłącznie na zaproszenie (formularz) – data dotyczy zgłoszonych mieszkań",
+  "Grota-Roweckiego przypisano do 'Stefana Grota-Roweckiego' (OSM bez miejscowości), gdzie są wymienione numery",
+  "Kobierzyńska 93: klatki 1, 2, 4 – 23.01; klatki 3, 5, 6 – 30.01 (obie daty dla nr 93)",
+  "Kobierzyńska 60 – wymieniona 18.01 i 19.01",
+  "Ulice z nazwy bez numerów (Kamieniarska, Dereniowa, Turonia, Łany, Ruczaj, Irysowa, Pszczelna, Podhalańska, Strąkowa, Liściasta, Norymberska, Magnolii, Pastelowa, Sąsiedzka, Zbrojarzy, Gronostajowa) zapisano jako całe"
+ ],
+ "streets":[
+{"name":"Stefana Grota-Roweckiego","locality":"Ruczaj","aliases":["Grota-Roweckiego"],"visits":[{"date":"2026-12-28","numbers":["39"]},{"date":"2026-12-29","numbers":["43","17"]},{"date":"2026-12-30","numbers":["19"]},{"date":"2027-01-02","numbers":["15"]},{"date":"2027-01-04","numbers":["35","37","21"]},{"date":"2027-01-05","numbers":["23","11"]},{"date":"2027-01-07","numbers":["41"]},{"date":"2027-01-08","numbers":["51a","25"]},{"date":"2027-01-09","numbers":["45","29","57"]},{"date":"2027-01-11","numbers":["27"]},{"date":"2027-01-13","numbers":["51"]},{"date":"2027-01-14","numbers":["49a"]},{"date":"2027-01-16","numbers":["31","47"]},{"date":"2027-01-20","numbers":["53"]},{"date":"2027-01-26","numbers":["49"]},{"date":"2027-01-27","numbers":["51b"]}]},
+{"name":"Bułgarska","locality":"Ruczaj","visits":[{"date":"2026-12-28","numbers":["15","18"]},{"date":"2027-01-02","numbers":["38"]}]},
+{"name":"Kobierzyńska","locality":"Ruczaj","visits":[{"date":"2026-12-28","numbers":["95"]},{"date":"2026-12-29","numbers":["96"]},{"date":"2026-12-30","numbers":["98","103"]},{"date":"2027-01-02","numbers":["58","63"]},{"date":"2027-01-04","numbers":["104","107"]},{"date":"2027-01-05","numbers":["73","75","20","24","24A","24B","47"]},{"date":"2027-01-08","numbers":["67"]},{"date":"2027-01-11","numbers":["65"]},{"date":"2027-01-14","numbers":["101"]},{"date":"2027-01-15","numbers":["99"]},{"date":"2027-01-18","numbers":["60"]},{"date":"2027-01-19","numbers":["60"]},{"date":"2027-01-21","numbers":["51","53","59"]},{"date":"2027-01-23","numbers":["62","64","66","68","93"]},{"date":"2027-01-30","numbers":["93"]}]},
+{"name":"Krokusowa","locality":"Ruczaj","visits":[{"date":"2026-12-29","numbers":["1","6"]},{"date":"2027-01-05","numbers":["3","4A"]},{"date":"2027-01-11","numbers":["4"]}]},
+{"name":"Zygmunta Miłkowskiego","locality":"Ruczaj","aliases":["Miłkowskiego"],"visits":[{"date":"2026-12-30","numbers":["11","19"]},{"date":"2027-01-12","numbers":["9"]},{"date":"2027-01-15","numbers":["11a"]},{"date":"2027-01-19","numbers":["5"]},{"date":"2027-01-22","numbers":["6","7","21"]},{"date":"2027-01-25","numbers":["8"]},{"date":"2027-01-26","numbers":["12","14"]},{"date":"2027-01-28","numbers":["4"]}]},
+{"name":"Wacława Lipińskiego","locality":"Ruczaj","aliases":["Lipińskiego"],"visits":[{"date":"2027-01-02","numbers":["1","5"]},{"date":"2027-01-04","numbers":["7","8"]},{"date":"2027-01-09","numbers":["22","1A"]},{"date":"2027-01-11","numbers":["9","10","11"]},{"date":"2027-01-14","numbers":["12","13"]},{"date":"2027-01-15","numbers":["14","15"]},{"date":"2027-01-18","numbers":["6","20","10a"]},{"date":"2027-01-22","numbers":["16","3a","5a"]},{"date":"2027-01-25","numbers":["18"]}]},
+{"name":"Stanisława Rostworowskiego","locality":"Ruczaj","aliases":["Rostworowskiego"],"visits":[{"date":"2027-01-12","numbers":["7"]},{"date":"2027-01-13","numbers":["9"]},{"date":"2027-01-15","numbers":["11"]},{"date":"2027-01-18","numbers":["16"]}]},
+{"name":"Pychowicka","locality":"Zakrzówek","visits":[{"date":"2027-01-16","numbers":["11","13","16"]},{"date":"2027-01-28","numbers":["17"]},{"date":"2027-01-30","numbers":["18","19","18c","18d","3C","18f","18g","18h","18j","3B"]},{"date":"2027-02-01","numbers":["18e"]}]},
+{"name":"Zachodnia","locality":"Ruczaj","visits":[{"date":"2027-02-01","numbers":["4"]},{"date":"2027-02-04","numbers":["8"]},{"date":"2027-02-05","numbers":["10"]}]},
+{"name":"Kamieniarska","locality":"Zakrzówek","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Dereniowa","locality":"Ruczaj","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Gronostajowa","locality":"Pychowice","visits":[{"date":"2027-01-08","whole":true}]},
+{"name":"Turonia","locality":"Ruczaj","visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Łany","locality":"Ruczaj","visits":[{"date":"2027-01-12","whole":true}]},
+{"name":"Ruczaj","locality":"","visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Irysowa","locality":"Borek Fałęcki","visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Pszczelna","locality":"Ruczaj","visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Podhalańska","locality":"Ruczaj","visits":[{"date":"2027-01-19","whole":true}]},
+{"name":"Strąkowa","locality":"Borek Fałęcki","visits":[{"date":"2027-01-21","whole":true}]},
+{"name":"Liściasta","locality":"Ruczaj","visits":[{"date":"2027-01-22","whole":true}]},
+{"name":"Norymberska","locality":"Pychowice","visits":[{"date":"2027-01-28","whole":true}]},
+{"name":"Magnolii","locality":"Ruczaj","visits":[{"date":"2027-01-28","whole":true}]},
+{"name":"Pastelowa","locality":"Ruczaj","visits":[{"date":"2027-01-28","whole":true}]},
+{"name":"Sąsiedzka","locality":"Ruczaj","visits":[{"date":"2027-01-29","whole":true}]},
+{"name":"Zbrojarzy","locality":"Borek Fałęcki","visits":[{"date":"2027-02-06","whole":true}]}
+ ]
+}

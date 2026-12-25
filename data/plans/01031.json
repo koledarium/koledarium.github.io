@@ -1,0 +1,27 @@
+{
+ "id": "01031",
+ "parish": "Parafia św. Karola Boromeusza",
+ "source": "https://karolboromeusz.diecezja.pl/ogloszenia/uroczystosc-bozego-narodzenia-25-12-2026-r/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "uncertain": [
+  "Korczaka: plan mówi 'domy jednorodzinne przy ul. Korczaka' (29.12) – przyjęto całą ulicę",
+  "Jaracza: plan mówi 'Jaracza 24 (klatki 1-4) oraz domy szeregowe obie strony' (09.01) – przyjęto całą ulicę",
+  "Dom Pogodnej Jesieni (29.12) – brak adresu w planie, nie przypisano",
+  "Zdrowa 3-44 oprócz 13 (02.01, 'od strony ul. Prądnickiej') – przyjęto obie strony ulicy"
+ ],
+ "streets":[
+{"name":"Marii Bobrzeckiej","locality":"Żabiniec","aliases":["Bobrzeckiej"],"visits":[{"date":"2026-12-28","numbers":["1","3","5"]},{"date":"2026-12-29","numbers":["7","9"]}]},
+{"name":"Biała","locality":"Żabiniec","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Janusza Korczaka","locality":"Żabiniec","aliases":["Korczaka"],"visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Księdza Kazimierza Siemaszki","locality":"Krowodrza Górka","aliases":["Siemaszki"],"visits":[{"date":"2026-12-30","numbers":["13","13a","13b","15","20a","20b","26","28","28a","29","21","43a","22","39","29a","30","30a","32a","34","38","40","42","44"]},{"date":"2027-01-08","numbers":["27a","27","33"]},{"date":"2027-01-09","numbers":["41","37"]}]},
+{"name":"Zdrowa","locality":"Żabiniec","visits":[{"date":"2026-12-30","numbers":["2a"]},{"date":"2027-01-02","from":3,"to":44,"except":["13"]},{"date":"2027-01-04","numbers":["13"]}]},
+{"name":"Żmujdzka","locality":"Olsza","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Żabiniec","locality":"","visits":[{"date":"2027-01-02","from":4,"to":41,"except":["38"]},{"date":"2027-01-02","numbers":["43","45"]},{"date":"2027-01-04","numbers":["101","101A","101B","101C","101D"]}]},
+{"name":"Generała Augusta Fieldorfa-Nila","locality":"Krowodrza Górka","aliases":["F. Nila","Fieldorfa-Nila","Nila"],"visits":[{"date":"2027-01-04","numbers":["1B"]},{"date":"2027-01-05","numbers":["1A"]},{"date":"2027-01-07","numbers":["3"]}]},
+{"name":"Stefana Jaracza","locality":"Żabiniec","aliases":["Jaracza"],"visits":[{"date":"2027-01-09","whole":true}]}
+ ]
+}

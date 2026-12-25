@@ -1,0 +1,35 @@
+{
+ "id": "01056",
+ "parish": "Parafia św. Marii Magdaleny",
+ "source": "http://www.parafia-kosocice.pl/ogloszenia.php",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "uncertain": [
+  "Ogłoszenia z 20.12.2026 podają tylko plan na pierwsze dni (28.12–4.01); dalsza część planu nieopublikowana.",
+  "Osterwy: 28.XII 'od Rajskiej szkoły do cmentarza', 4.I 'od cmentarza do Gruszczyńskiego' – brak numerów, obie daty dla całej ulicy.",
+  "Orszańska: 28.XII domy z wejściem od Osterwy, 29.XII reszta – obie daty dla całej ulicy.",
+  "Niebieska: 29.XII 'na dole', 4.I 'na górze' – obie daty dla całej ulicy.",
+  "Gruszczyńskiego 4.I 'do ROD' – przyjęto całą ulicę.",
+  "'os. Klinek' (2.I) – nie jest ulicą w OSM, nieprzypisane.",
+  "Bednarska – wg OSM poza granicą parafii (01058), dodana bo jest w planie."
+ ],
+ "streets":[
+{"name":"Juliusza Osterwy","locality":"Rajsko","aliases":["Osterwy"],"visits":[{"date":"2026-12-28","whole":true},{"date":"2027-01-04","whole":true}]},
+{"name":"Orszańska","locality":"Kosocice","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true}]},
+{"name":"Na Pokusie","locality":"Kosocice","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Niebieska","locality":"Piaski Wielkie","visits":[{"date":"2026-12-29","whole":true},{"date":"2027-01-04","whole":true}]},
+{"name":"Harcerzy Krakowskich","locality":"Kosocice","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Bednarska","locality":"Piaski Wielkie","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Blacharska","locality":"Kosocice","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Jana Hallera","locality":"Kosocice","aliases":["Hallera"],"visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Wacława Gąsiorowskiego","locality":"Kosocice","aliases":["Gąsiorowskiego"],"visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Antoniego Hoborskiego","locality":"Kosocice","aliases":["Hoborskiego"],"visits":[{"date":"2027-01-02","whole":true}]},
+{"name":"Jana Izydora Sztaudyngera","locality":"Kosocice","aliases":["Sztaudyngera"],"visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Włodzimierza Gruszczyńskiego","locality":"Kosocice","aliases":["Gruszczyńskiego"],"visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Emilii Sczanieckiej","locality":"Kosocice","aliases":["Szczanieckiej","Sczanieckiej"],"visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Bogumiła Pawłowskiego","locality":"Kosocice","aliases":["Pawłowskiego"],"visits":[{"date":"2027-01-04","whole":true}]}
+ ]
+}

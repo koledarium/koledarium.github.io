@@ -1,0 +1,24 @@
+{
+ "id": "01069",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa",
+ "source": "https://sercepanajezusa.pl/2026/12/16/harmonogram-koledy-2026-2027/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-29"
+ },
+ "uncertain": [
+  "Plan odczytany z obrazu https://sercepanajezusa.pl/wp-content/uploads/2025/12/Koleda-2027.jpg (tabela czytelna).",
+  "Plan podaje osiedla Nowej Huty (Teatralne, Urocze, Krakowiaków, Zgody, Górali, Spółdzielcze) – brak ich w krakow.json/ulice OSM parafii (tam tylko Ludźmierska); zapisane jako „Osiedle X” z pustą miejscowością jak inne osiedla w krakow.json.",
+  "„Krakowiaków 44” (2.01) przepisane dosłownie – możliwa literówka (np. 4, który jest też 9.01).",
+  "Ludźmierska nie występuje w planie."
+ ],
+ "streets":[
+{"name":"Osiedle Teatralne","locality":"","aliases":["os. Teatralne","Teatralne"],"visits":[{"date":"2026-12-28","numbers":["3"]},{"date":"2026-12-29","numbers":["4","11"]},{"date":"2026-12-30","numbers":["5","6"]},{"date":"2027-01-02","numbers":["1","2"]},{"date":"2027-01-04","numbers":["30","31"]},{"date":"2027-01-05","numbers":["18"]},{"date":"2027-01-09","numbers":["27","28","29"]},{"date":"2027-01-11","numbers":["15","16","7","12"]},{"date":"2027-01-16","numbers":["20","21"]},{"date":"2027-01-20","numbers":["13","14"]},{"date":"2027-01-22","numbers":["25","26"]},{"date":"2027-01-27","numbers":["9"]},{"date":"2027-01-29","numbers":["22"]}]},
+{"name":"Osiedle Urocze","locality":"","aliases":["os. Urocze","Urocze"],"visits":[{"date":"2026-12-29","numbers":["1"]},{"date":"2027-01-02","numbers":["7"]},{"date":"2027-01-04","numbers":["16"]},{"date":"2027-01-09","numbers":["11","12"]},{"date":"2027-01-14","numbers":["5"]},{"date":"2027-01-15","numbers":["8","4"]},{"date":"2027-01-18","numbers":["18"]},{"date":"2027-01-22","numbers":["3","10"]}]},
+{"name":"Osiedle Krakowiaków","locality":"","aliases":["os. Krakowiaków","Krakowiaków"],"visits":[{"date":"2026-12-30","numbers":["7","7a","8","9"]},{"date":"2027-01-02","numbers":["44","5","6"]},{"date":"2027-01-05","numbers":["10","11","12","13"]},{"date":"2027-01-09","numbers":["1","2","3","4"]}]},
+{"name":"Osiedle Zgody","locality":"","aliases":["os. Zgody","Zgody"],"visits":[{"date":"2027-01-04","numbers":["4"]},{"date":"2027-01-08","numbers":["17","8"]},{"date":"2027-01-12","numbers":["5","12"]},{"date":"2027-01-13","numbers":["3"]},{"date":"2027-01-16","numbers":["7"]},{"date":"2027-01-26","numbers":["1","11"]}]},
+{"name":"Osiedle Górali","locality":"","aliases":["os. Górali","Górali"],"visits":[{"date":"2027-01-07","numbers":["13","14","15","16","17"]},{"date":"2027-01-13","numbers":["6","7","8"]},{"date":"2027-01-18","numbers":["1","2","3"]},{"date":"2027-01-19","numbers":["20","21","22","23","24"]},{"date":"2027-01-23","numbers":["9","10","11"]},{"date":"2027-01-28","numbers":["5","12"]}]},
+{"name":"Osiedle Spółdzielcze","locality":"","aliases":["os. Spółdzielcze","Spółdzielcze"],"visits":[{"date":"2027-01-08","numbers":["10","11"]},{"date":"2027-01-15","numbers":["3","5a"]},{"date":"2027-01-16","numbers":["14","16"]},{"date":"2027-01-19","numbers":["1","2"]},{"date":"2027-01-20","numbers":["13","5b"]},{"date":"2027-01-21","numbers":["7"]},{"date":"2027-01-23","numbers":["8","12"]}]}
+ ]
+}

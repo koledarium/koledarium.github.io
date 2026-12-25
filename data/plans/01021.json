@@ -1,0 +1,42 @@
+{
+ "id": "01021",
+ "parish": "Parafia Matki Bożej Nieustającej Pomocy",
+ "source": "https://mydlniki.diecezja.pl/koleda/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-25"
+ },
+ "uncertain": [
+  "Balicka 28.12 'od nr 2 prawą stroną' bez końca – przyjęto parzyste 2–104 (kolejne parzyste w planie: 116, 126–144); lewa strona 5–31 nieparzyste. Nieparzyste 33–229 (poza planem) bez terminu.",
+  "Balicka 'Rząska: ul. Balicka' (2.01) – poza Mydlnikami, brak w OSM parafii; pominięto. Pominięto też Szczyglice ul. Krakowska 2,4,6, ul. Pięciu Stawów, Rząska ul. Topolowa 47,49 (brak w OSM parafii).",
+  "Wierzyńskiego 30.12 'domy od nr 5 lewą stroną, bl. 16 A i do 6' – przyjęto 5, 7, 16A oraz parzyste 6–16.",
+  "Wierzyńskiego 8.01 'domy od nr 11 do 31' – przyjęto nieparzyste (parzyste 18, 20, 22 to bloki z innymi terminami).",
+  "Wierzyńskiego blok 33 i 22 odwiedzane częściami (mieszkania/klatki) – cały blok przypisano do jednego dnia.",
+  "Krzyżowa 'od nr 60', Długoszowskiego 'od nr 114', Dolińskiego 'od nr 4' – zakres do 999.",
+  "Myczkowskiego 12.01 'domy 5–63' – bez bloków 15, 17 (11.01); blok 19 tego samego dnia.",
+  "Brzezińskiego 22.01 obie strony – cała ulica. Dyżury 'kolęda uzupełniająca' pominięte.",
+  "Brak w planie: Brzegowa, Zygmunta Starego, Spiczakowa, Nad Zalewem, Podkamyk."
+ ],
+ "streets":[
+{"name":"Krzyżowa","locality":"Rząska","visits":[{"date":"2026-12-28","from":60,"to":999}]},
+{"name":"Kamienna","locality":"Mydlniki","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Balicka","locality":"Mydlniki","visits":[{"date":"2026-12-28","from":2,"to":104,"parity":"even"},{"date":"2026-12-28","from":5,"to":31,"parity":"odd"},{"date":"2026-12-29","from":240,"to":276},{"date":"2026-12-30","from":150,"to":238},{"date":"2027-01-09","from":233,"to":241,"parity":"odd"},{"date":"2027-01-16","from":292,"to":326,"parity":"even"},{"date":"2027-01-16","from":267,"to":287},{"date":"2027-01-16","from":291,"to":331},{"date":"2027-01-23","from":126,"to":144},{"date":"2027-01-23","numbers":["116","116a"]}]},
+{"name":"Mariana Hemara","locality":"Mydlniki","aliases":["Hemara"],"visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Zakliki z Mydlnik","locality":"Mydlniki","aliases":["Zakliki"],"visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Kazimierza Wierzyńskiego","locality":"Mydlniki","aliases":["Wierzyńskiego"],"visits":[{"date":"2026-12-30","numbers":["5","7","16A"]},{"date":"2026-12-30","from":6,"to":16,"parity":"even"},{"date":"2027-01-04","numbers":["39","18","20"]},{"date":"2027-01-05","numbers":["33"]},{"date":"2027-01-07","numbers":["43","55"]},{"date":"2027-01-08","from":11,"to":31,"parity":"odd"},{"date":"2027-01-08","numbers":["57","59"]},{"date":"2027-01-11","numbers":["41"]},{"date":"2027-01-19","numbers":["9"]},{"date":"2027-01-20","numbers":["22"]},{"date":"2027-01-21","numbers":["53"]}]},
+{"name":"Przy Młynówce","locality":"Mydlniki","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Generała Bolesława Wieniawy-Długoszowskiego","locality":"Mydlniki","aliases":["Długoszowskiego","Wieniawy-Długoszowskiego"],"visits":[{"date":"2026-12-31","from":114,"to":999}]},
+{"name":"Na Nowinach","locality":"Mydlniki","visits":[{"date":"2026-12-31","whole":true}]},
+{"name":"Podkamycze","locality":"","visits":[{"date":"2027-01-02","whole":true}]},
+{"name":"Dobiesława Kurozwęckiego","locality":"Mydlniki","aliases":["Kurozwęckiego"],"visits":[{"date":"2027-01-02","whole":true}]},
+{"name":"Gradowa","locality":"Mydlniki","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Emila Godlewskiego","locality":"Mydlniki","aliases":["Godlewskiego"],"visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Profesora Stefana Myczkowskiego","locality":"Mydlniki","aliases":["Myczkowskiego"],"visits":[{"date":"2027-01-11","numbers":["15","17"]},{"date":"2027-01-12","from":5,"to":63,"except":["15","17","19"]},{"date":"2027-01-12","numbers":["4","6","8","19"]},{"date":"2027-01-13","numbers":["65"]}]},
+{"name":"Majora Łupaszki","locality":"Mydlniki","aliases":["Łupaszki"],"visits":[{"date":"2027-01-13","numbers":["11","13"]},{"date":"2027-01-15","numbers":["5","7","9"]},{"date":"2027-01-18","numbers":["15","17"]}]},
+{"name":"Wapiennik","locality":"Mydlniki","visits":[{"date":"2027-01-14","numbers":["18D"]},{"date":"2027-01-21","from":2,"to":18,"except":["18D"]}]},
+{"name":"Wincentego Weryhy-Darowskiego","locality":"Mydlniki","aliases":["Darowskiego","Weryhy-Darowskiego"],"visits":[{"date":"2027-01-15","numbers":["9","15","17"]},{"date":"2027-01-18","numbers":["11","13"]},{"date":"2027-01-19","numbers":["18","20"]},{"date":"2027-01-20","numbers":["12a","12","14"]},{"date":"2027-01-21","numbers":["3"]},{"date":"2027-01-25","numbers":["19","21","23","25","33"]}]},
+{"name":"Jarosława Dolińskiego","locality":"Mydlniki","aliases":["Dolińskiego"],"visits":[{"date":"2027-01-16","from":4,"to":999}]},
+{"name":"Piotra Brzezińskiego","locality":"Mydlniki","aliases":["Brzezińskiego"],"visits":[{"date":"2027-01-22","whole":true}]}
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "01041",
+ "parish": "Parafia Matki Bożej Ostrobramskiej",
+ "source": "https://www.mbostrobramska.pl/index.php/informator/kalendarium-i-ogloszenia-parafialne/1958-koleda-2026-27",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-21"
+ },
+ "uncertain": [
+  "Kolęda w połowie parafii; 22, 25, 26 i 27.01.2027 – 'uzupełnienia i możliwość kolędy u pozostałych parafian' (bez ulic, nie przypisano)",
+  "'(domy)' przepisano jako zakres całej ulicy z wyłączeniem bloków wymienionych osobno: Żwirki i Wigury (5.01 bez 18, 28, 36), Ostatnia (11.01 bez 1E–1G, 2D–2H), Śliczna (11.01 bez bloków z 14–19.01; Śliczna 26 w 11.01), Meissnera (11.01 bez 4, 6), Czyżyńska (11.01 – 1–20, nr 21 w 8.01)",
+  "Pilotów (domy), Chałupnika (domy + 4 i 12), Jana Pawła II (domy + 52) – przyjęto całe ulice",
+  "Lema – wg OSM poza granicą parafii (Czyżyny), przepisano numery z planu"
+ ],
+ "streets":[
+{"name":"Profesora Henryka Wereszyckiego","locality":"Rakowice","aliases":["Wereszyckiego"],"visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Mariana Raciborskiego","locality":"Rakowice","aliases":["Raciborskiego"],"visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Rozmarynowa","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Podmiejska","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Majowa","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Widna","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Swojska","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Jerzego Bajana","locality":"Rakowice","aliases":["Bajana"],"visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Startowa","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Wiejska","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Nieznana","locality":"Rakowice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Pilotów","locality":"Rakowice","visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Anieli Krzywoń","locality":"Rakowice","visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Kazimierza Chałupnika","locality":"Rakowice","aliases":["Chałupnika"],"visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Żwirki i Wigury","locality":"Rakowice","visits":[{"date":"2027-01-05","from":1,"to":36,"except":["18","28","36"]},{"date":"2027-01-08","numbers":["18","28","36"]}]},
+{"name":"Janusza Meissnera","locality":"Rakowice","aliases":["Meissnera"],"visits":[{"date":"2027-01-07","numbers":["4","6"]},{"date":"2027-01-11","from":1,"to":48,"except":["4","6"]}]},
+{"name":"Czyżyńska","locality":"Rakowice","visits":[{"date":"2027-01-08","numbers":["21"]},{"date":"2027-01-11","from":1,"to":20}]},
+{"name":"Ostatnia","locality":"Rakowice","visits":[{"date":"2027-01-11","from":1,"to":24,"except":["1E","1F","1G","2D","2E","2F","2G","2H"]},{"date":"2027-01-14","numbers":["1E","1F","1G","2D","2E","2F","2G","2H"]}]},
+{"name":"Ogrodnicza","locality":"Rakowice","visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Szkółkowa","locality":"Rakowice","visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Ładna","locality":"Rakowice","visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Śliczna","locality":"Rakowice","visits":[{"date":"2027-01-11","from":1,"to":36,"except":["36","36A","12","12A","28","30","30A","30B","30C","32","32A","32B","32C","34A","34B"]},{"date":"2027-01-14","numbers":["36","36A"]},{"date":"2027-01-15","numbers":["12","12A","28"]},{"date":"2027-01-18","numbers":["30","30A","30B","30C"]},{"date":"2027-01-19","numbers":["32","32A","32B","32C","34A","34B"]}]},
+{"name":"Aleja Jana Pawła II","locality":"Czyżyny","aliases":["Jana Pawła II"],"visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Majora Pilota Stefana Janusa","locality":"Rakowice","aliases":["Janusa"],"visits":[{"date":"2027-01-11","whole":true}]},
+{"name":"Stanisława Lema","locality":"Czyżyny","aliases":["Lema"],"visits":[{"date":"2027-01-12","numbers":["5","5A","17","19"]}]},
+{"name":"Mogilska","locality":"Rakowice","visits":[{"date":"2027-01-12","numbers":["121","123"]},{"date":"2027-01-13","numbers":["120B","120C","120D","120E","130","132","134","136"]}]},
+{"name":"Pułkownika pilota Stefana Łaszkiewicza","locality":"Rakowice","aliases":["Łaszkiewicza"],"visits":[{"date":"2027-01-20","numbers":["2","4","8","8A","8B"]}]},
+{"name":"Tadeusza Kantora","locality":"Rakowice","aliases":["Kantora"],"visits":[{"date":"2027-01-21","numbers":["1","2","3","4","5","6","7"]}]}
+ ]
+}

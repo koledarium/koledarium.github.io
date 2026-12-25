@@ -1,0 +1,43 @@
+{
+ "id": "01371",
+ "parish": "Parafia św. Grzegorza Wielkiego w Krakowie-Ruszczy",
+ "source": "http://www.ruszcza.parafia.info.pl/?p=main&what=129",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets":[
+{"name":"Rzepakowa","locality":"Branice","visits":[{"date":"2026-12-28","from":1,"to":29,"parity":"odd"},{"date":"2026-12-28","from":2,"to":14,"parity":"even"}]},
+{"name":"Tokarzewskiego","locality":"Branice","aliases":["Karaszewicza-Tokarzewskiego","Generała Michała Karaszewicza-Tokarzewskiego"],"visits":[{"date":"2026-12-28","from":1,"to":29,"parity":"odd"},{"date":"2026-12-28","from":2,"to":36,"parity":"even"},{"date":"2026-12-29","from":31,"to":37,"parity":"odd"},{"date":"2026-12-29","from":38,"to":44,"parity":"even"}]},
+{"name":"Krakowska","locality":"Dojazdów","visits":[{"date":"2026-12-28","from":1,"to":88},{"date":"2026-12-28","from":90,"to":100,"parity":"even"},{"date":"2026-12-29","numbers":["124"]},{"date":"2026-12-30","from":89,"to":101,"parity":"odd"},{"date":"2026-12-30","from":98,"to":100,"parity":"even"}]},
+{"name":"Lawendowa","locality":"Sulechów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Kwiatowa","locality":"Sulechów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Willowa","locality":"Sulechów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Chabrowa","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Żonkilowa","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Zielona","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Krótka","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Na Błonia","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Piastowska","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
+{"name":"Dolna","locality":"Dojazdów","visits":[{"date":"2026-12-28","numbers":["6"]}]},
+{"name":"Pysońce","locality":"Przylasek Rusiecki","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Ubeliny","locality":"Przylasek Rusiecki","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Tatarakowa","locality":"Przylasek Rusiecki","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Dworska","locality":"Dojazdów","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Lipowa","locality":"Dojazdów","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Stadionowa","locality":"Dojazdów","visits":[{"date":"2026-12-29","whole":true}]},
+{"name":"Igołomska","locality":"Kombinat","visits":[{"date":"2026-12-30","from":30,"to":31}]},
+{"name":"Szymańskiego","locality":"Branice","aliases":["Wacława Szymańskiego"],"visits":[{"date":"2026-12-30","from":1,"to":36,"except":["3B","3C"]},{"date":"2026-12-30","from":72,"to":79}]},
+{"name":"Sasanek","locality":"Branice","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Deszczowa","locality":"Branice","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Plastusia","locality":"Branice","visits":[{"date":"2026-12-30","numbers":["1G"]},{"date":"2026-12-30","from":3,"to":999}]},
+{"name":"Galicyjska","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Prywatna","locality":"Sulechów","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Bankowa","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Leśna","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Wierzbowa","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
+{"name":"Węgrzynowicka","locality":"Węgrzynowice","visits":[{"date":"2026-12-31","from":1,"to":16}]},
+{"name":"Spławy","locality":"Węgrzynowice","visits":[{"date":"2026-12-31","whole":true}]}
+ ]
+}

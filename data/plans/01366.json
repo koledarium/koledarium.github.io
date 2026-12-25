@@ -1,0 +1,47 @@
+{
+ "id": "01366",
+ "parish": "Parafia Świętego Mikołaja w Czulicach",
+ "source": "https://parafiaczulice.pl/ogloszenia/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "uncertain": [
+  "Plan (ogłoszenia 20.12.2026) podaje tylko miejscowości i odcinki 'od p. X do p. Y' (nazwiska rodzin), bez ulic i numerów – nie da się przypisać ulicy do jednego dnia. Każdej ulicy przypisano wszystkie dni jej miejscowości: Karniów 28–30.12, Wróżenice 4–5.01, Głęboka 7, 9, 11.01, Czulice 12–14.01.",
+  "Wróżenice: 'Pod Gajem i Ostrówka' wymienione wprost 4.01 – tylko ta data; pozostałe ulice Wróżenic 4.01 lub 5.01.",
+  "Pominięto ulice z OSM o miejscowościach nie wymienionych w planie: Kolonia, Kroski, Na Błoniu, Pietrzejowice, Kościelniki (mogą należeć do odcinków Karniowa/Czulic opisanych nazwiskami).",
+  "Rodziny nieobecne w danym dniu umawiają termin w zakrystii/telefonicznie."
+ ],
+ "streets":[
+{"name":"Akacjowa","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Centralna","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Czulice","locality":"","visits":[{"date":"2027-01-12","whole":true},{"date":"2027-01-13","whole":true},{"date":"2027-01-14","whole":true}]},
+{"name":"Dobra","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Kameralna","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Karniów","locality":"","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Kasztanowa","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Kasztanowa","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Królowej Jadwigi","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Malinowa","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Na Niwę","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Nowa","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Ostrówka","locality":"Wróżenice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Pod Gajem","locality":"Wróżenice","visits":[{"date":"2027-01-04","whole":true}]},
+{"name":"Pogodna","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Przyjazna","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Równa","locality":"Wróżenice","visits":[{"date":"2027-01-04","whole":true},{"date":"2027-01-05","whole":true}]},
+{"name":"Spokojna","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Stokrotkowa","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Szkolna","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Słoneczna","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Widokowa","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Witolda Pileckiego","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Wiśniowa","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Wróżenicka","locality":"Wróżenice","visits":[{"date":"2027-01-04","whole":true},{"date":"2027-01-05","whole":true}]},
+{"name":"Wspólna","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Wysoka","locality":"Głęboka","visits":[{"date":"2027-01-07","whole":true},{"date":"2027-01-09","whole":true},{"date":"2027-01-11","whole":true}]},
+{"name":"Śmietankowa","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]},
+{"name":"Żniwna","locality":"Karniów","visits":[{"date":"2026-12-28","whole":true},{"date":"2026-12-29","whole":true},{"date":"2026-12-30","whole":true}]}
+ ]
+}

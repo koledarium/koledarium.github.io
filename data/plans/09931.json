@@ -1,0 +1,38 @@
+{
+ "id": "09931",
+ "parish": "Parafia św. Kingi",
+ "source": "https://kinga.diecezja.krakow.pl/koleda-2027/",
+ "retrieved": "2026-12-25",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-23"
+ },
+ "uncertain": [
+  "Plan proboszcza ma w datach rok 2026 (literówka) – dni tygodnia zgodne z 2027, przyjęto 2027.",
+  "'Wielicka Garden' A–K przyjęto jako Wielicka 57A–57K (OSM: 57A–57K, bez I).",
+  "Wielicka 73: kl. I–IV 11.01, kl. V–VIII 12.01 – numer klatki nie jest adresem, obie daty dla Wielickiej 73.",
+  "Jerozolimska: 18.01 cała (w tym nr 2) oprócz 2A i 2B (19.01).",
+  "Terminy dodatkowe dla chętnych 22.01 (proboszcz) i 17.01 (wikariusz) bez ulic – pominięte.",
+  "Kamieńskiego – w granicy parafii wg OSM tylko nr 18, 24, 36; plan mówi 'całe'."
+ ],
+ "streets":[
+{"name":"Wielicka","locality":"Prokocim","visits":[{"date":"2027-01-02","numbers":["89"]},{"date":"2027-01-04","numbers":["81"]},{"date":"2027-01-05","numbers":["91"]},{"date":"2027-01-10","numbers":["95","97"]},{"date":"2027-01-11","numbers":["73"]},{"date":"2027-01-12","numbers":["73"]},{"date":"2027-01-13","numbers":["57C","57D","57G"]},{"date":"2027-01-14","numbers":["57H","57J","57K"]},{"date":"2027-01-15","numbers":["83"]},{"date":"2027-01-17","numbers":["83a","83A","83b","83B","89a","89A","93"]},{"date":"2027-01-23","numbers":["75"]},{"date":"2027-01-08","numbers":["80"]},{"date":"2027-01-09","numbers":["76B","78","82"]},{"date":"2027-01-11","numbers":["82a","82A"]},{"date":"2027-01-13","numbers":["107","109"]},{"date":"2027-01-14","numbers":["111","113"]},{"date":"2027-01-15","numbers":["57","57A","57B"]},{"date":"2027-01-16","numbers":["44","42A","42a","42","42C","42B"]},{"date":"2027-01-18","numbers":["57E","57F"]}]},
+{"name":"Tarnowska","locality":"Kabel","visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Malborska","locality":"Wola Duchacka","visits":[{"date":"2027-01-05","whole":true}]},
+{"name":"Siemomysła","locality":"Kabel","visits":[{"date":"2027-01-07","whole":true}]},
+{"name":"Stoigniewa","locality":"Kabel","visits":[{"date":"2027-01-08","whole":true}]},
+{"name":"Alfreda Dauna","locality":"Wola Duchacka","aliases":["Dauna"],"visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Uśmiech","locality":"Kabel","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Łuczników","locality":"Kabel","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Mieczników","locality":"Kabel","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Gipsowa","locality":"Kabel","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Generała Henryka Kamieńskiego","locality":"Stare Podgórze","aliases":["Kamieńskiego"],"visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Pańska","locality":"Kabel","visits":[{"date":"2027-01-09","whole":true}]},
+{"name":"Wiktora Heltmana","locality":"Kabel","aliases":["Heltmana"],"visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Lecha","locality":"Kabel","visits":[{"date":"2027-01-16","whole":true}]},
+{"name":"Jerozolimska","locality":"Kabel","visits":[{"date":"2027-01-18","from":1,"to":999,"except":["2A","2B","2a","2b"]},{"date":"2027-01-19","numbers":["2A","2B"]}]},
+{"name":"Dworcowa","locality":"Kabel","visits":[{"date":"2027-01-02","numbers":["3"]},{"date":"2027-01-03","numbers":["9","11","5"]},{"date":"2027-01-04","numbers":["8a","8b","7"]},{"date":"2027-01-05","numbers":["9B","9C"]},{"date":"2027-01-07","numbers":["9A"]}]},
+{"name":"Wodna","locality":"Kabel","visits":[{"date":"2027-01-12","whole":true}]},
+{"name":"Prokocimska","locality":"Kabel","visits":[{"date":"2027-01-12","whole":true}]}
+ ]
+}
