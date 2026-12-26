@@ -11,7 +11,7 @@
   {
    "name": "Zebrzydowice",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -93,7 +93,7 @@
   {
    "name": "Bieńkowice",
    "locality": "",
-   "city": "Bieńkowice",
+   "city": "Bieńkowice (gm. Dobczyce)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -108,7 +108,7 @@
   {
    "name": "Przy szkole",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -119,7 +119,7 @@
   {
    "name": "Za cmentarzem",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -130,7 +130,7 @@
   {
    "name": "Górka Dolna",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -141,7 +141,7 @@
   {
    "name": "Przy Konwencie",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -163,7 +163,7 @@
   {
    "name": "Solca",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -229,7 +229,7 @@
   {
    "name": "Góra",
    "locality": "",
-   "city": "Bieńkowice",
+   "city": "Bieńkowice (gm. Dobczyce)",
    "visits": [
     {
      "date": "2027-01-16",
@@ -240,7 +240,7 @@
   {
    "name": "Górka Górna",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2027-01-18",
@@ -251,7 +251,7 @@
   {
    "name": "Nad pomnikiem",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2027-01-21",
@@ -262,7 +262,7 @@
   {
    "name": "Wipów",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -284,7 +284,7 @@
   {
    "name": "Pod lasem",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2027-01-28",
@@ -295,7 +295,7 @@
   {
    "name": "Przy strażnicy",
    "locality": "",
-   "city": "Zebrzydowice",
+   "city": "Zebrzydowice (gm. Kalwaria Zebrzydowska)",
    "visits": [
     {
      "date": "2027-01-30",

@@ -391,7 +391,7 @@
   {
    "name": "Kolista",
    "locality": "",
-   "city": "Dębina",
+   "city": "Dębina (gm. Chełmek)",
    "visits": [
     {
      "date": "2027-01-13",
@@ -402,7 +402,7 @@
   {
    "name": "Rolna",
    "locality": "",
-   "city": "Dębina",
+   "city": "Dębina (gm. Chełmek)",
    "visits": [
     {
      "date": "2027-01-13",
@@ -466,7 +466,7 @@
   {
    "name": "Graniczna",
    "locality": "",
-   "city": "Łazy",
+   "city": "Łazy (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-08",
@@ -513,7 +513,7 @@
   {
    "name": "Lipowa",
    "locality": "",
-   "city": "Pustynia",
+   "city": "Pustynia (gm. Chełmek)",
    "visits": [
     {
      "date": "2027-01-04",

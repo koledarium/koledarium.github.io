@@ -1,0 +1,180 @@
+{
+ "id": "380",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa",
+ "source": "https://nspjtarnow.diecezjatarnow.pl/aktualnosci/wizyta-duszpasterska-cz-i/37",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Niepodległości",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "3"
+     ]
+    }
+   ],
+   "aliases": [
+    "Os. Niepodległości"
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true,
+     "except": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "61"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "69",
+      "121"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Burtnicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true,
+     "except": [
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łyczków",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skowronków",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piesza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pracy",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "4",
+      "4a",
+      "4b",
+      "13-17",
+      "13",
+      "15",
+      "17"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "28.12 domy jednorodzinne na ul. Burtniczej, Łyczków, Małej, Kowalskiej, Skowronków, Bocznej i Pieszej - przyjęto wszystkie numery poza blokami z planu; część z nich może należeć do innej parafii",
+  "Os. Niepodległości 3: 31.12 tylko mieszkania 1-60",
+  "Opublikowano tylko cz. I planu (do 31.12)"
+ ]
+}

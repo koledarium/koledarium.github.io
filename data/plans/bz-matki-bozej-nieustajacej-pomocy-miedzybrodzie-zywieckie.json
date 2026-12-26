@@ -1,0 +1,357 @@
+{
+ "id": "bz-matki-bozej-nieustajacej-pomocy-miedzybrodzie-zywieckie",
+ "parish": "Parafia Matki Bożej Nieustającej Pomocy – Międzybrodzie Żywieckie",
+ "source": "http://parafiamz.pl/koleda-2026-7/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "aliases": [
+    "Żar"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Tresna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosarzyska",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Energetyków",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 12,
+     "to": 20
+    },
+    {
+     "date": "2027-01-15",
+     "from": 22,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Isepnicka",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabina",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąwozowa",
+   "locality": "",
+   "city": "Międzybrodzie Żywieckie",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Żar cz. I-III (28-30.12) opisany nazwiskami i numerami ul. Górskiej (do nr 60, do nr 20, od nr 5) - ul. Górską przypisano w całości do trzech dni.",
+  "31.12 'Tresna i ul. Brzozowa, część ul. Widokowej (do P. Staśko)' - przypisano ul. Brzozową w Tresnej; pozostałej części Tresnej nie przypisano. Widokowa częściowo 31.12 i 9.01 - cała ulica w obu dniach.",
+  "4.01 'Prosta (od P. Kliś) do Beskidzka 3' - cała Prosta i Beskidzka 3. Beskidzka 16.01 'od górnego przystanku' i 18.01 'do P. Drewniak' - cała ulica w obu dniach.",
+  "Bez przypisania: Jaworzno III (11.01), Domki i Bloki (12.01), Czernichów - za mostem (13.01), Zaobłazie (18.01 od 14.00), od P. Kwaśniaków do P. Kliś (15.01), od P. Kantyków do P. Droździk (20.01).",
+  "Energetyków 20-12 (8.01) zapisano jako 12-20."
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "395",
+ "parish": "Parafia pw. Świętej Małgorzaty Panny i Męczennicy",
+ "source": "https://parafiatrzciana.pl/parafia-w-trzcianie-sw-malgorzaty-ogloszenia-parafialne-i-koleda-25-12-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Łąkta Dolna",
+   "locality": "",
+   "city": "Łąkta Dolna",
+   "aliases": [
+    "Półrolki",
+    "Zadziele",
+    "Poddziele"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzciana",
+   "locality": "",
+   "city": "Trzciana (gm. Trzciana)",
+   "aliases": [
+    "Glinik"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ujazd",
+   "locality": "",
+   "city": "Ujazd (gm. Trzciana)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan według przysiółków i rodzin – nie da się przypisać numerów, podano wszystkie terminy danej wsi.",
+  "Łąkta Dolna: 28.12 Półrolki oraz Zadziele i Poddziele; 29.12 Zadziele i Poddziele – pozostała część; 30.12 i 2.01 domy koło drogi.",
+  "Trzciana: 29.12 i 30.12 Glinik. Ujazd 2.01 od p. Drożdża do p. Kąckiego. Plan opublikowany do 2.01 – dalsze terminy w kolejnych ogłoszeniach."
+ ]
+}

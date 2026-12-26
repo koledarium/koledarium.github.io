@@ -1,0 +1,228 @@
+{
+ "id": "385",
+ "parish": "Parafia pw. Świętego Krzyża i Matki Bożej Nieustającej Pomocy",
+ "source": "https://parafiakrzyz.pl/aktualnosci/wizyta-duszpasterska-28122026-04012027,1095",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jerzego Harasymowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Harasymowicza"
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowodąbrowska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 282,
+     "to": 400,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leona Schillera",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Schillera"
+   ]
+  },
+  {
+   "name": "Eugeniusza Bodo",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bodo"
+   ]
+  },
+  {
+   "name": "Jana Kurnakowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kurnakowicza"
+   ]
+  },
+  {
+   "name": "Jadwigi Smosarskiej",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Smosarskiej"
+   ]
+  },
+  {
+   "name": "Karola Adwentowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Adwentowicza"
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Solskiego"
+   ]
+  },
+  {
+   "name": "Mieczysławy Ćwiklińskiej",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ćwiklińskiej"
+   ]
+  },
+  {
+   "name": "Krzyska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 144,
+     "to": 178,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "173"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Traktorowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porzeczkowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Nowodąbrowska 29.12: numery 282, 284, 284a i kolejne (górna granica nieznana)",
+  "ul. Krzyska 2.01: także odcinek od ul. Traktorowej w kierunku kościoła do figurki (bez numerów)",
+  "ul. Krzyska 4.01: odcinek od Pawęzowa (obie strony) do ul. Wiśniowej oraz nr 173 - numery odcinka nieznane",
+  "ul. Porzeczkowa 2.01: od początku - możliwe, że tylko część ulicy"
+ ]
+}

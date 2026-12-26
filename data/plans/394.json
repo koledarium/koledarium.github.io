@@ -1,0 +1,84 @@
+{
+ "id": "394",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Częstochowskiej",
+ "source": "https://leszczyna.diecezjatarnow.pl/aktualnosci/wizyta-duszpasterska/12",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Leszczyna",
+   "locality": "",
+   "city": "Leszczyna",
+   "aliases": [
+    "Zalesie",
+    "Kaliny",
+    "Działy",
+    "Nowy Świat",
+    "Łęg",
+    "Wichraz",
+    "Kalisówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan według rodzin (od P. … do P. …) i przysiółków – nie da się przypisać numerów, podano wszystkie terminy.",
+  "Przysiółki: 28.12 Zalesie, Kaliny (dokończenie Działów); 29.12 Nowy Świat, Łęg; 3.01 Działy; 6.01 od Wichrazu, Kalisówka."
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "118",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy",
+ "source": "https://www.parafiajurkow.pl/component/content/article/77-aktualnosci-na-stronie-glownej/438-plan-koledy-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Chyszówki",
+   "locality": "",
+   "city": "Chyszówki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półrzeczki",
+   "locality": "",
+   "city": "Półrzeczki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje osiedla (przysiółki), bez numerów domów: Półrzeczki 28.12 os. Bulaki, Homy, Mordele, Rzepki, Stefany, Matacze, Kaczory, Świstaki; 29.12 Walczaki, Sakty, Jarosze, Bolisęgi, Króle; 30.12 Mysze, Rakocze, Miśki, Kuchty Zarobek, Kuchty Rola, Podkuchty; 02.01 Potoki i Wyrobiska, Mrózki, Fudaleje, Boczony.",
+  "Chyszówki 28.12 os. Tokarzówka, Zawady, Drzyzgi, Wójtówka, Turki, Michałki, Wyrwichy; 29.12 Sarysze, Jony, Czopki, Krawce, Lachy, Moczarniki; 30.12 Suchany, Ślimaki, Wilki, Gąsiory, Podole, Pod Groniem, Janie; 02.01 Biedówka, Smolenie, Tracze.",
+  "Opublikowano dotąd tylko Chyszówki i Półrzeczki (do 02.01.2027); brak terminów dla Jurkowa i Wilczyc."
+ ]
+}

@@ -1,0 +1,971 @@
+{
+ "id": "01323",
+ "parish": "Parafia Narodzenia Świętego Jana Chrzciciela w Ślemieniu",
+ "source": "https://parafiaslemien.pl/plan-koledy-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-25"
+ },
+ "streets": [
+  {
+   "name": "Żywiecka",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Perłowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sierpowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tartaczna",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skolarówka",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brydziakówka",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawy",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wzgórze",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lasem",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żywiecka",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rubinowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Wodą",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasnogórska",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcaki",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Bory",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakopiańska",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poręby",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przydawki",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakopiańska",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złoty Łan",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Madohorska",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Dębami",
+   "locality": "",
+   "city": "Kocoń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół Ceretnika",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kopcem",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra Ceretnika",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gronie",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przeczna",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łękawka",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biskupa Małysiaka",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Azaliowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aroniowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Rzeką",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabłoniowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kijasówka",
+   "locality": "",
+   "city": "Ślemień",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany odcinkami ulic i nazwiskami gospodarzy – w zapisie całe ulice dla każdego terminu",
+  "Jasna Górka to część Ślemienia – jej ulice (Jasnogórska, Kościelna) wpisano w Ślemieniu.",
+  "Część ulic z planu nie ma adresów w OSM (np. Skolarówka, Stawy, Przydawki)."
+ ]
+}

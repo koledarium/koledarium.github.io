@@ -1,0 +1,729 @@
+{
+ "id": "bz-opatrznosci-bozej-cieszyn-pastwiska-pastwiska",
+ "parish": "Parafia Opatrzności Bożej – Cieszyn",
+ "source": "http://opatrznoscbozacieszyn.pl/aktualnosci/wizyty-duszpasterskie",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Ładna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 5,
+     "to": 61
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "66"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pułkownika Gwido Langera",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Langera"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Północna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 43,
+     "to": 999
+    },
+    {
+     "date": "2026-12-29",
+     "from": 3,
+     "to": 37
+    }
+   ]
+  },
+  {
+   "name": "Miejska",
+   "locality": "",
+   "city": "Zamarski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pikiety",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "43a",
+      "39a"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 10,
+     "to": 47
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jelenia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królicza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Frysztacka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 60,
+     "to": 174
+    },
+    {
+     "date": "2026-12-29",
+     "from": 60,
+     "to": 174
+    }
+   ]
+  },
+  {
+   "name": "Motokrosowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mokra",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hażlaska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 100,
+     "to": 136,
+     "except": [
+      "127",
+      "129"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "129",
+      "127"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 137,
+     "to": 155
+    }
+   ]
+  },
+  {
+   "name": "Łanowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 100,
+     "to": 151
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Hażlach",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3a",
+      "3b",
+      "3c"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "5",
+      "7",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chabrów",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskrów",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanów",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zajęcza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 33
+    },
+    {
+     "date": "2027-01-02",
+     "from": 39,
+     "to": 49,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 34,
+     "to": 44,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Wiewiórcza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeżowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mysia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 124,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "122c",
+      "122d",
+      "122g",
+      "122e"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 108,
+     "to": 122,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 92,
+     "to": 104,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 103,
+     "to": 161,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 73,
+     "to": 101
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 64
+    }
+   ]
+  },
+  {
+   "name": "Dzika",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szarotka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 4,
+     "to": 21
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "50a"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 28,
+     "to": 48
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Hażlach",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parchów",
+   "locality": "",
+   "city": "Hażlach",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 61,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Hażlach",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lisia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarnia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabłonna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 4,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Krokusów",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Katowicka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "66",
+      "70"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 82,
+     "to": 146,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 91,
+     "to": 159,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 59,
+     "to": 79
+    }
+   ]
+  },
+  {
+   "name": "Rudowska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "from": 46,
+     "to": 71
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 44
+    }
+   ]
+  },
+  {
+   "name": "Wrzosów",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 10,
+     "to": 26
+    },
+    {
+     "date": "2027-01-13",
+     "from": 28,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letnia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Motelowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Irysów",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narcyzów",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nasturcji",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Goździków",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bażancia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borsucza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołków",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stokrotek",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Frysztacka: 28.12 od nr 60a do wiaduktu, 29.12 od nr 174 do wiaduktu - położenie wiaduktu nieznane, podano obie daty dla nr 60-174.",
+  "Północna 28.12 'od nr 51 ... od nr 43-48' - przyjęto nr 43 i wyższe; Zajęcza 31.12 'od nr 20 po obu stronach' - przyjęto nr do 33.",
+  "Majowa: 2.01 od nr 154 (przyjęto parzyste od 124), 5.01 nr 108-122, 8.01 nr 92-104 - przyjęto parzyste, bo nieparzyste podano osobno; 14.01 'od nr 64 w stronę Frysztackiej' - przyjęto nr 1-64.",
+  "Katowicka: 7.01 nr 146g-82 przyjęto jako parzyste, 14.01 nr 159-91 jako nieparzyste.",
+  "Hażlaska 30.12 'w stronę Jabłonnej' - przyjęto nr 100-136; Łanowa 16.01 'od nr 4' - przyjęto nr 1-99.",
+  "Ulica Miejska przypisana do Zamarsk; Cieszyńska, Boczna, Parchów i Wiejska (4.01, 30.12) - do Hażlacha. Ulic Chabrów i Lisia brak w danych adresowych.",
+  "16.01 o 11.00 kolęda dodatkowa po wcześniejszym zgłoszeniu."
+ ]
+}

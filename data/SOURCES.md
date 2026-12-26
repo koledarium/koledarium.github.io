@@ -15,12 +15,15 @@
   parafii niż Ruszcza, a plan Ruszczy ją obejmuje), dlatego opublikowany plan
   parafii ma pierwszeństwo.
 
-## Adresy reszty archidiecezji – `places.json`, `places/`
+## Adresy reszty obszaru – `places.json`, `places/`
 
-- © autorzy OpenStreetMap, licencja ODbL; zrzut Geofabrik (małopolskie)
-  z 2026-12-24, przetworzony skryptem `tools/build_region.py`.
+- © autorzy OpenStreetMap, licencja ODbL; zrzuty Geofabrik (małopolskie,
+  śląskie, podkarpackie) z 2026-12-24, przetworzone skryptem
+  `tools/build_region.py`.
 - Zakres: adresy w granicach dekanatów i parafii Archidiecezji Krakowskiej
-  z OSM, poza adresami Krakowa (miasto i gmina), które są w `krakow.json`.
+  z OSM oraz adresy parafii diecezji tarnowskiej i bielsko-żywieckiej
+  (granice z OSM albo `territory.json`), poza adresami Krakowa (miasto
+  i gmina), które są w `krakow.json`.
   Adresy z `krakow.json` (Kraków i okoliczne wsie) nie są powtarzane.
 - Miejscowość to `addr:city`, a dla adresów bez ulicy `addr:place`; gdy
   brakuje obu, najbliższa miejscowość (miasto, wieś, przysiółek) z OSM.
@@ -31,6 +34,24 @@
   (adres pocztowy).
 - 17 granic parafii i dekanatów w OSM (głównie w Krakowie) jest
   niepoprawnych; ich adresy mają parafię nieznaną.
+
+## Diecezje tarnowska i bielsko-żywiecka – `territory.json`
+
+- Listy parafii: katalogi diecezji (diecezjatarnow.pl/parafie,
+  diecezja.bielsko.pl), pobrane 26.12.2026 – 466 parafii tarnowskich
+  (w tym Nowy Sącz i dekanaty w woj. podkarpackim) i 210 bielsko-żywieckich.
+- Granice w OSM ma tylko 61 parafii tarnowskich. Terytorium pozostałych
+  ustalono tak:
+  - katalog bielsko-żywiecki podaje dla parafii listy ulic i miejscowości –
+    przepisano je na reguły (z zakresami numerów, gdy są podane);
+  - wieś należy do parafii, która ma w niej siedzibę, albo do parafii, która
+    wymienia ją w katalogu, porządku Mszy lub na swojej stronie; pozostałe
+    wsie przypisano do najbliższej siedziby parafii.
+- Przypisania wsi do najbliższej parafii są niepewne. W miastach z kilkoma
+  parafiami bez granic adres dostaje kilka możliwych parafii – jeśli żadna
+  nie ma go w planie, strona wymienia je wszystkie.
+- Statusy parafii sprawdzono 26.12.2026 na stronach pobranych skryptem
+  `tools/fetch_pages.py`.
 
 ## Ruszcza – parafia św. Grzegorza Wielkiego (`plans/01371.json`)
 
@@ -84,7 +105,10 @@ odczytać automatycznie:
 ## Plany w `data/plans/`
 
 Plany 44 parafii przepisano 25.12.2026, a plany kolejnych 155 parafii
-26.12.2026 – razem 200 planów (w tym Ruszcza). Źródłem są strony parafii
+26.12.2026 – razem 200 planów Archidiecezji Krakowskiej (w tym Ruszcza).
+Tego samego dnia przepisano 225 planów diecezji tarnowskiej
+i bielsko-żywieckiej. Część parafii bielsko-żywieckich odwiedza domy już
+w adwencie, od końca listopada – te terminy też są w planach. Źródłem są strony parafii
 (tekst, PDF, obrazki), przepisane na reguły ulic i numerów. Gdy plan
 opisuje odcinki słownie („do kapliczki”, „domy prywatne”, części I/II bez
 numerów), numery przyjęto z OSM, a ulica może mieć kilka możliwych dat.
@@ -102,8 +126,9 @@ Bez planu w danych zostały parafie:
 
 - św. Wojciecha (01022) i Sidzina (01312) – terminy spotkań kolędowych
   w kościele, a nie wizyt w domach;
-- Ślemień (01323) – plan jest, ale jego miejscowości leżą w województwie
-  śląskim, poza danymi adresowymi;
-- MB Ostrobramskiej w Lesie (10165) – plan wymienia tylko rodziny.
+- MB Ostrobramskiej w Lesie (10165) – plan wymienia tylko rodziny;
+- Wielka Wieś (431) i Wieprz (Niepokalanego Serca NMP) – plan podaje tylko
+  numery grup lub rejonów, bez miejscowości i ulic;
+- Stare Żukowice (166) – strona podaje tylko początek kolędy.
 
 Stan 26.12.2026: termin ma 34 916 z 81 904 adresów `krakow.json` (43%).

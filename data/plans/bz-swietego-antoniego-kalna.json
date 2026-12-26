@@ -1,0 +1,72 @@
+{
+ "id": "bz-swietego-antoniego-kalna",
+ "parish": "Parafia Świętego Antoniego – Kalna",
+ "source": "https://antoni-kalna.pl/aktualnosci/ogloszenia-duszpasterskie-1.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mroźna",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają tylko pierwsze dni kolędy (28.12-4.01); dalsze terminy niepodane",
+  "Wspólna - od Widokowej; Mroźna - od p. Prochownik (Lipowskie); Kasztanowa i Łączna - od p. Nosalik do Cierniak; Graniczna - od p. Kielak do Zarębski oraz p. Marcisz, Mika, Kowalczyk i nowe domy",
+  "Data 4.01 podana na stronie z rokiem 2026 - przyjęto 2027 (poniedziałek)"
+ ]
+}

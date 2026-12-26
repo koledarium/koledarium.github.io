@@ -1,0 +1,68 @@
+{
+ "id": "bz-matki-bozej-rozancowej-trzebinia",
+ "parish": "Parafia pw. Matki Bożej Różańcowej w Trzebini",
+ "source": "https://trzebinia.diecezjabielsko.pl/2026/12/20/wizyta-duszpasterska-3/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Trzebinia (gm. Świnna)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": "Plan opisuje rejony punktami orientacyjnymi (od góry parafii do przystanku, od Kępki do drugiego przystanku, od Tartaku w górę, od Sióstr do ul. Kolistej, Plac Gołych, Plac Staniczek itp.), a nie ulicami i numerami domów, dlatego cała wieś ma wszystkie terminy. Data „02.01.2026 (sobota)” w planie poprawiona na 2027-01-02 (sobota). Wymienione ulice: 02.01 – do ul. Wypoczynkowej, Wesołej i Ustronnej; 04.01 – poniżej ul. Ustronnej do ul. Wiśniowej i Źródlanej; 05.01 – od ul. Gościnnej do szkoły; 07.01 – do ul. Beskidzkiej; 09.01 – do ul. Kolistej; 11.01 – od ul. Kolistej w górę, ul. Piekarska; 12.01 – od ul. Parkowej do ul. Słonecznej; 13.01 – od ul. Łagodnej do szkoły. Wizyty od godz. 9.00."
+}

@@ -11,7 +11,7 @@
   {
    "name": "Słoneczna",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -22,7 +22,7 @@
   {
    "name": "Krótka",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -33,7 +33,7 @@
   {
    "name": "Centralna",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -56,7 +56,7 @@
   {
    "name": "Starówka",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -343,7 +343,7 @@
   {
    "name": "Dworska",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -354,7 +354,7 @@
   {
    "name": "Spacerowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -365,7 +365,7 @@
   {
    "name": "Lawendowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -376,7 +376,7 @@
   {
    "name": "Spokojna",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -387,7 +387,7 @@
   {
    "name": "Kolarska",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -911,7 +911,7 @@
   {
    "name": "Poddebowiec",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-20",
@@ -922,7 +922,7 @@
   {
    "name": "Brzozowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-20",
@@ -933,7 +933,7 @@
   {
    "name": "Lipowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-20",
@@ -1032,7 +1032,7 @@
   {
    "name": "Źródlana",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-22",
@@ -1043,7 +1043,7 @@
   {
    "name": "Rzeczna",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-22",
@@ -1054,7 +1054,7 @@
   {
    "name": "Kasztanowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-22",
@@ -1131,7 +1131,7 @@
   {
    "name": "Miła",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -1142,7 +1142,7 @@
   {
    "name": "Zakątek",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -1208,7 +1208,7 @@
   {
    "name": "Miodowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-28",
@@ -1219,7 +1219,7 @@
   {
    "name": "Leśna",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-28",
@@ -1230,7 +1230,7 @@
   {
    "name": "Radosna",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-28",
@@ -1241,7 +1241,7 @@
   {
    "name": "Klonowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-29",
@@ -1252,7 +1252,7 @@
   {
    "name": "Kalinowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-29",
@@ -1263,7 +1263,7 @@
   {
    "name": "Jarzębinowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-29",
@@ -1274,7 +1274,7 @@
   {
    "name": "Akacjowa",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2027-01-29",
@@ -1285,7 +1285,7 @@
   {
    "name": "Mała Wieś",
    "locality": "",
-   "city": "Mała Wieś",
+   "city": "Mała Wieś (gm. Wieliczka)",
    "visits": [
     {
      "date": "2026-12-28",

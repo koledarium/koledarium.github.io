@@ -25,7 +25,7 @@
   {
    "name": "Działy 1",
    "locality": "",
-   "city": "Zakliczyn",
+   "city": "Zakliczyn (gm. Siepraw)",
    "aliases": [
     "Działy"
    ],
@@ -39,7 +39,7 @@
   {
    "name": "Działy 2",
    "locality": "",
-   "city": "Zakliczyn",
+   "city": "Zakliczyn (gm. Siepraw)",
    "aliases": [
     "Działy"
    ],
@@ -53,7 +53,7 @@
   {
    "name": "Czarny Las",
    "locality": "",
-   "city": "Zakliczyn",
+   "city": "Zakliczyn (gm. Siepraw)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -64,7 +64,7 @@
   {
    "name": "Zadziele 3",
    "locality": "",
-   "city": "Zakliczyn",
+   "city": "Zakliczyn (gm. Siepraw)",
    "aliases": [
     "Zadziele"
    ],

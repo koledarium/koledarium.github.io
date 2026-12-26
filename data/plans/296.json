@@ -1,0 +1,40 @@
+{
+ "id": "296",
+ "parish": "Parafia pw. Świętego Franciszka z Asyżu",
+ "source": "https://parafiacieniawa.xaa.pl/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Cieniawa",
+   "locality": "",
+   "city": "Cieniawa",
+   "aliases": [
+    "Ligęzówka",
+    "Podlesie",
+    "Podgóra"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan według przysiółków i rodzin: 28.12 Ligęzówka, Podlesie; 29.12 i 30.12 Podgóra – nie da się przypisać numerów; przysiółki przyjęto jako część Cieniawy.",
+  "Opublikowano plan tylko do 30.12 – dalsze terminy w kolejnych ogłoszeniach."
+ ]
+}

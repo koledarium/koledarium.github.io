@@ -1,0 +1,1146 @@
+{
+ "id": "bz-swietego-macieja-andrychow",
+ "parish": "Parafia Świętego Macieja – Andrychów",
+ "source": "https://swmaciej.org.pl/koleda-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-24"
+ },
+ "streets": [
+  {
+   "name": "Tkacka",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Wolfa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tkacka Boczna",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prymasa Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "aliases": [
+    "Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzysztofa Kamila Baczyńskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Andrychów",
+   "aliases": [
+    "Żwirki i Wigury"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "71",
+      "73",
+      "75",
+      "77"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "73"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "71"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "75"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "77"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "77"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Targanice",
+   "aliases": [
+    "Żwirki i Wigury"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "9",
+      "11",
+      "15",
+      "19",
+      "21",
+      "5",
+      "7",
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 71
+    },
+    {
+     "date": "2027-01-02",
+     "from": 79,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hugo Kołłątaja",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Warszawy",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "105",
+      "107",
+      "109"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "105",
+      "107",
+      "109",
+      "111",
+      "142",
+      "144",
+      "146",
+      "146a"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "111",
+      "144"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "105",
+      "107",
+      "109",
+      "111",
+      "142",
+      "144",
+      "146",
+      "146a"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "142"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "146",
+      "146a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "5",
+      "6",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1a",
+      "3",
+      "4",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "27 Stycznia",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "4",
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "2",
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Szewska",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała Droga",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Floriańska",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ferdynanda Pachla",
+   "locality": "",
+   "city": "Andrychów",
+   "aliases": [
+    "Pachla"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "6",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Olszyny",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "23",
+      "41",
+      "27",
+      "39",
+      "25",
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "19",
+      "21",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "19",
+      "21",
+      "23",
+      "25",
+      "27",
+      "37",
+      "39",
+      "41"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Skarpą",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Wzgórzach",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rodzinna",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyjaźni",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szarych Szeregów",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solidarności",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wandy Malickiej",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garncarska",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "24",
+      "26"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Biłki",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Skłodowskiej-Curie",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarnia",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Adama Mickiewicza",
+   "locality": "",
+   "city": "Andrychów",
+   "aliases": [
+    "Plac Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "3",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "aliases": [
+    "Daszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "4",
+      "1A",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "1A",
+      "4",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brzegi",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Emila Zegadłowicza",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cypriana Kamila Norwida",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieńcowa",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Racławicka",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Adama Wietrznego",
+   "locality": "",
+   "city": "Andrychów",
+   "aliases": [
+    "Wietrznego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Andrychów",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wiele ulic podzielono w planie na odcinki opisowe (np. Tkacka, Beskidzka, Żwirki i Wigury, Krakowska, Dąbrowskiego, Batorego, Brzegi) - podano wszystkie daty dla całej ulicy.",
+  "Krakowska: domy odwiedzane 3.01 (od Bulowic, od samolotu, od Garncarskiej do mostu, od Inwałdu) i 10.01 (do Żwirki i Wigury) - bez podziału na numery; bloki osobno.",
+  "27 Stycznia 3.01 - 'domy przy ul. 27 Stycznia' przy ul. Niecałej, przyjęto wszystkie poza blokami.",
+  "Żwirki i Wigury w Targanicach (30.12) - tylko 'początek Targanic'.",
+  "Konstytucji 3 Maja nr 72-78 nie wymienione w planie.",
+  "Rynek i Floriańska 17.01 - bez podziału na strony ulicy."
+ ]
+}

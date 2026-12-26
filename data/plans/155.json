@@ -1,0 +1,67 @@
+{
+ "id": "155",
+ "parish": "Parafia pw. Świętego Maksymiliana Marii Kolbego",
+ "source": "https://mlynne.diecezja.tarnow.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Makowica",
+   "locality": "",
+   "city": "Makowica",
+   "aliases": [
+    "Makowica Dzielec"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młynne",
+   "locality": "",
+   "city": "Młynne",
+   "aliases": [
+    "Dzielec",
+    "Jurkówka",
+    "Królikówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają części miejscowości i nazwiska, bez numerów domów: 28.12 Makowica Dzielec; 29.12 Makowica; 30.12 Jurkówka cz. I; 02.01 Jurkówka cz. II; 03.01 Królikówka Spoczynek; 04.01 Królikówka Góra.",
+  "Nie wiadomo, czy „Makowica Dzielec” to część Makowicy czy Dzielec w Młynnem - oznaczono obie miejscowości. Jurkówkę i Królikówkę przypisano do Młynnego.",
+  "Opublikowano plan do 04.01.2027; brak terminów dla Sowlin i Lipowego."
+ ]
+}

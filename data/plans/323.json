@@ -1,0 +1,68 @@
+{
+ "id": "323",
+ "parish": "Parafia pw. Świętych Apostołów Piotra i Pawła",
+ "source": "https://parafia.siedliska.info/ogloszenia-parafialne-27-12-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Sędziszowa",
+   "locality": "",
+   "city": "Sędziszowa",
+   "aliases": [
+    "Sędziszowa Palisowiec"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biesna",
+   "locality": "",
+   "city": "Biesna",
+   "aliases": [
+    "Biesna Pogwizdów"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siedliska",
+   "locality": "",
+   "city": "Siedliska (gm. Bobowa)",
+   "aliases": [
+    "Siedliska Tłoki",
+    "Siedliska koło przystanku",
+    "Siedliska Grochowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (Sędziszowa Palisowiec, Biesna Pogwizdów, Siedliska Tłoki 2.01, koło przystanku 4.01, Grochowa 5.01) od rodziny do rodziny, bez numerów domów; przypisano całe wsie.",
+  "Plan częściowy - dalsze dni zostaną ogłoszone później."
+ ]
+}

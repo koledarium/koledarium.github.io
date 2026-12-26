@@ -1,0 +1,776 @@
+{
+ "id": "bz-podwyzszenia-krzyza-swietego-stara-wies",
+ "parish": "Parafia Podwyższenia Krzyża Świętego – Stara Wieś",
+ "source": "https://parafiawstarejwsi.pl/index.php/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Skowronek",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejskich",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 84,
+     "to": 86,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "from": 85,
+     "to": 93,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 42,
+     "to": 80,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 47,
+     "to": 63,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "40",
+      "40a"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 27,
+     "to": 38
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "11",
+      "15",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "from": 67,
+     "to": 77,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 21,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 32,
+     "to": 76
+    },
+    {
+     "date": "2027-01-26",
+     "from": 1,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "name": "Dębina",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4",
+      "4a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakręty",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 3,
+     "to": 999
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "69",
+      "63"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "from": 56,
+     "to": 67
+    },
+    {
+     "date": "2027-01-14",
+     "from": 31,
+     "to": 47
+    },
+    {
+     "date": "2027-01-21",
+     "from": 70,
+     "to": 999
+    },
+    {
+     "date": "2027-01-28",
+     "from": 12,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 7,
+     "to": 15
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "1C",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Międzylesie",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 999
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Społeczna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 43,
+     "to": 48
+    },
+    {
+     "date": "2027-01-04",
+     "from": 23,
+     "to": 38
+    },
+    {
+     "date": "2027-01-05",
+     "from": 8,
+     "to": 10
+    },
+    {
+     "date": "2027-01-05",
+     "from": 12,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 3,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Pielgrzymów",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "39",
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 32,
+     "to": 36
+    },
+    {
+     "date": "2027-01-23",
+     "from": 3,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 9,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 3,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "name": "Pańska",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 35,
+     "to": 39
+    },
+    {
+     "date": "2027-01-11",
+     "from": 24,
+     "to": 32
+    },
+    {
+     "date": "2027-01-12",
+     "from": 2,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "name": "Rymarska",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biwakowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Handlowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bestwińska",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 9,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Aleja",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczyńska",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 5
+    },
+    {
+     "date": "2027-01-28",
+     "from": 10,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 14,
+     "to": 999
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Księdza Wojtyłki",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Wojtyłki"
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Do Panienki",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Familijna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działkowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaolzie",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Stara Wieś (gm. Wilamowice)",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "from": 6,
+     "to": 18
+    },
+    {
+     "date": "2027-01-30",
+     "from": 1,
+     "to": 43
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Starowiejskich: numery 80-42, 63-47, 77-67, 93-85 i 84-86 przyjęto jako jedną stronę ulicy (parzyste/nieparzyste).",
+  "28.12 - także „domy w granicy Wilamowic” przy ul. Starowiejskich (bez numerów).",
+  "Lipowa 21.01 „od ul. Młyńskiej do nr 71” - przyjęto numery od 70 wzwyż.",
+  "Społeczna 4.01 (23-38) i 5.01 (12-35) oraz Okrężna 29.01 (cz. I, 18-6) i 30.01 (cz. II, 1-43) - zakresy w planie zachodzą na siebie."
+ ]
+}

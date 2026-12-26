@@ -1,0 +1,379 @@
+{
+ "id": "05997",
+ "parish": "Parafia pw. Matki Bożej Częstochowskiej",
+ "source": "https://brzeskoslotwina.diecezjatarnow.pl/aktualnosci/koleda-2026-2027/5",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-10"
+ },
+ "streets": [
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Onufrego Zagłoby",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zagłoby"
+   ]
+  },
+  {
+   "name": "Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarnowiejska",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Lasem",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    }
+   ],
+   "aliases": [
+    "Solskiego"
+   ]
+  },
+  {
+   "name": "Parcelowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bagienna",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cichy Kącik",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyspowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piwna",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chmielna",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hugona Kołłątaja",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kołłątaja"
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mokra",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słotwińska",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączyska",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kopernika"
+   ]
+  },
+  {
+   "name": "Głucha",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Górkach",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Odrodzenia",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Oświecenia",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Jagodowa i Prosta przypisane do Jasienia (brak takich ulic w Brzesku)."
+ ]
+}

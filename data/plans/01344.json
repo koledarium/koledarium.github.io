@@ -11,7 +11,7 @@
   {
    "name": "Stanisława Stojałowskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "ks. Stojałowskiego"
    ],
@@ -25,7 +25,7 @@
   {
    "name": "Stojałowskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -36,7 +36,7 @@
   {
    "name": "Podmokła",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -47,7 +47,7 @@
   {
    "name": "Polna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -58,7 +58,7 @@
   {
    "name": "Skośna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -69,7 +69,7 @@
   {
    "name": "Kamienna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -80,7 +80,7 @@
   {
    "name": "Jana Matejki",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "Matejki"
    ],
@@ -94,7 +94,7 @@
   {
    "name": "Studzienna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -105,7 +105,7 @@
   {
    "name": "Płocka",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -116,7 +116,7 @@
   {
    "name": "Podleska",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -127,7 +127,7 @@
   {
    "name": "Olkuska",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -138,7 +138,7 @@
   {
    "name": "Górnicza",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -149,7 +149,7 @@
   {
    "name": "Ludwika Solskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "Solskiego"
    ],
@@ -163,7 +163,7 @@
   {
    "name": "Solskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -174,7 +174,7 @@
   {
    "name": "Wierzbowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -185,7 +185,7 @@
   {
    "name": "Edwarda Dembowskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "Dembowskiego"
    ],
@@ -199,7 +199,7 @@
   {
    "name": "Dembowskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -210,7 +210,7 @@
   {
    "name": "Szybowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -221,7 +221,7 @@
   {
    "name": "Stawowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -232,7 +232,7 @@
   {
    "name": "Stara Maszyna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -243,7 +243,7 @@
   {
    "name": "Ciężkowicka",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -254,7 +254,7 @@
   {
    "name": "Sosnowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -265,7 +265,7 @@
   {
    "name": "Grzybowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -276,7 +276,7 @@
   {
    "name": "Zwycięstwa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-04",
@@ -287,7 +287,7 @@
   {
    "name": "11 Listopada",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-04",
@@ -298,7 +298,7 @@
   {
    "name": "Wąska",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-04",
@@ -309,7 +309,7 @@
   {
    "name": "Stefana Żeromskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "Żeromskiego"
    ],
@@ -323,7 +323,7 @@
   {
    "name": "Braci Romockich",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-04",
@@ -334,7 +334,7 @@
   {
    "name": "Młyńska",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-04",
@@ -345,7 +345,7 @@
   {
    "name": "Wyzwolenia",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-05",
@@ -356,7 +356,7 @@
   {
    "name": "Piaskowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-05",
@@ -367,7 +367,7 @@
   {
    "name": "Łukowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-05",
@@ -378,7 +378,7 @@
   {
    "name": "Akacjowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-05",
@@ -389,7 +389,7 @@
   {
    "name": "Odkrywkowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-07",
@@ -400,7 +400,7 @@
   {
    "name": "Boczna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-07",
@@ -411,7 +411,7 @@
   {
    "name": "Leśna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-07",
@@ -422,7 +422,7 @@
   {
    "name": "Ogrodowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-08",
@@ -433,7 +433,7 @@
   {
    "name": "Jodłowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-08",
@@ -444,7 +444,7 @@
   {
    "name": "22 Stycznia 1863 roku",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "22 Stycznia"
    ],
@@ -458,7 +458,7 @@
   {
    "name": "Dyrekcyjna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-08",
@@ -469,7 +469,7 @@
   {
    "name": "Gościnna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -480,7 +480,7 @@
   {
    "name": "Zielona",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -491,7 +491,7 @@
   {
    "name": "1 Maja",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -502,7 +502,7 @@
   {
    "name": "Dębowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -513,7 +513,7 @@
   {
    "name": "Brzozowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -524,7 +524,7 @@
   {
    "name": "Niecała",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -535,7 +535,7 @@
   {
    "name": "Świerkowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-11",
@@ -546,7 +546,7 @@
   {
    "name": "Łąkowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-11",
@@ -557,7 +557,7 @@
   {
    "name": "Dolna",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-11",
@@ -568,7 +568,7 @@
   {
    "name": "Cyprysowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-15",
@@ -579,7 +579,7 @@
   {
    "name": "Partyzantów",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-15",
@@ -590,7 +590,7 @@
   {
    "name": "Szczakowska",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-15",
@@ -601,7 +601,7 @@
   {
    "name": "Bolesława Chrobrego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "Chrobrego"
    ],
@@ -615,7 +615,7 @@
   {
    "name": "Chrzanowska",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-19",
@@ -626,7 +626,7 @@
   {
    "name": "Sportowa",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-20",
@@ -637,7 +637,7 @@
   {
    "name": "Leśniczówka",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-20",
@@ -648,7 +648,7 @@
   {
    "name": "Trętowiec",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-20",
@@ -659,7 +659,7 @@
   {
    "name": "Jana III Sobieskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "Sobieskiego"
    ],
@@ -673,7 +673,7 @@
   {
    "name": "Króla Jana III Sobieskiego",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "Sobieskiego"
    ],
@@ -687,7 +687,7 @@
   {
    "name": "Podwale",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-21",
@@ -720,7 +720,7 @@
   {
    "name": "Osiedle Gaj",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "os. Gaj"
    ],
@@ -814,7 +814,7 @@
   {
    "name": "Osiedle Energetyków",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "aliases": [
     "os. Energetyków"
    ],
@@ -852,7 +852,7 @@
   {
    "name": "Grunwaldzka",
    "locality": "",
-   "city": "Trzebinia",
+   "city": "Trzebinia (gm. Trzebinia)",
    "visits": [
     {
      "date": "2027-01-23",

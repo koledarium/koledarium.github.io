@@ -1,0 +1,106 @@
+{
+ "id": "180",
+ "parish": "Parafia pw. Niepokalanego Serca Najświętszej Maryi Panny",
+ "source": "https://parafia.wolapiskulina.pl/termin-wizyt-duszpasterskich-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Zagorzyn",
+   "locality": "",
+   "city": "Zagorzyn",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-01",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wola Piskulina",
+   "locality": "",
+   "city": "Wola Piskulina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wola Kosnowa",
+   "locality": "",
+   "city": "Wola Kosnowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podzielony na przysiółki i odcinki opisane nazwiskami rodzin (np. Zagorzyn Wyłupki, Lisie Jamy, Oś. Słoneczne, Byniowa; Wola Piskulina Brzeg, Okrąg, Parysz, Potok; Wola Kosnowa Dudówka, Kosary, Kukliny, Bukówki), bez numerów domów; dnia dla konkretnego domu nie da się ustalić po adresie",
+  "Daty styczniowe na stronie podane z rokiem 2026 - przyjęto 2027 (zgodne dni tygodnia)",
+  "Piechówka i Pod Skalice (29.12) przypisane do Woli Piskulinej; Modyń - Zagrodniki i pozostałe domy (31.12) bez przypisania do miejscowości"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "416",
+ "parish": "Parafia pw. Świętego Andrzeja Boboli",
+ "source": "https://www.parafiasnietnica.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Śnietnica",
+   "locality": "",
+   "city": "Śnietnica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Snietnica",
+   "locality": "",
+   "city": "Snietnica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawisza",
+   "locality": "",
+   "city": "Stawisza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje kolejność rodzin (nazwiska), bez numerów domów - podano wszystkie dni kolędy w danej wsi."
+ ]
+}

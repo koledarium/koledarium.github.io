@@ -1,0 +1,398 @@
+{
+ "id": "bz-matki-bozej-czestochowskiej-zabnica",
+ "parish": "Parafia Matki Bożej Częstochowskiej – Żabnica",
+ "source": "https://www.parafiazabnica.pl/parafia/wiadomosci/118-plan-wizyty-duszpasterskiej-koledy-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-11",
+  "to": "2027-02-04"
+ },
+ "streets": [
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawodzie",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodospadowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzusówka",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonia",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półkole",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojtatówka",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowina",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalna",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letnia",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszkańska",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płone",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skałka",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Objazdowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kępki",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-02-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-02-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-02-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-02-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-02-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-02-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Żabnica",
+   "visits": [
+    {
+     "date": "2027-02-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bednarska",
+   "locality": "",
+   "city": "Żabnica",
+   "aliases": [
+    "Bednarze"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Część tras opisano nazwiskami mieszkańców lub odcinkami drogi (np. \"Od p. Marszałków do strażnicy\" 16.12, \"Od Strażackiej do Źródlanej\" 19.12, \"Od pomnika do mostu\" 28.12, \"Myce\" 29-30.12, \"Od zaporowej do mostu\" 2.01, \"Od p. Dudków do p. Jarco\" 7.01, \"Od mostu do sklepu\" 8.01, \"Od szkoły do p. Wojtyły\" 9.01, \"Milówki\" 10.01, \"Od ks. Stanisława Marszałka do kościoła\" 13.01, \"Od boiska do p. Jurasz\" 14.01, \"Od p. Kabacik do kościoła\" 28.01) - nie przypisano ich do ulic.",
+  "Bukowina podzielona na części I (4.01) i II (5.01) bez podania granicy - podano oba terminy.",
+  "\"Bednarze do p. Kubiców\" (29.01) przypisano do ul. Bednarskiej; \"Jaśminowa do p. Krawców\" (3.02) - cała ulica."
+ ]
+}

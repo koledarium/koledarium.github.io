@@ -1,0 +1,747 @@
+{
+ "id": "bz-swietego-jakuba-apostola-szczyrk",
+ "parish": "Parafia Świętego Jakuba – Szczyrk",
+ "source": "https://www.szczyrk.wiara.org.pl/plan-koledy-2026-27,i147.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-20"
+ },
+ "streets": [
+  {
+   "name": "Czyrna",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olimpijska",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podmagura",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Podmagura",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Więzikówka",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 167,
+     "to": 191,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 133,
+     "to": 159,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Szczytowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "2",
+      "7",
+      "8",
+      "10",
+      "11",
+      "12",
+      "13",
+      "15",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "2",
+      "7",
+      "8",
+      "10",
+      "11",
+      "12",
+      "13",
+      "15",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Halna",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sasanek",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedwiośnie",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Migdalskie",
+   "locality": "",
+   "city": "Szczyrk",
+   "aliases": [
+    "Migdały"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 91,
+     "to": 141,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 124,
+     "to": 160,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 94,
+     "to": 120,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 47,
+     "to": 89,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolorowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinów",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasterska",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 5,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4",
+      "8",
+      "9",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Saneczkowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Hańderką",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawodzie",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 4,
+     "to": 30,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Klimczoka",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ondraszka",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrowia",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Brzeziną",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 9,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "name": "Zwalisko",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Woźna",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kotarz",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pośredni",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plażowa",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Salmopolska",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalista",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zapalenica",
+   "locality": "",
+   "city": "Szczyrk",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Część rejonów opisana przysiółkami i punktami orientacyjnymi bez ulic - nie przypisano: Dunacie do ul. Cichej (30.12) i do mostu Bielańskiego (14.01), Grapa i Marki (2.01), Walczaki i Laszczaki (2.01), od placu Krupów do ul. Słonecznej (5.01), Rajch, Włosionka, Suche (5.01), od Buczkowic do mostu na Skalitym - lewa strona (5.01) i prawa strona (8.01), od Estrady Skalite do Urzędu Miasta (9.01), od Bugaja do Staniczkowskiego (12.01), Beskidzka do pl. Krupów (12.01), od Gopru do Remizy (13.01), Bieniatka (13.01), Centrum za Wodą (15.01), od mostu na Skalitym do ul. Plażowej (18.01), od Kolejki do Tartaku (19.01)",
+  "Podmagura: 28.12 prawa strona, 29.12 lewa strona do ul. Stromej 37; Olimpijska: 28.12 do p. Łaciak (bez Narciarskiej), 9.01 od p. Kowalcze do p. Gołdyn; Górska: 30.12, 4.01 do ul. Stromej, 14.01 od Stromej do Wrzosowej",
+  "Myśliwska 9.01 - od nr 141 prawą stroną do sklepu mięsnego (przyjęto nieparzyste 91-141); 12.01 nr 94-120 i ulice dochodzące (bez nazw)",
+  "Szczytowa 13.01 - pozostałe numery (29.12 tylko nr 1, 2, 7, 8, 10-13, 15, 17)",
+  "Salmopolska: 18.01 od ul. Plażowej do Leśniczówki, 19.01 od Leśniczówki do zapory (bez Zwaliska); 7.01 Za Hańderką i Zawodzie do Salmopolskiej 2E",
+  "Migdały (2.01) przypisano do ul. Migdalskie; Woźna i Szkolna (15.01) do ul. Zielonej"
+ ]
+}

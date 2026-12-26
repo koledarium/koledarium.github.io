@@ -1,0 +1,475 @@
+{
+ "id": "bz-milosierdzia-bozego-zywiec-moszczanica",
+ "parish": "Parafia Miłosierdzia Bożego w Żywcu-Moszczanicy",
+ "source": "https://28021957jozef.wixsite.com/parafia-moszczanica/ogloszenia",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-07"
+ },
+ "streets": [
+  {
+   "name": "Bohaterów Września",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Bohaterów Września"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "26",
+      "22",
+      "20",
+      "16",
+      "45",
+      "43a",
+      "12",
+      "10",
+      "8",
+      "6",
+      "4",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Moszczanicka",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "95",
+      "104e",
+      "104",
+      "89",
+      "87",
+      "85"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "83",
+      "94",
+      "96",
+      "92",
+      "88",
+      "79",
+      "86"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "63",
+      "70",
+      "78",
+      "74",
+      "72"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "54",
+      "52",
+      "47",
+      "50",
+      "41",
+      "43",
+      "37",
+      "33",
+      "40",
+      "36",
+      "31",
+      "32",
+      "30",
+      "29",
+      "27",
+      "28",
+      "25",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "9",
+      "7",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mieszka I",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "6",
+      "1",
+      "8",
+      "5",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ślemieńska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3",
+      "15",
+      "11",
+      "7",
+      "8",
+      "14",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Młyn",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "5",
+      "9",
+      "11",
+      "13",
+      "4",
+      "7",
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "15",
+      "17",
+      "19",
+      "10",
+      "23",
+      "21",
+      "14",
+      "25",
+      "16",
+      "33",
+      "39",
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "46"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kleberga",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "8",
+      "14",
+      "11",
+      "16",
+      "13",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nad Łękawką",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "10",
+      "8",
+      "9",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marii Dąbrowskiej",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Dąbrowskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "6",
+      "3",
+      "9",
+      "11",
+      "13",
+      "13a",
+      "15",
+      "8",
+      "19",
+      "17",
+      "18",
+      "21",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "13",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orląt Lwowskich",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "18",
+      "23",
+      "16",
+      "17",
+      "19A",
+      "19B",
+      "19C",
+      "11C",
+      "11",
+      "11a",
+      "9",
+      "10",
+      "8",
+      "5",
+      "8a",
+      "3",
+      "4",
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Przyjaciół",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1",
+      "2",
+      "6",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Gałczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9",
+      "12",
+      "14",
+      "11",
+      "13",
+      "16",
+      "17",
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gabrieli Zapolskiej",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Zapolskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Krzywoustego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Krzywoustego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "5",
+      "6",
+      "11",
+      "25",
+      "27",
+      "30",
+      "31",
+      "34",
+      "39",
+      "47"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Żółkiewskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Żółkiewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2",
+      "2a",
+      "4",
+      "9",
+      "15",
+      "21",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zawiszy Czarnego",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": "Plan podaje numery domów w kolejności odwiedzin; numery mieszkań (np. 8/2, 19a/1) zapisano jako numery domów. Ul. Strażacka 2.01 bez numerów (zakończenie przy nr 7) – przyjęto całą ulicę. 29.12 „Zakończenie u p. Jędrzejak – Sanecki 14” – nie wiadomo, której ulicy dotyczy numer 14, pominięto. 7.01 „Zakończenie u p. Waligóra 22” przypisano do ul. Moszczanickiej. Ul. Kleberga (29.12 i 4.01) nie występuje w danych adresowych. Opublikowano plan do 7.01.2027; dalsze terminy mogą zostać ogłoszone później. Wizyty od godz. 9.00."
+}

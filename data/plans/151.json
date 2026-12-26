@@ -1,0 +1,73 @@
+{
+ "id": "151",
+ "parish": "Parafia pw. Matki Boskiej Bolesnej",
+ "source": "https://bazylika-limanowa.pl/ogloszenia-duszpasterskie-20-12-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Jana Biedronia",
+   "locality": "",
+   "city": "Limanowa",
+   "aliases": [
+    "Biedronia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowe",
+   "locality": "",
+   "city": "Lipowe",
+   "aliases": [
+    "Lipowe starowiejskie",
+    "Lipowe słopnickie",
+    "Lipowe środkowe"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Wieś",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "aliases": [
+    "Stara Wieś Wola"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dzielec",
+   "locality": "",
+   "city": "Limanowa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszono tylko ogólny plan na 28–30.12; szczegóły mają być podane w kolejną niedzielę.",
+  "28.12 ul. Biedronia oraz Lipowe starowiejskie, słopnickie i środkowe – podano całą wieś Lipowe.",
+  "29.12 Stara Wieś Wola – podano całą Starą Wieś, choć dotyczy tylko części należącej do parafii.",
+  "30.12 Dzielec, Skorupówka, Wojtasówka, Dutkówka, Tokarzówka i Kącina – nie przypisano przysiółków do adresów poza ul. Dzielec."
+ ]
+}

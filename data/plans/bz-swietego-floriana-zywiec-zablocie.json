@@ -1,0 +1,960 @@
+{
+ "id": "bz-swietego-floriana-zywiec-zablocie",
+ "parish": "Parafia Świętego Floriana – Żywiec",
+ "source": "https://www.zablocie.katolik.bielsko.pl/aktualnosci/z-glosu-florianskiego/655-plan-koledy-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączki",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 15,
+     "to": 999
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Mleczarska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Konopnickiej"
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michała",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browarna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 66,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "80c",
+      "80d"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 64,
+     "to": 999,
+     "parity": "even",
+     "except": [
+      "80a",
+      "80b",
+      "80c",
+      "80d"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "80a",
+      "80b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 6,
+     "to": 54,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 49,
+     "parity": "odd",
+     "except": [
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "6",
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "28",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "29"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mochnackiego",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśnianka",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 39
+    },
+    {
+     "date": "2027-01-11",
+     "from": 37,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stolarska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kabaty",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niwy",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Joachima Lelewela",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lelewela"
+   ]
+  },
+  {
+   "name": "Za Wodą",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 57,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kabaty",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 40
+    },
+    {
+     "date": "2027-01-02",
+     "from": 56,
+     "to": 60
+    },
+    {
+     "date": "2027-01-09",
+     "from": 41,
+     "to": 55
+    },
+    {
+     "date": "2027-01-09",
+     "from": 61,
+     "to": 999
+    }
+   ],
+   "aliases": [
+    "os. Kabaty"
+   ]
+  },
+  {
+   "name": "Podtorze",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wypoczynkowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zgoda",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 92,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 77,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "os. Zgoda"
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nimasów",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harenda",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Słonki",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 45,
+     "to": 51
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "26",
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 33,
+     "to": 43
+    },
+    {
+     "date": "2027-01-12",
+     "from": 2,
+     "to": 20
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "25",
+      "27",
+      "29"
+     ]
+    }
+   ],
+   "aliases": [
+    "ks. Prał. St. Słonki"
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 54,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podmiejska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browar Kolonia",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 11,
+     "to": 25
+    },
+    {
+     "date": "2027-01-08",
+     "from": 54,
+     "to": 58
+    },
+    {
+     "date": "2027-01-13",
+     "from": 26,
+     "to": 999,
+     "except": [
+      "54",
+      "55",
+      "56",
+      "57",
+      "58"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Garbarska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeźnicza",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zabłocka",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 22,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Pawlusie",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Tetmajera",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Tetmajera"
+   ]
+  },
+  {
+   "name": "Jana Kazimierza",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 18,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półkole",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 14,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Ludna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Futrzarska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 25,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Bielów",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice podzielone obwodnicą lub wiaduktem (Wesoła 29.12/13.01, Rolnicza 29.12/31.12, Słoneczna 31.12/12.01, Wyzwolenia 31.12/8.01, Lelewela 31.12/16.01, Kabaty 31.12/2.01) - podano oba terminy dla całej ulicy.",
+  "Ul. Browarna 11.01 (od kościoła do wiaduktu) - odcinek nieokreślony numerami, podano całą ulicę.",
+  "Ul. Podlesie: 28.12 od szkoły do ul. Sezamowej - przyjęto nr od 15; 7.01 nr 1-14.",
+  "Os. Kabaty: strona lewa (2.01) i prawa od nr 41a (9.01) - podział numerów przybliżony.",
+  "Ul. Michała - adresy częściowo poza granicą parafii w danych."
+ ]
+}

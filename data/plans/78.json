@@ -1,0 +1,202 @@
+{
+ "id": "78",
+ "parish": "Parafia pw. Matki Bożej Szkaplerznej",
+ "source": "https://www.dobra.diecezja.tarnow.pl/wydarzenia/wydarzenia-2026/wizyta-duszpasterska-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-19"
+ },
+ "streets": [
+  {
+   "name": "Dobra",
+   "locality": "",
+   "city": "Dobra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porąbka",
+   "locality": "",
+   "city": "Porąbka (gm. Dobra)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gruszowiec",
+   "locality": "",
+   "city": "Gruszowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gruszowiec",
+   "locality": "",
+   "city": "Dobra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jurków",
+   "locality": "",
+   "city": "Jurków (gm. Dobra)",
+   "aliases": [
+    "Jurków Dolny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan (trzy tabele dla trzech księży) podaje osiedla (przysiółki) i nazwiska, bez numerów domów; miejscowość oznaczono całą na każdy dzień, w którym występuje.",
+  "Dobra: 28.12 Na Potok, Górne Morgi; 29.12 Zadziele (Za Potok, Zagroda, Ranosze, Ogryzki); 30.12 Działy cz. 1, Palki, Pod Skałą, Noworolniki, Drożdże; 31.12 Pawlaki, Działy cz. 2, Plaskonie, Pod Działem, Flisary i Palkije; 02.01 Górka Plebańska, U Krzysztofa, Kretówki, Brzegi; 04.01 Górka Plebańska; 05.01 Ćwiesie, Kutry, Górka Plebańska, Stysie; 07.01 Domy nad rzeką, Chochoły cz. 1, Domy nad Fakro, Masłonie; 08.01 Rybki, Chochoły cz. 2, Nad Stacją, Stacja, pod Stacją.",
+  "Dobra c.d.: 09.01 Lachy nad kościołem, Syndyki, Rynek prawa strona, Wątory i Madziarówka; 10.01 Świdry Górne; 11.01 Biernaty, Chalcarze, Domy pod Stacją; 12.01 Myconie, Olejarze, Zadziele (Za Górką, Matacze, U Polowego), Klimkówka, Palace, Wesoła; 13.01 Brzezule, Lachy pod fabryką, Morgi, Kurki; 14.01 Rola, Łagodówka, Zalasek, Podlasek, Krzyżowa; 15.01 Przybytki, Pająkówka, Kowalówka, Morgi, Lachy pod Krzyżową; 16.01 Kiwaje, Morgi do Podedwór, Judy; 17.01 Rynek lewa strona i szkoła; 18.01 Gorle; 19.01 Świdry.",
+  "Porąbka: 28.12 Kozy, Piwkówka, Zamiedza, Rola, Zakarczma, Pod Śnieżnicą, Zapotok; 29.12 Folwarskie, Łyszczarzówka, Pale, Smagi; 30.12 Kalety, Wojciechówka, Białonie, Jopły; 02.01 Podlesie; 03.01 Cygale; 04.01 Butorówka, Zagroda, Piechówki, Liszki.",
+  "Gruszowiec: 28.12 Granica, Wrony, Krzysztofy, Nowaki, Szyrszenie, Sabury; 29.12 Mysze, Jakubce, Galase; 30.12 Budacze, Miśkowce, Płoszczyce, Na Łęgu, Szkoła, Żołądki; 04.01 Młyny, Kozy, Kuźle, Brogi, Poruczniki, Łukaszki. Jurków Dolny: 08.01 Szyrszenie, Ślagi; 11.01 Trzópki, Suchany.",
+  "Zadziele przypisano do Dobrej."
+ ]
+}

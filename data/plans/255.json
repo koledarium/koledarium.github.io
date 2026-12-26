@@ -1,0 +1,514 @@
+{
+ "id": "255",
+ "parish": "Parafia pw. Oczyszczenia Najświętszej Maryi Panny",
+ "source": "http://sanktuarium.odporyszow.pl/index.php/duszpasterze/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Chorążec",
+   "locality": "",
+   "city": "Chorążec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sieradza",
+   "locality": "",
+   "city": "Sieradza",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morzychna",
+   "locality": "",
+   "city": "Morzychna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Misjonarska",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gorzyce",
+   "locality": "",
+   "city": "Gorzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Fiuk"
+   ]
+  },
+  {
+   "name": "Grobla",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlesie Dębowe",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Kościelny",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "pl. Kościelny"
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Wnęka",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "J. Wnęka"
+   ]
+  },
+  {
+   "name": "Źwiernik",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Studzienna",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żabieńska",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Antoniego Szlęzaka",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szlęzaka"
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarzecze",
+   "locality": "",
+   "city": "Odporyszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wielopole",
+   "locality": "",
+   "city": "Wielopole (gm. Olesno)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błonie",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazy",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spadowa",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Laskówka Chorąska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Laskówka"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Laskówka: część I 28.12 (m.in. Błonie), część II 29.12 (m.in. od kierunku Łazy i Piaski) - bez podziału na ulice, podano oba dni dla całej wsi.",
+  "Fiuk (4.01, od Odporyszowa, Sieradzy i Żelazówki) przypisano do Gorzyc.",
+  "Wielopole 9.01 przypisano do Wielopola w gminie Olesno.",
+  "Blok sieradzki 7.01 - numer nieznany; 9.01 także kolęda dodatkowa wg zgłoszeń."
+ ]
+}

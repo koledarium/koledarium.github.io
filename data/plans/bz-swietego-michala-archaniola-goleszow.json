@@ -1,0 +1,1541 @@
+{
+ "id": "bz-swietego-michala-archaniola-goleszow",
+ "parish": "Parafia Świętego Michała Archanioła – Goleszów",
+ "source": "https://goleszow.diecezjabielsko.pl/index.php/homepage/aktualnosci1/505-odwiedziny-duszpasterskie-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-05",
+  "to": "2027-01-31"
+ },
+ "streets": [
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Kozakowice Dolne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Kozakowice Dolne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kozakowice Dolne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Kozakowice Dolne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Kozakowice Dolne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała",
+   "locality": "",
+   "city": "Kozakowice Dolne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doktora Andrzeja Cinciały",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "aliases": [
+    "Cinciały"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nierodzimska",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarnia",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Chełmem",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olimpijska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowalijek",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Robotnicza",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Goruszką",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pochyła",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 50,
+     "to": 104
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "1",
+      "24",
+      "29",
+      "33"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marglowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ustrońska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "29",
+      "27",
+      "34",
+      "15",
+      "12",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "29",
+      "27",
+      "34",
+      "15",
+      "12",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ustrońska",
+   "locality": "",
+   "city": "Gooleszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lotnicza",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lotnicza",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ławki",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pocztowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Chełmem",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żniwna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żytnia",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrajna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radoniowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Astrów",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "38",
+      "17D"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3A",
+      "14",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narcyzów",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniecka",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Storczyków",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanów",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołków",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "aliases": [
+    "Fijołków"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Objazdowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potokowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skotnia",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Folwarczna",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Cierniem",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potoczki",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołków",
+   "locality": "",
+   "city": "Bażanowice",
+   "aliases": [
+    "Fijołków"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strzelbin",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanów",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targoniny",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bażantów",
+   "locality": "",
+   "city": "Bażanowice",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawła Stalmacha",
+   "locality": "",
+   "city": "Bażanowice",
+   "aliases": [
+    "Stalmacha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "from": 1,
+     "to": 123,
+     "except": [
+      "54",
+      "60",
+      "61"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "61",
+      "60",
+      "54"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "from": 124,
+     "to": 319
+    }
+   ]
+  },
+  {
+   "name": "Jana Ożany",
+   "locality": "",
+   "city": "Cisownica",
+   "aliases": [
+    "Ożany"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krokusów",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Machula",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jury Gajdzicy",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tartaczna",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budzin",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poręba",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wędoły",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Czantorią",
+   "locality": "",
+   "city": "Cisownica",
+   "aliases": [
+    "Pod Małą Czantorią"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołaźnia",
+   "locality": "",
+   "city": "Cisownica",
+   "aliases": [
+    "Gołaźna"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kozakowice: ulice przypisano do Kozakowic Górnych i Dolnych, gdzie występują.",
+  "Ustrońska 29, 27, 34, 15, 12, 22 - 8.01, pozostałe numery 28.12.",
+  "Cisowa 'od dołu' (28.01) - przyjęto numery do 123 (nr 124-319 31.01).",
+  "Ożany 'bloki' - przyjęto całą ulicę.",
+  "15.01 i 29.01 kolęda dodatkowa."
+ ]
+}

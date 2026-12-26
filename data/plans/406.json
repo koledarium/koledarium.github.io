@@ -1,0 +1,794 @@
+{
+ "id": "406",
+ "parish": "Parafia pw. Świętego Mikołaja Biskupa",
+ "source": "https://parafiatylmanowa.pl/2026/12/19/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-22"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Brzegi",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Brzegi"
+   ]
+  },
+  {
+   "name": "Osiedle Łęg Górny",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Łęg Górny"
+   ]
+  },
+  {
+   "name": "Osiedle Klępy",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Klępy"
+   ]
+  },
+  {
+   "name": "Osiedle Marciakówka",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Marciakówka"
+   ]
+  },
+  {
+   "name": "Osiedle Kaletówka",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kaletówka"
+   ]
+  },
+  {
+   "name": "Osiedle Wybrańce",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wybrańce"
+   ]
+  },
+  {
+   "name": "Osiedle Kłodne",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kłodne"
+   ]
+  },
+  {
+   "name": "Osiedle Czeczugi",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czeczugi"
+   ]
+  },
+  {
+   "name": "Osiedle Górzany",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Górzany"
+   ]
+  },
+  {
+   "name": "Osiedle Rzeka",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Rzeka Górna",
+    "Rzeka Dolna"
+   ]
+  },
+  {
+   "name": "Osiedle Talafusy",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Talafusy"
+   ]
+  },
+  {
+   "name": "Osiedle Obłaz Górny",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Obłaz"
+   ]
+  },
+  {
+   "name": "Osiedle Obłaz Wyżny",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Obłaz"
+   ]
+  },
+  {
+   "name": "Osiedle Makowica",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Makowica"
+   ]
+  },
+  {
+   "name": "Osiedle Połanki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Połanki"
+   ]
+  },
+  {
+   "name": "Mastalerze",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paluchy",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Paluchy",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paluchy"
+   ]
+  },
+  {
+   "name": "Osiedle Łęg Dolny",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Łęg Dolny"
+   ]
+  },
+  {
+   "name": "Osiedle Króle",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Króle"
+   ]
+  },
+  {
+   "name": "Osiedle Gabrysie",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gabrysie"
+   ]
+  },
+  {
+   "name": "Osiedle Grzebaki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grzebaki"
+   ]
+  },
+  {
+   "name": "Osiedle Grzebaki Górne",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grzebaki"
+   ]
+  },
+  {
+   "name": "osiedle Grzebaki Górne",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grzebaki"
+   ]
+  },
+  {
+   "name": "Osiedle Kozuby",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kozuby"
+   ]
+  },
+  {
+   "name": "Osiedle Zabliszcze",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zabliszcze"
+   ]
+  },
+  {
+   "name": "Kliniec",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kliniec",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kliniec"
+   ]
+  },
+  {
+   "name": "Mostki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Ziemianki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ziemianki"
+   ]
+  },
+  {
+   "name": "Osiedle Bliszcze",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bliszcze"
+   ]
+  },
+  {
+   "name": "Osiedle Zabaście",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zabaście Dolne"
+   ]
+  },
+  {
+   "name": "Osiedle Ligasy",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ligasy"
+   ]
+  },
+  {
+   "name": "Osiedle Gąszcze",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gąszcze"
+   ]
+  },
+  {
+   "name": "Osiedle Płaśnie",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Płaśnie"
+   ]
+  },
+  {
+   "name": "Osiedle Chlebki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chlebki"
+   ]
+  },
+  {
+   "name": "Osiedle Michałki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Michałki"
+   ]
+  },
+  {
+   "name": "Osiedle Buciorówka",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Buciorówka"
+   ]
+  },
+  {
+   "name": "Osiedle Brodki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Brodki"
+   ]
+  },
+  {
+   "name": "Osiedle Glinik",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Glinik"
+   ]
+  },
+  {
+   "name": "Osiedle Kozielce",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kozielce"
+   ]
+  },
+  {
+   "name": "Osiedle Zaziąbły",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zaziąbły"
+   ]
+  },
+  {
+   "name": "Osiedle Górki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Górki"
+   ]
+  },
+  {
+   "name": "Osiedle Zagonie",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zagonie"
+   ]
+  },
+  {
+   "name": "Osiedle Piszczki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Piszczki"
+   ]
+  },
+  {
+   "name": "Osiedle Potok",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Potok"
+   ]
+  },
+  {
+   "name": "Osiedle Padół",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Padół"
+   ]
+  },
+  {
+   "name": "Osiedle Kotelnica",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kotelnica"
+   ]
+  },
+  {
+   "name": "Osiedle Księżaki",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Księżaki"
+   ]
+  },
+  {
+   "name": "Osiedle Lachówka",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lachówka"
+   ]
+  },
+  {
+   "name": "Osiedle Kąt",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kąt"
+   ]
+  },
+  {
+   "name": "Osiedle Hardopadły",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Hardopadły"
+   ]
+  },
+  {
+   "name": "Osiedle Stachówka",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Stachówka"
+   ]
+  },
+  {
+   "name": "Osiedle Miazgi",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Miazgi"
+   ]
+  },
+  {
+   "name": "Osiedle Królowo",
+   "locality": "",
+   "city": "Tylmanowa",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Królowo"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kłodne: 30.12 i 31.12 (od Krościenka / od środka / od Tylmanowej) – nie rozdzielono numerów.",
+  "Rzeka: 4.01 Rzeka Górna, 5.01 Rzeka Dolna – nie rozdzielono numerów.",
+  "Obłaz: 7.01 Obłaz od dołu, 19.01 Obłaz (z Lachówką i Kątem) – nie rozdzielono numerów.",
+  "8.01 Mastalerze od nr 29a, Paluchy od nr 34c – podano całe osiedla.",
+  "22.01 Królowo i chętni (dla osób, które wcześniej nie przyjęły kolędy)."
+ ]
+}

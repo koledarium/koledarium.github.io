@@ -1,0 +1,62 @@
+{
+ "id": "347",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa",
+ "source": "https://grodek.diecezja.tarnow.pl/ogloszenia",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Gródek",
+   "locality": "",
+   "city": "Gródek",
+   "aliases": [
+    "Pagorek",
+    "Podlesie",
+    "Zagórze",
+    "Pacówka",
+    "Rola",
+    "Granice",
+    "Rakowiec",
+    "Jackówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Gródek bez nazw ulic; plan według przysiółków i rodzin (dwóch księży) – nie da się przypisać numerów, podano wszystkie terminy.",
+  "28.12 Pagorek, Podlesie, Granice, Rakowiec; 29.12 Podlesie oraz od p. Mola do p. Grybosia; 30.12 Zagórze oraz od p. Witek do p. Szymańskiego; 2.01 od Pacówki do p. Łukasik oraz od p. Koperniaka do p. Kroka; 4.01 Rola oraz od p. Kłapacza do Jackówki; 5.01 od szkoły do cmentarza oraz od p. Radzika do p. Antosza; 9.01 od p. Radzik do p. Kroka.",
+  "W ogłoszeniu przy 2.01, 4.01, 5.01 i 9.01 omyłkowo podano rok 2026."
+ ]
+}

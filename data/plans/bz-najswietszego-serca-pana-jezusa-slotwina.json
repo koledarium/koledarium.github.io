@@ -1,0 +1,506 @@
+{
+ "id": "bz-najswietszego-serca-pana-jezusa-slotwina",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa – Słotwina",
+ "source": "https://www.parafiaslotwina.pl/index.php/aktualnosci/wydarzenia/2069-wizyta-duszpasterska-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Poddzielec",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mirażowa",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gradowa",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śnieżna",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Burzowa",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rosy",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lodowa",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Arktyczna",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klimatyczna",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Halna",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesienna",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Deszczowa",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Słotwina",
+   "aliases": [
+    "J. Pawła II"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Ferdynanda Sznajdrowicza",
+   "locality": "",
+   "city": "Słotwina",
+   "aliases": [
+    "Ks. F. Sznajdrowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bugaj",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jerzego Popiełuszki",
+   "locality": "",
+   "city": "Słotwina",
+   "aliases": [
+    "Ks. J. Popiełuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jemiołuszki",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilgi",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zięby",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jastrząbka",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwizdałówka",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogatki",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwarka",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sokoła",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudka",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czyżyka",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczygła",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bażanta",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kormorana",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowika",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pliszki",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Puszczyka",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyraneczki",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łabędzia",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drozda",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rudzika",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sowy",
+   "locality": "",
+   "city": "Słotwina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Trasy opisano od rodziny do rodziny; ulice wymienione przy kilku dniach (Ks. J. Popiełuszki, Ks. F. Sznajdrowicza, Poddzielec, Jemiołuszki) mają kilka terminów bez podziału numerów.",
+  "Bugaj (2.01) oraz Osiedle Jastrząbka i Gwizdałówka (9.01) - części wsi, przyjęto jako nazwy ulic.",
+  "Kościół i okolice: \"Od Kościoła w Dół\" (4, 8, 11.01), \"Nad Kościołem\" (14-16.01)."
+ ]
+}

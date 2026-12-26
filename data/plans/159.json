@@ -1,0 +1,44 @@
+{
+ "id": "159",
+ "parish": "Lipiny – Matki Bożej Fatimskiej",
+ "source": "https://lipiny.karmelici.pl/aktualnosci/program-wizyty-duszpasterskiej,95",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Lipiny",
+   "locality": "",
+   "city": "Lipiny (gm. Pilzno)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi i nazwiska rodzin, bez numerów domów - podano wszystkie terminy dla całej wsi: 28.12 Północ (Barnaś - Staniec), Centrum (Kmiecik - Kudra); 29.12 Środek (Stanik - Surdel), Zajączkowice (Knych - Sok); 30.12 Centrum (Pyrchla po obu stronach - Mroczek), Centrum (Łępa - Knych); 31.12 Wschód (Gac, Pietruszka, Latanzi - \"stara szkoła\"), Wschód (Mroczek - Lipiński); 2.01 Żurawieniec (Larysz - Świercz), Rędziny (Curyło - Wójs), Piaski i Żabieniec (Przybyło - Nehrebecka - Sztyc, Kołodziej od Smoleń).",
+  "Zajączkowice, Żurawieniec, Rędziny, Piaski i Żabieniec nie występują w danych adresowych - przyjęto, że są częściami Lipin (gm. Pilzno).",
+  "Ogłoszenie wymienia też 27.12.2026, ale nie podaje rejonu na ten dzień."
+ ]
+}

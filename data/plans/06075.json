@@ -1,0 +1,255 @@
+{
+ "id": "06075",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej",
+ "source": "https://parafiajasien.pl/planowany-porzadek-wizyty-duszpasterskiej-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 108,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 28,
+     "to": 106,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "from": 25,
+     "to": 999,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "M. Konopnickiej"
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 22,
+     "to": 999
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "name": "Sądecka",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 14,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 77,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 79,
+     "to": 97,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Nowy Świat",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 8,
+     "to": 62,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 10,
+     "to": 76,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Księdza Piotra Mazurkiewicza",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 11,
+     "to": 51,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 89,
+     "to": 157,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-27",
+     "from": 2,
+     "to": 30,
+     "parity": "even"
+    }
+   ],
+   "aliases": [
+    "ks. Mazurkiewicza"
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 20,
+     "to": 110,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 112,
+     "to": 150,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kasprowicza"
+   ]
+  },
+  {
+   "name": "Kasprowicza",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Torowa",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Floriańska",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 64,
+     "to": 82
+    },
+    {
+     "date": "2027-01-15",
+     "from": 65,
+     "to": 91
+    },
+    {
+     "date": "2027-01-18",
+     "from": 35,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "name": "Wiedeńska",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 79,
+     "to": 111
+    },
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 78
+    }
+   ]
+  },
+  {
+   "name": "Warszawska",
+   "locality": "",
+   "city": "Jasień",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "from": 1,
+     "to": 21
+    },
+    {
+     "date": "2027-01-30",
+     "from": 10,
+     "to": 44
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki od rodziny do rodziny; zakresy numerów przybliżone.",
+  "Konopnickiej 28.12: numery parzyste od końca do nr 118; 29.01: od nr 25 do rodziny Milewskich (przyjęto nieparzyste).",
+  "Pomianowa 30.12: Górna od nr 25, kilka domów na Floriańskiej (numery nieznane), Sądecka parzyste do nr 14a.",
+  "Wiedeńska 23.01 (od rodziny Nawrocki do rodziny Rydz) - przyjęto numery do 78.",
+  "Warszawska: 29.01 do nr 21, 30.01 od nr 10 do 44.",
+  "Nowy Świat 2.01 nie dotyczy nowych bloków."
+ ]
+}

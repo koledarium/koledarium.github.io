@@ -1,0 +1,221 @@
+{
+ "id": "bz-swietego-jozafata-kuncewicza-marklowice-gorne",
+ "parish": "Parafia Świętego Jozafata Kuncewicza – Marklowice Górne",
+ "source": "https://www.jozafat.pl/23-inne/677-odwiedziny-duszpasterskie-2026-27",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-12",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    },
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Zebrzydowice (gm. Zebrzydowice)",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Asnyka"
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Zebrzydowice (gm. Zebrzydowice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Zebrzydowice (gm. Zebrzydowice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Ustronna",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adameckiego",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Marklowice Górne",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowy Dwór",
+   "locality": "",
+   "city": "Zebrzydowice (gm. Zebrzydowice)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Polna podzielona „do p. Kaszy” (13.12 i 20.12), Dębowa na trzy części (3.01 od początku do Dębiny, 2.01 od Dębiny do Leśnej, 6.01 od Leśnej do końca) - wpisano całe ulice we wszystkich terminach.",
+  "24.01.2027 - kolęda dodatkowa dla nieobecnych w wyznaczonym terminie."
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "id": "bz-podwyzszenia-krzyza-swietego-kaczyce",
+ "parish": "Parafia Podwyższenia Krzyża Świętego – Kaczyce",
+ "source": "https://www.parafiakaczyce.pl/z-zycia-parafii/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Jabłoni",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodnicza",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Kaczyce",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 23,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 22,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Gustawa Morcinka",
+   "locality": "",
+   "city": "Kaczyce",
+   "aliases": [
+    "Morcinka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "17A",
+      "17B",
+      "17C"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "17A"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "17B"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "17C"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnolii",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakątek Leśny",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Otrębowska",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Średnicowa",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Kłosowa",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworkowa",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Kaczyce",
+   "aliases": [
+    "Tuwima"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 37,
+     "except": [
+      "20",
+      "22",
+      "24",
+      "24A",
+      "26",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "20",
+      "22",
+      "24",
+      "24A",
+      "26",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "from": 38,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojewódzka",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludowa",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawła Stalmacha",
+   "locality": "",
+   "city": "Kaczyce",
+   "aliases": [
+    "Stalmacha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonii",
+   "locality": "",
+   "city": "Kaczyce",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki 17A, 17B, 17C przypisano do ul. Morcinka.",
+  "Tuwima: granica 'do kaplicy' przyjęta przy nr 37/38.",
+  "Sobieskiego 21 nie jest wymieniony w planie.",
+  "23.01 kolęda dodatkowa. Ulice nie wymienione w ogłoszeniach (np. Matejki, Konopnickiej, Pocztowa, Podleśna, Słoneczna) - plan w gablocie przed kościołem."
+ ]
+}

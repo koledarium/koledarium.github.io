@@ -1,0 +1,500 @@
+{
+ "id": "bz-swietego-mateusza-ogrodzona",
+ "parish": "Parafia Świętego Mateusza – Ogrodzona",
+ "source": "https://parafiaogrodzona.pl/plan-odwiedzin-duszpasterskich-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-11-29",
+  "to": "2027-01-10"
+ },
+ "streets": [
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    },
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiedeńska",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jastrzębia",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Gumna",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzezina",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morawiny",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Goleszowska",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Kisielów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kamieńcem",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bażanowicka",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Knajką",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Ogrodzona",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cesarska",
+   "locality": "",
+   "city": "Łączka",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan wyznacza odcinki ulic nazwiskami mieszkańców; ulice podzielone między dwa dni (Kościelna, Centralna, Główna i Wiejska w Kisielowie) mają oba terminy.",
+  "5.12: 'Ogrodzona od p. Mrózek do p. Hanzlik' - nie wiadomo, które ulice.",
+  "12.12: 'Łączka od p. Kajzar do p. Żywczok' - przypisano pozostałe ulice Łączki.",
+  "19.12: 'Gumna od p. Janota do p. Wybraniec' - przypisano całe Gumna.",
+  "29.12: 'Kisielów od p. Balcarek do p. Herzyk' - bez nazw ulic.",
+  "3.01 Kamieniec Góra; 17.01 Kostkowice Kępa i bloki; 23.01 Kostkowice Stary Dwór i Gumna Pasieki; 24.01 Ogrodzona bloki i Kisielów Łony - nie przypisano do ulic.",
+  "31.01.2027 kolęda dodatkowa.",
+  "Cesarska (Łączka) 29.11 - plan podaje odcinek od p. Górskich do p. Baszczyńskich, bez numerów; wpisano całą ulicę."
+ ]
+}

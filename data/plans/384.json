@@ -1,0 +1,123 @@
+{
+ "id": "384",
+ "parish": "Parafia pw. Świętego Józefa i Matki Bożej Fatimskiej",
+ "source": "https://fatimatarnow.pl/wp-content/uploads/2026/12/Porzadek-Koledy-I-tydzien.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Promienna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "22",
+      "22a",
+      "24"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "103C",
+      "103c"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bitwy pod Studziankami",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bitwy pod Monte Cassino",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Langnera",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Langnera"
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Bitwy pod Studziankami 8: 29.12 tylko klatka 1, pozostałe klatki 30.12",
+  "ul. Langnera 3.01: od końca od nru 15f - zakres numerów niepewny",
+  "ul. Widok 3.01: tylko domy od ul. Wojska Polskiego w stronę Galerii, po obu stronach drogi",
+  "Opublikowano tylko porządek na I tydzień"
+ ]
+}

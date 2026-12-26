@@ -1,0 +1,683 @@
+{
+ "id": "246",
+ "parish": "Parafia pw. Świętej Heleny",
+ "source": "https://parafiahelena.com/wizyta-duszpasterska-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-19"
+ },
+ "streets": [
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Limanowska",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Sicie",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pastwiska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "79",
+      "77",
+      "75",
+      "67",
+      "63",
+      "61"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaktusowa",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Jordana",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "aliases": [
+    "Jordana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Danuty Szaflarskiej",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka Oaza",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Papieska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Papieska",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Papieska",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "70",
+      "28",
+      "35",
+      "84",
+      "82",
+      "76",
+      "74",
+      "72",
+      "37",
+      "43",
+      "41",
+      "47",
+      "59",
+      "57",
+      "55",
+      "51",
+      "71",
+      "63",
+      "73",
+      "83",
+      "81",
+      "81a",
+      "81b",
+      "85b",
+      "85d",
+      "85f",
+      "85e",
+      "87",
+      "89"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "79",
+      "71",
+      "71b",
+      "69",
+      "69b",
+      "67a",
+      "67",
+      "63",
+      "61",
+      "59",
+      "57",
+      "57a",
+      "55",
+      "45a",
+      "49",
+      "45",
+      "47",
+      "47b",
+      "47a",
+      "41",
+      "33",
+      "39",
+      "37",
+      "27",
+      "19",
+      "17",
+      "11",
+      "9a",
+      "7",
+      "3",
+      "3a",
+      "1",
+      "3c",
+      "3d",
+      "5",
+      "5b",
+      "5c",
+      "1a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Stanisława Maczka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Gen. Maczka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrów",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Małomiejska",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narcyzów",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ksawerego Dunikowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Dunikowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gazdowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Gizy",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Gen. Gizy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Witkacego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Witkacego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Witkacego",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "aliases": [
+    "Witkacego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oleandrów",
+   "locality": "",
+   "city": "Mała Wieś (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ojca Stanisława Papczyńskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Papczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lachów Sądeckich",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Meissnera",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Meissnera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Heleny",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Św. Heleny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeźbiarska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Piotra Ściegiennego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Ks. Ściegiennego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje ulice bez miejscowości; ulice przypisano do Nowego Sącza, Chełmca i Małej Wsi według nazw - ulice o tej samej nazwie w kilku miejscowościach ujęto we wszystkich.",
+  "Na ul. Makowej, Papieskiej i Starowiejskiej w Małej Wsi pominięto numery wymienione w planie kolędy parafii w Świniarsku.",
+  "ul. Krakowska (od mostu) i ul. Limanowska (od Biczyc i od Urzędu Gminy) - tylko numery nieparzyste.",
+  "ul. Szeroka: 4.01 numery parzyste, 5.01 nieparzyste (według podziału w planie).",
+  "ul. Ogrodowa - plan podaje 'od końca', bez numerów; przyjęto całą ulicę.",
+  "19.01 - zgłoszone domy (bez adresów)."
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "bz-swietej-jadwigi-krolowej-przyborow",
+ "parish": "Parafia Świętej Jadwigi Królowej – Przyborów",
+ "source": "https://parafiaprzyborow.pl/porzadek-wizyty-duszpasterskiej-2/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-26",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Przyborów",
+   "locality": "",
+   "city": "Przyborów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-26",
+     "from": 1,
+     "to": 25
+    },
+    {
+     "date": "2026-12-28",
+     "from": 388,
+     "to": 9999
+    },
+    {
+     "date": "2026-12-29",
+     "from": 329,
+     "to": 386
+    },
+    {
+     "date": "2026-12-30",
+     "from": 270,
+     "to": 325
+    },
+    {
+     "date": "2026-12-31",
+     "from": 26,
+     "to": 50
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "70A",
+      "71",
+      "72"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 53,
+     "to": 104
+    },
+    {
+     "date": "2027-01-05",
+     "from": 105,
+     "to": 159
+    },
+    {
+     "date": "2027-01-09",
+     "from": 247,
+     "to": 269
+    },
+    {
+     "date": "2027-01-11",
+     "from": 191,
+     "to": 228
+    },
+    {
+     "date": "2027-01-12",
+     "from": 231,
+     "to": 245
+    },
+    {
+     "date": "2027-01-13",
+     "from": 160,
+     "to": 188
+    }
+   ]
+  },
+  {
+   "name": "Pindelówka",
+   "locality": "",
+   "city": "Przyborów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głuchaczki",
+   "locality": "",
+   "city": "Przyborów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery domów wsi (bez ulic); przypisano je tylko adresom bez nazwy ulicy. Adresy z nazwą ulicy nie mają daty.",
+  "28.12: 'od Koszarawy – 388' - przyjęto numery od 388 wzwyż.",
+  "Numery z luk między zakresami (np. 51-52, 189-190, 229-230, 246, 326-328) nie mają daty."
+ ]
+}

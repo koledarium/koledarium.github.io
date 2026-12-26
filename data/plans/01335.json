@@ -11,7 +11,7 @@
   {
    "name": "Na Węgry",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -45,7 +45,7 @@
   {
    "name": "1 Maja",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -56,7 +56,7 @@
   {
    "name": "Zarzecze",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -67,7 +67,7 @@
   {
    "name": "Partyzantów",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -128,7 +128,7 @@
   {
    "name": "Sucha Góra",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -139,7 +139,7 @@
   {
    "name": "Starowiejska",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-30",
@@ -150,7 +150,7 @@
   {
    "name": "Rynek",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -161,7 +161,7 @@
   {
    "name": "Zagroda",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -172,7 +172,7 @@
   {
    "name": "24 Lipca",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -183,7 +183,7 @@
   {
    "name": "Sportowa",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -202,7 +202,7 @@
   {
    "name": "Wąska",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -213,7 +213,7 @@
   {
    "name": "Tysiąclecia",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -224,7 +224,7 @@
   {
    "name": "Na Granicy",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -235,7 +235,7 @@
   {
    "name": "Kowalska",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -261,7 +261,7 @@
   {
    "name": "Zagumnie",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-04",
@@ -282,7 +282,7 @@
   {
    "name": "Krzywa",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-05",
@@ -293,7 +293,7 @@
   {
    "name": "Smereczyńskiego",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-07",
@@ -304,7 +304,7 @@
   {
    "name": "Osiedle Zielona",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "aliases": [
     "os. Zielona"
    ],
@@ -322,7 +322,7 @@
   {
    "name": "Szkolna",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-07",
@@ -395,7 +395,7 @@
   {
    "name": "Ślusarska",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-08",
@@ -406,7 +406,7 @@
   {
    "name": "Wolności",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-18",
@@ -419,7 +419,7 @@
   {
    "name": "Kapitana Stanisława Stanaszka",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "aliases": [
     "kpt. Stanaszka"
    ],
@@ -433,7 +433,7 @@
   {
    "name": "Na Oblasek",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -444,7 +444,7 @@
   {
    "name": "Ptasznica",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-11",
@@ -455,7 +455,7 @@
   {
    "name": "11 Listopada",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-12",
@@ -469,7 +469,7 @@
   {
    "name": "Wyzwolenia",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-14",
@@ -489,7 +489,7 @@
   {
    "name": "Dom Nauczyciela",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-15",
@@ -500,7 +500,7 @@
   {
    "name": "Leśna",
    "locality": "",
-   "city": "Sułkowice",
+   "city": "Sułkowice (gm. Sułkowice)",
    "visits": [
     {
      "date": "2027-01-16",

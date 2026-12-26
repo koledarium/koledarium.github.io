@@ -1,0 +1,41 @@
+{
+ "id": "bz-podwyzszenia-krzyza-swietego-istebna-kubalonka",
+ "parish": "Parafia Podwyższenia Krzyża Świętego – Istebna Kubalonka",
+ "source": "https://kubalonka.diecezjabielsko.pl/2026/12/19/ogloszenia-20-grudnia-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Istebna",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "684",
+      "685",
+      "686",
+      "687",
+      "688"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "833"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki 684-688 i 833 przyjęto jako numery domów w Istebnej.",
+  "28.12: Połom i Kawulonka - brak numerów domów.",
+  "29.12: Olecki - brak numerów domów.",
+  "30.12: sanatorium i Wyszni Pole - brak numerów domów."
+ ]
+}

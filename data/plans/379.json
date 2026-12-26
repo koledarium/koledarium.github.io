@@ -1,0 +1,1071 @@
+{
+ "id": "379",
+ "parish": "Parafia pw. Miłosierdzia Bożego",
+ "source": "https://mb.diecezjatarnow.pl/aktualnosci/koleda-2027/17",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Aleja Piaskowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Al. Piaskowa"
+   ]
+  },
+  {
+   "name": "Witolda Gombrowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gombrowicza"
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szymanowskiego"
+   ]
+  },
+  {
+   "name": "Mieczysława Karłowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Karłowicza"
+   ]
+  },
+  {
+   "name": "Oskara Kolberga",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kolberga"
+   ]
+  },
+  {
+   "name": "Karola Kurpińskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kurpińskiego"
+   ]
+  },
+  {
+   "name": "Józefa Antalla",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Antalla"
+   ]
+  },
+  {
+   "name": "Poli Gojawiczyńskiej",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gojawiczyńskiej"
+   ]
+  },
+  {
+   "name": "Władysława Kołodzieja",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kołodzieja"
+   ]
+  },
+  {
+   "name": "Witolda Lutosławskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lutosławskiego"
+   ]
+  },
+  {
+   "name": "Eugeniusza Niedojadły",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "except": [
+      "7A",
+      "7B",
+      "9A",
+      "9B",
+      "11",
+      "13",
+      "20",
+      "22"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "7A",
+      "7B",
+      "9A",
+      "9B",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "20",
+      "22"
+     ]
+    }
+   ],
+   "aliases": [
+    "Niedojadły"
+   ]
+  },
+  {
+   "name": "Rady Europy",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elektryczna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klikowska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "except": [
+      "36",
+      "40",
+      "22a",
+      "22A"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "36",
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "22A",
+      "22a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Warszawy",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Romanowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "36",
+      "36a",
+      "38",
+      "38b",
+      "38c"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "except": [
+      "36",
+      "36a",
+      "38",
+      "38b",
+      "38c",
+      "40",
+      "40a"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "40",
+      "40a"
+     ]
+    }
+   ],
+   "aliases": [
+    "Romanowicza"
+   ]
+  },
+  {
+   "name": "Józefa Szujskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 21,
+     "to": 33,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "except": [
+      "21",
+      "21a",
+      "23",
+      "25",
+      "27",
+      "29",
+      "31",
+      "31a",
+      "33"
+     ],
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szujskiego"
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "99",
+      "91A",
+      "91a"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "64"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "91B",
+      "91b"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "except": [
+      "64",
+      "66",
+      "91A",
+      "91a",
+      "91B",
+      "91b",
+      "99"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "66"
+     ]
+    }
+   ],
+   "aliases": [
+    "Pułaskiego"
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "except": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "22",
+      "24",
+      "26",
+      "27",
+      "29",
+      "30",
+      "43"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "26",
+      "27",
+      "29",
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "22",
+      "24"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ojca Zbigniewa Strzałkowskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Strzałkowskiego"
+   ]
+  },
+  {
+   "name": "Ignacego Łukasiewicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Łukasiewicza"
+   ]
+  },
+  {
+   "name": "Kazimierza Górskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Górskiego"
+   ]
+  },
+  {
+   "name": "Chyszowska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Czapskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czapskiego"
+   ]
+  },
+  {
+   "name": "Swojska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Chrząszcza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "15",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "except": [
+      "15",
+      "17",
+      "19"
+     ],
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Chrząszcza"
+   ]
+  },
+  {
+   "name": "Jana Szczepanika",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "3"
+     ]
+    }
+   ],
+   "aliases": [
+    "Szczepanika"
+   ]
+  },
+  {
+   "name": "Romana Brandstaettera",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "4",
+      "6",
+      "8",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "12",
+      "14",
+      "18",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "except": [
+      "4",
+      "6",
+      "8",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "24"
+     ],
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Brandstaettera"
+   ]
+  },
+  {
+   "name": "Woodrowa Wilsona",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "56",
+      "58",
+      "63"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "except": [
+      "56",
+      "58",
+      "63"
+     ],
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wilsona"
+   ]
+  },
+  {
+   "name": "Polskiego Czerwonego Krzyża",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "PCK"
+   ]
+  },
+  {
+   "name": "Szkotnik",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "except": [
+      "8"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "37",
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "except": [
+      "37",
+      "39"
+     ],
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Wieniawskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "3",
+      "5",
+      "9",
+      "12",
+      "12A",
+      "12B",
+      "12C"
+     ]
+    }
+   ],
+   "aliases": [
+    "Wieniawskiego"
+   ]
+  },
+  {
+   "name": "Tadeusza Boya-Żeleńskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "except": [
+      "5",
+      "5a",
+      "6",
+      "7"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "5",
+      "5a",
+      "6",
+      "7"
+     ]
+    }
+   ],
+   "aliases": [
+    "Boya Żeleńskiego"
+   ]
+  },
+  {
+   "name": "Stefana Kisielewskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kisielewskiego"
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kasprowicza"
+   ]
+  },
+  {
+   "name": "Józefa Wojtarowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "except": [
+      "41"
+     ],
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "41"
+     ]
+    }
+   ],
+   "aliases": [
+    "Wojtarowicza"
+   ]
+  },
+  {
+   "name": "Świętej Faustyny",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "św. Faustyny"
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Piotra Skargi",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Skargi"
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "3a",
+      "3b",
+      "3B"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "except": [
+      "3a",
+      "3b",
+      "3B"
+     ],
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paderewskiego"
+   ]
+  },
+  {
+   "name": "Nowy Świat",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Słowackiego"
+   ]
+  },
+  {
+   "name": "Norberta Lippóczy'ego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lipóczego"
+   ]
+  },
+  {
+   "name": "Jarosława Iwaszkiewicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Iwaszkiewicza"
+   ]
+  },
+  {
+   "name": "Sławomira Mrożka",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mrożka"
+   ]
+  },
+  {
+   "name": "Jana Bielatowicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bielatowicza"
+   ]
+  },
+  {
+   "name": "Mieczysława Jastruna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jastruna"
+   ]
+  },
+  {
+   "name": "Ignacego Przybyłkiewicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Przybyłkiewicza"
+   ]
+  },
+  {
+   "name": "Stanisława Lema",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lema"
+   ]
+  },
+  {
+   "name": "Kornela Makuszyńskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Makuszyńskiego"
+   ]
+  },
+  {
+   "name": "Gabrieli Zapolskiej",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zapolskiej"
+   ]
+  },
+  {
+   "name": "Zofii Nałkowskiej",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Nałkowskiej"
+   ]
+  },
+  {
+   "name": "Wilsona",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Domy prywatne na ulicach z blokami: przyjęto wszystkie numery poza blokami wymienionymi w planie osobno",
+  "ul. Szujskiego 31.12: bloki od nr 21 do 33 (nieparzyste); 23.01 domy prywatne od torów i bloki przy rondzie",
+  "ul. Pułaskiego 20.01: domy prywatne od ul. Szujskiego oraz bloki 81, 95, 97",
+  "ul. Rolnicza: 23.01 dodatkowo 3 domy (bez numerów)",
+  "23.01: domy zgłoszone - bez adresów; 16.01 także dawny Bank Śląski",
+  "Część ulic (Rady Europy, Chyszowska, Klikowska, Pułaskiego) może należeć do parafii tylko częściowo"
+ ]
+}

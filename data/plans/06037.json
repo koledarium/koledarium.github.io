@@ -1,0 +1,133 @@
+{
+ "id": "06037",
+ "parish": "Parafia pw. Nawiedzenia Najświętszej Maryi Panny",
+ "source": "https://www.parafiadomoslawice.pl/index.php/9-ogloszenia/813-wizyta-duszpasterska-zwana-koleda2",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-07"
+ },
+ "streets": [
+  {
+   "name": "Zawada Lanckorońska",
+   "locality": "",
+   "city": "Zawada Lanckorońska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zawada"
+   ]
+  },
+  {
+   "name": "Melsztyn",
+   "locality": "",
+   "city": "Melsztyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biskupice Melsztyńskie",
+   "locality": "",
+   "city": "Biskupice Melsztyńskie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Biskupice"
+   ]
+  },
+  {
+   "name": "Charzewice",
+   "locality": "",
+   "city": "Charzewice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Faliszewice",
+   "locality": "",
+   "city": "Faliszewice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Domosławice",
+   "locality": "",
+   "city": "Domosławice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki wsi od rodziny do rodziny, bez numerów domów - dla każdej wsi podano wszystkie dni.",
+  "Zawada: 29.12 Zagórze od strony Gwoźdźca, 30.12 dalsza część; Charzewice 4.01 i Domosławice 5.01: część Dąbrowa; Faliszewice 6.01 także Kamieniec.",
+  "Plan obejmuje dni do 7.01.2027; dalsze dni mogą zostać ogłoszone później."
+ ]
+}

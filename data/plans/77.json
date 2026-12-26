@@ -1,0 +1,43 @@
+{
+ "id": "77",
+ "parish": "Parafia pw. Świętej Małgorzaty Panny i Męczennicy",
+ "source": "https://debno.diecezjatarnow.pl/koleda2026_2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Dębno",
+   "locality": "",
+   "city": "Dębno (gm. Dębno)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony i rodziny (numery tylko początku i końca odcinka) - podano wszystkie dni kolędy w Dębnie: 28.12 droga na Maszkienice i Ulice Weneckie; 29.12 okolice Lewiatana, droga na Bielczę, Dwojanów, droga na Perłę, Pustka; 30.12 domy koło Urzędu Gminy, przy DK 94, koło piekarni GS, Hebdówka; 2.01 Zarzecze, Betlejem; 4.01 bloki 201-204 i Zielona.",
+  "Opublikowano plan do 4.01.2027; Jastew, Perła i Wola Dębińska jeszcze nie ujęte."
+ ]
+}

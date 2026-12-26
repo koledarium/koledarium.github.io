@@ -1,0 +1,185 @@
+{
+ "id": "bz-swietego-wawrzynca-dm-i-swietego-kazimierza-krolewicza-rajcza",
+ "parish": "Parafia Świętego Wawrzyńca Diakona i Męczennika i Świętego Kazimierza Królewicza – Rajcza",
+ "source": "http://parafia-rajcza.j.pl/20-12-2026-r-4-niedziela-adwentu-ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Księdza Prałata Józefa Piotrowskiego",
+   "locality": "",
+   "city": "Ujsoły",
+   "aliases": [
+    "ks. Piotrowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ujsolska",
+   "locality": "",
+   "city": "Rajcza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajcza",
+   "locality": "",
+   "city": "Rajcza",
+   "aliases": [
+    "Rajcza Kuchejdy",
+    "Rajcza Dolna",
+    "Pod Grapą",
+    "Nickulina",
+    "Wiercigrochy"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 317,
+     "to": 343
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "343a"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 344,
+     "to": 354
+    },
+    {
+     "date": "2026-12-29",
+     "from": 12,
+     "to": 64
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 64
+    },
+    {
+     "date": "2027-01-02",
+     "from": 231,
+     "to": 277
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "277a"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 365,
+     "to": 412
+    },
+    {
+     "date": "2027-01-02",
+     "from": 161,
+     "to": 177
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "177a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rycerka Dolna",
+   "locality": "",
+   "city": "Rycerka Dolna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 186,
+     "to": 249
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 70
+    }
+   ]
+  },
+  {
+   "name": "Lachów",
+   "locality": "",
+   "city": "Ujsoły",
+   "aliases": [
+    "Lachy"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołodzieja",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królów",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Na stronie opublikowano plan na 28.12.2026-2.01.2027; cały harmonogram podano w gazecie parafialnej.",
+  "Rajcza Dolna: 29.12 prawa strona od nr 12 do 64, 30.12 od nr 1a do 52 i dokończenie po obu stronach od nr 56 - strony drogi i koniec rejonu nieznane; numery 12-64 mają obie daty.",
+  "Ujsolska do stacji benzynowej (28.12), ks. Piotrowskiego od rodz. Miesiączek, Lachy od rodz. Tyrlik, Mostowa od Krzóski do końca - bez numerów, przypisano całe ulice.",
+  "Bez przypisania: Biały Potok, Pichuty do nr 279c (29.12), Rycerka Dolna od Soli i Głębokie (29.12)."
+ ]
+}

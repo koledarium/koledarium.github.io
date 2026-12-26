@@ -1,0 +1,99 @@
+{
+ "id": "404",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Częstochowskiej",
+ "source": "https://mochnaczka.diecezjatarnow.pl/aktualnosci/koleda-2026-2027-plan-wizyty-duszpasterskiej/59",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-17"
+ },
+ "streets": [
+  {
+   "name": "Mochnaczka Niżna",
+   "locality": "",
+   "city": "Mochnaczka Niżna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mochnaczka Wyżna",
+   "locality": "",
+   "city": "Mochnaczka Wyżna",
+   "aliases": [
+    "Lotnisko",
+    "Krzyżówka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan według rodzin (od pana ... do pani ...) – nie da się przypisać numerów, podano wszystkie terminy dla każdej wsi.",
+  "Mochnaczka Niżna: 28.12 od Tylicza; 29.12 domy przy drodze; 30.12 domy za rzeką; 2.01 zjazd od Jakubika, lewa strona od Tylicza; 3.01 od plebanii, prawa strona; 4.01 prawa strona do granicy z Mochnaczką Wyżną; 5.01 lewa strona, domy za rzeką do granicy.",
+  "Mochnaczka Wyżna: 9.01 całe osiedle Lotnisko; 14.01 domy przy głównej drodze; 16.01 i 17.01 Krzyżówka; pozostałe dni kolejne odcinki obu stron ulicy."
+ ]
+}

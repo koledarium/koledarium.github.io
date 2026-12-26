@@ -1,0 +1,367 @@
+{
+ "id": "bz-dobrego-pasterza-ustron-polana",
+ "parish": "Parafia Dobrego Pasterza – Ustroń Polana",
+ "source": "https://parafiadobregopasterza.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Orłowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślepa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jastrzębia",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tokarnia",
+   "locality": "",
+   "city": "Wisła",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polańska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sucha",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złocieni",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żarnowiec",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Palenica",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalica",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równica",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wysznia",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiślańska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "7",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 27,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baranowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrów",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Papiernia",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Polańska podzielona w planie na odcinki (29.12 od szkoły w Dobce do ul. Złocieni, 30.12 od Złocieni do końca) - w obu dniach wpisano całą ulicę.",
+  "W planie data „08.01.2026” (Świerkowa) - przyjęto 08.01.2027.",
+  "Akacjowa „od nr 2” - wpisano całą ulicę; 3 Maja (5.01) w danych tylko poza zasięgiem parafii.",
+  "Wiślańska 13.01: „od nr 45 do nr 27” - wpisano zakres 27-45 bez podziału na strony.",
+  "12.01 od 10.30 UCAS „Juhas” - nie wpisano jako ulicy."
+ ]
+}

@@ -1,0 +1,894 @@
+{
+ "id": "bz-swietego-klemensa-ustron",
+ "parish": "Parafia Świętego Klemensa – Ustroń",
+ "source": "http://parafiaustron.pl/ogloszeniaduszpasterskie/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Błaszczyka",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Błaszczyka"
+   ]
+  },
+  {
+   "name": "Jana Cholewy",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Cholewy"
+   ]
+  },
+  {
+   "name": "Lipowczana",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawła Stalmacha",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Stalmacha"
+   ]
+  },
+  {
+   "name": "Katowicka II",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Brody",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Brody"
+   ]
+  },
+  {
+   "name": "Pasieczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kopieńcem",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jury Gajdzicy",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jury Gajdzicy"
+   ]
+  },
+  {
+   "name": "Ustrońska",
+   "locality": "",
+   "city": "Cisownica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bema",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Dąbrowskiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Wybickiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wybickiego"
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Traugutta"
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bażantów",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drozdów",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowików",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Konopnickiej"
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skowronków",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jelenica",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluczyków",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Wantuły",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wantuły"
+   ]
+  },
+  {
+   "name": "Hutnicza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Srebrna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miedziana",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gałczyńskiego"
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Skarpą",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Tuwima"
+   ]
+  },
+  {
+   "name": "Leopolda Staffa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Staffa"
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "9 Listopada",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grażyny",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pana Tadeusza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Grażyńskiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Asnyka"
+   ]
+  },
+  {
+   "name": "Marii Skłodowskiej-Curie",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Skłodowskiej"
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Kasprowicza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Reja",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Daszyńskiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiązowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Limbowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tartaczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki osiedli Manhatan (nr 1-10, od X piętra; 28.12, 2.01, 4.01, 5.01, 7.01, 12.01), Centrum (nr 4-8 - 2.01; nr 1-3 - 5.01) i Cieszyńskiego (nr 1-4 - 11.01) nie zostały wpisane - plan nie podaje ulic tych bloków.",
+  "Cisownica – Pod Kopieńcem, Jury Gajdzicy, Ustrońska (28.12) wpisano jako ulice Cisownicy.",
+  "Stawowa „od ul. Cieszyńskiej” (13.01) - wpisano całą ulicę.",
+  "16.01.2027 kolęda dodatkowa - bez ulic, pominięta."
+ ]
+}

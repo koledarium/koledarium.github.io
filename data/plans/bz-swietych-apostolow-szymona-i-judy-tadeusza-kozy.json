@@ -1,0 +1,2086 @@
+{
+ "id": "bz-swietych-apostolow-szymona-i-judy-tadeusza-kozy",
+ "parish": "Parafia Świętych Apostołów Szymona i Judy Tadeusza – Kozy",
+ "source": "https://www.parafiakozy.pl/aktualnosci.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Przecznia",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 117,
+     "to": 999
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "115",
+      "113",
+      "111",
+      "109",
+      "103",
+      "101",
+      "95",
+      "97",
+      "91",
+      "89",
+      "79",
+      "77",
+      "70",
+      "69",
+      "67",
+      "65",
+      "71",
+      "60",
+      "111A",
+      "111B",
+      "111C",
+      "111D",
+      "111E",
+      "111F",
+      "111G",
+      "111H",
+      "111I",
+      "111J",
+      "111K"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "90",
+      "98",
+      "108",
+      "110",
+      "112",
+      "116"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 119,
+     "to": 141
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "16",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "13",
+      "15",
+      "16",
+      "17",
+      "21",
+      "23",
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "63",
+      "59",
+      "57",
+      "55",
+      "54",
+      "52",
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "31",
+      "33",
+      "37",
+      "39",
+      "45",
+      "47",
+      "49",
+      "51"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jabłoniowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 15,
+     "to": 52
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 74,
+     "to": 999
+    },
+    {
+     "date": "2027-01-13",
+     "from": 78,
+     "to": 93
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chlubna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czajki",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieżowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4",
+      "12",
+      "14",
+      "19",
+      "21",
+      "31",
+      "41",
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "9",
+      "23",
+      "25",
+      "27"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sobieskiego"
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "44",
+      "40",
+      "38",
+      "37",
+      "34",
+      "31",
+      "29",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 8,
+     "to": 32,
+     "except": [
+      "27",
+      "29",
+      "31"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "32b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nagietkowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 19,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "11",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 114,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 77,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 70,
+     "to": 106,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 47,
+     "to": 75,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "47a"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 38,
+     "to": 66,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 25,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 2,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 3,
+     "to": 21,
+     "parity": "odd",
+     "except": [
+      "11",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "42"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Macierzanki",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chrobacza",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strumyków",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "112",
+      "106",
+      "108",
+      "61",
+      "104",
+      "57"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "92",
+      "96",
+      "100"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 116,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 65,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 29,
+     "to": 51,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 54,
+     "to": 74,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "from": 9,
+     "to": 25,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-30",
+     "from": 8,
+     "to": 48,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "28",
+      "26",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "10",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 15,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "52",
+      "51",
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "93"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "93"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczników",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiła",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wapienna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 3,
+     "to": 999
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 55
+    },
+    {
+     "date": "2027-01-23",
+     "from": 57,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 42,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Działy",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czapli",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "51",
+      "55"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "51",
+      "55"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Panienki",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2",
+      "19",
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 36,
+     "to": 999
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 35,
+     "except": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Serdeczna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Herbaciana",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Choinkowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paproci",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orlików",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koncertowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszczela",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sowy",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sójki",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zjazdowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 7
+    },
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "2",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błękitna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Astrów",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "101",
+      "99",
+      "97",
+      "95",
+      "93"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "92",
+      "94"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 55,
+     "to": 91,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 66,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-27",
+     "from": 1,
+     "to": 64,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-27",
+     "from": 1,
+     "to": 53,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Bławatków",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chmielowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bratków",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świt",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Woskowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borówkowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Laskowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jemioły",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwalii",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legiońska",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smreków",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 14,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Bagrówka",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tylna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 23,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Folwarczna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "35"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stokrotek",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Azaliowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Irysów",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukietowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanów",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krokusów",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Storczyków",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lazurowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czysta",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piwonii",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysów",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Listonoszy",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "from": 16,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "from": 17,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Kęcka",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "49"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 3,
+     "to": 85,
+     "except": [
+      "49",
+      "76",
+      "82"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 61,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 76,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wilgi",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "10",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "2",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Platanowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bażantów",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żytnia",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 19,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malowana",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orchidei",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnolii",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Kozy",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kęcka - odcinki wg numerów z planu (3-85 bez 49, 76, 82; od 61 i 76 do końca).",
+  "Odcinki opisane kierunkiem i stronami (Nadbrzeżna, Beskidzka, Bielska, Wapienna, Panienki, Przecznia, Zielona) zamieniono na przybliżone zakresy numerów i parzystość.",
+  "Przecznia 26.01.2027 'od skrzyżowania z Kęcką - tylko parzyste' - przyjęto wszystkie numery parzyste."
+ ]
+}

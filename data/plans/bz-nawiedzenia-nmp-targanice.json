@@ -1,0 +1,175 @@
+{
+ "id": "bz-nawiedzenia-nmp-targanice",
+ "parish": "Parafia Nawiedzenia Najświętszej Maryi Panny – Targanice",
+ "source": "https://parafiatarganice.pl/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-20"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Brzezinka (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jawornicka",
+   "locality": "",
+   "city": "Targanice",
+   "aliases": [
+    "Pod Jawornicą"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Targanice",
+   "aliases": [
+    "Beskid z góry"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 49,
+     "to": 999
+    },
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 48
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Targanice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nawieśnicka",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "aliases": [
+    "Nawieśnica"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa Wieś",
+   "locality": "",
+   "city": "Targanice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Wawrzynówka",
+   "locality": "",
+   "city": "Targanice",
+   "aliases": [
+    "Wawrzynówka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Floriańska",
+   "locality": "",
+   "city": "Targanice",
+   "aliases": [
+    "Floriańska – Kamieniec"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Francja",
+   "locality": "",
+   "city": "Targanice",
+   "aliases": [
+    "Francja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "aliases": [
+    "Dzielec"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 108,
+     "to": 999
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki, nie ulice. Bez przypisania do ulic: Centrum (29.12), Od mostu (30.12), Rysiówka cz. I (5.01) i cz. II (7.01), Pod Puszczą (29.12), Koczurówka (2.01), Od cmentarza (11.01), Lanckorona – Homlówka (16.01), Bagna (23.01), Od Pieczarkarni (25.01).",
+  "Przyjęte przybliżenia: Pod Jawornicą = ul. Jawornicka; Beskid z góry = Beskidzka od nr 49; Dzielec = Turystyczna od nr 108; Nawieśnica = ul. Nawieśnicka; Francja Wawrzynówka (13.01) = os. Francja i os. Wawrzynówka.",
+  "Brzezinka: Górna 28.12, Dolna 15.01, 19.01 i 20.01 - bez podziału na ulice."
+ ]
+}

@@ -1,0 +1,1505 @@
+{
+ "id": "bz-swietej-marii-magdaleny-cieszyn",
+ "parish": "Parafia Świętej Marii Magdaleny – Cieszyn",
+ "source": "https://parafiamagdaleny.pl/parafia/aktualnosci/1348-plan-koledy-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "25",
+      "30",
+      "30a",
+      "30b",
+      "30c",
+      "32",
+      "34",
+      "36",
+      "29",
+      "29a",
+      "29b",
+      "29c"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "from": 6,
+     "to": 24,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 5,
+     "to": 19,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Pawła Stalmacha",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Feliksa Hajduka",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Hajduka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rady Narodowej Księstwa Cieszyńskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "RN Księstwa Cieszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Hallera",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirki i Wigury",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Jana Szersznika",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Szersznika"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jerzego Cienciały",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biskupa Franciszka Śniegonia",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Bp. Śniegonia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Dominikański",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Świętego Krzyża",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ratuszowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzech Braci",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Tomanka",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Ks. Tomanka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "1a",
+      "1c"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "7",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 11,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Błogocka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tysiąclecia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ptasia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 2,
+     "to": 44,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Limanowskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mennicza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 34,
+     "to": 54
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 32,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wacława Olszaka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głęboka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Józefa Kiedronia",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bóżnicza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluckiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Schodowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pokoju",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Michejdy",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Wolności",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Józefa Poniatowskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Pl. Poniatowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Kościelny",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bednarska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dojazdowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeźnicza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Piastowska",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Aleje Piastowskie"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Olzą",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała Łąka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strzelców Podhalańskich",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "5",
+      "6",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 8,
+     "to": 63
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "7",
+      "3",
+      "5",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Kubisza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bobrecka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piesza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krańcowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Puńcowska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 70,
+     "to": 142
+    },
+    {
+     "date": "2027-01-11",
+     "from": 27,
+     "to": 69
+    }
+   ]
+  },
+  {
+   "name": "Józefa Zaleskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pochyła",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spadowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pograniczna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kresowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Otwarta",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górny Rynek",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garncarska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łowiecka",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Szybińskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Korfantego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyższa Brama",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jerzego Trzanowskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionu Śląskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Legionu Śl."
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browarna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śrutarska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przykopa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sejmowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Srebrna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowe Miasto",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Miarki",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Ignacego Świeżego",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Ks. Świeżego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Jordana",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Towarowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stary Targ",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Teatralny",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Przerwy-Tetmajera",
+   "locality": "",
+   "city": "Cieszyn",
+   "aliases": [
+    "Tetmajera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Wzgórzu",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworkowa",
+   "locality": "",
+   "city": "Cieszyn",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bielska: plan podaje 'nieparzyste' i 'parzyste' bez zakresu - ograniczono do części ulicy należącej do parafii (nr 1-45).",
+  "Chrobrego '63-8' zapisano jako nr 8-63; nr 65, 67 nie wymienione w planie.",
+  "Puńcowska 'do nr 69 i 27' zapisano jako nr 27-69; '142-70' jako nr 70-142.",
+  "Sikorskiego 'od 11 (domy)' zapisano jako nr 11 i wyżej.",
+  "Ulice Ks. Tomanka, RN Księstwa Cieszyńskiego, Myśliwska, 3 Maja, Wojska Polskiego, Kluckiego, Legionu Śl., Łąkowa, Rzeźnicza, Boczna, Południowa brak w danych adresowych parafii/miasta - wpisano wg planu.",
+  "30.01.2027 - kolęda dodatkowa bez wskazania ulic (pominięto).",
+  "Paderewskiego (23.01) i Miła (11.01) wg granic OSM należą do parafii NMP w Bobrku - wpisano całe ulice wg planu."
+ ]
+}

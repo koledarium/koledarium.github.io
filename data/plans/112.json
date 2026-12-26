@@ -1,0 +1,143 @@
+{
+ "id": "112",
+ "parish": "Jodłowa – Świętego Stanisława Biskupa i Męczennika",
+ "source": "https://parafiajodlowa.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-22"
+ },
+ "streets": [
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Jodłowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Dębowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i nazwiska rodzin, bez numerów domów - dla wsi podano wszystkie terminy. Jodłowa (z Wisową): 28.12 Nagórze od Wisowej, Wisowa Łosie; 29.12 Nagórze przy drodze, Wisowa Wschód; 30.12 droga od Łosia, Wisowa krzyżówka do centrum; 2.01 domy przy stadionie, Wisowa Centrum i Wyręby; 3.01 ul. Bożego Ciała, Wisowa Środek; 4.01 Połać, Wisowa Zachód; 5.01 Mrozowa Górka od Połaci; 7.01 Mrozowa Górka osiedle; 8.01 Pańskie Łąki; 9.01 Maślakowice; 10.01 Centrum przy dworze; 11.01 Maślakowice Małe, Buczyna; 12.01 Pańskie Pola, droga przeczycka; 13.01 Pańskie Pola, Przymiarki; 14.01 droga dębowska, Przymiarki osiedle; 15.01 Centrum, Nadole Góra I; 16.01 Centrum za rzeką, Nadole Góra II; 17.01 Potoki Duże i Górka Przekaźnik, Nadole Dół; 18.01 Podkościele, Nadole domy za rzeką; 19.01 Biedoszyce, Nadole domy za rzeką; 20.01 Centrum, Nadole pod drogą; 21.01 Centrum, Potoki Małe; 22.01 Jodłowa Sad, Podlesie.",
+  "Dębowa: 5.01 Kamieniec, Nagórze; 7.01 Nowiny, Piekło, Wieś; 8.01 Góry; 9.01 Dzioły, Więźlice, Nadole Wieś; 10.01 Sybir, Budy.",
+  "Przypisanie przysiółków Buczyna, Nadole i Podlesie do Jodłowej jest przybliżone. Dęborzyn, Dzwonowa i Zagórze nie występują w planie."
+ ]
+}

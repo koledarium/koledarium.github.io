@@ -1,0 +1,117 @@
+{
+ "id": "196",
+ "parish": "Parafia Świętego Marcina – Łużna",
+ "source": "https://luzna.diecezjatarnow.pl/aktualnosci/wizyta-duszpasterska-cz-i/75",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Pola",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyszanka",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaborówka",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Blich",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogwizdów",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesołów",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół",
+   "locality": "",
+   "city": "Łużna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko część I planu (28.12-4.01); dalsze terminy nie są jeszcze znane.",
+  "Łużna nie ma nazw ulic; plan podaje przysiółki (Pola, Wyszanka, Podlesie, Zaborówka – Blich, Pogwizdów, Wesołów, Dół) z nazwiskami rodzin; wpisano nazwy przysiółków bez numerów domów.",
+  "Wyszanka (I i II), Podlesie (I, II, V) mają po kilka terminów dla różnych części; nie wiadomo, czy któryś rejon leży w Biesnej."
+ ]
+}

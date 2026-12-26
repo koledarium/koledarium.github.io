@@ -1,0 +1,931 @@
+{
+ "id": "bz-nmp-krolowej-polski-czechowice-dziedzice",
+ "parish": "Parafia NMP Królowej Polski – Czechowice-Dziedzice",
+ "source": "https://lesisko.katolik.bielsko.pl/parafia/wiadomosci/plan-odwiedzin-duszpasterskich",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-02-08"
+ },
+ "streets": [
+  {
+   "name": "Księdza Jana Nepomucena Barabasza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "ks. Barabasza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "11",
+      "13",
+      "17"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "16",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "21",
+      "19",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "37",
+      "23",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "31",
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "7",
+      "15",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Norberta Barlickiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 4,
+     "to": 30,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "71",
+      "73",
+      "46"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "from": 19,
+     "to": 67,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "34A"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "34A"
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "numbers": [
+      "2",
+      "6",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "numbers": [
+      "14",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 25,
+     "to": 999
+    },
+    {
+     "date": "2027-01-29",
+     "from": 1,
+     "to": 5
+    },
+    {
+     "date": "2027-02-03",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "numbers": [
+      "6",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "B. Prusa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    },
+    {
+     "date": "2027-01-31",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "numbers": [
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Księdza Piotra Skargi",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "3",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marianki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Eugeniusza Kopcia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "17",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Studencka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Towarowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-31",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "128"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "whole": true
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hugona Kołłątaja",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "4",
+      "2",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "51D",
+      "51E",
+      "42",
+      "53",
+      "58",
+      "56",
+      "54",
+      "60"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "51A",
+      "51B",
+      "51C"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 45
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "34"
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "numbers": [
+      "36",
+      "36A",
+      "36B",
+      "36C",
+      "36D",
+      "36E",
+      "36F",
+      "36G",
+      "36H",
+      "36I",
+      "36J",
+      "36K",
+      "36L",
+      "36M",
+      "36N",
+      "38",
+      "38A",
+      "38B",
+      "38C",
+      "38D",
+      "38E",
+      "38F",
+      "38G",
+      "38H",
+      "38I",
+      "38J",
+      "38K",
+      "38L",
+      "38M",
+      "38N"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ślepa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "95"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "135"
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "numbers": [
+      "87",
+      "89"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Stanisława Reymonta",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Łukasiewicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "1A"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "34",
+      "35",
+      "46",
+      "40",
+      "20A"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "from": 9,
+     "to": 33
+    },
+    {
+     "date": "2027-02-05",
+     "numbers": [
+      "2",
+      "6",
+      "8",
+      "10",
+      "1",
+      "5",
+      "3",
+      "7",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pionkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szwajcarska Dolina",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Koźbów",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    },
+    {
+     "date": "2027-02-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klasztorna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smolna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Plac Wolności",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-04",
+     "numbers": [
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Michała Drzymały",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dojazdowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piłsudskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-07",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Odcinki opisane ulicami poprzecznymi lub punktami (np. Żeromskiego 'od nr 9 do ul. Barlickiego', Niepodległości 'od nr 55 do ul. Kołłątaja', 'od ul. Kołłątaja do ul. Słowackiego', 'od Starej Gminy do ul. B. Prusa', Sienkiewicza, Słowackiego, Towarowa 'od Apollo', Kraszewskiego 'od torów do nr 17', Sobieskiego) wpisano jako całe ulice.",
+  "Barlickiego 28.12 'od nr 4A w stronę nr 30' zapisano jako parzyste 4-30; 27.01 '65 i 67, w stronę Starej Gminy do nr 19 oraz nr 23' jako nieparzyste 19-67.",
+  "Wąska 18.01 'od ronda do nr 45 i 44 włącznie' zapisano jako nr 1-45; Mickiewicza 19.01 'od nr 25 do ul. Legionów' jako nr 25 i wyżej.",
+  "Sobieskiego wg granic OSM należy do innej parafii; ulic Marianki, Pionkowa, Smolna i Piłsudskiego brak w danych adresowych."
+ ]
+}

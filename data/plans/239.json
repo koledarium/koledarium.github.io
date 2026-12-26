@@ -1,0 +1,1184 @@
+{
+ "id": "239",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa",
+ "source": "https://kolejowa.jezuici.pl/2026/12/24/plan-koledy-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Tadeusza Czackiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czackiego"
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 2,
+     "to": 9998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Radziecka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Orkana"
+   ]
+  },
+  {
+   "name": "Podmłynie",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pułaskiego"
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "5 Kresowej",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kresowa"
+   ]
+  },
+  {
+   "name": "Majora Jerzego Iszkowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Iszkowskiego"
+   ]
+  },
+  {
+   "name": "Mieczysława Karłowicza",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Karłowicza"
+   ]
+  },
+  {
+   "name": "Tytusa Chałubińskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chałubińskiego"
+   ]
+  },
+  {
+   "name": "Stefana Okrzei",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Okrzei"
+   ]
+  },
+  {
+   "name": "Rycerska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 29,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 30,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Węgierska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 53,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 60,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Asnyka"
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chopina"
+   ]
+  },
+  {
+   "name": "Marii Rodziewiczównej",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Rodziewiczówny"
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orawska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spiska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Sabały",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sabały"
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Artura Grottgera",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grottgera"
+   ]
+  },
+  {
+   "name": "Tartaczna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kasprowicza"
+   ]
+  },
+  {
+   "name": "Józefa Warszewicza",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Warszewicza"
+   ]
+  },
+  {
+   "name": "Józefa Kapuścińskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kapuścińskiego"
+   ]
+  },
+  {
+   "name": "Stefana Turskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Turskiego"
+   ]
+  },
+  {
+   "name": "Seweryna Udzieli",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Udzieli"
+   ]
+  },
+  {
+   "name": "Bielowicka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  },
+  {
+   "name": "Generała Józefa Sowińskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sowińskiego"
+   ]
+  },
+  {
+   "name": "Bronisława Czecha",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czecha"
+   ]
+  },
+  {
+   "name": "Wojciecha Kossaka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kossaka"
+   ]
+  },
+  {
+   "name": "Zawiszy Czarnego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Feliksa Rapfa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Rapfa"
+   ]
+  },
+  {
+   "name": "Generała Henryka Dembińskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dembińskiego"
+   ]
+  },
+  {
+   "name": "Janusza Kusocińskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kusocińskiego"
+   ]
+  },
+  {
+   "name": "Ceglana",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Heleny Marusarzówny",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Marusarzówny"
+   ]
+  },
+  {
+   "name": "Łącznik",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nawojowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 114,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Generała Lucjana Żeligowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żeligowskiego"
+   ]
+  },
+  {
+   "name": "Generała Józefa Chłopickiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chłopickiego"
+   ]
+  },
+  {
+   "name": "Generała Józefa Kustronia",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Kustronia"
+   ]
+  },
+  {
+   "name": "Generała Ignacego Prądzyńskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Prądzyńskiego"
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 16
+    }
+   ],
+   "aliases": [
+    "Traugutta"
+   ]
+  },
+  {
+   "name": "Antoniego Jeziorańskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jeziorańskiego"
+   ]
+  },
+  {
+   "name": "Marcina Borelowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Borelowskiego"
+   ]
+  },
+  {
+   "name": "Lechicka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rafała Krajewskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krajewskiego"
+   ]
+  },
+  {
+   "name": "Stanisława Wigury",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wigury"
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żwirki"
+   ]
+  },
+  {
+   "name": "Karola Chodkiewicza",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chodkiewicza"
+   ]
+  },
+  {
+   "name": "29 Listopada",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leona Bilińskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bilińskiego"
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 42,
+     "to": 9998,
+     "parity": "even"
+    }
+   ],
+   "aliases": [
+    "Sienkiewicza"
+   ]
+  },
+  {
+   "name": "Grodzka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "from": 2,
+     "to": 9998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Reja"
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Fredry"
+   ]
+  },
+  {
+   "name": "Ludwika Małeckiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Małeckiego"
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Solskiego"
+   ]
+  },
+  {
+   "name": "Józefa Szujskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 9998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 13,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Szujskiego"
+   ]
+  },
+  {
+   "name": "1 Pułku Strzelców Podhalańskich",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pułku Strzelców"
+   ]
+  },
+  {
+   "name": "Ludwika Waryńskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Waryńskiego"
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Daszyńskiego"
+   ]
+  },
+  {
+   "name": "Generała Stefana Grota-Roweckiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grota-Roweckiego"
+   ]
+  },
+  {
+   "name": "Ludwika Zamenhofa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zamenhofa"
+   ]
+  },
+  {
+   "name": "Stanisława Żółkiewskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żółkiewskiego"
+   ]
+  },
+  {
+   "name": "Bolesława Limanowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Limanowskiego"
+   ]
+  },
+  {
+   "name": "Podhalańska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Stefana Batorego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Batorego"
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krasickiego"
+   ]
+  },
+  {
+   "name": "Zygmunta Marka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmuntowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Norberta Barlickiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Barlickiego"
+   ]
+  },
+  {
+   "name": "Hrabiego Maurycego Zamoyskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zamoyskiego"
+   ]
+  },
+  {
+   "name": "Lubomirskich",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narcyza Wiatra",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wiatra"
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "1-Maja"
+   ]
+  },
+  {
+   "name": "Mieczysława Niedziałkowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Niedziałkowskiego"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje tylko nazwy ulic; numery ograniczono według wykazu ulic parafii: Graniczna i Grodzka – parzyste, Radziecka i Kustronia – nieparzyste, Grunwaldzka 1–29 i 2–30, Węgierska 1–53 i 2–60, Traugutta 1–16, Szujskiego parzyste i 1–13.",
+  "Sienkiewicza: nieparzyste oraz parzyste od nr 42. Nawojowska: przyjęto parzyste do nr 114 (w wykazie: do wiaduktu parzyste, za wiaduktem cała do ul. Granicznej – nr 114 i 129).",
+  "Kolęda uzupełniająca 16.01 od 15.00 po zgłoszeniu – nie ujęto."
+ ]
+}

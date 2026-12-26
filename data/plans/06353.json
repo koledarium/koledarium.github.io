@@ -1,0 +1,89 @@
+{
+ "id": "06353",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy",
+ "source": "http://www.parafiauscie.pl/index.php/o-parafii/ogloszenia-parafialne",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-07"
+ },
+ "streets": [
+  {
+   "name": "Kwiatoń",
+   "locality": "",
+   "city": "Kwiatoń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowica",
+   "locality": "",
+   "city": "Nowica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skwirtne",
+   "locality": "",
+   "city": "Skwirtne",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Uście Gorlickie",
+   "locality": "",
+   "city": "Uście Gorlickie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kwiatoń: 28.12 od leśniczówki do p. Stefanii Pyrcz, 29.12 od p. J. Wrony do końca.",
+  "Uście Gorlickie - plan podaje części wsi bez numerów: 28.12 Oderne i Os. Bielańskie, 29.12 Kijów, 30.12 Homola, 2.01 od p. Janusza Baniaka do szkoły oraz ul. Słoneczna i od p. Hojdycz do Centrum, 4.01 od piekarni do p. Siuty i Ptasie, 5.01 od p. Baniaka do kościoła, Millenium i blok, 7.01 POM i od p. Bińczyckich do p. Brągiel.",
+  "Opublikowano plan do 7.01.2027; Kunkowa i Konieczna jeszcze nie ujęte."
+ ]
+}

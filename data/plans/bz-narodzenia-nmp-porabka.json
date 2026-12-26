@@ -1,0 +1,925 @@
+{
+ "id": "bz-narodzenia-nmp-porabka",
+ "parish": "Parafia Narodzenia Najświętszej Maryi Panny – Porąbka",
+ "source": "https://parafiaporabka.pl/2026/12/24/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Wielka Puszcza",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gronowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Granitowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bezpieczna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żywiecka",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smrekowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zapora",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zajazdowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błękitna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowski Groń",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartnicza",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zasolnica",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Babiogórska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bursztynowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brylantowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krajobrazowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Choinkowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gminna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwiezdna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Wodą",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chmielna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 12,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Cedrowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czysta",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyniowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 10,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Ciesielska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bajkowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Basztowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barwna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bracka",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała Puszcza",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "from": 35,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krokusowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapitańska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 12
+    },
+    {
+     "date": "2027-01-20",
+     "from": 10,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śląska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cichy Kącik",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaskadowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kozubnicka",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 49
+    }
+   ]
+  },
+  {
+   "name": "Groń Kozubnicki",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bystra",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kupiecka",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kurkowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kłosowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konarowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karpacka",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 28,
+     "to": 9999
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W danych adresowych Porąbki brakuje prawie wszystkich ulic - nazwy ulic wpisano tak, jak podaje plan.",
+  "Odcinki ulic opisane skrzyżowaniami lub punktami orientacyjnymi (Bukowska, Wielka Puszcza, Bielska, Babiogórska, Krajobrazowa, Nad Wodą, Centralna, Krakowska, Cyprysowa, Bystra, Groń Kozubnicki) przypisano w całości do każdej z dat.",
+  "Bez przypisania (przysiółki bez nazw ulic): Kozubnik od Wawakowa w kierunku szkoły (28.12), Brzeziny (31.12), Piła i Łazy do DWD (8.01), Trzonka (9.01), domy od Drukarni do szkoły (11.01).",
+  "Słoneczna: 19.01 do nr 12, 20.01 od nr 10 - zakresy się nakładają (nr 10-12)."
+ ]
+}

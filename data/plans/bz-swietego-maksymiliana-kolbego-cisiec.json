@@ -1,0 +1,1022 @@
+{
+ "id": "bz-swietego-maksymiliana-kolbego-cisiec",
+ "parish": "Parafia Świętego Maksymiliana Kolbego – Cisiec",
+ "source": "https://parafiacisiec.pl/2026/12/18/plan-koledy-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajówka",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Groniem",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Kazimierza Czarkowskiego",
+   "locality": "",
+   "city": "Cisiec",
+   "aliases": [
+    "Czarkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prymasa Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Cisiec",
+   "aliases": [
+    "Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 30,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 5,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 34,
+     "to": 76,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 80,
+     "to": 98,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 102,
+     "to": 166,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 7,
+     "to": 73,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 75,
+     "to": 149,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 151,
+     "to": 213,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 217,
+     "to": 233,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "262"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 257,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 170,
+     "to": 226,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kępki",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarnia",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doliny",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 39
+    },
+    {
+     "date": "2026-12-30",
+     "from": 52,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Końcowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolorowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letnia",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łagodna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzoskwiniowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wypoczynkowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tynionka",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzegorzków",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 69
+    },
+    {
+     "date": "2027-01-16",
+     "from": 70,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Sołecka",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morwowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półkole",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Agrestowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trakt Cesarski",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 48
+    },
+    {
+     "date": "2026-12-31",
+     "from": 49,
+     "to": 77
+    },
+    {
+     "date": "2027-01-02",
+     "from": 78,
+     "to": 99
+    },
+    {
+     "date": "2027-01-04",
+     "from": 121,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grobla",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Górę",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Cisiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wyszyńskiego: przyjęto, że zakresy 34-76, 80-98, 102-166, 170-226 to strona parzysta, a 7-73, 75-149, do 213, 217-233, od 257 - nieparzysta; \"do nr 30\" (28.12) jako parzyste 2-30 i nieparzyste 1-5.",
+  "29.12 \"domy od ul. Wodnej, ul. Wyszyńskiego do ul. Doliny\" - numerów Wyszyńskiego nie podano.",
+  "Doliny 40-51 nie wymieniono w planie.",
+  "Łączna, Głogowa, Spokojna, Wiśniowa, Lipowa występują 4.01 (części przy Trakcie Cesarskim) i 15.01 (przy Cisowej) - podano oba terminy; Sportowa (do mostu) 30.12 i 5.01.",
+  "Trakt Cesarski 2.01 \"do ul. Cisowej nr 99\" - przyjęto 78-99; numery 100-120 nie są jasno przypisane. 30.12 także domy przy Trakcie od p. Loranc do ul. Wierzbowej.",
+  "Barania Cisiecka (28.12) i \"od ul. Sołeckiej\" (13.01) - bez dokładnych adresów."
+ ]
+}

@@ -1,0 +1,989 @@
+{
+ "id": "bz-swietego-urbana-brzeszcze",
+ "parish": "Parafia Świętego Urbana – Brzeszcze",
+ "source": "https://parafia.brzeszcze.pl/plan-wizyty-duszpasterskiej-2026-2027,2075",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pankowska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lachowicka",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bór",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Odległa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budy",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łagodna",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harmęska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Harmerska"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynki",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaborze",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łabędzia",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nazieleńce",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Anny",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "św. Anny"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "12",
+      "12a",
+      "12b",
+      "12c"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siedliska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doły",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Osiedle Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa Kolonia",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bugaj",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Nosala",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Nosala"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Torami",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pańska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Stefczyka",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Stefczyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwarków",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Ofiar Oświęcimia",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bojowników Ruchu Oporu",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Drobniaka",
+   "locality": "",
+   "city": "Jawiszowice",
+   "aliases": [
+    "Drobniaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Daszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosynierów",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedwieśnik",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Wojciecha",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "św. Wojciecha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszczyńska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowskiego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Reja",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Stanisława Reymonta",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Rejmonta",
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lisowce",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyłogi",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Idziego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Św. Idziego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Urbana",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Św. Urbana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieszka I",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przecieszyńska",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Brzeszcze",
+   "aliases": [
+    "Krasickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części ulic bez numerów domów (np. Bór do/od Harmęskiej, Borowa od/do torów, Nazieleńce do Wójcików/od Walczyków, Kościuszki do Piastowskiej/od torów/od Szkoły Górniczej, Nosala, Ofiar Oświęcimia od P. Grzywów, Pszczyńska od torów, Polna od św. Wojciecha, Willowa od Dąbrowskiego) - przypisano całą ulicę do każdej z dat.",
+  "Piastowska odwiedzana w częściach 30.12, 8.01, 9.01, 11.01, 12.01 i 13.01 - bez numerów domów.",
+  "Osiedle Szymanowskiego: bloki 1-4 przypisano numerom 1-4, domy prywatne (2.01) numerom 5-8 - przybliżenie.",
+  "Kościelna: bloki 31.12, domy prywatne 5.01 - bez numerów, obie daty dla całej ulicy."
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "id": "05980",
+ "parish": "Parafia pw. Świętego Jana Nepomucena",
+ "source": "https://janbochnia.diecezjatarnow.pl/aktualnosci/wizyta-duszpasterska-2026-27/48",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Urbana",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Urbana"
+   ]
+  },
+  {
+   "name": "Świętego Urbana",
+   "locality": "",
+   "city": "Przysieki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podedworze",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzęczków",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krzęczków I",
+    "Krzęczków II"
+   ]
+  },
+  {
+   "name": "Dębcza",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 47,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 116,
+     "to": 999
+    },
+    {
+     "date": "2027-01-08",
+     "from": 50,
+     "to": 114,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 77,
+     "to": 115,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 53,
+     "to": 75,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 2,
+     "to": 48,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Brzeźnicka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "57",
+      "57A",
+      "57B"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "93a",
+      "93b",
+      "93c",
+      "95",
+      "97a",
+      "99a",
+      "103",
+      "105"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "41",
+      "41A"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "17",
+      "19",
+      "41",
+      "41A",
+      "55",
+      "55A",
+      "55B",
+      "55C",
+      "55E",
+      "55F",
+      "55G",
+      "55H",
+      "55I",
+      "55J",
+      "55K",
+      "55L",
+      "55M",
+      "55N",
+      "55P",
+      "57",
+      "57A",
+      "57B",
+      "93a",
+      "93b",
+      "93c",
+      "95",
+      "97a",
+      "99a",
+      "103",
+      "105"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "55E",
+      "55F",
+      "55A"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "55",
+      "55B",
+      "55C"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "55G",
+      "55H",
+      "55I",
+      "55J",
+      "55K",
+      "55L",
+      "55M",
+      "55N",
+      "55P"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "17",
+      "19",
+      "41",
+      "41A",
+      "55",
+      "55A",
+      "55B",
+      "55C",
+      "55E",
+      "55F",
+      "55G",
+      "55H",
+      "55I",
+      "55J",
+      "55K",
+      "55L",
+      "55M",
+      "55N",
+      "55P",
+      "57",
+      "57A",
+      "57B",
+      "93a",
+      "93b",
+      "93c",
+      "95",
+      "97a",
+      "99a",
+      "103",
+      "105"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krzyżaki",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzyżaki",
+   "locality": "",
+   "city": "Przysieki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Lecha",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lecha"
+   ]
+  },
+  {
+   "name": "Przysieki",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konfederatów Barskich",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wawrzyńca Pisza",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pisza"
+   ]
+  },
+  {
+   "name": "Świętego Jana",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "9",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "11",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "5",
+      "7",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "6"
+     ]
+    }
+   ],
+   "aliases": [
+    "św. Jana"
+   ]
+  },
+  {
+   "name": "Gorzków",
+   "locality": "",
+   "city": "Gorzków (gm. Bochnia)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 143,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Brzeska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warzelnicza",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gazaris",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Gazaris",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łopianka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Gąsiorka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gąsiorka"
+   ]
+  },
+  {
+   "name": "Waleriana Hillenbranda",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Hillebranda"
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Murowianka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "27",
+      "27A"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "27",
+      "27A"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "8",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "6",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "32A",
+      "32B",
+      "32C",
+      "32D",
+      "32E",
+      "32F",
+      "32G",
+      "32H",
+      "32I",
+      "32J",
+      "32K"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krasińskiego"
+   ]
+  },
+  {
+   "name": "Heleny Modrzejewskiej",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Modrzejewskiej"
+   ]
+  },
+  {
+   "name": "Floris",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "25A",
+      "25B",
+      "27",
+      "29",
+      "33A"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "33A",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "25A",
+      "25B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pułkownika Stefana Osiki",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Osiki"
+   ]
+  },
+  {
+   "name": "Kolonia Górnicza",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łychów",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Brzeźnicka (domy poza blokami): plan dzieli ulicę na odcinki 12.01 (w stronę kościoła do wiaduktu) i 23.01 (od kaplicy na Murowiance, od wiaduktu) bez numerów - podano oba dni.",
+  "Dębcza: 8.01 od nr 116 do końca i od nr 50 (podział numerów przybliżony); 10.01 nr nieparzyste 53-75 i parzyste 2-48; 30.12 nieparzyste 1-47.",
+  "Podedworze: nowe bloki 18.01, reszta ulicy 29.12 - numery bloków nieznane.",
+  "Gorzków: domy za lasem od nr 143 - zakres przybliżony.",
+  "Krzęczków (nowy blok) 10.01 i Łychów (nowy blok) 15.01 na wcześniejsze zapisy - numery nieznane.",
+  "Bloki 55A-55P przy Brzeźnickiej oraz nowe bloki na Murowiance 32A-32K na zapisy."
+ ]
+}

@@ -11,7 +11,7 @@
   {
    "name": "Długa",
    "locality": "",
-   "city": "Dębno",
+   "city": "Dębno (gm. Nowy Targ)",
    "visits": [
     {
      "date": "2026-12-27",
@@ -26,7 +26,7 @@
   {
    "name": "Szkolna",
    "locality": "",
-   "city": "Dębno",
+   "city": "Dębno (gm. Nowy Targ)",
    "visits": [
     {
      "date": "2026-12-27",
@@ -37,7 +37,7 @@
   {
    "name": "Leśna",
    "locality": "",
-   "city": "Dębno",
+   "city": "Dębno (gm. Nowy Targ)",
    "visits": [
     {
      "date": "2026-12-28",
@@ -48,7 +48,7 @@
   {
    "name": "Polna",
    "locality": "",
-   "city": "Dębno",
+   "city": "Dębno (gm. Nowy Targ)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -70,7 +70,7 @@
   {
    "name": "Słoneczna",
    "locality": "",
-   "city": "Dębno",
+   "city": "Dębno (gm. Nowy Targ)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -85,7 +85,7 @@
   {
    "name": "Jana Pawła II",
    "locality": "",
-   "city": "Dębno",
+   "city": "Dębno (gm. Nowy Targ)",
    "aliases": [
     "Jana Pawła"
    ],
@@ -99,7 +99,7 @@
   {
    "name": "Kościelna",
    "locality": "",
-   "city": "Dębno",
+   "city": "Dębno (gm. Nowy Targ)",
    "visits": [
     {
      "date": "2026-12-30",

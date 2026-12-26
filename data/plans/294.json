@@ -1,0 +1,168 @@
+{
+ "id": "294",
+ "parish": "Parafia pw. Świętego Mikołaja Biskupa",
+ "source": "https://parafiaprzyszowa.pl/index.php/wizyta-duszpasterska-koleda/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Przyszowa",
+   "locality": "",
+   "city": "Przyszowa",
+   "aliases": [
+    "Osiedle Słoneczne",
+    "Bucznik",
+    "Ogrojec",
+    "Wądole",
+    "Kierków",
+    "Górki I",
+    "Górki II",
+    "Okręglica",
+    "Cydzówka",
+    "Wilcza Góra",
+    "Cabałówka",
+    "Leszcze",
+    "Podkanina",
+    "Długołęka-Świerkla",
+    "Zagórze"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stronie",
+   "locality": "",
+   "city": "Stronie (gm. Łukowica)",
+   "aliases": [
+    "Stronie koło rzeki",
+    "Zagórów",
+    "Golcówki",
+    "Wolica",
+    "Podkrakowiec",
+    "Poddąbrowa",
+    "Kasprzakówka",
+    "Królówki",
+    "Stronie Wieś",
+    "Dobra Woda"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan według przysiółków i rodzin – nie da się przypisać numerów, podano wszystkie terminy dla każdej wsi; parafia zastrzega możliwość zmian.",
+  "Przyszowa: 27.12 os. Słoneczne, Bucznik, Ogrojec; 28.12 Wądole; 29.12 koło drogi, Kierków; 30.12 Górki I; 31.12 Bucznik, od Okręglicy; 2.01 Cydzówka; 3.01 os. Słoneczne, Wilcza Góra; 4.01 Wądole; 5.01 koło drogi; 6.01 Okręglica; 7.01 Cabałówka, Leszcze; 8.01 koło drogi; 9.01 Podkanina, Górki II; 10.01 Długołęka-Świerkla; 11.01 Zagórze; 12.01 Górki II; 13.01 Kierków, Okręglica; 14.01 Zagórze, koło drogi.",
+  "Stronie: 28.12 koło rzeki, Zagórów; 29.12 Golcówki; 30.12 koło rzeki; 2.01 Wolica, Podkrakowiec; 4.01 Zagórów, Poddąbrowa; 5.01 Kasprzakówka, Królówki; 6.01 Stronie Wieś; 8.01 Dobra Woda; 12.01 Zagórów."
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "id": "bz-swietego-sebastiana-bestwinka",
+ "parish": "Parafia Świętego Sebastiana – Bestwinka",
+ "source": "https://www.parafia.bestwinka.pl/Aktualnosci",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "from": 30,
+     "to": 59
+    }
+   ],
+   "aliases": [
+    "Św. Floriana"
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Księdza Adamaszka",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrodnia",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworkowa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "13",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gandora",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pastwiskowa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślosarczyka",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Dudów",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dankowicka",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dworek",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanów",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podpolec",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ładna",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witosa",
+   "locality": "",
+   "city": "Bestwinka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice podzielone według nazwisk rodzin wpisano w całości w każdym terminie: Św. Floriana (28.12, 29.12; 30.12 nr 30-59), Sportowa (4.01, 5.01), Braci Dudów i Ślosarczyka (13.01/12.01 i 14.01), Witosa (16.01, 18.01), Jarzębinowa (28.12, 18.01 do granicy z Bestwiną).",
+  "Dworkowa: blok 15 - 6.01, blok 13 - 7.01, pozostałe domy 15.01.",
+  "Kolęda dodatkowa do końca stycznia po zgłoszeniu w kancelarii."
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "id": "144",
+ "parish": "Parafia pw. Wniebowzięcia Najświętszej Maryi Panny",
+ "source": "https://wnmpkrynica.pl/koleda-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-20"
+ },
+ "streets": [
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zieleniewskiego",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jerzego Popiełuszki",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Popiełuszki"
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pułaskiego"
+   ]
+  },
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Andersa"
+   ]
+  },
+  {
+   "name": "Aleja Tysiąclecia",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "41",
+      "49"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "47",
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "39",
+      "41",
+      "47",
+      "49"
+     ]
+    }
+   ],
+   "aliases": [
+    "Aleje Tysiąclecia"
+   ]
+  },
+  {
+   "name": "Jastrzębia",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Piłsudskiego"
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dąbrowskiego"
+   ]
+  },
+  {
+   "name": "Jana Kiepury",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kiepury"
+   ]
+  },
+  {
+   "name": "Profesora Henryka Świdzińskiego",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Świdzińskiego"
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bulwary Dietla",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wizyta duszpasterska na zaproszenie (zapisy w zakrystii i kancelarii do 23 grudnia).",
+  "2.01: „Jakubik, ulica Zieleniewskiego” – nie ustalono, którego adresu dotyczy „Jakubik”.",
+  "Al. Tysiąclecia 14.01: „pozostałe numery” – podano wszystkie numery poza blokami 39, 41, 47 i 49."
+ ]
+}

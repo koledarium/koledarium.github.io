@@ -1,0 +1,133 @@
+{
+ "id": "187",
+ "parish": "Łęki Górne – Świętego Bartłomieja Apostoła",
+ "source": "https://lekigorne.diecezjatarnow.pl/ogloszenia/plan-wizyty-duszpasterskiej-2026-2027/45",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Łęki Górne",
+   "locality": "",
+   "city": "Łęki Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęki Dolne",
+   "locality": "",
+   "city": "Łęki Dolne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Podlesie (gm. Pilzno)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipiny",
+   "locality": "",
+   "city": "Lipiny (gm. Pilzno)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i nazwiska rodzin, bez pełnych numerów - dla każdej wsi podano wszystkie terminy. Łęki Górne: 29.12 Granice, domy od Zwiernika (od Łęki Dolne 266 do Łęki Górne 7a), ul. Tuchowska; 30.12 Świniogóra, domy od Szynwałdu; 4.01, 5.01 (od Łęki Dolne do Łęki Górne 5A), 7.01, 9.01 Świniogóra, 10.01 Stary Gościniec i od Lipek, 13.01 domy od kościoła i od młyna, 17.01 od Łęki Górne 18 i od Łęki Górne 47.",
+  "Łęki Dolne: 30.12 Wierzchowina; 7.01 i 8.01 domy od Pilzna i od kościoła; 9.01 ul. Witosa, domy nad drogą; 11.01 Paryż, Księże Podlesie, domy pod drogą od nr 90, Podkościele; 12.01 Pogwizdów (m.in. Łęki Dolne 309, domy od Przymiarek); 14.01 domy pod drogą, Księże Podlesie (m.in. Łęki Dolne 238); 15.01 od Materowskich w kierunku szkoły i dalej do Pilzna, domy nad drogą; 18.01 część Pogwizdowa (12 domów).",
+  "2.01 Podlesie Machowskie przypisano do Podlesia (gm. Pilzno). 16.01 Wygoda przypisano do Lipin (gm. Pilzno) - przynależność przysiółka niepewna."
+ ]
+}

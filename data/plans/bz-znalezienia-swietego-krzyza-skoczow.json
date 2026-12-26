@@ -1,0 +1,201 @@
+{
+ "id": "bz-znalezienia-swietego-krzyza-skoczow",
+ "parish": "Parafia Znalezienia Krzyża Świętego – Skoczów",
+ "source": "https://szpitalik-skoczow.pl/aktualnosci/odwiedziny-duszpasterskie-w-parafiach-znalezenia-swietego-krzyza-oraz-sw-piotra-i-pawla-w-skoczowie-adwent-2026",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-01",
+  "to": "2026-12-21"
+ },
+ "streets": [
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-01",
+     "from": 3,
+     "to": 49,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-21",
+     "from": 2,
+     "to": 52,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Podkępie",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Schodowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zofii Kossak-Szatkowskiej",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zofii Kossak"
+   ]
+  },
+  {
+   "name": "Blokowa",
+   "locality": "",
+   "city": "Międzyświeć",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "numbers": [
+      "3",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Iskrzyczyńska",
+   "locality": "",
+   "city": "Międzyświeć",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "numbers": [
+      "6",
+      "8",
+      "10",
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Wilamowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "from": 7,
+     "to": 42
+    }
+   ]
+  },
+  {
+   "name": "Mickiewicza",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "from": 13,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-21",
+     "from": 6,
+     "to": 42,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-21",
+     "from": 37,
+     "to": 53,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Śląskich",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-07",
+     "from": 2,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Międzyświeć",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    },
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parafia odwiedza rodziny w Adwencie (1-21.12.2026); w planie po świętach nie ma terminów dla parafii „Szpitalik”.",
+  "Międzyświeć podzielony na dwie części według nazwisk (12.12 i 13.12) - wpisano obie daty dla całej miejscowości; poza tym 3.12 ul. Blokowa 3, 5, 7, domy nauczyciela i Iskrzyczyńska 6, 8, 10, 23.",
+  "Wilamowice 5.12 podzielone na dwie części według nazwisk - wpisano całą miejscowość.",
+  "Zofii Kossak (2.12) wpisana w całości, choć część numerów odwiedza parafia św. Piotra i Pawła."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "270",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy",
+ "source": "https://www.piatkowa.diecezja.tarnow.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Boguszowa",
+   "locality": "",
+   "city": "Boguszowa",
+   "aliases": [
+    "Damianówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piątkowa",
+   "locality": "",
+   "city": "Piątkowa",
+   "aliases": [
+    "Ogródek",
+    "Łęg Zdrój",
+    "Łęg",
+    "Pagorek",
+    "Janikówka",
+    "Krasów"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwiaździsta",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piątkowska",
+   "locality": "Piątkowa",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "17",
+      "25"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan według przysiółków i rodzin – dla Piątkowej podano wszystkie terminy: 28.12 Ogródek (od szkoły do ul. Lwowskiej); 29.12 Łęg Zdrój i w kierunku Paszyna; 30.12 Łęg (cały), Pagorek; 2.01 ul. Piątkowska do Janikówki; 3.01 Krasów (Pola); 4.01 Krasów cz. 1 i domy koło stadionu przy ul. Lwowskiej (NIVA).",
+  "ul. Lwowska 3.01: numery nieparzyste od strony miasta (od rodz. Chochorowskich do rodz. Burnagiel) – nie wiadomo, które numery; przyjęto nieparzyste numery w granicach parafii.",
+  "Gwiaździsta (2.01) i Piątkowska – przyjęto całe ulice. Plan opublikowany do 4.01 – dalsze terminy w kolejnych ogłoszeniach."
+ ]
+}

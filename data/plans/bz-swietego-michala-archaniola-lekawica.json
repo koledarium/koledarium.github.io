@@ -1,0 +1,323 @@
+{
+ "id": "bz-swietego-michala-archaniola-lekawica",
+ "parish": "Parafia Świętego Michała Archanioła – Łękawica",
+ "source": "https://www.lekawica.wiara.org.pl/uploaded/Plan_koledy_Lekawica_2026_27_uzu.jpg",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Tulipanowa",
+   "locality": "",
+   "city": "Łękawica (gm. Łękawica)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Łękawica (gm. Łękawica)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "1A",
+      "1C",
+      "2",
+      "3",
+      "3A",
+      "4",
+      "4A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Za Wodą",
+   "locality": "",
+   "city": "Łękawica (gm. Łękawica)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 32,
+     "to": 57
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Alaska",
+   "locality": "",
+   "city": "Łękawica (gm. Łękawica)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porębska",
+   "locality": "",
+   "city": "Łękawica (gm. Łękawica)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Poręby"
+   ]
+  },
+  {
+   "name": "Osiedle Kiczora",
+   "locality": "",
+   "city": "Kocierz Rychwałdzki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kiczora"
+   ]
+  },
+  {
+   "name": "Osiedle Wysokie",
+   "locality": "",
+   "city": "Kocierz Moszczanicki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wysokie"
+   ]
+  },
+  {
+   "name": "Miasteczkowa",
+   "locality": "",
+   "city": "Kocierz Moszczanicki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Miasteczko"
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Kocierz Moszczanicki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Kocierz Moszczanicki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słupna",
+   "locality": "",
+   "city": "Kocierz Moszczanicki",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "droga do Słupnego"
+   ]
+  },
+  {
+   "name": "Osiedle Palarzówka",
+   "locality": "",
+   "city": "Okrajnik",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Palarzówka"
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Łysina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Kocierz Rychwałdzki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Kocierz Moszczanicki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Okrajnik",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Łękawica (gm. Łękawica)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki nazwiskami rodzin i przysiółkami, bez numerów domów - dla wsi podano wszystkie terminy.",
+  "Łękawica: 28.12 ul. Tulipanowa i dalej w kierunku kościoła do kiosku; 29.12 od Zofii Rodak do Orskich; 30.12 od LKS-u do ul. Radosna 4a; 2.01 ul. Za Wodą od nr 57 do nr 32; 4.01 od Orskich do Zajączków; 5.01 os. Alaska i bloki POM-u; 7.01 domy nad kościołem w kierunku POM-u do krzyża; 8.01 od p. Choczyńskiej w kierunku kościoła do A. Tomaszka; 11.01 od Zajączków do mostu i Łęgi; 13.01 od szkoły w Okrajniku lewą stroną do pawilonu RYWAL; 15.01 Poręby do p. Choczyńskiej; 16.01 Górki i Cerla.",
+  "Kocierz Rychwałdzki: 28.12 os. Kiczora, Zakocierz, Basie, Walaszki, Sołdrówka; 29.12 Wysokie, Miasteczko do Leśniczówki, Beskid, Korczówka - p. Konior; 6.01 Mieszczaki, Szkoła, Palenica. Wysokie i Miasteczko w danych adresowych należą do Kocierza Moszczanickiego.",
+  "Kocierz Moszczanicki: 30.12 Kwaśniówka, Dudkówka, Bednarzówka; 2.01 ul. Górska, lewa strona ul. Parkowej z przyległymi ulicami do Krowiego Działu; 5.01 Kamieniołom oraz od mostu przy szkole na ul. Parkowej; 9.01 Pustki, lewą stroną na Łopaci Łaz, Kępka do ul. Orzechowej; 12.01 od Górek prawą stroną drogi do szkoły; 14.01 Sitajka i lewa strona drogi do Słupnego.",
+  "Okrajnik: 29.12 Okrajnik Dolny prawą stroną drogi na Palarzówkę, od Stanaszków i Palarzówka; 30.12 Okrajnik Górny od M. Rusa do Raczków oraz domy nad kaplicą; 4.01 Okrajnik Dolny lewą stroną drogi na Palarzówkę, od Krowiego Działu do p. Czerwik; 16.01 od Gilowic wzdłuż drogi głównej na Okrajnik Dolny do p. Pasko.",
+  "16.01.2027 kolęda uzupełniająca dla zgłoszonych w zakrystii."
+ ]
+}

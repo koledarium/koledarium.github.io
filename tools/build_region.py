@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Build the region data: addresses (OSM) of the Archdiocese of Krakow outside
-data/krakow.json, split into one file per locality.
+"""Build the region data: addresses (OSM) of the Archdiocese of Krakow and of the
+dioceses of Tarnow and Bielsko-Zywiec outside data/krakow.json, split into one
+file per locality.
 
 Output:
 - data/places.json: {cities: [[name, file]], streets: [[name, locality, city index,
@@ -11,9 +12,18 @@ Output:
 Addresses already in data/krakow.json are skipped. A locality name used in more
 than one gmina gets the gmina in brackets, e.g. "Wola (gm. Zabierzów)".
 
-Input: Geofabrik extract, e.g. https://download.geofabrik.de/europe/poland/malopolskie-latest.osm.pbf
+Parish of an address:
+- Archdiocese of Krakow: the OSM parish boundaries (religious_administration),
+- other dioceses: the OSM parish boundary if there is one, otherwise the rules of
+  data/territory.json: [parish ids, gmina TERYT, locality, street or null, house
+  number ranges]. A street rule wins over a locality rule; a street rule with
+  ranges only covers the listed numbers. Several ids ("a,b") mean the parish is
+  not known for sure.
+
+Input: Geofabrik extracts, e.g. https://download.geofabrik.de/europe/poland/malopolskie-latest.osm.pbf
+(malopolskie, slaskie, podkarpackie)
 Needs: pip install osmium shapely
-Usage: python3 tools/build_region.py <malopolskie.osm.pbf> [osm_date]
+Usage: python3 tools/build_region.py <a.osm.pbf> [<b.osm.pbf> ...] [--osm-date DATE]
 """
 import json
 import os
@@ -28,6 +38,7 @@ import shapely
 import shapely.wkb
 
 DIOCESE = "Archidiecezja krakowska"
+TERRITORY_DIOCESES = {"Diecezja tarnowska", "Diecezja bielsko-żywiecka"}
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data")
 PLACE_TYPES = {"city", "town", "village", "hamlet"}
 
@@ -52,6 +63,7 @@ class Reader(osmium.SimpleHandler):
         super().__init__()
         self.wkb = osmium.geom.WKBFactory()
         self.parishes, self.deaneries, self.gminas = [], [], []
+        self.other_parishes = []
         self.addresses, self.places = [], []
 
     def geometry(self, area):
@@ -62,7 +74,12 @@ class Reader(osmium.SimpleHandler):
 
     def area(self, a):
         t = a.tags
-        if t.get("boundary") == "religious_administration" and t.get("diocese") == DIOCESE:
+        if (t.get("boundary") == "religious_administration" and t.get("diocese") in TERRITORY_DIOCESES
+                and t.get("admin_level") == "10" and t.get("parish:id")):
+            g = self.geometry(a)
+            if g is not None:
+                self.other_parishes.append((t["parish:id"], g))
+        elif t.get("boundary") == "religious_administration" and t.get("diocese") == DIOCESE:
             g = self.geometry(a)
             if g is None:
                 return
@@ -73,7 +90,8 @@ class Reader(osmium.SimpleHandler):
         elif t.get("boundary") == "administrative" and t.get("admin_level") == "7":
             g = self.geometry(a)
             if g is not None:
-                self.gminas.append((re.sub(r"^gmina ", "", t.get("name", ""), flags=re.I), g))
+                self.gminas.append((re.sub(r"^gmina ", "", t.get("name", ""), flags=re.I),
+                                    t.get("teryt:terc", ""), g))
 
     def address(self, t, x, y):
         if "addr:housenumber" in t and ("addr:street" in t or "addr:place" in t):
@@ -133,11 +151,60 @@ def label_cities(groups, max_km=4):
     return labels
 
 
+def parse_ranges(specs):
+    """House number ranges of a territory rule, e.g. ["1-31", "33"] -> [(1, 31), (33, 33)].
+    None when a range cannot be read (then the rule covers the whole street)."""
+    out = []
+    for spec in specs:
+        m = re.fullmatch(r"\s*(\d+)\s*[a-zA-Z]?\s*(?:[-–]\s*(\d+)\s*[a-zA-Z]?)?\s*", spec)
+        if not m:
+            return None
+        out.append((int(m.group(1)), int(m.group(2) or m.group(1))))
+    return out
+
+
+class Territory:
+    """Parish rules of the dioceses without OSM parish boundaries (data/territory.json)."""
+
+    def __init__(self, path):
+        data = json.load(open(path)) if os.path.exists(path) else {"osm_parish_ids": {}, "rules": []}
+        self.osm_ids = data["osm_parish_ids"]
+        self.localities = defaultdict(set)  # (teryt, locality) -> parish ids
+        self.streets = defaultdict(list)  # (teryt, locality, street) -> [(ranges or None, ids)]
+        for ids, teryt, locality, street, ranges in data["rules"]:
+            key = (teryt, normalize(locality))
+            if street is None:
+                self.localities[key].update(ids.split(","))
+            else:
+                self.streets[key + (normalize(street),)].append((parse_ranges(ranges) if ranges else None, ids))
+
+    def parishes(self, teryt, locality, street, nr):
+        key = (teryt, normalize(locality or ""))
+        rules = self.streets.get(key + (normalize(street or ""),))
+        if rules:
+            num = number_key(nr)[0]
+            hits = set()
+            for ranges, ids in rules:
+                if ranges is None or any(lo <= num <= hi for lo, hi in ranges):
+                    hits.update(ids.split(","))
+            if hits:
+                return hits
+        return self.localities.get(key, set())
+
+
 def main():
-    pbf = sys.argv[1]
-    osm_date = sys.argv[2] if len(sys.argv) > 2 else ""
+    args = sys.argv[1:]
+    osm_date = ""
+    if "--osm-date" in args:
+        i = args.index("--osm-date")
+        osm_date = args[i + 1]
+        del args[i:i + 2]
     r = Reader()
-    r.apply_file(pbf, locations=True)
+    for pbf in args:
+        r.apply_file(pbf, locations=True)
+    # Neighbouring extracts overlap at the borders.
+    r.addresses = list(dict.fromkeys((s, p, c, n, round(x, 6), round(y, 6)) for s, p, c, n, x, y in r.addresses))
+    territory = Territory(os.path.join(ROOT, "territory.json"))
 
     xs = [a[4] for a in r.addresses]
     ys = [a[5] for a in r.addresses]
@@ -146,26 +213,38 @@ def main():
     parish_of = defaultdict(list)
     for i, j in zip(*shapely.STRtree([g for _, g in r.parishes]).query(points, predicate="within")):
         parish_of[int(i)].append(r.parishes[j][0])
+    other_of = defaultdict(list)
+    for i, j in zip(*shapely.STRtree([g for _, g in r.other_parishes]).query(points, predicate="within")):
+        pid = r.other_parishes[j][0]
+        other_of[int(i)].append(territory.osm_ids.get(pid, pid))
     gmina_of = {}
-    for i, j in zip(*shapely.STRtree([g for _, g in r.gminas]).query(points, predicate="within")):
-        gmina_of[int(i)] = r.gminas[j][0]
+    for i, j in zip(*shapely.STRtree([g for _, _, g in r.gminas]).query(points, predicate="within")):
+        gmina_of[int(i)] = r.gminas[j]
     place_tree = shapely.STRtree(shapely.points([(p[1], p[2]) for p in r.places]))
 
     skip = krakow_keys()
     groups = defaultdict(lambda: [0.0, 0.0, 0])  # (city, gmina) -> sum x, sum y, count
     rows = defaultdict(lambda: defaultdict(set))  # (city, gmina, name, locality) -> parishes -> numbers
     for i, (street, place, city, nr, x, y) in enumerate(r.addresses):
+        gmina, teryt, _ = gmina_of.get(i, ("", "", None))
         # Krakow (city and gmina) is fully covered by data/krakow.json.
-        if not in_diocese[i] or city == "Kraków" or gmina_of.get(i) == "Kraków":
+        if city == "Kraków" or gmina == "Kraków":
             continue
+        if in_diocese[i]:
+            parishes = set(parish_of[i])
+        elif other_of[i]:
+            parishes = set(other_of[i])
+        else:
+            parishes = territory.parishes(teryt, city or place, street or place, nr)
+            if not parishes:
+                continue
         if not city:
             city = place or r.places[int(place_tree.nearest(points[i]))][0]
         name = street or place
         locality = place if street and place and place != city else ""
         if (normalize(name), nr.lower(), normalize(city)) in skip:
             continue
-        gmina = gmina_of.get(i, "")
-        rows[(city, gmina, name, locality)][",".join(sorted(set(parish_of[i])))].add(nr)
+        rows[(city, gmina, name, locality)][",".join(sorted(parishes))].add(nr)
         group = groups[(city, gmina)]
         group[0] += x
         group[1] += y
@@ -198,7 +277,7 @@ def main():
     index = {
         "source": "OpenStreetMap (© OpenStreetMap contributors, ODbL)",
         "osm_date": osm_date,
-        "description": "Archdiocese of Krakow addresses outside krakow.json; house numbers in places/<file>.json",
+        "description": "Addresses of the Archdiocese of Krakow and the dioceses of Tarnow and Bielsko-Zywiec outside krakow.json; house numbers in places/<file>.json",
         "cities": cities,
         "streets": streets,
     }

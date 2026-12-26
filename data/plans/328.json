@@ -1,0 +1,40 @@
+{
+ "id": "328",
+ "parish": "Parafia pw. Ofiarowania w Świątyni i Wniebowstąpienia Pana Jezusa",
+ "source": "https://www.parafia.siemiechow.pl/2026/12/25/ogloszenia-duszpasterskie-swieto-swietego-szczepana-26-12-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Siemiechów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i rodziny, nie numery domów: 28.12 Granice (od T. Burnata do Ł. Gaja) i Podgórze (od M. Krakowskiej do G. Kurpiela); 29.12 Granice (od A. Gaja do J. Maślanki) i Łęg (od B. Presa do W. Koniecznego); 30.12 od M. Musiała do kościoła oraz Pagórek (od D. Wacławika do M. Piecha); 2.01 Siemiechów Górny (od J. Kościńskiego do E. Dudy) i Za Rzeką (od A. Burnata do K. Papugi).",
+  "W ogłoszeniu data 30.12.2023 - przyjęto 30.12.2026 (środa).",
+  "Opublikowano porządek do 2.01.2027; dalsze dni w kolejnych ogłoszeniach."
+ ]
+}

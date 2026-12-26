@@ -106,8 +106,20 @@ test('region: plan entries are bound to their village', () => {
   assert.notDeepEqual(check(region, parishes, withPlan, 'Brzezie 300, Brzezie (gm. Kłaj)').dates, ['2027-01-07']);
 });
 
+test('region: an address shared by several parishes without a plan lists them all', () => {
+  const r = regionCheck('Architektów 3, Bielsko-Biała');
+  assert.equal(r.kind, 'several_parishes');
+  assert.deepEqual(r.parishes.map((p) => p.name).sort(), [
+    'Parafia Matki Bożej Fatimskiej (Bielsko-Biała)', 'Parafia Nawiedzenia Najświętszej Maryi Panny (Bielsko-Biała)']);
+});
+
 test('visit date state relative to today', () => {
   assert.equal(dateState('2026-12-28', '2026-12-29'), 'past');
   assert.equal(dateState('2026-12-29', '2026-12-29'), 'today');
   assert.equal(dateState('2026-12-30', '2026-12-29'), 'upcoming');
+});
+
+test('data/plans.json bundles every plan listed in parishes.json', () => {
+  const bundled = load('plans.json').plans;
+  assert.deepEqual(bundled.map((p) => p.id).sort(), plans.map((p) => p.id).sort());
 });

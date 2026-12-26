@@ -1,0 +1,103 @@
+{
+ "id": "280",
+ "parish": "Parafia pw. Nawiedzenia Najświętszej Maryi Panny",
+ "source": "https://dlugoleka.diecezjatarnow.pl/aktualnosci/koleda-program-wizyta-duszpasterska-2026-2027/15",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Długołęka-Świerkla",
+   "locality": "",
+   "city": "Długołęka-Świerkla",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąki Gostwickie",
+   "locality": "",
+   "city": "Łąki Gostwickie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi i nazwiska rodzin, bez numerów domów - dla Długołęki-Świerkli podano wszystkie dni kolędy we wsi: 28.12 Słocina i Kwasowiec, 30.12 Łącki i Rzeki, 31.12 Świerkla, 2.01 Poddąbrowa i Rębacz, 3.01 Wola Brzezińska, 4.01 Stronie, 5.01 Sołtystwo i domy wokół szkoły, 6.01 Długołęka, 7.01 Poddobrowa i domy za szkołą, 8.01 Kwasowiec II, 9.01 Wola Brzezińska, 10.01 Głogówka i Świerkla-Brzeg, 11.01 Burdak i Długołęka, 14.01 Świerkla i Brzeziny, 15.01 i 16.01 Świerkla.",
+  "Łąki Gostwickie: 29.12 (od Wastag do Gąsiorowskiego) i 12.01 (od Kamińskiego do Bodzionego).",
+  "Program ramowy - może ulec zmianie."
+ ]
+}

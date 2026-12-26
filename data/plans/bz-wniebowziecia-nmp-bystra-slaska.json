@@ -1,0 +1,769 @@
+{
+ "id": "bz-wniebowziecia-nmp-bystra-slaska",
+ "parish": "Parafia Wniebowzięcia NMP – Bystra Śląska",
+ "source": "https://bystra.sds.pl/plan-odwiedzin-duszpasterskich-koledy-2027-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działkowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapitana Pawła Cymsa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Cymsa"
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Wilkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Fałata",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2c",
+      "2D",
+      "2E",
+      "2F",
+      "2g",
+      "4A",
+      "4B",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2c",
+      "2D",
+      "2E",
+      "2F",
+      "2g",
+      "4A",
+      "4B",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2c",
+      "2D",
+      "2E",
+      "2F",
+      "2g",
+      "4A",
+      "4B",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "2c",
+      "2D",
+      "2E",
+      "2F",
+      "2g",
+      "4A",
+      "4B",
+      "6"
+     ]
+    }
+   ],
+   "aliases": [
+    "Fałata"
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sikorek",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letniskowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kukułcza",
+   "locality": "",
+   "city": "Wilkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczytna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczyrkowska",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 28,
+     "to": 50,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modra",
+   "locality": "",
+   "city": "Wilkowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orla",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Piekłem",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ochota",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Uzdrowiskowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Wilkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpaków",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Wilkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kurkowa",
+   "locality": "",
+   "city": "Wilkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bystrzańska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zimorodków",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedwiośnie",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Grape",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedszkolna",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Bystra (gm. Wilkowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice Jeżynowa, Kukułcza, Modra, Tęczowa, Poziomkowa, Kurkowa przypisano do miejscowości Wilkowice, a Lawendowa, Orla, Szpaków, Górnicza, Bystrzańska, Zimorodków, Przedwiośnie do Bielska-Białej (wg danych mapy, brak ich w Bystrej) - przypisanie przybliżone; Bystrzańska tylko odcinek od ul. Ochota/Osiedlowej.",
+  "Fałata odwiedzana odcinkami 2.01, 4.01 i 5.01 - podano wszystkie trzy daty dla domów; bloki 'Sanatorium' (2c-2g, 4a, 4b, 6) 6.01.",
+  "Szczyrkowska: 7.01 strona nieparzysta (od Zdrojowej do Cmentarnej) i parzyste 28-50, 8.01 odcinek od kościoła do Cmentarnej (cała ulica).",
+  "15-16.01.2027 kolęda dodatkowa na zaproszenie."
+ ]
+}

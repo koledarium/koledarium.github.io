@@ -1,0 +1,424 @@
+{
+ "id": "bz-swietego-andrzeja-boboli-czechowice-dziedzice",
+ "parish": "Parafia Świętego Andrzeja Boboli – Czechowice-Dziedzice",
+ "source": "https://bobola.jezuici.pl/2026/12/19/wizyta-duszpasterska-2025-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 37
+    },
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "42",
+      "44"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "from": 54,
+     "to": 68
+    },
+    {
+     "date": "2026-12-27",
+     "from": 41,
+     "to": 67
+    },
+    {
+     "date": "2026-12-27",
+     "from": 78,
+     "to": 94
+    }
+   ]
+  },
+  {
+   "name": "Henryka Wieniawskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Wieniawskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świdra",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "32"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chałupnicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ligocka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 48
+    },
+    {
+     "date": "2026-12-28",
+     "from": 54,
+     "to": 82
+    }
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sobótki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braterska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiankowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marzanny",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dożynkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mazańcowicka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 97,
+     "to": 99,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "93",
+      "80"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 82,
+     "to": 86,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "111",
+      "113"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "115",
+      "121",
+      "101",
+      "103",
+      "105"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bratnia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "23a",
+      "23",
+      "25",
+      "27"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 52,
+     "to": 82
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "86",
+      "88",
+      "90",
+      "92",
+      "94",
+      "98",
+      "100",
+      "102"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "8",
+      "10",
+      "14",
+      "16",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klasztorna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "16",
+      "18",
+      "19",
+      "20",
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "22",
+      "24"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Puszkina",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Puszkina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Stawowa 41a-67 i 54-68: nie wiadomo, czy chodzi o jedną stronę ulicy (wszystko 27.12).",
+  "Legionów 97-99 'Hertzl /domek/' - nie wiadomo, o który dom chodzi.",
+  "Sobieskiego 23a 'domki' - przyjęto 23 i 23a.",
+  "Kolęda dodatkowa bez daty."
+ ]
+}

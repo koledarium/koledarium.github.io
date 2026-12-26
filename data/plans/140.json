@@ -1,0 +1,81 @@
+{
+ "id": "140",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy",
+ "source": "https://mbnpkrynica.pl/program-wizyty-duszpasterskiej-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Czarny Potok",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "ul. Czarny Potok"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "29",
+      "11",
+      "19"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "25",
+      "11",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "ul. Wiejska"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "Reymonta",
+    "ul. Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Czarny Potok: blok 11 kl. ABC 29.12, kl. DEF 30.12, kl. GH 3.01; blok 19 kl. ABC 29.12, kl. DE 30.12; blok 29 kl. ABC 29.12; blok 25 kl. AB 30.12.",
+  "Wiejska 2.01: odcinki wg rodzin (od p. Fusów do p. Czuby, od p. Stepień do p. Hajduk, od p. Sekułów „Piastun” do p. Turskich) oraz nr 56 (Pawilon Mieszkalny) – podano całą ulicę.",
+  "Reymonta 8: kl. ABC 3.01.",
+  "Opublikowano plan do 3.01; dalsze terminy w kolejnych ogłoszeniach."
+ ]
+}

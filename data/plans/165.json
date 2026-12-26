@@ -1,0 +1,435 @@
+{
+ "id": "165",
+ "parish": "Parafia pw. Matki Bożej Różańcowej",
+ "source": "https://lisia-gora.diecezja.tarnow.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 4,
+     "to": 55
+    },
+    {
+     "date": "2026-12-30",
+     "from": 56,
+     "to": 81
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "53a",
+      "53A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 115,
+     "to": 189,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 124,
+     "to": 204,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 64,
+     "to": 122,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 40,
+     "to": 62,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "38b",
+      "38B"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 24,
+     "to": 38,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 7,
+     "to": 53,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 4,
+     "to": 20,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 55,
+     "to": 111,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Słodka",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łukowska",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Bema",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 21
+    }
+   ],
+   "aliases": [
+    "Bema"
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 34
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Henryka Sucharskiego",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 3,
+     "to": 25,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-17",
+     "from": 48,
+     "to": 73
+    },
+    {
+     "date": "2027-01-17",
+     "from": 4,
+     "to": 44,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 27,
+     "to": 71,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Sucharskiego"
+   ]
+  },
+  {
+   "name": "Zagumnie",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 4,
+     "to": 16,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 20,
+     "to": 66,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 31,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 33,
+     "to": 73,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 75,
+     "to": 89,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 68,
+     "to": 116,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 93,
+     "to": 111,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Macieja Rataja",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 4,
+     "to": 34
+    }
+   ],
+   "aliases": [
+    "Rataja"
+   ]
+  },
+  {
+   "name": "Stefana Jaracza",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 59,
+     "to": 95,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 5,
+     "to": 29,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 70,
+     "to": 84,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 54,
+     "to": 66,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 35,
+     "to": 55,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 2,
+     "to": 52,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "54a",
+      "54A"
+     ]
+    }
+   ],
+   "aliases": [
+    "Jaracza"
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 3,
+     "to": 71,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 4,
+     "to": 78,
+     "parity": "even"
+    }
+   ],
+   "aliases": [
+    "Witosa"
+   ]
+  },
+  {
+   "name": "Warzywna",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnowska",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 1,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mielecka",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "from": 1,
+     "to": 25,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-26",
+     "from": 2,
+     "to": 48,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Lisia Góra",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zakresy zaczynające się od numeru z literą (np. 38b, 54a, 53a) mogą nakładać się z sąsiednim dniem",
+  "ul. Rolnicza: 29.12 do nr 55, 30.12 od nr 53a do 81a",
+  "ul. Sucharskiego: 17.01 od nr 73 do 48 (przy Brniu), 20.01 nieparzyste od 71 do 27 - zakresy się nakładają"
+ ]
+}

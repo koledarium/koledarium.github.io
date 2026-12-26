@@ -3,8 +3,8 @@ import { buildIndex, addNumbers, filesFor, suggest, check, label, dateState, for
 const load = (file) => fetch(`data/${file}`).then((r) => r.json());
 
 const data = (async () => {
-  const [krakow, places, { parishes }] = await Promise.all([load('krakow.json'), load('places.json'), load('parishes.json')]);
-  const plans = await Promise.all(Object.values(parishes).filter((p) => p.plan).map((p) => load(p.plan)));
+  const [krakow, places, { parishes }, { plans }] = await Promise.all(
+    ['krakow.json', 'places.json', 'parishes.json', 'plans.json'].map(load));
   return { index: buildIndex(krakow, places), parishes, plans };
 })();
 
@@ -112,12 +112,13 @@ const DATE_TEXTS = {
 };
 
 const MESSAGES = {
-  none: 'Brak danych dla podanego adresu. Baza obejmuje obecnie tylko parafie Archidiecezji Krakowskiej.',
+  none: 'Brak danych dla podanego adresu. Baza obejmuje parafie Archidiecezji Krakowskiej oraz diecezji tarnowskiej i bielsko-żywieckiej.',
   no_website: 'Nie znaleziono strony internetowej Twojej parafii',
   no_visit_info: 'Na stronie internetowej Twojej parafii nie znaleziono danych o wizycie duszpasterskiej',
   no_plan: 'Na stronie internetowej Twojej parafii nie opublikowano jeszcze planu wizyty duszpasterskiej dla Twojego adresu',
   plan_on_website: 'Twoja parafia opublikowała plan wizyty duszpasterskiej – sprawdź termin na stronie parafii',
   need_number: 'Podaj numer domu, aby sprawdzić termin',
+  several_parishes: 'Ten adres może należeć do jednej z kilku parafii – sprawdź na ich stronach, która obejmuje Twoją ulicę:',
   ambiguous: 'Ten adres występuje w kilku miejscach – wybierz go z listy podpowiedzi',
 };
 
@@ -149,6 +150,22 @@ function show(result) {
     if (result.dates.length > 1) message.append(element('p', 'Plan parafii nie rozstrzyga, który z tych dni dotyczy tego domu.', 'note'));
   } else {
     message.append(element('p', MESSAGES[result.kind], 'text'));
+  }
+
+  if (result.parishes) {
+    const list = element('ul', '', 'parishes');
+    for (const p of result.parishes) {
+      const item = element('li', p.source ? '' : p.name);
+      if (p.source) {
+        const link = element('a', p.name);
+        link.href = p.source;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        item.append(link);
+      }
+      list.append(item);
+    }
+    message.append(list);
   }
 
   if (result.parish) {

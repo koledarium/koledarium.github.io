@@ -1,0 +1,150 @@
+{
+ "id": "340",
+ "parish": "Róża – Najświętszego Serca Pana Jezusa",
+ "source": "http://parafiaroza.pl/ogloszenia-2/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Róża",
+   "locality": "",
+   "city": "Róża",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 188,
+     "to": 200
+    },
+    {
+     "date": "2026-12-29",
+     "from": 166,
+     "to": 180
+    },
+    {
+     "date": "2026-12-30",
+     "from": 147,
+     "to": 165
+    },
+    {
+     "date": "2026-12-30",
+     "from": 121,
+     "to": 142
+    },
+    {
+     "date": "2027-01-02",
+     "from": 99,
+     "to": 120
+    },
+    {
+     "date": "2027-01-02",
+     "from": 78,
+     "to": 98
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "77A"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 54,
+     "to": 77
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "53A"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 37,
+     "to": 52
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "52A"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 13,
+     "to": 36
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "11B"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 12
+    },
+    {
+     "date": "2027-01-08",
+     "from": 301,
+     "to": 306
+    },
+    {
+     "date": "2027-01-09",
+     "from": 277,
+     "to": 300
+    },
+    {
+     "date": "2027-01-09",
+     "from": 257,
+     "to": 275
+    },
+    {
+     "date": "2027-01-11",
+     "from": 241,
+     "to": 256
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "240A"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 225,
+     "to": 240
+    },
+    {
+     "date": "2027-01-13",
+     "from": 213,
+     "to": 224
+    },
+    {
+     "date": "2027-01-14",
+     "from": 202,
+     "to": 209
+    }
+   ]
+  },
+  {
+   "name": "Przeryty Bór",
+   "locality": "",
+   "city": "Przeryty Bór",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "13.01 plan podaje „Róża 92 ÷ 213” – przyjęto numery 213–224 (kolejność od 240 w dół); numery 210–212 nieprzypisane.",
+  "8.01: „Róża 12 ÷ Przeryty Bór ÷ Róża 304” – przyjęto Róża 1–12, Przeryty Bór oraz Róża 301–306 (ogłoszenie: „od 305”).",
+  "Numery z literami na granicach (77A, 53A, 52A, 11B, 240A, 180D, 275A, 202A) przypisano wg kolejności z planu; numery pomiędzy blokami (np. 143–146, 181–187) nie są wymienione."
+ ]
+}

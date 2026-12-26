@@ -1,0 +1,536 @@
+{
+ "id": "298",
+ "parish": "Pustków-Osiedle – Świętego Stanisława Biskupa i Męczennika",
+ "source": "https://parafia.pustkowosiedle.pl/plan-koledy-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-19"
+ },
+ "streets": [
+  {
+   "name": "Pustków-Osiedle",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "36"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "42"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "44"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "46"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "47"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "49"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "51"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "52"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "53"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "54"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "55"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "56"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "57"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "58"
+     ]
+    }
+   ],
+   "aliases": [
+    "blok 25",
+    "blok 27",
+    "blok 28",
+    "blok 29",
+    "blok 33",
+    "blok 35",
+    "blok 36",
+    "blok 37",
+    "blok 38",
+    "blok 39",
+    "blok 40",
+    "blok 41",
+    "blok 42",
+    "blok 43",
+    "blok 44",
+    "blok 45",
+    "blok 46",
+    "blok 47",
+    "blok 49",
+    "blok 50",
+    "blok 51",
+    "blok 52",
+    "blok 53",
+    "blok 54",
+    "blok 55",
+    "blok 56",
+    "blok 57",
+    "blok 58"
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bławatowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Azaliowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Daliowa",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wille",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 11,
+     "to": 21,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 12,
+     "to": 22,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Rudki",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrówki",
+   "locality": "",
+   "city": "Kochanówka",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanówka – Dąbrówki"
+   ]
+  },
+  {
+   "name": "Wieloncza",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budy",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zastawie",
+   "locality": "",
+   "city": "Pustków-Osiedle",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki przypisano do numerów adresowych Pustkowa-Osiedla (blok N = nr N).",
+  "Ulice osiedlowe (Cicha, Jasna, Spokojna, Słoneczna itd.) i przysiółki (Rudki, Budy, Zastawie, Wieloncza) nie mają adresów w danych; plan dzieli je według nazwisk mieszkańców (\"od p. ... do p. ...\") i stron ulicy, więc podano całe ulice z każdą datą.",
+  "Szeroka 17.01: dwie grupy (m.in. nr 7, 9, 11, 13, 23, 25, 26-30); Kochanówka – Dąbrówki 10.01 według nazwisk.",
+  "Przynależność przysiółków Rudki, Budy, Zastawie, Wieloncza do miejscowości niepewna."
+ ]
+}

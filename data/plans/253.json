@@ -1,0 +1,442 @@
+{
+ "id": "253",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej",
+ "source": "https://www.ochotnicagorna.pl/porzadek-koledy-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Jaszcze",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jaszcze Górne",
+    "Jaszcze Dolne"
+   ]
+  },
+  {
+   "name": "Osiedle Skałka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Skałka"
+   ]
+  },
+  {
+   "name": "Osiedle Jamne",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jamne Górne",
+    "Jamne Górne Nowe",
+    "Jamne Dolne"
+   ]
+  },
+  {
+   "name": "Jamne",
+   "locality": "",
+   "city": "Jamne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jamne Górne",
+    "Jamne Górne Nowe",
+    "Jamne Dolne"
+   ]
+  },
+  {
+   "name": "Osiedle Puchry",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Puchry"
+   ]
+  },
+  {
+   "name": "Osiedle Holina",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Holina"
+   ]
+  },
+  {
+   "name": "Osiedle Forendówki",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Forendówki"
+   ]
+  },
+  {
+   "name": "Osiedle Jurkowski Potok",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Piszczkówka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Czuby",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czuby"
+   ]
+  },
+  {
+   "name": "Osiedle Czajki",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Polaki",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Ustrzyk",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ustrzyk I",
+    "Ustrzyk II"
+   ]
+  },
+  {
+   "name": "Osiedle Bielskie",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Mostkowe",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Studzionki",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Romskie",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Gabrysie",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Czepiele",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Iwanki",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Furcówka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Białówka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zawady",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Szlagi",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Gronie",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Szpuntówka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kopcówka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Bartoszówka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Przełęcz Knurowska",
+    "Bartoszówka"
+   ]
+  },
+  {
+   "name": "Osiedle Majdówka",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Błaszczaki",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Stasichy",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Sikory",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Marciny",
+   "locality": "",
+   "city": "Ochotnica Górna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Jaszcze: 28.12 Jaszcze Górne, 29.12 Jaszcze Dolne – nie rozdzielono numerów.",
+  "Jamne: 28.12 Jamne Górne (od p. Czajki do p. Bukała i Kobylarczyk), 29.12 Jamne Górne Nowe i Gliniki, 30.12 Jamne Dolne – nie rozdzielono numerów.",
+  "Ustrzyk: 5.01 Ustrzyk I (od p. Młynarczyka do p. Rusnaka), 7.01 Ustrzyk II (od p. Chryczyk do końca) – nie rozdzielono numerów.",
+  "Przy 11.01 w planie omyłkowo podano rok 2026."
+ ]
+}

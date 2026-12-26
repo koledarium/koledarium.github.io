@@ -1,0 +1,35 @@
+{
+ "id": "128",
+ "parish": "Parafia pw. Imienia Najświętszej Maryi Panny",
+ "source": "https://parafia-chomranice.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Kłodne",
+   "locality": "",
+   "city": "Kłodne",
+   "aliases": [
+    "Nad Mostem",
+    "Wygonki",
+    "Rola",
+    "Klenie",
+    "Ceklówka",
+    "Łysa Górka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "28.12 Kłodne w trzech rejonach (Nad Mostem – pod szkołą; Wygonki – Rola; Klenie – Ceklówka – Łysa Górka), według rodzin – przyjęto całą wieś.",
+  "Opublikowano plan tylko na 28.12 – kolejność dalszych dni podawana na bieżąco."
+ ]
+}

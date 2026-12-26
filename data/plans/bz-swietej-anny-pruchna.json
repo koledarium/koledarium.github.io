@@ -1,0 +1,282 @@
+{
+ "id": "bz-swietej-anny-pruchna",
+ "parish": "Parafia Świętej Anny – Pruchna",
+ "source": "http://parafia-pruchna.pl/1592-odwiedziny-duszpasterskie-koleda",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-05",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Nowe Chałupy",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    },
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gawliniec",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pruchna Centrum",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kilisztwo",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pruchna Dolna",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bloki",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "121",
+      "123"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Domy Paterowe",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pruchna Górna",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kopanina",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowy Świat",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Borem",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarnia",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworzec Kolejowy",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "76",
+      "78",
+      "79",
+      "81",
+      "91",
+      "99",
+      "100"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Knaj",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieżowa",
+   "locality": "",
+   "city": "Pruchna",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje głównie przysiółki i rejony z nazwiskami rodzin („od p. … do p. …”); wpisano nazwy rejonów (Nowe Chałupy, Gawliniec, Pruchna Centrum, Kilisztwo, Pruchna Dolna, Pruchna Górna, Kopanina, Dworzec Kolejowy, Podlesie, Osiedle, Knaj, Wieżowa) bez podziału na numery.",
+  "Nowe Chałupy (5.12 i 12.12), Gawliniec (5.12 za torami, 30.12 przed torami) i Pruchna Dolna (13.12 i 2.01) mają po dwa terminy dla różnych rodzin.",
+  "Bloki nr 121 i 123 - 27.12; ulica bloków nie jest podana."
+ ]
+}

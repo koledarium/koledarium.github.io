@@ -1,0 +1,277 @@
+{
+ "id": "74",
+ "parish": "Dębica – Świętej Jadwigi Śląskiej",
+ "source": "https://jadwigadebica.pl/wizyta-duszpasterska-28-12-2026-4-01-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Sandomierska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 9,
+     "to": 31,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "3"
+     ]
+    }
+   ],
+   "aliases": [
+    "Tuwima"
+   ]
+  },
+  {
+   "name": "Rzeszowska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "79"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "66"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 27,
+     "to": 125,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "20",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 157,
+     "to": 189
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 4,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 20
+    },
+    {
+     "date": "2027-01-02",
+     "from": 22,
+     "to": 38
+    },
+    {
+     "date": "2027-01-04",
+     "from": 40,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "name": "Antoniego Cwena",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 3,
+     "to": 25
+    }
+   ],
+   "aliases": [
+    "Cwena"
+   ]
+  },
+  {
+   "name": "Świętosława",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 42,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 7,
+     "to": 63,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "79",
+      "81",
+      "83",
+      "83a"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 101,
+     "to": 111
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 16,
+     "to": 62
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Kosynierów Racławickich",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "61",
+      "73",
+      "95",
+      "101",
+      "107",
+      "109"
+     ]
+    }
+   ],
+   "aliases": [
+    "Kosynierów"
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd",
+     "except": [
+      "57",
+      "63"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "63"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "63",
+      "57"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "57"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "57"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki (Tuwima 1 i 3, Rzeszowska, Cmentarna 57 i 63) odwiedzane w kilku terminach według numerów mieszkań - podano wszystkie terminy.",
+  "Ul. Świętosława 29.12: nr 7-63a - przyjęto numery nieparzyste (parzyste 2-42 dzień wcześniej).",
+  "W planie data 30.12.2027 to oczywista pomyłka - przyjęto 30.12.2026.",
+  "Plan obejmuje terminy do 4.01.2027."
+ ]
+}

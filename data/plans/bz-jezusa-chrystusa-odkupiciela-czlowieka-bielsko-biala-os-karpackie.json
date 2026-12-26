@@ -1,0 +1,505 @@
+{
+ "id": "bz-jezusa-chrystusa-odkupiciela-czlowieka-bielsko-biala-os-karpackie",
+ "parish": "Parafia Jezusa Chrystusa Odkupiciela Człowieka – Bielsko-Biała",
+ "source": "https://www.parafiakarpackie.pl/i/odwiedziny-duszpasterskie-2026-27",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-11-29",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Pięciu Stawów",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "numbers": [
+      "1",
+      "4",
+      "11"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "numbers": [
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Karpacka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 41,
+     "to": 66
+    },
+    {
+     "date": "2026-12-05",
+     "from": 9,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Żyzna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 1,
+     "to": 14,
+     "except": [
+      "6a"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "numbers": [
+      "6a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Morskie Oko",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "numbers": [
+      "7",
+      "15",
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "numbers": [
+      "23"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "numbers": [
+      "17",
+      "21",
+      "25"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Mariusza Zaruskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "4",
+      "11"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "9"
+     ]
+    }
+   ],
+   "aliases": [
+    "Zaruskiego"
+   ]
+  },
+  {
+   "name": "Klemensa Matusiaka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "11",
+      "12"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "3"
+     ]
+    }
+   ],
+   "aliases": [
+    "Matusiaka"
+   ]
+  },
+  {
+   "name": "Kolista",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 3,
+     "to": 7
+    },
+    {
+     "date": "2027-01-02",
+     "from": 16,
+     "to": 999,
+     "except": [
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "41"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Andrzeja Galicy",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Galicy"
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Filomatów",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartnicza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drużyny",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbożowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zajazdowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doliny Miętusiej",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 36,
+     "to": 68
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "28",
+      "30",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "16",
+      "18",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "14",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "21",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "11"
+     ]
+    }
+   ],
+   "aliases": [
+    "Dol. Miętusiej"
+   ]
+  },
+  {
+   "name": "Roztoki",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giewont",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "numbers": [
+      "35",
+      "37",
+      "39",
+      "41"
+     ]
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Chlebowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki odwiedzane klatkami w kilku dniach (np. Doliny Miętusiej 3, Giewont 6 i 12) mają podane wszystkie te daty.",
+  "30.01.2027 - kolęda dodatkowa.",
+  "29.11.2026: plan wymienia „Kochanowskiego” bez numerów po Kolistej - wpisano numery 35-41 z dwóch wcześniejszych wpisów."
+ ]
+}

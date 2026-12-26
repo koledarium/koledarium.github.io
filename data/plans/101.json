@@ -1,0 +1,52 @@
+{
+ "id": "101",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej",
+ "source": "https://kaclowa.parafia.info.pl/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Kąclowa",
+   "locality": "",
+   "city": "Kąclowa",
+   "aliases": [
+    "Gryblówka",
+    "Podchełmie",
+    "Za Górą",
+    "Gurbówka",
+    "Cierniakówka",
+    "Durlakówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kąclowa bez nazw ulic; plan według przysiółków i rodzin – nie da się przypisać numerów, podano wszystkie terminy.",
+  "27.12 Gryblówka (od p. Brody do p. Główczyka); 28.12 Podchełmie od nr 472; 29.12 Podchełmie od Wawrzki; 30.12 Za Górą, Gurbówka (domy koło ks. Biskupa); 31.12 Cierniakówka, Durlakówka.",
+  "Ogłoszono plan do 31.12; dalsze terminy w kolejnych ogłoszeniach."
+ ]
+}

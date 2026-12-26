@@ -1,0 +1,55 @@
+{
+ "id": "116",
+ "parish": "Parafia pw. Świętej Barbary Męczennicy i Świętego Stanisława Biskupa i Męczennika",
+ "source": "https://parafiaszyk.pl/index.php/ogloszenia-3/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Szyk",
+   "locality": "",
+   "city": "Szyk",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi Szyk i odcinki nazwiskami mieszkańców, bez numerów domów: 28.12 Działy cz. II, Szyk Dolny cz. I; 29.12 Lipińskie cz. I, Szyk Centrum cz. I; 30.12 Podkostrza cz. II, Lipińskie cz. II; 02.01 Szyk Dolny cz. II, Podkostrza cz. I; 04.01 Podkostrza cz. III, Zimna Woda cz. I; 05.01 Szyk Centrum cz. II, Zimna Woda cz. II; 07.01 Działy cz. I, Bucówka; 08.01 Rzeki, Barzyńskie.",
+  "Plan nie wymienia innych miejscowości niż części Szyku."
+ ]
+}

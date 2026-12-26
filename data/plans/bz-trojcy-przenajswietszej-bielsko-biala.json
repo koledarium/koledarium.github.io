@@ -1,0 +1,616 @@
+{
+ "id": "bz-trojcy-przenajswietszej-bielsko-biala",
+ "parish": "Parafia Przenajświętszej Trójcy – Bielsko-Biała",
+ "source": "https://trojca.katolik.bielsko.pl/odwiedziny-duszpasterskie-koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Mieszka I",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 16,
+     "to": 46,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 14,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 15,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 3,
+     "to": 13,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "50"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 39,
+     "to": 41,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 17,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 20,
+     "to": 48,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Wita Stwosza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 16,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 27,
+     "to": 45
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 25,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 14,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 5,
+     "to": 87,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "40a",
+      "40b",
+      "40c"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 38,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 50,
+     "to": 92,
+     "parity": "even",
+     "except": [
+      "88"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "88",
+      "89"
+     ]
+    }
+   ],
+   "aliases": [
+    "Sobieskiego"
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Kossaka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kossaka"
+   ]
+  },
+  {
+   "name": "Stanisława Żółkiewskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 36,
+     "except": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "6"
+     ]
+    }
+   ],
+   "aliases": [
+    "Żółkiewskiego"
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarninowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sierpniowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antoniego Osuchowskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Osuchowskiego"
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 35,
+     "to": 67,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 36,
+     "to": 66,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 8,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 5,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1a",
+      "1b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Listopadowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 37,
+     "to": 53,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 12,
+     "to": 38,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 55,
+     "to": 117,
+     "parity": "odd",
+     "except": [
+      "67",
+      "69"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "67",
+      "69"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Hallera",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 12
+    },
+    {
+     "date": "2027-01-07",
+     "from": 17,
+     "to": 29
+    }
+   ],
+   "aliases": [
+    "Hallera"
+   ]
+  },
+  {
+   "name": "Andrzeja Frycza Modrzewskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Modrzewskiego"
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Moniuszki"
+   ]
+  },
+  {
+   "name": "3 Pułku Strzelców Podhalańskich",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Strzelców Podhalańskich"
+   ]
+  },
+  {
+   "name": "Mieczysława Karłowicza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 8,
+     "to": 23
+    }
+   ],
+   "aliases": [
+    "Karłowicza"
+   ]
+  },
+  {
+   "name": "Plac Marcina Lutra",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pl. Lutra"
+   ]
+  },
+  {
+   "name": "Ludwika Waryńskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Waryńskiego"
+   ]
+  },
+  {
+   "name": "Bolesława Krzywoustego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "4",
+      "6",
+      "12"
+     ]
+    }
+   ],
+   "aliases": [
+    "Krzywoustego"
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "16"
+     ]
+    }
+   ],
+   "aliases": [
+    "Asnyka"
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 7,
+     "to": 43,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 6,
+     "to": 38,
+     "parity": "even"
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  },
+  {
+   "name": "Hetmana Jana Zamoyskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zamoyskiego"
+   ]
+  },
+  {
+   "name": "Próchnika",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 5,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ],
+   "aliases": [
+    "Głowackiego"
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Grodziskiem",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Odwiedziny po wcześniejszym zgłoszeniu (formularz, karta w kościele lub kancelaria)."
+ ]
+}

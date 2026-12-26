@@ -1,0 +1,266 @@
+{
+ "id": "bz-swietego-jozefa-robotnika-ujsoly",
+ "parish": "Parafia Świętego Józefa – Ujsoły",
+ "source": "https://parafiaujsoly.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Glinka",
+   "locality": "",
+   "city": "Glinka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złatna",
+   "locality": "",
+   "city": "Złatna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złatna Huta",
+   "locality": "",
+   "city": "Ujsoły",
+   "aliases": [
+    "Huta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Wodą",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bystra",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kotrysów",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Danielki",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Pułki",
+   "locality": "",
+   "city": "Ujsoły",
+   "aliases": [
+    "ks. Pułki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gminna",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pomietłów",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Borem",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Ujsoły",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Glinka i Złatna: plan podaje przysiółki (np. Glinka: od Łabasów do kaplicy i Pałom, od szkoły do kamieniołomu, Wojnioczka, Jureczka, Smerekówka, Kulówka, Butorówka; Złatna: Huta, Cerla, Bura Polana, Ciapkówka, Zapolanka, Kotrysia Polana) - dla wsi podano wszystkie terminy.",
+  "Ujsoły: rejony opisane nazwiskami (np. Beskidzka od p. Kąkol do domu nauczyciela, Krzywa lewa strona 7.01 / prawa 9.01 / od p. Gruszka 12.01, od ul. Granicznej do p. Brandys 8.01, ks. Pułki od nr 55 do Gminnej 12.01, Turystyczna do p. Zoń 16.01) - przypisano całe ulice.",
+  "9.01 'Od Wajdowego Gronia do p. Szczotka' i 6.01 Młoda Hora - bez przypisania do ulic.",
+  "Opublikowany plan kończy się na 16.01.2027; pozostałe ulice Ujsół nie mają daty."
+ ]
+}

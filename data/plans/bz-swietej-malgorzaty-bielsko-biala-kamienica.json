@@ -1,0 +1,851 @@
+{
+ "id": "bz-swietej-malgorzaty-bielsko-biala-kamienica",
+ "parish": "Parafia Świętej Małgorzaty – Bielsko-Biała Kamienica",
+ "source": "http://www.parafiakamienica.bielsko.pl/index.php?p=53",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-11-29",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Goleszowska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "numbers": [
+      "27"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "numbers": [
+      "19",
+      "21",
+      "25",
+      "31"
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "numbers": [
+      "35"
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "numbers": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "29"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sternicza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "19",
+      "23",
+      "27",
+      "38"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "numbers": [
+      "19",
+      "38"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "numbers": [
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "27"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wadowicka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Tadeusza Kutrzeby",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kutrzeby"
+   ]
+  },
+  {
+   "name": "Generała Stanisława Szeptyckiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szeptyckiego"
+   ]
+  },
+  {
+   "name": "Pułkownika Karola Zagórskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zagórskiego"
+   ]
+  },
+  {
+   "name": "Suska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "numbers": [
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "numbers": [
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skoczowska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adama Staszki",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Staszki"
+   ]
+  },
+  {
+   "name": "Franciszka Wojnara",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wojnara"
+   ]
+  },
+  {
+   "name": "Antoniego Nikla",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Nikla"
+   ]
+  },
+  {
+   "name": "Jana Szajtera",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szajtera"
+   ]
+  },
+  {
+   "name": "Karpacka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "from": 133,
+     "to": 202
+    },
+    {
+     "date": "2026-12-28",
+     "from": 67,
+     "to": 97
+    },
+    {
+     "date": "2027-01-06",
+     "from": 185,
+     "to": 300
+    },
+    {
+     "date": "2027-01-11",
+     "from": 99,
+     "to": 132
+    }
+   ]
+  },
+  {
+   "name": "Kolista",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "numbers": [
+      "83",
+      "83a",
+      "83b"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "105",
+      "107",
+      "107A"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "85"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "83",
+      "83a",
+      "83b",
+      "85",
+      "105",
+      "107",
+      "107A"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "83",
+      "83a",
+      "83b",
+      "85",
+      "105",
+      "107",
+      "107A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rysia",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porucznika Jana Łyska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Łyska"
+   ]
+  },
+  {
+   "name": "Stefana Starzyńskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "7",
+      "7A",
+      "7B",
+      "7C",
+      "7D",
+      "7E"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "7A",
+      "7B",
+      "7C",
+      "7D",
+      "7E",
+      "9",
+      "11",
+      "13",
+      "15",
+      "25",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "13",
+      "15",
+      "25",
+      "27"
+     ]
+    }
+   ],
+   "aliases": [
+    "Starzyńskiego"
+   ]
+  },
+  {
+   "name": "Janisława Grondysa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "45a",
+      "47",
+      "49",
+      "51"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "6a",
+      "7",
+      "8",
+      "8a",
+      "9",
+      "27a",
+      "29",
+      "31",
+      "33",
+      "35",
+      "37",
+      "37a"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "39",
+      "41",
+      "43",
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "15",
+      "17",
+      "19",
+      "21",
+      "23",
+      "25",
+      "27"
+     ]
+    }
+   ],
+   "aliases": [
+    "Grondysa"
+   ]
+  },
+  {
+   "name": "Borówkowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Falista",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owsiana",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łuczników",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ruciana",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łowiecka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "E. Orzeszkowej"
+   ]
+  },
+  {
+   "name": "Gościnna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Wacława Przeździeckiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Przeździeckiego"
+   ]
+  },
+  {
+   "name": "Uroczysko",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karbowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jazowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skarpowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rotmistrza Witolda Pileckiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pileckiego"
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sierpowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porzeczkowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Macierzy Szkolnej",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niwna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Leopolda Okulickiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Okulickiego"
+   ]
+  },
+  {
+   "name": "Cała",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bazarowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Kazimierza Sosnkowskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sosnkowskiego"
+   ]
+  },
+  {
+   "name": "Krzemienna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barwna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Altanowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Franciszka Latinika",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Latinika"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolista (domy) - odwiedzana odcinkami 11.01 i 13.01.2027, podano obie daty dla całej ulicy poza blokami.",
+  "Karpacka wg numerów z planu (67-97a, 99-132, 133-202a, 185-300); numery 185-202 mogą należeć do 19.12 lub 6.01.",
+  "Łowiecka (tylko odcinek od Skarpowej do ronda) i Orzeszkowej (od góry do Karpackiej) - przyjęto całe ulice.",
+  "Kolęda dodatkowa: 17.01, 30.01 i 31.01.2027 po wcześniejszym zgłoszeniu.",
+  "29.11: Sternicza 50 i domy prywatne - wpisano wszystkie numery poza blokami odwiedzanymi w innych terminach; „Suska Park i nowe bloki (24, 26, 28, 30)” - przyjęto numery 24-30 przy ul. Suskiej."
+ ]
+}

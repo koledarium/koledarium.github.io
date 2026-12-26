@@ -1,0 +1,59 @@
+{
+ "id": "442",
+ "parish": "Parafia pw. Świętego Idziego Opata",
+ "source": "https://parafia.zakliczyn.pl/wizyta-duszpasterska-27-xii-2026-28-xii-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Stróże",
+   "locality": "",
+   "city": "Stróże (gm. Zakliczyn)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesołów",
+   "locality": "",
+   "city": "Wesołów",
+   "aliases": [
+    "Wesołów Wieś"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wróblowice",
+   "locality": "",
+   "city": "Wróblowice",
+   "aliases": [
+    "Wróblowice Wieś"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rodziny, nie numery domów: 27.12 Stróże od Domu Nauczyciela oraz od Filipowic (od Jaszczurów do Sochów), Wesołów Wieś (od Migdałów do p. Brzeziny); 28.12 Wróblowice (od Kozów do Osieckich-Wieloszyńskich), Wróblowice Wieś (od Nosków do p. Niemca), Stróże (od Świerczków do p. Wolak).",
+  "Opublikowano tylko plan na 27-28.12.2026; dalsze dni w kolejnych wpisach."
+ ]
+}

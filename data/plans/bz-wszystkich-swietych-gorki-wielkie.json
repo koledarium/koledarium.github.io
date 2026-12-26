@@ -1,0 +1,1528 @@
+{
+ "id": "bz-wszystkich-swietych-gorki-wielkie",
+ "parish": "Parafia Wszystkich Świętych – Górki Wielkie",
+ "source": "https://wszystkichsw-gw.pl/odwiedziny-duszpasterskie-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-11-29",
+  "to": "2027-01-10"
+ },
+ "streets": [
+  {
+   "name": "Do Raju",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 3,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 3,
+     "to": 21
+    },
+    {
+     "date": "2026-12-05",
+     "numbers": [
+      "61",
+      "63"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "31",
+      "33",
+      "35",
+      "37",
+      "39",
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "from": 74,
+     "to": 100
+    },
+    {
+     "date": "2027-01-10",
+     "from": 20,
+     "to": 70,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 1,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 1,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 2,
+     "to": 88
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 2,
+     "to": 88
+    }
+   ]
+  },
+  {
+   "name": "Nowociny",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mleczna",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamilerze",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 17,
+     "to": 79
+    },
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Breńska",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "numbers": [
+      "80",
+      "82",
+      "95"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "from": 1,
+     "to": 73,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-27",
+     "from": 4,
+     "to": 54,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Breńska",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "numbers": [
+      "80",
+      "82",
+      "95"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "from": 1,
+     "to": 73,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-27",
+     "from": 4,
+     "to": 54,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Halna",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Do Warszawy",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wichrowe Wzgórza",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowska",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chłopska",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączka",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lekarska",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Grodziecka",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drozdów",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jastrzębia",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosów",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpotawicka",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 1,
+     "to": 27
+    },
+    {
+     "date": "2026-12-12",
+     "from": 93,
+     "to": 149,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-19",
+     "from": 64,
+     "to": 188,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 31,
+     "to": 54
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "from": 1,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "name": "Rocha",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Zebrzydkę",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "from": 1,
+     "to": 13
+    },
+    {
+     "date": "2026-12-13",
+     "from": 30,
+     "to": 175
+    }
+   ]
+  },
+  {
+   "name": "Przełom",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Onufrego Zagłoby",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zagłoby"
+   ]
+  },
+  {
+   "name": "Andrzeja Kmicica",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kmicica"
+   ]
+  },
+  {
+   "name": "Ludwika Skrzypka",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzoskwiniowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórka",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Walentego Krząszcza",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "from": 2,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żerdki",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żerdki"
+   ]
+  },
+  {
+   "name": "Sucha",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zalesie",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "numbers": [
+      "69",
+      "82",
+      "84",
+      "86",
+      "94"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 12,
+     "to": 35
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "37",
+      "41",
+      "50",
+      "53",
+      "56",
+      "58",
+      "64",
+      "66"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zalesie",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "numbers": [
+      "69",
+      "82",
+      "84",
+      "86",
+      "94"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 12,
+     "to": 35
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "37",
+      "41",
+      "50",
+      "53",
+      "56",
+      "58",
+      "64",
+      "66"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Objazdowa",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Uliczka",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zofii Kossak",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Z. Kossak"
+   ]
+  },
+  {
+   "name": "Tartaczna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 12,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Droga",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 58
+    }
+   ]
+  },
+  {
+   "name": "Cienista",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawki",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 13,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "name": "Żurówka",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 80
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Żagana",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ludwika Żagana"
+   ]
+  },
+  {
+   "name": "Olszyna",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 8,
+     "to": 64,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 69,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "73",
+      "75",
+      "89"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Olszyna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 8,
+     "to": 64,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 69,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "73",
+      "75",
+      "89"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wusionka",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wusionka",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klubowa",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solarska",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiązowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 56,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Na Wzgórzu",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bucze",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamionka",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 57,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Wodospadem",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łamana",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kretowskie",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 14,
+     "to": 87
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 4,
+     "to": 74
+    }
+   ]
+  },
+  {
+   "name": "Sowia",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bociania",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowicza",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskółcza",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawia",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 3,
+     "to": 70
+    }
+   ]
+  },
+  {
+   "name": "Wilcza",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dzielowy",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Furmańska",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobra",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Górki Małe",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "from": 2,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Górki Wielkie",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice występujące w Górkach Wielkich i Górkach Małych (np. Olszyna, Breńska, Zalesie, Sadowa, Graniczna) wpisano dla obu miejscowości.",
+  "Walentego Krząszcza 19.12 - wpisano całą ulicę poza nr 1 (29.11)."
+ ]
+}

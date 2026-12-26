@@ -540,7 +540,7 @@
   {
    "name": "Kolejowa",
    "locality": "",
-   "city": "Świnna",
+   "city": "Świnna (gm. Chełmek)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -551,7 +551,7 @@
   {
    "name": "Krakowska",
    "locality": "",
-   "city": "Świnna",
+   "city": "Świnna (gm. Chełmek)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -562,7 +562,7 @@
   {
    "name": "Krótka",
    "locality": "",
-   "city": "Świnna",
+   "city": "Świnna (gm. Chełmek)",
    "visits": [
     {
      "date": "2027-01-03",
@@ -573,7 +573,7 @@
   {
    "name": "Leśna",
    "locality": "",
-   "city": "Świnna",
+   "city": "Świnna (gm. Chełmek)",
    "visits": [
     {
      "date": "2027-01-02",
@@ -584,7 +584,7 @@
   {
    "name": "Nowowiejska",
    "locality": "",
-   "city": "Świnna",
+   "city": "Świnna (gm. Chełmek)",
    "visits": [
     {
      "date": "2026-12-30",

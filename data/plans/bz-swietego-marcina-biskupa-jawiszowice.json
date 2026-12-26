@@ -1,0 +1,825 @@
+{
+ "id": "bz-swietego-marcina-biskupa-jawiszowice",
+ "parish": "Parafia Świętego Marcina Biskupa – Jawiszowice",
+ "source": "https://www.parafia-jawiszowice.pl/artykul/plan/koledy",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszyny",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ukośna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęcka",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 67,
+     "to": 999
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 66
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "66H"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nawsie",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbożowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janowiec",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiślana",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaźnik",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pochyła",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kacza",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 35
+    },
+    {
+     "date": "2027-01-02",
+     "from": 55,
+     "to": 999
+    },
+    {
+     "date": "2027-01-13",
+     "from": 36,
+     "to": 54
+    }
+   ]
+  },
+  {
+   "name": "Sienna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trakcyjna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzciniec",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Faracka",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łękawka",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łowiecka",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Duże Doły",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Astrów",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2A",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pocztowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "71"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 77,
+     "to": 999
+    },
+    {
+     "date": "2027-01-16",
+     "from": 32,
+     "to": 76,
+     "except": [
+      "38",
+      "40",
+      "71"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 31
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "38",
+      "40"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kleparz",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skróty",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczotki",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciasna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jedlina",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanów",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kozia Górka",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chodniki",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Kusocińskiego",
+   "locality": "",
+   "city": "Jawiszowice",
+   "aliases": [
+    "Kusocińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "from": 1,
+     "to": 45
+    },
+    {
+     "date": "2027-01-15",
+     "from": 46,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 11,
+     "to": 999
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Obrońców Westerplatte",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilcza",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 11,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Jawiszowice",
+   "aliases": [
+    "Gałczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kobylec",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowiec",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowicza",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plebańska",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czworaki",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Handlowa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Marcina",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przeczna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 49,
+     "to": 98
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "18",
+      "19",
+      "20",
+      "20A",
+      "21",
+      "22",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "from": 4,
+     "to": 48,
+     "except": [
+      "18",
+      "19",
+      "20",
+      "20A",
+      "21",
+      "22",
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "from": 1,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Wilamowska",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ptaśnik",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielańska",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Styczna",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Jawiszowice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice odwiedzane w dwóch terminach 'od początku' i 'od końca' (Olszyny, Nawsie, Kobylec, Obrońców Westerplatte) - bez podziału numerów.",
+  "Łęcka 28.12 'od końca' - przyjęto numery od 67.",
+  "Bielska: 07.01 domy przy ul. Farackiej, 08.01 od ul. Jana Pawła II do Kółka - bez podziału numerów.",
+  "Faracka: 04.01 od Jaźnika, 07.01 bez ul. Jaźnik - bez podziału numerów.",
+  "Pocztowa: podział numerów między 04.01, 16.01 i 21.01 przybliżony.",
+  "Witosa 12.01 'nr 9, 7, 3, w stronę numeru 76' - przyjęto numery do 10.",
+  "Plan opublikowany do 21.01.2027."
+ ]
+}

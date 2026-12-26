@@ -1,0 +1,41 @@
+{
+ "id": "06313",
+ "parish": "Parafia pw. Świętego Bartłomieja Apostoła",
+ "source": "https://szczurowa.diecezja.tarnow.pl/?p=14156",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Górka",
+   "locality": "",
+   "city": "Górka",
+   "aliases": [
+    "Sekułki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajsko",
+   "locality": "",
+   "city": "Rajsko (gm. Szczurowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają tylko pierwszy dzień (29.12): Sekułki /Górka/ w stronę kościoła do P. Kozik oraz Rajsko cz. 1 do kościoła - bez numerów domów; oznaczono całe miejscowości.",
+  "Dalsze terminy mają być podawane w kolejnych ogłoszeniach."
+ ]
+}

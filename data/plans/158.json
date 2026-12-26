@@ -1,0 +1,89 @@
+{
+ "id": "158",
+ "parish": "Parafia pw. Wszystkich Świętych",
+ "source": "https://www.parafia.lososinagorna.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Piekiełko",
+   "locality": "",
+   "city": "Piekiełko",
+   "aliases": [
+    "Piekiełko Górne",
+    "Piekiełko Dolne"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bałażówka",
+   "locality": "",
+   "city": "Bałażówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łososina Górna",
+   "locality": "",
+   "city": "Łososina Górna",
+   "aliases": [
+    "Dzielec",
+    "Sarnówka",
+    "Ubocz",
+    "Gizówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koszary",
+   "locality": "",
+   "city": "Koszary",
+   "aliases": [
+    "Koszary – Rysiówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Walowa Góra",
+   "locality": "",
+   "city": "Walowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają przysiółki i nazwiska, bez numerów domów: 28.12 Piekiełko Górne (od p. Pałki, potem od Gąsiorków), Piekiełko Dolne i Bałażówka; 29.12 Dzielec, Koszary – Rysiówka (od Święcha do Malca), Sarnówka i Ubocz; 30.12 Walowa Góra (od Bubulów do Dutków), Ubocz, Gizówka (od Marii i Adama Guzik).",
+  "Dzielec, Sarnówkę, Ubocz i Gizówkę przypisano do Łososiny Górnej.",
+  "Opublikowano plan do 30.12.2026 („plan kolędy na najbliższy czas”)."
+ ]
+}

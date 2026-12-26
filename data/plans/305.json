@@ -1,0 +1,128 @@
+{
+ "id": "305",
+ "parish": "Parafia pw. Narodzenia Najświętszej Maryi Panny",
+ "source": "https://rajbrot.diecezjatarnow.pl/files/images/koleda_rajbrot_2026-2027_nadole_a4-4.jpg",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Rajbrot",
+   "locality": "",
+   "city": "Rajbrot",
+   "aliases": [
+    "Nadole",
+    "Nagorze",
+    "Dominiczna Góra",
+    "Pszczółki",
+    "Kamieniec",
+    "Podlesie",
+    "Pagorek",
+    "Fielków",
+    "Winkiel",
+    "Zakościele",
+    "Podkościele",
+    "Pustka",
+    "Brzeziny",
+    "Kucek",
+    "Wyręby",
+    "Huta",
+    "Domasy",
+    "Słociny",
+    "Jędrowski",
+    "Mulki",
+    "Pasternik",
+    "Miczniów",
+    "Centrum",
+    "Granice",
+    "Kolęcina",
+    "Górki",
+    "Mińczów"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasionków",
+   "locality": "",
+   "city": "Pasionków",
+   "aliases": [
+    "Pasionkowo"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan w dwóch częściach (Nadole i Nagorze), według przysiółków i rodzin – nie da się przypisać numerów, dla Rajbrotu podano wszystkie terminy.",
+  "Nadole: 28.12 Dominiczna Góra cz. 2; 29.12 Pszczółki i Kamieniec; 30.12 Dominiczna Góra cz. 1; 2.01 Podlesie i Pagorek; 4.01 Fielków cz. 1; 5.01 Winkiel; 7.01 Zakościele cz. 2; 11.01 Zakościele cz. 1; 12.01 Podkościele cz. 2; 13.01 Fielków cz. 3; 14.01 Fielków cz. 2; 15.01 Podkościele cz. 1; 16.01 Pustka.",
+  "Nagorze: 28.12 Brzeziny i Kucek cz. 1; 29.12 Wyręby, Kucek cz. 2, Huta; 30.12 Domasy; 2.01 Słociny i Jędrowski; 3.01 Domy pod Kuckiem i Mulki; 4.01 Nagorze; 7.01 Pasternik i Miczniów; 9.01 Centrum – Granice; 11.01 Kolęcina; 14.01 Górki; 16.01 Kolęcina – Mińczów.",
+  "Rejon „Pasionkowo” (5.01) przypisano do wsi Pasionków."
+ ]
+}

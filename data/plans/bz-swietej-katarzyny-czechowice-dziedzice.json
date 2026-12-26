@@ -1,0 +1,635 @@
+{
+ "id": "bz-swietej-katarzyny-czechowice-dziedzice",
+ "parish": "Parafia Świętej Katarzyny – Czechowice-Dziedzice",
+ "source": "https://swkatarzyna.org/pl/koleda-2026-27",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 45,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 100,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 27,
+     "to": 43,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 56,
+     "to": 98,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 25,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 2,
+     "to": 54,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Do Gajówki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Huberta",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Św. Huberta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chłopska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 43
+    },
+    {
+     "date": "2027-01-19",
+     "from": 44,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Mazańcowicka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 70,
+     "to": 999
+    },
+    {
+     "date": "2027-01-09",
+     "from": 38,
+     "to": 69
+    },
+    {
+     "date": "2027-01-15",
+     "from": 24,
+     "to": 37
+    }
+   ]
+  },
+  {
+   "name": "Wiewiórcza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pokrewna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Falista",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 88,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-31",
+     "from": 123,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 31,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 33,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 12,
+     "to": 27
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "12A",
+      "12B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łukowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szwajcarska Dolina",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cienista",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "35",
+      "35A",
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 23,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 2,
+     "to": 12,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Łukasiewicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Łukasiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 41,
+     "to": 62
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hrabiego Kotulińskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Kotulińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podkępie",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasieki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przełęczna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szuwary",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podrajska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaplecze",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cichy Kącik",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąsiedzka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płaska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 26,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Smocza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzeziny",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 95,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plenerowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sowia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bociania",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalików",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje odcinki ulic nazwiskami mieszkańców i kierunkami; numery przypisano według położenia budynków (Kopernika, Chłopska, Mazańcowicka, Bukowa, Cicha, Łukasiewicza, Płaska, Legionów) - możliwe rozbieżności.",
+  "Mazańcowicka - nowe budynki jednorodzinne (13.01) i nowe bloki przy ul. Brzeziny (22.01) bez numerów.",
+  "Zamkowa 'od ul. Partyzantów' - przyjęto całą ulicę w granicach parafii."
+ ]
+}

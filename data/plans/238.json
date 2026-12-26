@@ -1,0 +1,189 @@
+{
+ "id": "238",
+ "parish": "Parafia pw. Matki Bożej Niepokalanej",
+ "source": "https://niepokalana.com.pl/koleda-2026-27-cz-i/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Profesora Romualda Reguły",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Reguły"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "3",
+      "4",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Piotra Kosińskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Kosińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nawojowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jacka Malczewskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Malczewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Siemiradzkiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Siemieradzkiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Profesora Juliana Lambora",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Lambora"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Kwiatkowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Kwiatkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Traugutta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gorzkowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3",
+      "4"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice z dopiskiem „domy pr.” (domy prywatne): Szymanowskiego, Nawojowska, Spokojna, Malczewskiego, Siemieradzkiego, Kwiatkowskiego, Traugutta – przyjęto całe ulice, bez rozróżnienia bloków.",
+  "Bloki odwiedzane według numerów mieszkań, np. Reguły 7 m. 36–55 i 1–35, Reguły 3 m. 1–72, Kosińskiego 2 m. 1–30 – podano numery bloków.",
+  "Plan cz. I (28–30.12) – dalszy plan zapowiedziany na 27.12."
+ ]
+}

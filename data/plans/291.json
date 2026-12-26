@@ -1,0 +1,95 @@
+{
+ "id": "291",
+ "parish": "Przecław – Wniebowzięcia Najświętszej Maryi Panny",
+ "source": "https://przeclaw.diecezjatarnow.pl/aktualnosci/wizyta-duszpasterska/9",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Biały Bór",
+   "locality": "",
+   "city": "Biały Bór",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tuszyma",
+   "locality": "",
+   "city": "Tuszyma",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Tuszyma: plan według przysiółków i nazwisk, bez pełnych zakresów numerów - podano wszystkie terminy: 30.12 Dąbie (nr 276-301b), od Nadleśnictwa do Dąbia, od Centrum Handlowego do stacji; 2.01 Tuszyma Wał; 3.01 Nadleśnictwo; 4.01 przy torach; 5.01 droga w kierunku Dobrynina (nr 487-573); 7.01 Gumienice; 8.01 i 10.01 droga na Ocieckę; 9.01 Środek (nr 137-414) i Wieś od nr 612; 11.01 Chęcin; 12.01 Błonie; 13.01 Wieś od nr 640 i od nr 557; 14.01 droga koło szkoły.",
+  "15.01.2027 - termin dodatkowy, wizyty na zaproszenie.",
+  "W tym roku kolęda tylko w Tuszymie i Białym Borze; Przecław i pozostałe miejscowości nie są odwiedzane."
+ ]
+}

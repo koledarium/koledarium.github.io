@@ -1,0 +1,153 @@
+{
+ "id": "06263",
+ "parish": "Parafia pw. Pana Jezusa Dobrego Pasterza",
+ "source": "https://www.rudyrysie.diecezja.tarnow.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Rudy-Rysie",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błogosławionej Karoliny",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "bł. Karoliny"
+   ]
+  },
+  {
+   "name": "Rudy",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Rudy I",
+    "Rudy II",
+    "Rudy III"
+   ]
+  },
+  {
+   "name": "Świętego Stanisława",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Stanisława"
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobrego Pasterza",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Matki Bożej Śnieżnej",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "M.B. Śnieżnej"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Adresy we wsi bez nazw ulic - dla całej wsi podano wszystkie daty planu",
+  "Plan podaje zakresy od rodziny do rodziny: 29.12 Spokojna (część), Sportowa i bł. Karoliny; 30.12 Rudy II i I; 31.12 Rudy III; 2.01 Św. Stanisława strona lewa, bł. Karoliny i Leśna; 3.01 Dobrego Pasterza i M.B. Śnieżnej"
+ ]
+}

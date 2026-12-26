@@ -1,0 +1,1659 @@
+{
+ "id": "bz-swietych-apostolow-piotra-i-pawla-skoczow",
+ "parish": "Parafia Świętych Apostołów Piotra i Pawła – Skoczów",
+ "source": "https://www.parafiaskoczow.ox.pl/aktualnosci/plan-odwiedzin-duszpasterskich-calosc",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-11-28",
+  "to": "2027-01-10"
+ },
+ "streets": [
+  {
+   "name": "Powiatowa",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baśniowa",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "numbers": [
+      "20",
+      "21",
+      "22"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "numbers": [
+      "23",
+      "24"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "from": 1,
+     "to": 11,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-09",
+     "from": 4,
+     "to": 14,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-13",
+     "numbers": [
+      "13",
+      "15",
+      "17",
+      "25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-09",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "numbers": [
+      "12",
+      "14E",
+      "16"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "numbers": [
+      "18",
+      "20",
+      "20A",
+      "20B",
+      "20C",
+      "20D"
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "numbers": [
+      "22",
+      "22A",
+      "22B",
+      "22C",
+      "22D",
+      "20E",
+      "24"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "numbers": [
+      "9",
+      "14",
+      "14A",
+      "14B",
+      "14C",
+      "14D"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bracka",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kombatantów",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Laskowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czekoladowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszyna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Raszki",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Raszki"
+   ]
+  },
+  {
+   "name": "Wiślańska",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "from": 15,
+     "to": 33,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-13",
+     "from": 60,
+     "to": 72,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 30,
+     "to": 58,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 13,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 28,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 35,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 74,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mickiewicza",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-17",
+     "numbers": [
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "from": 21,
+     "to": 999
+    },
+    {
+     "date": "2027-01-10",
+     "from": 1,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Ochabska",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gminna",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pierściecka",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gromadzka",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orłowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grodzka",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Objazdowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "numbers": [
+      "18",
+      "20",
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "from": 4,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Aleja Jana Pawła II",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "numbers": [
+      "1A"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 5,
+     "except": [
+      "1A"
+     ]
+    }
+   ],
+   "aliases": [
+    "Al. Jana Pawła II"
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 4,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Torowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zabawa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "5a"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "5a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dolny Bór",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiślańska",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "28A"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "28A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiśle",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 58
+    }
+   ]
+  },
+  {
+   "name": "Kiczycka",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rudolfa Kukucza",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kukucza"
+   ]
+  },
+  {
+   "name": "Mennicza",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana Sarkandra",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "św. Jana Sarkandra"
+   ]
+  },
+  {
+   "name": "Mały Rynek",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cedrowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Perłowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuśnierska",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błękitna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karmelowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolorowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciężarowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarny Chodnik",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Ewangelisty Mocko",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 12
+    }
+   ],
+   "aliases": [
+    "J.E. Mocko"
+   ]
+  },
+  {
+   "name": "Górecka",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bajerki",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ustrońska",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Żebroka",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "J. Żebroka"
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiślicka",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonia",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zofii Kossak-Szatkowskiej",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 43,
+     "to": 59
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 42
+    }
+   ],
+   "aliases": [
+    "Zofii Kossak"
+   ]
+  },
+  {
+   "name": "Groszówka",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Puścina",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnoliowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowe Osiedle",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawła Stalmacha",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Stalmacha"
+   ]
+  },
+  {
+   "name": "Ceglana",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plaskowiec",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wzgórze",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Katowicka",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabarska",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dołki",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gędzica",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Katowicka",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kępa",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna Dolina",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśny Zakątek",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malownicza",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podwójna",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Północna",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polnych Kwiatów",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Simoradzka",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślusarska",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stadionowa",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szostoka",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wichrowe Wzgórze",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrodowa",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Wiślica",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Mickiewicza (16.12) wpisana w całości, choć część numerów odwiedza parafia Znalezienia Krzyża Świętego.",
+  "Bielska 18.12 „od Pogórza do P. Wiesner” oraz bloki 41, 41A - przyjęto numery od 21 wzwyż; Bielska 1-20 10.01.",
+  "Torowa (27.12 i 30.12) oraz Stalmacha (9.01 i 10.01) podzielone według nazwisk mieszkańców - wpisano obie daty dla całej ulicy.",
+  "Wiślańska 2.01 „od wiaduktu do garbarni” - przyjęto numery nieobjęte innymi terminami.",
+  "Harbutowice 28.12 „od państwa Dybilasów” - wpisano całą miejscowość; Kiczyce (19.12, 30.12) - zgodnie z planem, bez p. Świerczyńskich (30.12).",
+  "Osiedlowa 20, 22, 14 - oznaczone w planie literami ABCD.",
+  "17.01.2027 - kolęda dodatkowa bez wskazania ulic.",
+  "Plan obejmuje też odwiedziny adwentowe od 28.11.2026; Wiślica 28.11 (trzy rejony: od ul. Dołki do Powiatowej 59, od Ochab do Wichrowych Wzgórz, od p. Kawików do p. Czyżów) - wpisano wszystkie ulice Wiślicy z danych oprócz Baśniowej (5.12); Wiślica 5.12 (Powiatowa, Baśniowa „od p. Śliżów do p. Swobodów”) wpisana dla całych ulic; wpisy oznaczone „Szpitalik” (Międzyświeć, Mickiewicza, Łęgowa 21.12 i inne) należą do parafii Znalezienia Krzyża Świętego i zostały pominięte."
+ ]
+}

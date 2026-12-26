@@ -1,0 +1,58 @@
+{
+ "id": "252",
+ "parish": "Parafia pw. Znalezienia Krzyża Świętego",
+ "source": "https://parafia.ochotnica.pl/pl/475/0/ogloszenia-parafialne.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Osobie",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Osobie",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "aliases": [
+    "Osobie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gorcowe",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "aliases": [
+    "Gorcowe Liptaki",
+    "Gorcowe Górniki",
+    "Urbaniaki",
+    "Myśliwce"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszono tylko pierwsze dwa dni kolędy (27–28.12); dalsze terminy w kolejnych ogłoszeniach.",
+  "28.12 Gorcowe: Liptaki, Górniki, Urbaniaki, Myśliwce (od góry) – nie wiadomo, czy to całe Gorcowe."
+ ]
+}

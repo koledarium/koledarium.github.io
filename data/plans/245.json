@@ -1,0 +1,95 @@
+{
+ "id": "245",
+ "parish": "Parafia pw. Świętego Wawrzyńca Męczennika",
+ "source": "https://www.parafiabiegonice.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Granice",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wójcikówka",
+   "locality": "",
+   "city": "Wójcikówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazów",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Środek Łazów"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Dobrzańskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Os. Dobrzańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "25",
+      "27"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gaj",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakładników",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Granice (28-29.12), Środek Łazów (30.12) i Gaj (2.01) - rejony opisane nazwiskami rodzin, bez ulic i numerów; podział na dni niemożliwy do ustalenia po adresie",
+  "ul. Zakładników (3.01) - tylko część ulicy: od rodz. Tomasiaków do rodz. Pociechów"
+ ]
+}

@@ -3,20 +3,28 @@
 
 Usage:
   fetch_pages.py URL [URL ...] --out DIR
-  fetch_pages.py --list parishes.json --out DIR     # [{"id", "visit_url" | "website"}, ...]
+  fetch_pages.py --list LIST.json --out DIR    # [{"id", "visit_url" | "website"}, ...] or data/parishes.json
 
 For every page it writes DIR/<id or slug>/:
   page.html      raw HTML
   page.txt       readable text of the page
   excerpt.txt    only the lines about kolęda/visits with context (read this first)
   links.json     links with their kind (page/pdf/image/doc) and a relevant flag
-  meta.json      url, final url, status, fetch time, content hash, season hints
+  meta.json      url, final url, status, fetch time, content hash, fingerprint, season hints
   files/         relevant linked pages, PDFs (with .txt, or .png pages for scans) and images
 
-Pages are fetched with GET only. A page fetched less than --max-age-hours ago is not fetched again;
-meta.json "changed" tells whether the content differs from the previous fetch.
+Pages are fetched with GET only. A page fetched less than --max-age-hours ago is not fetched again.
+
+Change detection: the fingerprint of a parish covers the kolęda lines of its page (excerpt.txt)
+and the content of every relevant linked page, PDF and image, so news on other topics does not
+count as a change. DIR/analyzed.json keeps the fingerprint from the last time a parish was
+analysed. After a run, DIR/to_analyze.json lists the parishes whose fingerprint differs from it;
+only those need to be read again. After analysing them, record that:
+
+  fetch_pages.py --out DIR --mark-analyzed ID [ID ...]    # or --mark-analyzed all
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import html
 import json
@@ -249,6 +257,7 @@ def fetch_page(url, folder, use_render, depth, same_site):
             if len(files) >= 25:
                 break
     info["files"] = [str(Path(f["folder"]).relative_to(folder)) for f in files]
+    info["fingerprint"] = fingerprint(info["hash"], files)
     info["folder"] = str(folder)
     (folder / "meta.json").write_text(json.dumps(info, ensure_ascii=False, indent=1))
     return info
@@ -272,20 +281,36 @@ def save_file(url, body, ctype, folder, info):
             ex = excerpt(text)
             (folder / "excerpt.txt").write_text(ex)
             info.update(hash_and_hints(folder, text, ex))
-    else:
+    if "hash" not in info:
         info["hash"] = hashlib.sha256(body).hexdigest()[:16]
+    info["fingerprint"] = info["hash"]
     info["folder"] = str(folder)
     (folder / "meta.json").write_text(json.dumps(info, ensure_ascii=False, indent=1))
     return info
 
 
 def hash_and_hints(folder, text, ex):
-    digest = hashlib.sha256(text.encode()).hexdigest()[:16]
-    old = folder / ".previous_hash"
-    changed = not old.exists() or old.read_text() != digest
-    old.write_text(digest)
-    return {"hash": digest, "changed": changed, "chars": len(text), "excerpt_chars": len(ex),
+    # Only the kolęda lines count, with whitespace normalised.
+    digest = hashlib.sha256(" ".join(ex.split()).encode()).hexdigest()[:16]
+    return {"hash": digest, "chars": len(text), "excerpt_chars": len(ex),
             "visit_mentions": len(KEYWORDS.findall(text)), "season_2026_27": bool(SEASON.search(text))}
+
+
+def fingerprint(own, children):
+    parts = [own] + sorted(c.get("fingerprint") or c.get("hash") or "" for c in children)
+    return hashlib.sha256("|".join(parts).encode()).hexdigest()[:16]
+
+
+def mark_analyzed(out, ids):
+    path = out / "analyzed.json"
+    analyzed = json.loads(path.read_text()) if path.exists() else {}
+    folders = [f for f in out.iterdir() if (f / "meta.json").exists()] if ids == ["all"] else [out / i for i in ids]
+    for folder in folders:
+        meta = json.loads((folder / "meta.json").read_text())
+        if meta.get("fingerprint"):
+            analyzed[folder.name] = meta["fingerprint"]
+    path.write_text(json.dumps(analyzed, ensure_ascii=False, indent=1, sort_keys=True))
+    print(f"{len(folders)} marked as analysed", file=sys.stderr)
 
 
 def fresh(folder, max_age_hours):
@@ -306,33 +331,54 @@ def main():
     ap.add_argument("--render", action="store_true", help="render JS pages with headless Chrome when needed")
     ap.add_argument("--any-site", action="store_true", help="follow relevant links to other sites too")
     ap.add_argument("--max-age-hours", type=float, default=12)
+    ap.add_argument("--jobs", type=int, default=8, help="sites fetched in parallel")
+    ap.add_argument("--mark-analyzed", nargs="+", metavar="ID",
+                    help='record the current fingerprint of these parishes (or "all") as analysed and exit')
     args = ap.parse_args()
+    out = Path(args.out)
+    if args.mark_analyzed:
+        mark_analyzed(out, args.mark_analyzed)
+        return
 
     jobs = [(slug(urllib.parse.urlparse(u).netloc + urllib.parse.urlparse(u).path), u) for u in args.urls]
     if args.list:
-        for p in json.load(open(args.list)):
+        listed = json.load(open(args.list))
+        if isinstance(listed, dict):  # data/parishes.json
+            listed = [{"id": k, **v} for k, v in listed["parishes"].items()]
+        for p in listed:
             url = p.get("visit_url") or p.get("website")
             if url:
                 jobs.append((p["id"], url))
-    out = Path(args.out)
-    index = []
-    for i, (name, url) in enumerate(jobs, 1):
+    analyzed_path = out / "analyzed.json"
+    analyzed = json.loads(analyzed_path.read_text()) if analyzed_path.exists() else {}
+
+    def run(job):
+        name, url = job
         folder = out / name
         if fresh(folder, args.max_age_hours):
             info = json.loads((folder / "meta.json").read_text())
             info["cached"] = True
         else:
             if folder.exists():
-                for child in folder.iterdir():
-                    if child.name != ".previous_hash":
-                        shutil.rmtree(child) if child.is_dir() else child.unlink()
-            info = fetch_page(url, folder, args.render, args.depth, not args.any_site)
-        index.append({"id": name, "url": url, "status": info.get("status"), "changed": info.get("changed"),
-                      "season_2026_27": info.get("season_2026_27"), "excerpt_chars": info.get("excerpt_chars"),
-                      "files": len(info.get("files", []))})
-        print(f"[{i}/{len(jobs)}] {name} {info.get('status')} excerpt={info.get('excerpt_chars')} "
-              f"season={info.get('season_2026_27')} files={len(info.get('files', []))}", file=sys.stderr)
+                shutil.rmtree(folder)
+            try:
+                info = fetch_page(url, folder, args.render, args.depth, not args.any_site)
+            except Exception as e:  # one broken site must not stop the batch
+                info = {"status": 0, "error": str(e)}
+        print(f"{name} {info.get('status')} excerpt={info.get('excerpt_chars')} "
+              f"season={info.get('season_2026_27')} files={len(info.get('files', []))}", file=sys.stderr, flush=True)
+        changed = info.get("fingerprint") != analyzed.get(name)
+        return {"id": name, "url": url, "status": info.get("status"), "fingerprint": info.get("fingerprint"),
+                "changed": changed,
+                "season_2026_27": info.get("season_2026_27"), "excerpt_chars": info.get("excerpt_chars"),
+                "files": len(info.get("files", []))}
+
+    with ThreadPoolExecutor(args.jobs) as pool:
+        index = list(pool.map(run, jobs))
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
+    todo = [i["id"] for i in index if i["changed"] and i["fingerprint"]]
+    (out / "to_analyze.json").write_text(json.dumps(todo, ensure_ascii=False, indent=1))
+    print(f"{len(todo)} of {len(index)} parishes changed since their last analysis", file=sys.stderr)
 
 
 if __name__ == "__main__":

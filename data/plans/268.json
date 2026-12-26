@@ -1,0 +1,172 @@
+{
+ "id": "268",
+ "parish": "Parafia pw. Matki Bożej Pocieszenia",
+ "source": "https://pasierbiec.com/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Pasierbiec",
+   "locality": "",
+   "city": "Pasierbiec",
+   "aliases": [
+    "Koniec Pasierbca",
+    "Równie",
+    "Mroczkówka",
+    "Stara Karczma",
+    "Wierzch Góry"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kisielówka",
+   "locality": "",
+   "city": "Kisielówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowica",
+   "locality": "",
+   "city": "Makowica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Walowa Góra",
+   "locality": "",
+   "city": "Walowa Góra",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bałażówka",
+   "locality": "",
+   "city": "Bałażówka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młynne",
+   "locality": "",
+   "city": "Młynne",
+   "aliases": [
+    "Kaczorówka",
+    "Młynne Rola"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi i nazwiska, bez numerów domów; miejscowość oznaczono całą na każdy dzień, w którym występuje.",
+  "Pasierbiec: 28.12 Koniec Pasierbca, Domy za łąką; 29.12 Wierzch Góry i Sośliny, Domy pod lasem; 30.12 Mroczkówka; 05.01 Równie cz. I; 07.01 Równie cz. II; 08.01 Stara Karczma; 09.01 Centrum.",
+  "Kisielówka: 30.12 Górna; 31.12 i 04.01 Dolna; 02.01 i 07.01 Środkowa. Makowica: 31.12 cz. I; 02.01 Górna; 12.01 cz. II. Walowa Góra: 04.01, 08.01, 11.01 (różne odcinki). Bałażówka: 09.01 cz. I; 13.01 cz. II.",
+  "Młynne: 29.12 Kaczorówka (domy od Makowicy), 05.01 Rola (domy od Pasierbca), 11.01 i 12.01 Kaczorówka (domy od Pasierbca), 13.01 Rola (domy od Makowicy).",
+  "Plan może ulec zmianie; zmiany podawane w ogłoszeniach."
+ ]
+}

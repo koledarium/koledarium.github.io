@@ -1,0 +1,470 @@
+{
+ "id": "96",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Królowej",
+ "source": "https://parafiagromnik.pl/wizyta-duszpasterska-20262027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Golanka",
+   "locality": "",
+   "city": "Golanka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Łokietka",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Łokietka"
+   ]
+  },
+  {
+   "name": "Henryka Strzeleckiego",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Strzeleckiego"
+   ]
+  },
+  {
+   "name": "Strzeleckiego",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "gen. Sikorskiego"
+   ]
+  },
+  {
+   "name": "Poźnianka",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pozna Górna"
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krynicka",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szydłowa",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szydłówki"
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sienkiewicza"
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Tarnowska",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogórze",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Henryka Sucharskiego",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sucharskiego"
+   ]
+  },
+  {
+   "name": "Monte Cassino",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chojnik",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jagiellońskie",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berdechów",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młodości",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Słowackiego"
+   ]
+  },
+  {
+   "name": "Zalesie",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Leopolda Okulickiego",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Okulickiego"
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Westerplatte",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Gromnik",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki od rodziny do rodziny bez numerów domów; ulice podzielone na kilka dni mają wszystkie te dni.",
+  "Pozna Górna przypisana do ul. Poźnianka, Szydłówki do ul. Szydłowa - przypisanie przybliżone.",
+  "Pogórze: 2.01 ul. Sienkiewicza i Mickiewicza, 4.01, 9.01 (Góry: Pogórze, Słoneczna, Widok), 18.01 i 19.01.",
+  "Zawodzie 20.01 (bez nazw ulic), Domy za Torami 13.01, Domy Nauczyciela i DPS 22.01 - nie przypisano do ulic."
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "id": "bz-swietego-jozefa-robotnika-janowice",
+ "parish": "Parafia Świętego Józefa Robotnika – Janowice",
+ "source": "https://parafia-janowice.pl/duszpasterskie-odwiedziny-koledowe-3/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Janowicka",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Społeczna",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszczelarska",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Famułkowa",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Korczaka"
+   ]
+  },
+  {
+   "name": "Prusa",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targanicka",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Traganicka"
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kubika",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kubika"
+   ]
+  },
+  {
+   "name": "Łanowa",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pisarzowicka",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Janowice (gm. Bestwina)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dzieli ulice według nazwisk rodzin i punktów orientacyjnych (np. Janowicka: 27.12, 28.12, 30.12, 31.12, 4.01; Targanicka: 31.12, 3.01) - wpisano całe ulice w każdym terminie.",
+  "Kolęda dodatkowa 6.01.2027."
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "281",
+ "parish": "Parafia pw. Świętego Jakuba Starszego Apostoła",
+ "source": "https://parafiapodegrodzie.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Podegrodzie",
+   "locality": "",
+   "city": "Podegrodzie",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gostwica",
+   "locality": "",
+   "city": "Gostwica",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rogi",
+   "locality": "",
+   "city": "Rogi",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mokra Wieś",
+   "locality": "",
+   "city": "Mokra Wieś",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juraszowa",
+   "locality": "",
+   "city": "Juraszowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stadła",
+   "locality": "",
+   "city": "Stadła",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje części wsi (przysiółki) i zakresy od rodziny do rodziny, bez numerów domów; podano wszystkie daty dla danej wsi",
+  "Podegrodzie: 27.12 Bloki i Kąty; 28.12 Osiedle nad Wodą; 29.12 od mostku w kierunku Naszacowic (prawa strona); 30.12 Osowie; 3.01 Wały i Pędzicha, Osiedle Słoneczne",
+  "Gostwica: 27.12 Wierzchowina na Granicy; 28-29.12 Poświątne; 30.12 Krzaki i Duleńskie",
+  "Rogi: 28.12 Rogi Budzyń i Rogi droga główna",
+  "Mokra Wieś: 29.12 Bania; 30.12 od strony Barczynki; 2.01 centrum",
+  "Stadła: 3.01 tylko centrum (od remizy OSP)",
+  "Plan ogłoszony tylko na najbliższe dni"
+ ]
+}

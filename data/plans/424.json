@@ -1,0 +1,98 @@
+{
+ "id": "424",
+ "parish": "Parafia pw. Matki Bożej Pocieszenia",
+ "source": "https://wierzchoslawice.diecezja.tarnow.pl/2026/12/plan-koledy-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Wierzchosławice",
+   "locality": "",
+   "city": "Wierzchosławice",
+   "aliases": [
+    "ul. Topolowa",
+    "Trzydniaki",
+    "Dwudniaki",
+    "Szujec",
+    "Droga do Gosławic"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gosławice",
+   "locality": "",
+   "city": "Gosławice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ostrów",
+   "locality": "",
+   "city": "Ostrów (gm. Wierzchosławice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części miejscowości i nazwiska, bez numerów domów; miejscowość oznaczono całą na każdy dzień, w którym występuje.",
+  "Wierzchosławice: 27.12 ul. Topolowa; 28.12 Trzydniaki, Centrum (do byłego Ośrodka Zdrowia); 29.12 Trzydniaki, Szujec od Torów; 30.12 Trzydniaki, Dom Nauczyciela – Droga do Gosławic; 31.12 Trzydniaki, Droga do Gosławic; 02.01 Dwudniaki, Szujec od Torów; 03.01 Dwudniaki (nowy blok SIM), ul. Topolowa.",
+  "Ostrów: 29.12 lewą stroną drogi aż za sklep; 30.12; 02.01. Gosławice: 28.12, 31.12, 03.01 (różne odcinki).",
+  "Lista ma być uzupełniana o kolejne dni."
+ ]
+}

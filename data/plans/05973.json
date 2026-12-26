@@ -1,0 +1,47 @@
+{
+ "id": "05973",
+ "parish": "Parafia pw. Matki Bożej Anielskiej",
+ "source": "https://parafiabielcza.pl/aktualnosci/aktualnosci-z-2017-r/374-wizyta-duszpasterska-koleda-2017-2018",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Bielcza",
+   "locality": "",
+   "city": "Bielcza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 135,
+     "to": 165
+    },
+    {
+     "date": "2026-12-29",
+     "from": 166,
+     "to": 195
+    },
+    {
+     "date": "2026-12-30",
+     "from": 196,
+     "to": 225
+    },
+    {
+     "date": "2027-01-02",
+     "from": 226,
+     "to": 252
+    },
+    {
+     "date": "2027-01-03",
+     "from": 255,
+     "to": 267
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje na razie tylko domy nr 135-267"
+ ]
+}

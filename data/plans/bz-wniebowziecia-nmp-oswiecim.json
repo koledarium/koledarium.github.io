@@ -1,0 +1,1521 @@
+{
+ "id": "bz-wniebowziecia-nmp-oswiecim",
+ "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny – Oświęcim",
+ "source": "https://parafiaoswiecim.pl/z-zycia-parafii/wydarzenia/plan-koledy/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-02-01"
+ },
+ "streets": [
+  {
+   "name": "Nadwiślańska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 6,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "name": "Przysiółek Bajcarki",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Bajcarki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przerwa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zwycięstwa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 97,
+     "to": 229,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 22,
+     "to": 128,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 95
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 40
+    },
+    {
+     "date": "2026-12-29",
+     "from": 42,
+     "to": 110
+    }
+   ]
+  },
+  {
+   "name": "Koszykowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 115
+    }
+   ]
+  },
+  {
+   "name": "Wodociągowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Krukami",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 25,
+     "to": 50
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Nideckiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Nideckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "2",
+      "2A",
+      "3",
+      "3A",
+      "4",
+      "5",
+      "6",
+      "7",
+      "7A",
+      "7B",
+      "8",
+      "9",
+      "11",
+      "11A",
+      "16",
+      "18A",
+      "19",
+      "21C",
+      "21D",
+      "21E",
+      "23",
+      "24",
+      "24A",
+      "25",
+      "26",
+      "27",
+      "29",
+      "31",
+      "38",
+      "40",
+      "42",
+      "44"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "13A",
+      "13B",
+      "13C",
+      "13D",
+      "13E",
+      "13F",
+      "13G",
+      "13H",
+      "13I"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Strzelecka",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "Zakładowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Makowskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Makowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Daleka",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiślna",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "name": "Parkanowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wysokie Brzegi",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 34,
+     "except": [
+      "1B"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1B"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 15,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 36,
+     "to": 64,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Do Koła",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łanowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kresowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "name": "Bzowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krańcowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górzysta",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Techniczna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "from": 3,
+     "to": 49,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Wiktora Bałandy",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Bałandy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "4A",
+      "4B",
+      "4C",
+      "4D",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "18",
+      "20",
+      "22",
+      "24",
+      "10",
+      "12",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "26",
+      "28",
+      "30",
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "21",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "42",
+      "44",
+      "46",
+      "48"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "8A",
+      "8B",
+      "8C",
+      "8D"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Arciszewskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "4",
+      "6",
+      "15",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Broszkowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 6,
+     "to": 14
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Krasickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 75,
+     "to": 999
+    },
+    {
+     "date": "2027-01-08",
+     "from": 58,
+     "to": 86
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 56
+    }
+   ]
+  },
+  {
+   "name": "Zgodna",
+   "locality": "",
+   "city": "Broszkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "name": "Świętego Medarda",
+   "locality": "",
+   "city": "Broszkowice",
+   "aliases": [
+    "Medarda"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Broszkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Klubowa",
+   "locality": "",
+   "city": "Broszkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Broszkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hutnicza",
+   "locality": "",
+   "city": "Broszkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Broszkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Handlowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Sekwaną",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamknięta",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Piotra Szewczyka",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Szewczyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1",
+      "1A",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "from": 5,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Solna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "name": "Makuszyńskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hansa Christiana Andersena",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Andersena"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Brzechwy",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Brzechwy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 2,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Śląska",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 57,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 4,
+     "to": 54,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Tyska",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Załawie",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Żwirki i Wigury",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 11,
+     "to": 21
+    },
+    {
+     "date": "2027-01-18",
+     "from": 23,
+     "to": 25
+    },
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 9
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "5B",
+      "27",
+      "29",
+      "5C",
+      "5D"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kolorowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "Mokra",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łukasza Górnickiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Górnickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wysoka",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Soleniec",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Babice (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "from": 3,
+     "to": 15,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 17,
+     "to": 63,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 4,
+     "to": 18,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 20,
+     "to": 52,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Szelburg-Zarębiny",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Szelburg Zarębiny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "from": 2,
+     "to": 6,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 7,
+     "to": 19,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Plac Księdza Jana Skarbka",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "pl. Ks. Skarbka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Dąbrowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Solskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "pl. Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bulwary",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Konarskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Konarskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "from": 2,
+     "to": 22,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "from": 26,
+     "to": 32,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "from": 7,
+     "to": 23,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilkosza",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piasek",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klucznikowska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "from": 1,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Kownackiej",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Korczaka",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "from": 2,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Jana Sakranusa",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Sakranusa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "from": 1,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "name": "Szymona Syreniusza",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Syreniusza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice z części \"Babice\" i \"Broszkowice\" przypisano do wsi Babice i Broszkowice; \"Dwory\" i \"Kruki\" do Oświęcimia.",
+  "Zakresy \"od-do\" bez wskazania parzystości przyjęto jako wszystkie numery z zakresu.",
+  "Nideckiego \"domy prywatne\" (29.12): przyjęto numery poza blokami wymienionymi osobno.",
+  "Krasickiego \"od 75 (do Miasta)\" (8.01): przyjęto wszystkie numery od 75 w górę.",
+  "Wysokie Brzegi: zakres 1-34 (30.12) i 15-45/36-64 (23.01) częściowo się pokrywają w planie.",
+  "Dąbrowskiego, Solskiego, pl. Skarbka, pl. Kościuszki, Bulwary, Szewczyka 5-10 i Wysokie Brzegi 1B: prośba o telefoniczne zgłoszenie."
+ ]
+}

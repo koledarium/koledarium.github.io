@@ -1,0 +1,309 @@
+{
+ "id": "303",
+ "parish": "Radomyśl Wielki – Przemienienia Pańskiego",
+ "source": "https://parafiaradomyslwielki.pl/pl/15885/0/ogloszenia-parafialne-i-intencje.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Ruda",
+   "locality": "",
+   "city": "Ruda",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 328,
+     "to": 340
+    }
+   ],
+   "aliases": [
+    "Ruda Biesów"
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Piłsudskiego"
+   ]
+  },
+  {
+   "name": "Dąbie",
+   "locality": "",
+   "city": "Dąbie (gm. Radomyśl Wielki)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kopernika"
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piekarska",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porucznika Zbigniewa Matuli",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Matuli"
+   ]
+  },
+  {
+   "name": "Mikołaja Firleja",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Firleja"
+   ]
+  },
+  {
+   "name": "Zasowska",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kąty",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Lonczaka",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lonczaka"
+   ]
+  },
+  {
+   "name": "Józefa Bema",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bema"
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krasińskiego"
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Radomyśl Wielki",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Konopnickiej"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan publikowany w ogłoszeniach tygodniowo; podano dni 28.12.2026–3.01.2027.",
+  "Ruda Biesów: plan podaje tylko początek „od p. Działo nr 333”; przyjęto numery 328–340.",
+  "Piłsudskiego: 28.12 część od Szpangieletu, 30.12 część od Rynku (obie strony) – granica niepodana.",
+  "Armii Krajowej: 29.12 numery nieparzyste bez bloków; Kościuszki 29.12 od Dulczy Małej do ronda; Firleja 31.12 od p. Weryńskiej do Rynku; Targowa 31.12 tylko blok; Rynek 31.12 z blokami nr 28 i 30.",
+  "Kopernika 29.12 bez Lazurowej, Bławatkowej i Bursztynowej (te ulice w innym terminie); Zasowska 2.01 w dwóch częściach."
+ ]
+}

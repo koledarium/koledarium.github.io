@@ -1,0 +1,90 @@
+{
+ "id": "143",
+ "parish": "Parafia pw. Świętego Antoniego Padewskiego",
+ "source": "https://antoni-krynica.opw.pl/aktualnosci/2026/12/24/porzadek-koledy-w-dniach-26-28-12-2026r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-26",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Rzeźniana",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "51"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "świętego Włodzimierza",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "św. Włodzimierza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "Kraszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 5,
+     "to": 39,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 4,
+     "to": 36,
+     "parity": "even"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "27.12 ul. Kościuszki: „As i domy” – nie wiadomo, które numery; podano całą ulicę.",
+  "Opublikowano plan tylko na 26–28.12; dalsze terminy w kolejnych ogłoszeniach."
+ ]
+}

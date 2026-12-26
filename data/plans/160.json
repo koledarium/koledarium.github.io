@@ -1,0 +1,72 @@
+{
+ "id": "160",
+ "parish": "Parafia pw. Świętego Andrzeja Apostoła",
+ "source": "https://lipnica.diecezjatarnow.pl/wizyta-duszpasterska",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Borówna",
+   "locality": "",
+   "city": "Borówna",
+   "aliases": [
+    "Krasna Góra",
+    "Pagórek"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipnica Górna",
+   "locality": "",
+   "city": "Lipnica Górna",
+   "aliases": [
+    "Bukowiec",
+    "Wymyślna",
+    "Połom",
+    "Działy"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-01",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipnica Murowana",
+   "locality": "",
+   "city": "Lipnica Murowana",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rejony opisane nazwiskami rodzin – nie da się przypisać numerów, podano wszystkie terminy danej miejscowości.",
+  "Lipnica Górna: 29.12 Bukowiec i Wymyślna oraz od Połomia; 1.01 od M. Fasugi do A. Krzywdy; 2.01 Działy; 4.01 dwa rejony.",
+  "30.12 Porzecze i Podlas (dwa rejony) – nie ustalono, do której miejscowości należą; nie przypisano."
+ ]
+}

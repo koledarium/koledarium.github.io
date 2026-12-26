@@ -1,0 +1,74 @@
+{
+ "id": "367",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej i Świętego Stanisława Biskupa i Męczennika",
+ "source": "http://szczyrzyc.cystersi.pl/ogloszenie.php?ID=vOXU-ua5zEuxvIvVd36cRg",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Szczyrzyc",
+   "locality": "",
+   "city": "Szczyrzyc",
+   "aliases": [
+    "Abramowice",
+    "Szczyrzyc-Gospodarstwo"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janowice",
+   "locality": "",
+   "city": "Janowice (gm. Jodłownik)",
+   "aliases": [
+    "Janowice-Borek",
+    "Janowice-Dobroniów",
+    "Janowice-Miękinów",
+    "Janowice-Gruszów",
+    "Janowice-Raciborzany",
+    "Janowice-Wieś"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogorzany",
+   "locality": "",
+   "city": "Pogorzany",
+   "aliases": [
+    "Pogorzany-Zabełcze",
+    "Pogorzany-Wierzki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi i odcinki nazwiskami mieszkańców, bez numerów domów: 28.12 Abramowice i Szczyrzyc (od p. Michorczyk, od p. Wydra, od p. Żabówków do p. Majdów); 31.12 Szczyrzyc-Gospodarstwo.",
+  "Janowice: 29.12 Borek, Dobroniów, Miękinów; 30.12 Gruszów, Raciborzany (prawa strona od nr 287, lewa od nr 256), Janowice-Wieś. Pogorzany 31.12: Zabełcze, Wierzki.",
+  "Opublikowano plan do 31.12.2026; dalszy porządek ma być podany w Nowy Rok."
+ ]
+}

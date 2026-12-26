@@ -1,0 +1,51 @@
+{
+ "id": "307",
+ "parish": "Parafia pw. Świętego Michała Archanioła",
+ "source": "https://parafiaropa.pl/koleda/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Ropa",
+   "locality": "",
+   "city": "Ropa",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i rodziny (numer domu tylko na początku i końcu odcinka) - podano wszystkie dni kolędy: 27.12 Cegielnia, Rokicie cz. II; 28.12 Zadziele, Nad Pociechą cz. I, Podchełmie cz. III; 29.12 Deciówka cz. II, Górska Rola, Wola; 30.12 Za Wodą cz. II, Podchełmie cz. II, Podchełmie i Rokicie; 31.12 Podchełmie cz. IV, Smołówka cz. II, Nowakówka, Bogaczówka cz. III, Drągówka, Garwaszówka; 2.01 Zagrody cz. I, Deciówka cz. I, Na Skale, Zalesie; 3.01 Potoki, Zagrody cz. II i III.",
+  "Opublikowano plan do 3.01.2027; Klimkówka jeszcze nie ujęta."
+ ]
+}

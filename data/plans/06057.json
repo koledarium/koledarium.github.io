@@ -1,0 +1,134 @@
+{
+ "id": "06057",
+ "parish": "Parafia pw. Imienia Najświętszej Maryi Panny",
+ "source": "https://parafiagrobla.diecezjatarnow.pl/ogloszenia/wizyta-duszpasterska/101",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-24"
+ },
+ "streets": [
+  {
+   "name": "Ispina",
+   "locality": "",
+   "city": "Ispina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świniary",
+   "locality": "",
+   "city": "Świniary",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trawniki",
+   "locality": "",
+   "city": "Trawniki",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grobla",
+   "locality": "",
+   "city": "Grobla",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki nazwiskami rodzin i przysiółkami, bez numerów domów; miejscowość oznaczono całą na każdy dzień, w którym występuje.",
+  "Grobla: 08.01 Ostrówek, Podskale, Skała; 10.01; 11.01 Bajka, Zaprzerwie; 12.01 Podwale, Ławy; 14.01 Ostrówek; 15.01 Bagienice; 16.01 Pazucha; 17.01 Kąty i Zapusta; 18.01 Kłosin, Pagórek; 19.01 Kobiela, Cialapówka; 21.01 Kurów; 23.01 Posmyków; 24.01 Szklane Miasto.",
+  "06.01 bez nazwy miejscowości („od budynku dawnego GS do Rodziny Kurek”) - przypisano do Świniar, jako kontynuację z poprzednich dni.",
+  "Porządek na kolejny tydzień ma być potwierdzany w niedzielnych ogłoszeniach."
+ ]
+}

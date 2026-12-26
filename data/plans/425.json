@@ -1,0 +1,26 @@
+{
+ "id": "425",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Różańcowej",
+ "source": "https://parafiarudka.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Komorów",
+   "locality": "",
+   "city": "Komorów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W tym roku kolęda w Komorowie; ogłoszono tylko pierwszy odcinek: 28.12 od Stanisława Kwietnia (Gosławice) do Bernadetty Chłopeckiej. Kolejne terminy w następnych ogłoszeniach."
+ ]
+}

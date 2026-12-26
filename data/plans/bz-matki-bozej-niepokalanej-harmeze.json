@@ -1,0 +1,249 @@
+{
+ "id": "bz-matki-bozej-niepokalanej-harmeze",
+ "parish": "Parafia Matki Bożej Niepokalanej – Harmęże",
+ "source": "https://harmeze.franciszkanie.pl/aktualnosci/wizyta-duszpasterska-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "gen. Andersa"
+   ]
+  },
+  {
+   "name": "Bieleckiego",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowskiego",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borska",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browarna",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszkańska",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porucznika Króla",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "por. Króla"
+   ]
+  },
+  {
+   "name": "Generała Stanisława Maczka",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "gen. Maczka"
+   ]
+  },
+  {
+   "name": "Morawina",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kopcem",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polaka",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Kazimierza Sosnkowskiego",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "gen. Sosnkowskiego"
+   ]
+  },
+  {
+   "name": "Stary Trakt",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szumca",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętokrzyska",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wschodnia",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zadworska",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Harmęże",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kopcem",
+   "locality": "",
+   "city": "Pławy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Na stronie opublikowano dotąd tylko plan na 28.12.2026 (Harmęże); terminy dla Brzezinki i Pław nie są jeszcze podane."
+ ]
+}

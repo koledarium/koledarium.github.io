@@ -1,0 +1,55 @@
+{
+ "id": "bz-zeslania-ducha-swietego-laliki",
+ "parish": "Parafia Zesłania Ducha Świętego – Laliki",
+ "source": "https://www.laliki.wiara.org.pl/ogloszenia-duszpasterskie.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Laliki",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony przysiółkami i nazwiskami, bez numerów domów - dla wsi podano wszystkie terminy.",
+  "27.12 Suche (od M. Pszczółka do K. Legierski); 28.12 Suche (od M. Kubicy do Ryba i Marekwica); 29.12 domy za kościołem - Berkówka, Kosutówka, Szklanówka i Cerla; 30.12 Pochodzita w stronę kościoła - Bącki, Workówka, Oszczęście; 2.01 Pawliczne i domy od ronda do kościoła (Wełniakówka); 3.01 Pochodzita Góra - Kubaszczyki, Kuchniówka, Fiedorówka; 4.01 Pochodzita od Tomala do Wróbel; 5.01 Pochodzita domy za kościołem."
+ ]
+}

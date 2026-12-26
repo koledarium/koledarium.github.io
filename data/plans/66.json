@@ -1,0 +1,93 @@
+{
+ "id": "66",
+ "parish": "Parafia pw. Świętego Maksymiliana Marii Kolbego",
+ "source": "https://gruszow.diecezjatarnow.pl/ogloszenia/wizyta-duszpasterska-2026-2027/74",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Gruszów Wielki",
+   "locality": "",
+   "city": "Gruszów Wielki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 28
+    },
+    {
+     "date": "2026-12-29",
+     "from": 3,
+     "to": 36
+    },
+    {
+     "date": "2026-12-30",
+     "from": 37,
+     "to": 52
+    },
+    {
+     "date": "2027-01-02",
+     "from": 53,
+     "to": 148
+    },
+    {
+     "date": "2027-01-04",
+     "from": 73,
+     "to": 110
+    },
+    {
+     "date": "2027-01-05",
+     "from": 93,
+     "to": 103
+    },
+    {
+     "date": "2027-01-07",
+     "from": 57,
+     "to": 72
+    },
+    {
+     "date": "2027-01-08",
+     "from": 117,
+     "to": 126
+    },
+    {
+     "date": "2027-01-09",
+     "from": 88,
+     "to": 215
+    },
+    {
+     "date": "2027-01-11",
+     "from": 114,
+     "to": 137
+    },
+    {
+     "date": "2027-01-12",
+     "from": 138,
+     "to": 158
+    },
+    {
+     "date": "2027-01-13",
+     "from": 116,
+     "to": 160
+    },
+    {
+     "date": "2027-01-14",
+     "from": 161,
+     "to": 172
+    },
+    {
+     "date": "2027-01-16",
+     "from": 192,
+     "to": 204
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje kolejność domów wg rodzin (od nr ... do nr ...), a numeracja nie jest kolejna wzdłuż drogi; zakresy numerów są przybliżone i nakładają się.",
+  "28.12 lewa strona od Dąbrowy Tarnowskiej (nr 1 - 28A); 29.12 prawa strona (nr 3A - 36); 30.12 nr 37 - 52; 2.01 nr 53 - 148B; 4.01 nr 110A - 73; 5.01 nr 93A - 103A; 7.01 Zarzecze nr 57 - 72; 8.01 nr 117A - 126A; 9.01 Zarzecze nr 215 - 88D; 11.01 nr 114C - 137; 12.01 nr 138A - 158; 13.01 nr 116 - 160A; 14.01 nr 161A - 172; 16.01 nr 204 - 192."
+ ]
+}

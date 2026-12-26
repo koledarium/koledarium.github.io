@@ -1,0 +1,100 @@
+{
+ "id": "236",
+ "parish": "Parafia pw. Matki Bożej Bolesnej",
+ "source": "https://parafiazawada.pl/2026-12-23-wizyta-duszpasterska-koleda-cz-1/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Jamnicka",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jamnica",
+    "Góry Jamnickie"
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała Góra",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górki Zawadzkie",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nawojowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 276,
+     "to": 9998,
+     "parity": "even"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Jamnica: 28.12 od szkoły (nr 32/1, 33) w stronę Kamionki i Gór Jamnickich oraz od Gór Jamnickich (od nr 15); 29.12 od nr 151 i od nr 159 w stronę szkoły i Kunowa – nie da się rozdzielić numerów, podano oba terminy dla ul. Jamnickiej.",
+  "28.12 „domy nad Kamionką, od nr 71” – nie ustalono ulicy.",
+  "Nawojowska 2.01: nieparzyste od nr 335 do cmentarza i od cmentarza w stronę Nawojowej (przyjęto wszystkie nieparzyste); parzyste od nr 382 do kościoła i od nr 276 (od świateł) – przyjęto parzyste od 276.",
+  "Plan cz. 1 (do 2.01) – dalsze terminy w kolejnej części."
+ ]
+}

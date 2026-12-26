@@ -1,0 +1,778 @@
+{
+ "id": "bz-nmp-wspomozenia-wiernych-czechowice-dziedzice",
+ "parish": "Parafia NMP Wspomożenia Wiernych – Czechowice-Dziedzice",
+ "source": "https://www.wspomozenie.katolik.bielsko.pl/parafia/aktualnosci/124-plan-koledy-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-11-28",
+  "to": "2027-02-08"
+ },
+ "streets": [
+  {
+   "name": "Łagodna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "18",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "22",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "27",
+      "29"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pochyła",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węglowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "47"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cypriana Kamila Norwida",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Danuty Baduszkowej",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawła Stalmacha",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hrabiego Renarda",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łężna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiślana",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczysława Karłowicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Przerwy-Tetmajera",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Tetmajera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "18",
+      "18A"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "12",
+      "14",
+      "16",
+      "18",
+      "18A",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "numbers": [
+      "20",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krzysztofa Kamila Baczyńskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gustawa Morcinka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wenecka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piasta",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kornela Makuszyńskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Waryńskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolista",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ochodzka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rakowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hutnicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Reja",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczysława Michałowicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Michałowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "numbers": [
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gabriela Narutowicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Teofila Lenartowicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Astrów",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Miarki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księża Grobel",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowiec",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Staszica",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Staszica"
+   ]
+  },
+  {
+   "name": "Juliana Fałata",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Fałata"
+   ]
+  },
+  {
+   "name": "Wojciecha Kossaka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kossaka"
+   ]
+  }
+ ],
+ "uncertain": [
+  "'Domy prywatne' (Łagodna 5.12, Polna 6.12, Tetmajera 14.01) zapisano jako całą ulicę z wyłączeniem bloków wymienionych osobno w planie.",
+  "Legionów (29.12: 'od p. Świgoń do wiaduktu', 'od autostrady do Starej Winiarni'; 25.01: 'blok nr 28 i od autostrady do wiaduktu') - plan nie podaje numerów, wpisano całą ulicę; ulica dzielona z innymi parafiami.",
+  "Odcinki opisane nazwiskami lub punktami (Waryńskiego 'od p. Francuz', Źródlana 'od p. Wróbel', Rakowa, Wierzbowa - domy przy Ochodzkiej, Stawowa 'od Wieniawskiego', Cmentarna 'od Legionów', Wodna 'od autostrady') wpisano jako całe ulice.",
+  "Ulic Reja, Rakowa, Pogodna, Radosna brak w danych adresowych; Stawowa wg granic OSM leży poza parafią.",
+  "Wierzbowa 28.11 (od początku i od końca) wpisana jako cała ulica; ten sam wpis obejmuje datę 13.01."
+ ]
+}

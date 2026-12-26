@@ -1,0 +1,39 @@
+{
+ "id": "429",
+ "parish": "Parafia pw. Świętej Katarzyny Aleksandryjskiej",
+ "source": "https://parafiawilkowisko.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Wilkowisko",
+   "locality": "",
+   "city": "Wilkowisko",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia z 20.12.2026 podają przewidywane terminy wg części wsi i nazwisk, bez numerów domów: 27.12 Zalesie (od Burdków do Dylągów), 28.12 Zalesie (od Łazarczyków do Ligasów), 29.12 Górki Wądoły, Szachty, część Gaika (od Kolarczyków do Janków), 30.12 Zagórze część I.",
+  "Kolejne terminy mają być podawane w ogłoszeniach."
+ ]
+}

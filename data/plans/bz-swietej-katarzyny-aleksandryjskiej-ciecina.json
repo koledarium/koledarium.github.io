@@ -1,0 +1,420 @@
+{
+ "id": "bz-swietej-katarzyny-aleksandryjskiej-ciecina",
+ "parish": "Parafia Świętej Katarzyny Aleksandryjskiej – Cięcina",
+ "source": "https://parafiaciecina.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-28"
+ },
+ "streets": [
+  {
+   "name": "Dworkowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ficońka",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fabisiów",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowali",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Katarzyny",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biegunów",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grobla",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziedziców",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarębek",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowskich",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bystry Potok",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości Polski",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogórze",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juraszków",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Torem",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wzgórze",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kopcem",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solany",
+   "locality": "",
+   "city": "Cięcina",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Leśniczówką",
+   "locality": "",
+   "city": "Cięcina",
+   "aliases": [
+    "Os. Leśniczówka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan (28.12.2026-29.01.2027) opisuje trasy głównie nazwiskami rodzin i placami (przysiółkami), bez numerów domów; wpisano tylko nazwane ulice i place odpowiadające ulicom w Cięcinie, jako całe ulice.",
+  "Trasy w Węgierskiej Górce (Kościuszki, Zielona, Zielona Górna, Wyzwolenia, Os. Wyzwolenia, Os. XX-lecia, Nad Sołą, Wyspiańskiego, Fabryczna, Przemysłowa, Kopernika, Partyzantów, Obrońców Węgierskiej Górki, Kpt. Semika, Kpr. Tomaszka, Polna, Parkowa, Plażowa, Masztowa, Kamienna, Stawowa, Nad Stawem, Podczerwieniec, Kolonia) pominięto - brak tej miejscowości w danych.",
+  "Kolejowa (2.01) i Słoneczna (16.01) mogą dotyczyć ulic w Węgierskiej Górce, a nie w Cięcinie.",
+  "Graniczna: 28.12 \"pod torem\", 18.01 \"nad torem do ul. Prostej\"; Niepodległości: 8.01 \"od torów w stronę Cięciny\", 26.01 \"od torów w stronę Wieprza\" - podano oba terminy dla całej ulicy.",
+  "Zacisze: 7.01 nr 23, 9.01 i 16.01 bez podziału; 3 Maja: 13.01 i 27.01 bez podziału.",
+  "Św. Katarzyny, Kowali, Biegunów, Fabisiów - trasy opisane od/do rodzin; przyjęto całe ulice.",
+  "\"Os. Leśniczówka\" (28.01) przypisano do ul. Nad Leśniczówką."
+ ]
+}

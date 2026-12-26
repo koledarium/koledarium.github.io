@@ -1,0 +1,179 @@
+{
+ "id": "48",
+ "parish": "Parafia pw. Świętego Stanisława Kostki",
+ "source": "https://niskowa.pl/informacje/2026/12/wizyta-duszpasterska-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-17"
+ },
+ "streets": [
+  {
+   "name": "Biczyce Dolne",
+   "locality": "",
+   "city": "Biczyce Dolne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "from": 306,
+     "to": 317
+    }
+   ]
+  },
+  {
+   "name": "Niskowa",
+   "locality": "",
+   "city": "Niskowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Chełmiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Chełmiec",
+   "aliases": [
+    "Biczyce Dolne ul. Graniczna"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje osiedla i nazwiska rodzin, bez numerów domów - dla Biczyc Dolnych i Niskowej podano wszystkie dni kolędy w danej wsi.",
+  "Biczyce Dolne: 13.01 Nowe Osiedle nr 306-317; 15.01 nr od 331 oraz Osiedle za szkołą; 16.01 od nr 265 (domy za rzeką).",
+  "Niskowa: 6.01 tylko Siostry Zmartwychwstanki; 14.01 Nowe Osiedle; 16.01 Osiedle Srebrne.",
+  "ul. Łączna: 7.01 domy przy obwodnicy od strony kościoła (nr 51 do 34F i 56), 9.01 po drugiej stronie obwodnicy od strony Gaju.",
+  "ul. Graniczna (Biczyce Dolne) - przypisano do ul. Granicznej w Chełmcu."
+ ]
+}

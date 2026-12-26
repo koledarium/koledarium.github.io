@@ -1,0 +1,1811 @@
+{
+ "id": "bz-swietego-michala-archaniola-lesna",
+ "parish": "Parafia Świętego Michała Archanioła – Leśna",
+ "source": "https://parafialesna.com/2026/11/koleda-odwiedziny-duszpasterskie-plan-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-20"
+ },
+ "streets": [
+  {
+   "name": "Śliwkowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Jadwigi Śląskiej",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "aliases": [
+    "Św. Jadwigi Śl."
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 2,
+     "to": 8,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-27",
+     "from": 12,
+     "to": 32,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 34,
+     "to": 46,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 52,
+     "to": 66,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 68,
+     "to": 82,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 90,
+     "to": 102,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 106,
+     "to": 124,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 177,
+     "to": 189,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 139,
+     "to": 171,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 51,
+     "to": 137,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 49,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Daglezjowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miłorzębowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnoliowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mirabelowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzoskwiniowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabłoniowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzoskwiniowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Limbowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 3,
+     "to": 41,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 43,
+     "to": 79,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 4,
+     "to": 38,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-03",
+     "from": 40,
+     "to": 128,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 93,
+     "to": 155,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Radziechowy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łukowa",
+   "locality": "",
+   "city": "Radziechowy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młodych",
+   "locality": "",
+   "city": "Radziechowy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Radziechowy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morenowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bazaltowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marmurowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chromowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bursztynowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 8,
+     "to": 10
+    },
+    {
+     "date": "2027-01-05",
+     "from": 11,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Maciejków",
+   "locality": "",
+   "city": "Radziechowy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Radziechowy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koralowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lazurytu",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Neonowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aksamitki",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Michała Archanioła",
+   "locality": "",
+   "city": "Leśna",
+   "aliases": [
+    "Św. Michała Arch."
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 23,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 25,
+     "to": 33,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 35,
+     "to": 41,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 43,
+     "to": 53,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 65,
+     "to": 77,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 55,
+     "to": 63,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 79,
+     "to": 89,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 91,
+     "to": 111,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 115,
+     "to": 129,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 2,
+     "to": 22,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 26,
+     "to": 46,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 48,
+     "to": 58,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 62,
+     "to": 80,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 84,
+     "to": 138,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 142,
+     "to": 146,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 131,
+     "to": 141,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 147,
+     "to": 159,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "163",
+      "167"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 173,
+     "to": 183,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 193,
+     "to": 197,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 182,
+     "to": 192,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 174,
+     "to": 178,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 150,
+     "to": 170,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Opalowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turkusowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolomitowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Albitowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Apatytowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szafirowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 92,
+     "to": 102,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 59,
+     "to": 67,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 118,
+     "to": 152,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 87,
+     "to": 97,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Krokusowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Irysowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczyka",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Groszkowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fuksji",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malwy",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Goździkowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stokrotki",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Storczykowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Frezjowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "from": 1,
+     "to": 999,
+     "parity": "odd",
+     "date": "2027-01-09"
+    },
+    {
+     "from": 2,
+     "to": 998,
+     "parity": "even",
+     "date": "2027-01-10"
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piwonii",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niezapominajki",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łubinowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hiacyntowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kardynała Macharskiego",
+   "locality": "",
+   "city": "Leśna",
+   "aliases": [
+    "kard. Macharskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koniczyny",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasnoty",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maciejki",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bratkowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żonkilowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołkowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mlecza",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cykorii",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaczeńcowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sasanki",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barwinka",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Astrowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Borach",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Migdałowca",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dereniowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hibiskusowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Andrzeja Boboli",
+   "locality": "",
+   "city": "Leśna",
+   "aliases": [
+    "Św. Andrzeja Boboli"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lilakowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawinowa",
+   "locality": "",
+   "city": "Leśna",
+   "aliases": [
+    "Żurawionwa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarninowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morwy",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złotliny",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiązowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wawrzynka",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żylistka",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Agrestowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Daliowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "from": 1,
+     "to": 999,
+     "parity": "odd",
+     "date": "2027-01-16"
+    },
+    {
+     "from": 2,
+     "to": 998,
+     "parity": "even",
+     "date": "2027-01-20"
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "from": 1,
+     "to": 999,
+     "parity": "odd",
+     "date": "2027-01-16"
+    },
+    {
+     "from": 2,
+     "to": 998,
+     "parity": "even",
+     "date": "2027-01-20"
+    }
+   ]
+  },
+  {
+   "name": "Borówkowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aroniowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Azaliowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berberysowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kameliowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukszpanowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śnieguliczki",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porzeczkowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Forsycji",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hortensji",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzewuszki",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żarnowca",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różanecznika",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czeremchowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pigwowa",
+   "locality": "",
+   "city": "Leśna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Alberta",
+   "locality": "",
+   "city": "Leśna",
+   "aliases": [
+    "Św. Alberta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mahoniowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oliwkowa",
+   "locality": "",
+   "city": "Sienna (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zakresy numerów Św. Jadwigi Śl., Św. Michała Arch. i Widokowej (Twardorzeczka) z końcami tej samej parzystości przyjęto jako jedną stronę ulicy.",
+  "Widokowa (Twardorzeczka) 81-91 nie wymieniono w planie; Św. Michała Arch. 24, 60, 82, 140, 148, 160-168, 171, 184-191 również.",
+  "Ulice Radziechów (Słoneczna, Łukowa, Młodych, Różana, Maciejków, Osiedlowa) - przyjęto całe ulice, choć zapewne chodzi tylko o część domów należących do parafii.",
+  "Brzoskwiniowa i Łączna - wpisano w Leśnej i w Siennej (\"Leśna / Sienna\")."
+ ]
+}

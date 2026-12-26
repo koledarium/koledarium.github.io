@@ -1,0 +1,297 @@
+{
+ "id": "397",
+ "parish": "Parafia pw. Nawiedzenia Najświętszej Maryi Panny",
+ "source": "https://sanktuariumtuchow.pl/2026/12/wizyta-duszpasterska-w-parafii-naw-nmp-w-tuchowie-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Władysława Drelicharza",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Drelicharza"
+   ]
+  },
+  {
+   "name": "Pułkownika Józefa Młyńca",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Młyńca"
+   ]
+  },
+  {
+   "name": "Kapitana Antoniego Stawarza",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Stawarza"
+   ]
+  },
+  {
+   "name": "Wysoka",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedmieście Górne",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Górne Przedmieście"
+   ]
+  },
+  {
+   "name": "Karwodrza",
+   "locality": "",
+   "city": "Karwodrza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zabłędza",
+   "locality": "",
+   "city": "Zabłędza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zabłędza",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapelmistrza Kazimierza Wrony",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnowska",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadziei",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warzywna",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biskupa Leona Wałęgi",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Biskupa Wałęgi"
+   ]
+  },
+  {
+   "name": "Świętego Józefa",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Józefa"
+   ]
+  },
+  {
+   "name": "Ryglicka",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kielanowice",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bistuszowa",
+   "locality": "",
+   "city": "Bistuszowa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wołowa",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Daleka",
+   "locality": "",
+   "city": "Tuchów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony (np. Długa I-IV, Partyzantów I-III) z zakresami od rodziny do rodziny, bez numerów domów",
+  "ul. Partyzantów: 27.12 rejon III, 29.12 rejony I i II oraz Partyzantów i Wałęgi; ul. Graniczna: 27.12 razem z Wysoką, 29.12 osobny rejon",
+  "Kielanowice - część Tuchowa bez osobnych adresów w danych",
+  "Opublikowano plan do 30.12"
+ ]
+}

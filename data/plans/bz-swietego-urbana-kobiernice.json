@@ -1,0 +1,262 @@
+{
+ "id": "bz-swietego-urbana-kobiernice",
+ "parish": "Parafia Świętego Urbana – Kobiernice",
+ "source": "https://parafia-kobiernice.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Wołek",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieszczyńsko",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Handlowa",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tradycyjna",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piesza",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kęcka",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solna",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zastruzie",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawieźnica",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Zakosik",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamoście",
+   "locality": "",
+   "city": "Kobiernice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje na razie dni 28.12-9.01.",
+  "Rejony opisane nazwiskami: Wołek cz. I i II (2.01, 28.12) - przypisano ul. Wołek w całości; Kamieniec cz. I bez ul. Wiśniowej i Ogrodowej (30.12) - przypisano ul. Kamieniec; Gadowce cz. II 'od ul. Kęcka 26 do P. Marszałek' (5.01) - przypisano całą ul. Kęcką.",
+  "Bez przypisania: Gadowce cz. I (30.12), Podgrodzie (4.01), Blok Mały (7.01).",
+  "Sportowa cz. I i II (9.01 i 8.01) oraz Parkowa (28.12 'od szkoły do dworku', 9.01) - całe ulice w obu dniach. Zawieźnica cz. I 'do 14 c' - przyjęto nr 1-14."
+ ]
+}

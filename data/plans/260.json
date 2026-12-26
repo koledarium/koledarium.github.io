@@ -1,0 +1,71 @@
+{
+ "id": "260",
+ "parish": "Parafia pw. Imienia Najświętszej Maryi Panny",
+ "source": "http://www.parafia-olszyny-kwojnicza.eu/index.php?p=1_4_Og-oszenia-Parafialne",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-06"
+ },
+ "streets": [
+  {
+   "name": "Olszyny",
+   "locality": "",
+   "city": "Olszyny (gm. Wojnicz)",
+   "aliases": [
+    "Szkodna Północna",
+    "Niwiny",
+    "Jeziórki",
+    "Równie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sukmanie",
+   "locality": "",
+   "city": "Sukmanie",
+   "aliases": [
+    "Sukmanie Górne"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają części wsi i nazwiska rodzin, bez numerów domów: 28.12 Szkodna Północna; 29.12 Sukmanie Górne; 30.12 i 02.01 Niwiny, Jeziórki; 03.01 Domy koło Rzeki; 04-06.01 Olszyny Równie.",
+  "Niwiny, Jeziórki i Domy koło Rzeki przypisano do Olszyn."
+ ]
+}

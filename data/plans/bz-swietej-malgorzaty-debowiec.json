@@ -1,0 +1,456 @@
+{
+ "id": "bz-swietej-malgorzaty-debowiec",
+ "parish": "Parafia Świętej Małgorzaty – Dębowiec",
+ "source": "https://www.debowiec.wiara.org.pl/aktualnosci,i4.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-26"
+ },
+ "streets": [
+  {
+   "name": "Żniwna",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 14
+    },
+    {
+     "date": "2026-12-29",
+     "from": 24,
+     "to": 85
+    }
+   ]
+  },
+  {
+   "name": "Katowicka",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 63,
+     "to": 92
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 5,
+     "to": 42
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "46"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "41"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 5,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 3,
+     "to": 48
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Kostkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "from": 9,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "name": "Samlowiec",
+   "locality": "",
+   "city": "Kostkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 25,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skoczowska",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "7",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 6,
+     "to": 41
+    },
+    {
+     "date": "2027-01-15",
+     "from": 55,
+     "to": 105
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 70
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 24,
+     "to": 51
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "46"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 87,
+     "to": 119
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "81"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "from": 70,
+     "to": 88
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "67",
+      "65",
+      "59",
+      "61",
+      "55",
+      "53"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 7,
+     "to": 49
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Herstówki",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 10,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Dębowiec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "from": 47,
+     "to": 102
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowiecka",
+   "locality": "",
+   "city": "Kostkowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 7,
+     "to": 77
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Kostkowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Kostkowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "from": 5,
+     "to": 48
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zakresy numerów (np. \"Katowicka 92-63\") przyjęto jako wszystkie numery w przedziale, bez podziału na strony.",
+  "Data \"09 styczeń 2026 r. - sobota\" to literówka - przyjęto 9.01.2027 (sobota).",
+  "\"Lipowa (część)\" 28.12 - nie wiadomo która część, wpisano całą ulicę; dodatkowo Lipowa 41 30.12.",
+  "\"Polna – dokończenie\" 12.01 i \"Rajska – dokończenie\" 25.01 - wpisano całe ulice obok zakresów z 11.01 i 15/22.01.",
+  "\"Rzeczna ( część -14, 16 Kostkowice)\" 30.12 odczytano jako Rzeczna 14 i 16 w Kostkowicach; \"Samlowiec od nr 25\" jako ul. Samlowiec w Kostkowicach od nr 25.",
+  "Cieszyńska 46 (16.01) - blok, klatki I i II."
+ ]
+}

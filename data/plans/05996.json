@@ -1,0 +1,215 @@
+{
+ "id": "05996",
+ "parish": "Parafia pw. Miłosierdzia Bożego",
+ "source": "https://milosierdzie.brzesko.net.pl/parafia/ogloszenia",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Jacka Malczewskiego",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Malczewskiego"
+   ]
+  },
+  {
+   "name": "Artura Grottgera",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grottgera"
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "3A",
+      "5A"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3A",
+      "5A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Letnia",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosynierów",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elektryczna",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Reja"
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Kossaka",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kossaka"
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Harmonogram tylko na najbliższe dni (do 4.01.2027); w tym roku kolęda w rejonach 3, 4, 7, 8, 9, 10 (na zachód od ul. Czarnowiejskiej i Jasnej), pozostali na Msze kolędowe.",
+  "Wiejska: od basenu do skrzyżowania (lewa strona) - numery nieznane.",
+  "Królowej Jadwigi: bloki 3A i 5A 28.12, domy prywatne 29.12."
+ ]
+}

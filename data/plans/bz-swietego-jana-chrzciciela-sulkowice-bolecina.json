@@ -1,0 +1,88 @@
+{
+ "id": "bz-swietego-jana-chrzciciela-sulkowice-bolecina",
+ "parish": "Parafia Świętego Jana Chrzciciela – Sułkowice-Bolęcina",
+ "source": "https://parafia.bolecina.pl/ogloszenia-parafialne-2026-12-20/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Racławicka",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nawieśnicka",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Farmerska",
+   "locality": "",
+   "city": "Sułkowice (gm. Andrychów)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rodziny (od ... do ...), nie numery domów; ul. Racławicka rozłożona na 28.12, 31.12, 2.01 i 4.01, ul. Wspólna na 29 i 30.12.",
+  "W ogłoszeniu data 2.01.2016 - przyjęto sobotę 2.01.2027; 'w poniedziałek' po niej przyjęto jako 4.01.2027.",
+  "Opublikowano plan do 4.01.2027; dalsze dni w kolejnych ogłoszeniach."
+ ]
+}

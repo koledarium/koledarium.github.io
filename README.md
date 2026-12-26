@@ -2,9 +2,11 @@
 
 Prosta strona: wpisujesz adres (z podpowiedziami z listy) i widzisz, kiedy
 dotrze do Ciebie wizyta duszpasterska (kolęda). Strona obejmuje adresy
-całej Archidiecezji Krakowskiej. Plany kolędy są przepisane dla 44 parafii
-Krakowa; dla pozostałych parafii strona mówi, czy parafia ma stronę WWW
-i czy opublikowała plan na sezon 2026/2027.
+Archidiecezji Krakowskiej oraz diecezji tarnowskiej i bielsko-żywieckiej
+(1123 parafie). Plany kolędy są przepisane dla 425 parafii; dla pozostałych
+strona mówi, czy parafia ma stronę WWW i czy opublikowała plan na sezon
+2026/2027. Gdy adres może należeć do kilku parafii, a żadna nie ma go
+w planie, strona wymienia te parafie z odnośnikami do ich stron.
 
 ## Uruchomienie lokalne
 
@@ -30,11 +32,22 @@ npm test
   miasto lub wieś (z `tools/cities.json`, ustalane skryptem
   `tools/resolve_cities.py`). Budowany skryptem `tools/build_krakow.py`.
 - `data/places.json` i `data/places/<miejscowość>.json` – adresy reszty
-  Archidiecezji Krakowskiej z OpenStreetMap, budowane skryptem
-  `tools/build_region.py` (potrzebuje `pip install osmium shapely`).
+  obszaru z OpenStreetMap, budowane skryptem `tools/build_region.py`
+  (potrzebuje `pip install osmium shapely`) z wyciągów Geofabrik dla
+  województw małopolskiego, śląskiego i podkarpackiego:
+
+  ```bash
+  python3 tools/build_region.py malopolskie.osm.pbf slaskie-latest.osm.pbf \
+      podkarpackie-latest.osm.pbf --osm-date 2026-12-24
+  ```
+
   `places.json` to lekki indeks ulic wczytywany na starcie (z liczbą
   adresów); numery domów każdej miejscowości są w osobnym pliku, który
   strona doczytuje dopiero wtedy, gdy wpisany adres go potrzebuje.
+- `data/territory.json` – terytoria parafii diecezji tarnowskiej
+  i bielsko-żywieckiej, które nie mają granic w OSM: miejscowości i ulice
+  (z zakresami numerów) przypisane do parafii. Czyta go tylko
+  `tools/build_region.py`.
 - `data/parishes.json` – parafie: strona WWW, podstrona z kolędą, status
   i ewentualny plik z planem. Statusy: `plan_published` (plan opublikowany;
   bez przepisanego pliku okienko odsyła na stronę parafii),
@@ -46,9 +59,21 @@ npm test
   miejscowości. Wpis z polem `city` dotyczy tylko tej miejscowości (wpis
   bez nazwy ulicy obejmuje całą miejscowość). Założenia przy
   przepisywaniu są w polu `uncertain` każdego planu.
+- `data/plans.json` – wszystkie plany w jednym pliku, który wczytuje
+  strona. Po zmianie planów trzeba go odbudować:
+  `python3 tools/bundle_plans.py`.
 - `tools/fetch_pages.py` – pobiera strony parafii (wraz z podstronami
   i plikami PDF lub obrazkami o kolędzie) do lokalnego katalogu i wycina
   z nich fragmenty o kolędzie, żeby plany przepisywać z kopii lokalnej.
+  Wykrywa zmiany: po pobraniu zapisuje w `to_analyze.json` tylko parafie,
+  których fragmenty o kolędzie lub pliki z planem zmieniły się od ostatniej
+  analizy. Pozostałych nie trzeba czytać ponownie.
+
+  ```bash
+  python3 tools/fetch_pages.py --list data/parishes.json --out strony
+  # przepisz plany parafii wymienionych w strony/to_analyze.json, potem:
+  python3 tools/fetch_pages.py --out strony --mark-analyzed ID [ID ...]
+  ```
 
 Adresy na liście podpowiedzi mają postać „ulica numer, dzielnica, Kraków”,
 a poza Krakowem „ulica numer, przysiółek, wieś”. Miejscowości o tej samej

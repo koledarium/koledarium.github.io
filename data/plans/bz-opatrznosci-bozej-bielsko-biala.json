@@ -1,0 +1,1114 @@
+{
+ "id": "bz-opatrznosci-bozej-bielsko-biala",
+ "parish": "Parafia Opatrzności Bożej – Bielsko-Biała",
+ "source": "https://opatrznoscbielsko.pl/plan-koledy-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-31"
+ },
+ "streets": [
+  {
+   "name": "Kierowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "10",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Bogusławskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 16
+    }
+   ],
+   "aliases": [
+    "Bogusławskiego"
+   ]
+  },
+  {
+   "name": "Stefanii Sempołowskiej",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 8,
+     "to": 48
+    }
+   ],
+   "aliases": [
+    "Sempołowskiej"
+   ]
+  },
+  {
+   "name": "Astrów",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starostów Lipnickich",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Bema",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bema"
+   ]
+  },
+  {
+   "name": "Xawerego Dunikowskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dunikowskiego"
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 29,
+     "to": 64
+    },
+    {
+     "date": "2027-01-02",
+     "from": 19,
+     "to": 26
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "4"
+     ]
+    }
+   ],
+   "aliases": [
+    "Broniewskiego"
+   ]
+  },
+  {
+   "name": "Tadeusza Rychlińskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "20",
+      "22",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "24"
+     ]
+    }
+   ],
+   "aliases": [
+    "Rychlińskiego"
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "37",
+      "39",
+      "45",
+      "47",
+      "49",
+      "64",
+      "64a",
+      "66",
+      "74",
+      "29",
+      "31",
+      "33",
+      "35",
+      "42",
+      "44",
+      "46",
+      "46a",
+      "48",
+      "50",
+      "59",
+      "61",
+      "63",
+      "63b",
+      "65",
+      "65b",
+      "76",
+      "78",
+      "30",
+      "32",
+      "34"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 51,
+     "to": 58
+    },
+    {
+     "date": "2027-01-02",
+     "from": 80,
+     "to": 90
+    },
+    {
+     "date": "2027-01-02",
+     "from": 19,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Plac Ratuszowy",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "pl. Ratuszowy"
+   ]
+  },
+  {
+   "name": "Ratuszowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 3,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Opatrzności Bożej",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "pl. Opatrzności Bożej"
+   ]
+  },
+  {
+   "name": "Bohaterów Westerplatte",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pułkownika Stanisława Dąbka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dąbka"
+   ]
+  },
+  {
+   "name": "Towarzystwa Szkoły Ludowej",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Mieczysława Boruty-Spiechowicza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 16,
+     "to": 999
+    }
+   ],
+   "aliases": [
+    "Gen. Boruty–Spiechowicza"
+   ]
+  },
+  {
+   "name": "Teodora Tomasza Jeża",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jeża"
+   ]
+  },
+  {
+   "name": "Towarowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antoniego Czechowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czechowa"
+   ]
+  },
+  {
+   "name": "Marii Skłodowskiej-Curie",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Skłodowskiej"
+   ]
+  },
+  {
+   "name": "Joachima Lelewela",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lelewela"
+   ]
+  },
+  {
+   "name": "Wladysława Łokietka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Łokietka"
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Tuwima"
+   ]
+  },
+  {
+   "name": "Gabrieli Zapolskiej",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zapolskiej"
+   ]
+  },
+  {
+   "name": "Akademii Umiejętności",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romana Dmowskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "7",
+      "12",
+      "14",
+      "16"
+     ]
+    }
+   ],
+   "aliases": [
+    "Dmowskiego"
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "28",
+      "28a",
+      "22",
+      "25",
+      "20",
+      "21",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 6,
+     "to": 17
+    },
+    {
+     "date": "2027-01-09",
+     "from": 30,
+     "to": 45
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "68",
+      "70"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "from": 46,
+     "to": 67
+    }
+   ]
+  },
+  {
+   "name": "Plac Wolności",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Wojska Polskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "14",
+      "14a",
+      "16",
+      "18",
+      "18a"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "47"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczyńska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "13",
+      "13a",
+      "13b",
+      "15",
+      "17",
+      "17a",
+      "17b",
+      "17c"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Michaiła Lermontowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 4,
+     "to": 999
+    }
+   ],
+   "aliases": [
+    "Lermontowa"
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piekarska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głęboka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konfederatów Barskich",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Staszica",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Staszica"
+   ]
+  },
+  {
+   "name": "Łukowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Stojałowskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Stojałowskiego"
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wschodnia",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "from": 2,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 6,
+     "to": 67
+    }
+   ]
+  },
+  {
+   "name": "Giuseppe Garibaldiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Garibaldiego"
+   ]
+  },
+  {
+   "name": "Władysława Jagiełły",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jagiełły"
+   ]
+  },
+  {
+   "name": "Komorowicka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 74,
+     "to": 94
+    },
+    {
+     "date": "2027-01-22",
+     "from": 3,
+     "to": 26
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "32",
+      "34",
+      "31"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "from": 37,
+     "to": 70
+    }
+   ]
+  },
+  {
+   "name": "Żywiecka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyniarska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Piłsudskiego"
+   ]
+  },
+  {
+   "name": "PCK",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Milusińskich",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipnicka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "15",
+      "17",
+      "19",
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "from": 66,
+     "to": 76
+    },
+    {
+     "date": "2027-01-25",
+     "from": 3,
+     "to": 14
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "16",
+      "18",
+      "24",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "36",
+      "38",
+      "78"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "from": 40,
+     "to": 64
+    }
+   ]
+  },
+  {
+   "name": "Józefa Poniatowskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Poniatowskiego"
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gałczyńskiego"
+   ]
+  },
+  {
+   "name": "Jana Karola Chodkiewicza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chodkiewicza"
+   ]
+  },
+  {
+   "name": "Dworkowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Jana Paderewskiego",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paderewskiego"
+   ]
+  },
+  {
+   "name": "Energetyków",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młodości",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "8"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Broniewskiego: domy prywatne od elektrociepłowni (64-29) przyjęto jako numery 29-64; Rychlińskiego domy prywatne jako numery poza blokami 20-30.",
+  "Legionów „od poczty” - przyjęto całą ulicę.",
+  "W planie data „20 stycznia 2026 r. środa” - przyjęto 20.01.2027."
+ ]
+}

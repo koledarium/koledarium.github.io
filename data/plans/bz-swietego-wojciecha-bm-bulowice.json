@@ -1,0 +1,610 @@
+{
+ "id": "bz-swietego-wojciecha-bm-bulowice",
+ "parish": "Parafia Świętego Wojciecha Biskupa i Męczennika – Bulowice",
+ "source": "https://www.bulowice.wiara.org.pl/uploaded/PLAN%20ODWIEDZIN%20DUSZPASTERSKICh%202027.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Olszyny",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Północna",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 18,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 71,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 24,
+     "to": 56,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 73,
+     "to": 113,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębina",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 5,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 36,
+     "to": 80,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 37,
+     "to": 65,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Czaniecka",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potokowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Droga",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 224,
+     "to": 302,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 146,
+     "to": 222,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 111,
+     "to": 189,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 191,
+     "to": 249,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 2,
+     "to": 76,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 78,
+     "to": 144,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 3,
+     "to": 109,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Wojciecha",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błogosławionej Siostry Faustyny",
+   "locality": "",
+   "city": "Bulowice",
+   "aliases": [
+    "bł. Faustyny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 4,
+     "to": 116,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 118,
+     "to": 234,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 153,
+     "to": 239,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 245,
+     "to": 307,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 3,
+     "to": 65,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 75,
+     "to": 121,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Roczyńska",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana Kantego",
+   "locality": "",
+   "city": "Bulowice",
+   "aliases": [
+    "Jana Kantego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Brzegiem",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 81,
+     "to": 159,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 161,
+     "to": 191,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 56,
+     "to": 176,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 4,
+     "to": 54,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 75,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Skotnica",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 4,
+     "to": 80,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 1,
+     "to": 63,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 82,
+     "to": 108,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 65,
+     "to": 141,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witkowska",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tunelowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalista",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórze",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łukowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bulowska",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Brata Alberta",
+   "locality": "",
+   "city": "Bulowice",
+   "aliases": [
+    "Św. Brata Alberta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Bulowice",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "30.01.2027 - kolęda dodatkowa według ustaleń (bez adresów).",
+  "Numery spoza zakresów podanych w planie (np. Bielska nieparzyste 67-73, 123-151, Krakowska 77-79) nie mają daty."
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "230",
+ "parish": "Parafia pw. Siedmiu Boleści Najświętszej Maryi Panny",
+ "source": "https://parafianieczajna.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Nieczajna Dolna",
+   "locality": "",
+   "city": "Nieczajna Dolna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nieczajna Górna",
+   "locality": "",
+   "city": "Nieczajna Górna",
+   "aliases": [
+    "w kierunku Radgoszczy",
+    "Kaczówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Nieczajna Dolna: 28.12 od rodziny Frąców do rodziny Kupców, 29.12 dalszy ciąg w kierunku kościoła - bez numerów, podano oba dni.",
+  "30.12: od cmentarza w kierunku Radgoszczy (obie strony drogi od kościoła) łącznie z Kaczówką - przypisano do Nieczajnej Górnej; części wsi nieokreślone numerami.",
+  "Porządek tylko na 28-30.12.2026; dalszy zostanie ogłoszony później."
+ ]
+}

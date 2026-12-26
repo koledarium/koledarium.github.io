@@ -1,0 +1,185 @@
+{
+ "id": "06211",
+ "parish": "Parafia pw. Narodzenia Najświętszej Maryi Panny",
+ "source": "https://www.sanktuariumokulice.pl/program-koledy---wizyty-duszpasterskiej-2026-2027-",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Dąbrówka",
+   "locality": "",
+   "city": "Dąbrówka (gm. Rzezawa)",
+   "aliases": [
+    "Dąbrówka Obszar",
+    "Dąbrówka Podbłonie",
+    "Dąbrówka Wieś"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radziejów",
+   "locality": "",
+   "city": "Radziejów",
+   "aliases": [
+    "Bratucice Radziejów"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bratucice",
+   "locality": "",
+   "city": "Bratucice",
+   "aliases": [
+    "Bratucice Wieś",
+    "Bratucice Górka",
+    "Bratucice Mole"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Buczków",
+   "locality": "",
+   "city": "Buczków",
+   "aliases": [
+    "Buczków – Kąty"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zatoka",
+   "locality": "",
+   "city": "Zatoka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębina",
+   "locality": "",
+   "city": "Dębina (gm. Rzezawa)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogucice",
+   "locality": "",
+   "city": "Bogucice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okulice",
+   "locality": "",
+   "city": "Okulice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Harmonogram podaje rejony i nazwiska, bez numerów domów; miejscowość oznaczono całą na każdy dzień, w którym występuje.",
+  "Dąbrówka: 28.12 Obszar; 30.12 od p. Szkolik w str. Borku; 04.01 Podbłonie; 09.01, 11.01; 12.01 od bloku w stronę skrzyżowania; 13.01 Wieś. Bratucice: 28.12 Radziejów; 29.12 Wieś; 02.01 do Ochronki; 04.01 Górka; 11.01 Mole. Buczków: 29.12 Kąty; 02.01 od Bucza; 12.01 dokończenie.",
+  "Dębina: 05.01 Ratusz do mostu; 07.01 od Podzatoki; 08.01 lewa strona w str. Okulic; 16.01 od mostu, prawa strona. Okulice: 07.01 od Ochronki Sióstr; 08.01 w str. Uścia; 09.01 od szkoły w str. Dębiny i Bogucic. Zatoka 30.12, Bogucice 05.01 (całe)."
+ ]
+}

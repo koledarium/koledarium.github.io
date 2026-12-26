@@ -1,0 +1,1019 @@
+{
+ "id": "bz-swietej-barbary-czechowice-dziedzice",
+ "parish": "Parafia Świętej Barbary – Czechowice-Dziedzice",
+ "source": "https://www.czechowice-barbara.wiara.org.pl/aktualnosci/koleda-2026-2027.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-11-29",
+  "to": "2027-02-13"
+ },
+ "streets": [
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-04",
+     "numbers": [
+      "20",
+      "22",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "20",
+      "22",
+      "24",
+      "26",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "numbers": [
+      "9",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Krzanowskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Krzanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-04",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "5",
+      "6",
+      "8",
+      "9",
+      "12",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "12",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węglowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "numbers": [
+      "71",
+      "77",
+      "79",
+      "73",
+      "75"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "numbers": [
+      "67",
+      "69"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "67",
+      "69",
+      "71",
+      "73",
+      "75",
+      "77",
+      "79"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Traugutta"
+   ],
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "numbers": [
+      "28"
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "22",
+      "24",
+      "26",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "numbers": [
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nad Białką",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "numbers": [
+      "1D"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1D",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "17",
+      "19",
+      "21",
+      "23",
+      "25"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "10",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "17",
+      "19",
+      "21",
+      "23",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Agrestowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Świętej Barbary",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Św. Barbary"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porzeczkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Truskawkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "15",
+      "17",
+      "19",
+      "21"
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "numbers": [
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kolonia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "numbers": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Działkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liszki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hoża",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Gałczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Lompy",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Lompy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Witkiewicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Witkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Wybickiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Wybickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Okrzei",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Okrzei"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bajeczna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Rumana",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Rumana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jacka Malczewskiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Malczewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Orkana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żużlowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Sofków",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "numbers": [
+      "2",
+      "4",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-01",
+     "from": 1,
+     "to": 53
+    },
+    {
+     "date": "2027-02-01",
+     "from": 79,
+     "to": 117
+    },
+    {
+     "date": "2027-02-09",
+     "numbers": [
+      "38",
+      "36",
+      "34"
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "numbers": [
+      "50"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-01",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-02-07",
+     "numbers": [
+      "9",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "numbers": [
+      "13",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-04",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-02-05",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowicka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczysława Michałowicza",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Michałowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-02-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Brzechwy",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Brzechwy"
+   ],
+   "visits": [
+    {
+     "date": "2027-02-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Staffa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Staffa"
+   ],
+   "visits": [
+    {
+     "date": "2027-02-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Ligonia",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Ligonia"
+   ],
+   "visits": [
+    {
+     "date": "2027-02-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michała Drzymały",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Drzymały"
+   ],
+   "visits": [
+    {
+     "date": "2027-02-08",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-02-11",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Gościnna",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przejściowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Wysockiego",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Wysockiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-02-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Kasprzaka",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "aliases": [
+    "Kasprzaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-02-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pionkowa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaniowska",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karolinki",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równa",
+   "locality": "",
+   "city": "Czechowice-Dziedzice",
+   "visits": [
+    {
+     "date": "2027-02-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Numery w nawiasach przy blokach (np. Traugutta 26 (1-60)) to numery mieszkań; dzień dzielony na dwie grupy.",
+  "'Niska zabudowa' przypisana do wszystkich domów ulicy poza blokami wymienionymi osobno.",
+  "Kolonia I-V rząd - numery domów w rzędach.",
+  "'Nad Białką - Ogrody' (12.02) przypisano do pozostałych domów ulicy Nad Białką.",
+  "Górnicza: pozostałe numery nie są wymienione w planie.",
+  "10.02 - kolędy przeniesione na 9 i 11.02; 14.02 kolęda dodatkowa.",
+  "Traugutta 28 - mieszkania 1-60 i 61-111 odwiedzane tego samego dnia (29.11)."
+ ]
+}

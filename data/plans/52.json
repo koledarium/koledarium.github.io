@@ -1,0 +1,703 @@
+{
+ "id": "52",
+ "parish": "Parafia pw. Pana Jezusa Miłosiernego i Świętego Andrzeja Apostoła",
+ "source": "https://parafiaciezkowice.pl/aktualnosci/program-wizyty-duszpasterskiej-29-12-2026-13-01-2027/23",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Ostrusza",
+   "locality": "",
+   "city": "Ostrusza",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 135
+    },
+    {
+     "date": "2026-12-29",
+     "from": 156,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-04",
+     "from": 136,
+     "to": 155
+    }
+   ]
+  },
+  {
+   "name": "Bogoniowice",
+   "locality": "",
+   "city": "Bogoniowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogoniowice",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tysiąclecia",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zborowice",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wydymaj",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łuczkiewiczów",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janiny Masiuk",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Masiuk"
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jastrzębska",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Stoku",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potokowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Andrzeja",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Andrzeja"
+   ]
+  },
+  {
+   "name": "Spadzista",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Masarska",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "św. Floriana"
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Batorego"
+   ]
+  },
+  {
+   "name": "Batorego",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "3-Maja"
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jacka Michalika",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Michalika"
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paderewskiego"
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błotna",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdzisława Bossowskiego",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bossowskiego"
+   ]
+  },
+  {
+   "name": "Władysława Góreckiego",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Góreckiego"
+   ]
+  },
+  {
+   "name": "Franciszka Dziubana",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dziubana"
+   ]
+  },
+  {
+   "name": "Tarnowska",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krynicka",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieszki",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawiska",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczytowa",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Ciężkowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kipszna",
+   "locality": "",
+   "city": "Kipszna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kąśna Dolna",
+   "locality": "",
+   "city": "Kąśna Dolna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tursko",
+   "locality": "",
+   "city": "Tursko",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bogoniowice: 30.12 strona południowa i północna oraz Bugaj cz. I, 4.01 za torami, 9.01 Bugaj cz. II - bez numerów, podano wszystkie dni.",
+  "Kąśna Dolna: tylko część wsi należąca do parafii (Górki 5.01, za przetwórnią i od torów do przetwórni 8.01).",
+  "Duże Przedmieście 5.01 (rozpoczęcie u pp. Gąsiorów) i Dąbrowa 4.01 - ulice nieokreślone.",
+  "Zborowice i Wydymaj 2.01 - plan wymienia je jako początek ul. Tysiąclecia.",
+  "Stawiska 12.01 z przyległymi ulicami - przypisano też Lipową."
+ ]
+}

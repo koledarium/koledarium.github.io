@@ -1,0 +1,878 @@
+{
+ "id": "bz-nmp-krolowej-polski-pogorze",
+ "parish": "Parafia Najświętszej Maryi Panny Królowej Polski – Pogórze",
+ "source": "https://parafiapogorze.pl/plan-odwiedzin-duszpasterskich-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Ogrodników",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworkowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niezapominajki",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baziowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamek",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "50",
+      "44"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 18
+    },
+    {
+     "date": "2027-01-07",
+     "from": 109,
+     "to": 148
+    },
+    {
+     "date": "2027-01-08",
+     "from": 84,
+     "to": 97
+    },
+    {
+     "date": "2027-01-10",
+     "from": 27,
+     "to": 75
+    }
+   ]
+  },
+  {
+   "name": "Zalesie",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 5,
+     "to": 17
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "34",
+      "43",
+      "67",
+      "50",
+      "83",
+      "85",
+      "111",
+      "131",
+      "159"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "163",
+      "191"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sielska",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 6,
+     "to": 25
+    },
+    {
+     "date": "2026-12-28",
+     "from": 51,
+     "to": 59
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letniskowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tokarska",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "190"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "144",
+      "101"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "122",
+      "77"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "143",
+      "149"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "117"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 139,
+     "to": 150
+    },
+    {
+     "date": "2027-01-07",
+     "from": 172,
+     "to": 178
+    },
+    {
+     "date": "2027-01-12",
+     "from": 155,
+     "to": 214
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "16",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Goruszki",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "6",
+      "8",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "name": "Środkowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jesienna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "3",
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 74,
+     "to": 90
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "55",
+      "59"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębina",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "72",
+      "43",
+      "60",
+      "31",
+      "21",
+      "19",
+      "13",
+      "52",
+      "36",
+      "8",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagajnik",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolne Stawy",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrajna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chłodna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Las",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podleśna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dymna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąsiedzka",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "2",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "from": 32,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "name": "Kępki",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "4",
+      "5",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "24",
+      "31",
+      "20",
+      "18",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skarpa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górne Stawy",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskrów",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Gawlasa",
+   "locality": "",
+   "city": "Pogórze",
+   "aliases": [
+    "Ks. St. Gawlasa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wschodnia",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tatarak",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "2",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stary Młyn",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pustki",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grodziecka",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biały Krzyż",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młoda",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zgodna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górecka",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letnia",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pochyła",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księżycowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyjemna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspaniała",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "from": 22,
+     "to": 76
+    },
+    {
+     "date": "2027-01-07",
+     "from": 4,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "name": "Ukryta",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wondolec",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 3,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "name": "Śnieżna",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biegaczy",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krosowa",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "79"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "from": 4,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Dzielowy",
+   "locality": "",
+   "city": "Pogórze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 2,
+     "to": 26
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan w formie skanu tabeli (dwóch księży). Daty 29.12.2025, 30.12.2025 i 21.01.2026 to oczywiste literówki (dni tygodnia zgadzają się z 2026/2027).",
+  "Zakresy numerów (np. Zamek 1-18, Bielska 155-214) przyjęto jako wszystkie numery w przedziale, bez podziału na strony.",
+  "Niejasne opisy pominięto lub uproszczono: Zalesie 30.12 \"prawa strona od p. Romański-Ciepły\" (wpisano tylko podane numery), Bielska 30.12 \"do granicy ze Skoczowem\", Bielska 2.01 \"okolice Przedszkola\", Bielska 5.01 \"p. Dedio\", Zalesie 4.01 \"ul. Młoda do ul. Zalesie 191\" (wpisano nr 163 i 191).",
+  "Dworcowa 2.01 bez numerów - wpisano całą ulicę; Baziowa (27.12 i 3.01) oraz Wierzbowa (5.01 i 9.01 \"cała\") mają po dwa terminy bez podziału.",
+  "Czereśniowa 7.01 (\"Od ul. Czereśniowej\") - przyjęto całą ulicę; Śnieżna 9.01 \"od p. Bączek, Wiśniewski do p. Pochopień\" - cała ulica.",
+  "11.01.2027 kolęda dodatkowa wg zgłoszeń; 21.01.2027 PDPS (dom pomocy społecznej) - bez adresów."
+ ]
+}

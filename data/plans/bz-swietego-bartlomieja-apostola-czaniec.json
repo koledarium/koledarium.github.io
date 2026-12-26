@@ -1,0 +1,989 @@
+{
+ "id": "bz-swietego-bartlomieja-apostola-czaniec",
+ "parish": "Parafia Świętego Bartłomieja – Czaniec",
+ "source": "https://www.parafiaczaniec.pl/parafia/wiadomosci/278-plan-odwiedzin-duszpasterskich-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Błonie",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Macierzankowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bławatków",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cedrowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lazurowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lustrzana",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Literacka",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kęcka",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "from": 3,
+     "to": 25
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "33",
+      "34",
+      "34a",
+      "36",
+      "42",
+      "42a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagonowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kardynała Karola Wojtyły",
+   "locality": "",
+   "city": "Czaniec",
+   "aliases": [
+    "kard. K. Wojtyły"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 115,
+     "to": 151
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "from": 62,
+     "to": 82
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koralowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krokusów",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukietowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bzów",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bratnia",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "from": 3,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Bukowska",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartłomieja",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagłębocze",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 16,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czeremchowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czysta",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kryształowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plenerowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Perłowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "4",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bażantów",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barwna",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braterska",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biwakowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bluszczowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bosmańska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pejzażowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bratków",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lodowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzoskwiniowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cierniowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cytrynowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dogodna",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Czaniec",
+   "aliases": [
+    "Dwór"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dostatnia",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 7,
+     "to": 15,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 5
+    },
+    {
+     "date": "2027-01-19",
+     "from": 2,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagajników",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drzewna",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowska",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzoskwiniowa",
+   "locality": "",
+   "city": "Porąbka (gm. Porąbka)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Korzenna",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Czaniec",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wiele rejonów opisano nazwiskami rodzin bez ulic - nie przypisano: II strona Domaczki (28.12, 2.01, 16.01, 18.01, 20.01), Osiedle Tysiąclecia (29.12, poza ul. Cedrową), Pasionki od p. Dudziak do p. Prus, Cygańskie (4.01, 18.01), Bukowiec Czaniecki (5.01, 8.01), Hurtownia farb (7.01, 8.01), Bukowiec Porąbski Dolny (12.01), Czaniec Górny (12.01, 15.01), Osiedle na Krzyżówce (12.01), Pniaki - Granica (13.01, 14.01), Górnica Bukowska (15.01, 19.01, poza ul. Brzoskwiniową i Brzozową), Górnica Dworska, Gąsiorkówka, Budziany od p. Janosz, Czaniec Dolny od p. Noworyta-Kotlarczyk i od p. Bakalarskich.",
+  "Ulice dzielone na odcinki bez numerów (Beskidzka, Kęcka, Kościelna, Zielona, Leśna, Literacka, Liliowa, Bukowska, Bratnia, Kardynała Karola Wojtyły 5.01 i 9.01, Cierniowa) przypisano w całości do każdej z dat.",
+  "Ul. Kamienna (Czaniec Dolny, 2.01) jest w danych przypisana do Porąbki; ul. Bosmańska (11.01) również. 20.01 'ul. Bukowska i ul. Brzoskwiniowa w Porąbce' wpisano dla Porąbki.",
+  "Ul. 'Dwór' (18.01) przyjęto jako ul. Dworską; ulic Bartłomieja, Braterska i Zacisze brak w danych."
+ ]
+}

@@ -1,0 +1,777 @@
+{
+ "id": "05979",
+ "parish": "Parafia pw. Świętego Mikołaja",
+ "source": "https://mikolajbochnia.diecezjatarnow.pl/aktualnosci/porzadek-koledy/18",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-10"
+ },
+ "streets": [
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2",
+      "3",
+      "3A",
+      "4",
+      "5",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "3",
+      "3A",
+      "4",
+      "5",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Karosek",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Popka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Popka"
+   ]
+  },
+  {
+   "name": "Józefa Romana",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Romana"
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Matejki"
+   ]
+  },
+  {
+   "name": "Majora Bacy",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mjr Bacy"
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kraszewskiego"
+   ]
+  },
+  {
+   "name": "Dominikańska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solna",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolnica",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kącik",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Świętej Kingi",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Plac św. Kingi"
+   ]
+  },
+  {
+   "name": "Campi",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rotmistrza Witolda Pileckiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pileckiego"
+   ]
+  },
+  {
+   "name": "Chodenicka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oracka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Bernardyńska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górników",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Szybem",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Czackiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czackiego"
+   ]
+  },
+  {
+   "name": "Ludwika Stasiaka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Stasiaka"
+   ]
+  },
+  {
+   "name": "Gejzy Bukowskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bukowskiego"
+   ]
+  },
+  {
+   "name": "Więźniów Oświęcimia",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "odd",
+     "except": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "even",
+     "except": [
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "37"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Antoniego Langera",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "9"
+     ]
+    }
+   ],
+   "aliases": [
+    "Langera"
+   ]
+  },
+  {
+   "name": "Marii Bielawskiej",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bielawskiej"
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Jana Achacego Kmity",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kmity"
+   ]
+  },
+  {
+   "name": "Pod Lipką",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pod lipką"
+   ]
+  },
+  {
+   "name": "Regis",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Volkmara",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Volkmara"
+   ]
+  },
+  {
+   "name": "Księcia Józefa Poniatowskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "48",
+      "50"
+     ]
+    }
+   ],
+   "aliases": [
+    "Poniatowskiego"
+   ]
+  },
+  {
+   "name": "Księdza Walentego Gadowskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gadowskiego"
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Galasa",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Galasa"
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edwarda Windakiewicza",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Windakiewicza"
+   ]
+  },
+  {
+   "name": "Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Leonarda",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "12"
+     ]
+    }
+   ],
+   "aliases": [
+    "Św. Leonarda"
+   ]
+  },
+  {
+   "name": "Świętokrzyska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Benesza",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Benesza"
+   ]
+  },
+  {
+   "name": "Bracka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Storynka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lotników Polskich",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lotników"
+   ]
+  },
+  {
+   "name": "Trinitatis",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opublikowany do 10.01.2027; dalsze dni zostaną ogłoszone później.",
+  "Bloki (np. Kolejowa blok 2, Krakowska blok 18) przyjęto jako numery domów.",
+  "Oracka: plan podaje 2.01 nr nieparzyste i parzyste 'od początku' - możliwe, że część parzystych będzie później."
+ ]
+}

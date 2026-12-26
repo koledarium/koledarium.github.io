@@ -1,0 +1,1971 @@
+{
+ "id": "bz-swietego-maksymiliana-meczennika-oswiecim",
+ "parish": "Parafia Świętego Maksymiliana Męczennika – Oświęcim",
+ "source": "https://maksymilian.oswiecim.pl/index.php/homepage/aktualnosci1/1006-wizyta-duszpasterska-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Czarnieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "22",
+      "24",
+      "26",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Budowlanych",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "31",
+      "33",
+      "35",
+      "37",
+      "39",
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54",
+      "56",
+      "58"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "7",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "38",
+      "40",
+      "42",
+      "44"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "32",
+      "34",
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "60",
+      "62",
+      "64",
+      "66"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Olszewskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Olszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "31",
+      "33",
+      "35",
+      "37",
+      "39",
+      "41",
+      "43",
+      "45",
+      "47",
+      "49",
+      "51",
+      "53",
+      "55",
+      "57"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "46a",
+      "46b",
+      "46c",
+      "46d",
+      "48b",
+      "50",
+      "52",
+      "56"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "18",
+      "20",
+      "22",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23",
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2b"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "40",
+      "42",
+      "44",
+      "46"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "19",
+      "21",
+      "23"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "7",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "13",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Reja"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 32,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 3,
+     "to": 41,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "18",
+      "20",
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "26",
+      "28",
+      "30",
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "10",
+      "12",
+      "14",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Dąbrowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "99",
+      "101",
+      "103",
+      "105"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 121,
+     "to": 131,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "49"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "65",
+      "67",
+      "69",
+      "71",
+      "73",
+      "75",
+      "77",
+      "79"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "107",
+      "109",
+      "111",
+      "113"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "39",
+      "41",
+      "43",
+      "45",
+      "47",
+      "51",
+      "53",
+      "55",
+      "57",
+      "59"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "83",
+      "85",
+      "87",
+      "89",
+      "91",
+      "93",
+      "95",
+      "97"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54",
+      "56"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Monte Cassino",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "74",
+      "76",
+      "78",
+      "80",
+      "82",
+      "84",
+      "86",
+      "88"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "1A",
+      "2",
+      "3",
+      "15",
+      "24A",
+      "24B",
+      "24C",
+      "41",
+      "47"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "108",
+      "110",
+      "112",
+      "114",
+      "116",
+      "118"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "96",
+      "98",
+      "100",
+      "102",
+      "104"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "64",
+      "66",
+      "68",
+      "70",
+      "72"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "54",
+      "56",
+      "58",
+      "60",
+      "62"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jędrzeja Śniadeckiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Śniadeckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "23",
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "31",
+      "33",
+      "35",
+      "37",
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "28",
+      "30",
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "41",
+      "43",
+      "45",
+      "47",
+      "49",
+      "51",
+      "53",
+      "55"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Wróblewskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Wróblewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Stanisława Reymonta",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Obrońców Westerplatte",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "1",
+      "3",
+      "2",
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Bema",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Bema"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "2a",
+      "14",
+      "14a",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "28a"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "31",
+      "33",
+      "35",
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "10a",
+      "10b",
+      "10c"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "21",
+      "23",
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "13",
+      "15",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "11",
+      "11a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Gałczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Staffa",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Staffa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "6",
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Borem",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chemików",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieszka I",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "8",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "14",
+      "16",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleja Juliusza Słowackiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2a",
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "48",
+      "50",
+      "52",
+      "54",
+      "56",
+      "58",
+      "60",
+      "62",
+      "64"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "29",
+      "31",
+      "33",
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "25",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "37",
+      "39",
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "17",
+      "19",
+      "21",
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marii Skłodowskiej-Curie",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Skłodowskiej-Curie"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleja Tysiąclecia",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Tysiąclecia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "23",
+      "25",
+      "27",
+      "29",
+      "31",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "55",
+      "57",
+      "59",
+      "61",
+      "63",
+      "65"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "41",
+      "43",
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "47",
+      "49",
+      "51"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "35",
+      "37",
+      "39"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mariana Smoluchowskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Smoluchowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Pilata",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Pilata"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "22",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "8",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "16",
+      "18",
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Janusza Kusocińskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Kusocińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "14a",
+      "14",
+      "16",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "20",
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefana Okrzei",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Okrzei"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Zawidzkiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Zawidzkiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "9",
+      "11",
+      "13",
+      "15",
+      "14",
+      "16",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marchlewskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dmitrija Mendelejewa",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Mendelejewa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Tuwima"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lucjana Rydla",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Rydla"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "4",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "5",
+      "6",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Broniewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "6",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Artura Grottgera",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Grottgera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Łukasiewicza",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Łukasiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "15",
+      "17",
+      "19",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Struga",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Struga"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "4",
+      "6",
+      "8",
+      "12",
+      "14",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Nojego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Nojego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Staszica",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Staszica"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "10",
+      "12",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Asnyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Oświęcim",
+   "aliases": [
+    "Kasprowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "10",
+      "12",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ogrodnicza",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W planie błędne lata przy datach 31.12, 4.01 i 29.01 - przyjęto sezon 2026/2027 (zgodnie z dniami tygodnia).",
+  "Szpitalna \"domy jednorodzinne\" (29.12): przyjęto numery spoza wymienionych bloków.",
+  "\"Domy jednorodzinne/szeregowe\" bez numerów przyjęto jako całą ulicę."
+ ]
+}

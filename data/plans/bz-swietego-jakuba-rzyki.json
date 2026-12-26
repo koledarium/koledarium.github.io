@@ -1,0 +1,206 @@
+{
+ "id": "bz-swietego-jakuba-rzyki",
+ "parish": "Parafia Świętego Jakuba – Rzyki",
+ "source": "http://parafiarzyki.pl/aktualnosci/plan-koledy-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Potrójna",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagódki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jagódki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mydlarze",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok Kubikowski",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Praciaki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szafarze",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młocki Dolne",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sordyle",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polaki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młocki Górne",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Moskwiki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Haczki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Kościołem",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczęśniaki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rodziny (od ... do ...), nie numery domów; przysiółki odwiedzane w kilku dniach mają wszystkie te daty.",
+  "W planie daty 29.12.25 i 30.12.2025 - przyjęto 29 i 30.12.2026 (zgodnie z dniami tygodnia).",
+  "Jagódki obejmują też os. Jagódki."
+ ]
+}

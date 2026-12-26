@@ -1,0 +1,116 @@
+{
+ "id": "69",
+ "parish": "Dębica – Matki Bożej Anielskiej",
+ "source": "https://mbadebica.pl/informacje-duszpasterskie-11/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Kawęczyńska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 65,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 124,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 67,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 126,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Traugutta"
+   ]
+  },
+  {
+   "name": "Młynarska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Kawęczyńska: 29.12 część od miasta do obwodnicy (obie strony, do nr 124), 30.12 część za obwodnicą (od nr 172 do 67, od nr 95, od nr 142F przy ul. Leśnej) oraz Kawęczyńska Boczna (od nr 98A i od nr 112A) - podział numerów przybliżony.",
+  "Plan ogłoszony do 31.12.2026; dalsze terminy w kolejnych informacjach duszpasterskich."
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "32",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej",
+ "source": "https://parafiabrusnik.pl/program-wizyty-duszpasterskiej/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Bruśnik",
+   "locality": "",
+   "city": "Bruśnik",
+   "aliases": [
+    "Bruśnik – Styrki",
+    "Bruśnik – Zakościele",
+    "Bruśnik – Piekło",
+    "Bruśnik Piekarzówka i Leszcze",
+    "Bruśnik – Zagórze",
+    "Bruśnik – Dół Bruśnika"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siekierczyna",
+   "locality": "",
+   "city": "Siekierczyna (gm. Ciężkowice)",
+   "aliases": [
+    "Siekierczyna Podlas",
+    "Siekierczyna Wieś",
+    "Siekierczyna Podcisowiec",
+    "Siekierczyna Wolackie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Falkowa",
+   "locality": "",
+   "city": "Falkowa",
+   "aliases": [
+    "Falkowa Dolna i Centrum",
+    "Falkowa Górna",
+    "Falkowa Ćwierci"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dzieli wsie na przysiółki i odcinki od rodziny do rodziny, bez numerów domów - dla każdej wsi podano wszystkie dni.",
+  "Bruśnik: 28.12 od Szkoły, 29.12 od p. Śmiertka, 30.12 Styrki, 2.01 Zakościele, 3.01 Piekło, 4.01 Piekarzówka i Leszcze, 5.01 i 9.01 Zagórze, 7.01 Dół Bruśnika.",
+  "Siekierczyna: Podlas 28.12, 30.12, 2.01; Wieś 29.12; Podcisowiec 4.01; Wolackie 12.01.",
+  "Falkowa: Dolna i Centrum 5.01; Górna 7.01 i 9.01; Ćwierci 11.01."
+ ]
+}

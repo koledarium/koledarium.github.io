@@ -1,0 +1,760 @@
+{
+ "id": "bz-matki-bozej-rozancowej-ostre-twardorzeczka",
+ "parish": "Parafia Matki Bożej Różańcowej – Ostre - Twardorzeczka",
+ "source": "http://www.parafiaostretwardorzeczka.pl/index.php/ogloszenia-duszpasterskie",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barytowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topazowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Perłowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bursztynowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Neonowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Opalowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzemowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwarcowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malachitowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tlenowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Halitowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nefrytowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kryształowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Do Zapory",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodunki",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aloesowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarnuszki",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rozmarynowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mniszka",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Melisy",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pokrzywowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ziołowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bazyliowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cynamonowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rumiankowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Macierzanki",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chmielowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szafranowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 35
+    },
+    {
+     "date": "2026-12-30",
+     "from": 37,
+     "to": 73
+    },
+    {
+     "date": "2026-12-31",
+     "from": 74,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lubczykowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szałwii",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Imbirowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nagietkowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świetlika",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majerankowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miętowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tytanowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tymiankowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Anyżowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kminkowa",
+   "locality": "",
+   "city": "Ostre",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cynkowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnezowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rubinowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Platynowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Litowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Diamentowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plazmowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Granatowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grafitowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sodowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyrkonowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Srebrna",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Anny",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "aliases": [
+    "Św. Anny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szafirowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turkusowa",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cytrynu",
+   "locality": "",
+   "city": "Twardorzeczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszony dotąd plan obejmuje dni 27.12.2026-4.01.2027; dalsze dni nie są jeszcze podane.",
+  "Górska (27.12, 31.12, 3.01, 4.01), Widokowa, Kryształowa i Złota występują w kilku dniach bez podziału numerów - podano wszystkie terminy.",
+  "Beskidzka 31.12 bez numerów - przyjęto numery powyżej 73 (wcześniej 1-35 i 37-73).",
+  "Tytanowa wymieniona przy Ostrem - przypisano do Twardorzeczki; Lipowa \"w str. Radziechów\"."
+ ]
+}

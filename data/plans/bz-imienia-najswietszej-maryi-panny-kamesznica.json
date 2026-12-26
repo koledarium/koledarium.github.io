@@ -1,0 +1,361 @@
+{
+ "id": "bz-imienia-najswietszej-maryi-panny-kamesznica",
+ "parish": "Parafia Imienia Najświętszej Maryi Panny – Kamesznica",
+ "source": "http://www.parafiakamesznica.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Czerwińskie",
+   "locality": "",
+   "city": "Kamesznica",
+   "aliases": [
+    "plac Czerwińskie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonia Wojtasówka",
+   "locality": "",
+   "city": "Kamesznica",
+   "aliases": [
+    "Wojtasówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janoska",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonia Fajkówka",
+   "locality": "",
+   "city": "Kamesznica",
+   "aliases": [
+    "Barania od Fajkówki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuboski",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cerla",
+   "locality": "",
+   "city": "Kamesznica",
+   "aliases": [
+    "na Cerlę"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Walaśne",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Kamesznica",
+   "aliases": [
+    "Zawady od ul. Krzywej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szwedów",
+   "locality": "",
+   "city": "Kamesznica",
+   "aliases": [
+    "Pod Szwedami"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Józefa Sebastiana Pelczara",
+   "locality": "",
+   "city": "Kamesznica",
+   "aliases": [
+    "Bł. J. S. Pelczara"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podcienie",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gronie",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koniakowska",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bednarska",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jedności",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wzgórze",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łagodna",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała",
+   "locality": "",
+   "city": "Kamesznica",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje rejony nazwami przysiółków i nazwiskami rodzin (np. 'od P. Leszków', 'Barania', 'Gołuszki', 'Zawady', 'plac Śleziaków'); przypisano tylko wymienione ulice i przysiółki, zwykle całe, choć plan obejmuje ich części.",
+  "Ulice będące granicami rejonów (Krzywa, Pelczara, Nowa, Jedności) przypisano w przybliżeniu.",
+  "Na stronie opublikowano plan do 9.01.2027; pełny plan podano w gazetce parafialnej."
+ ]
+}

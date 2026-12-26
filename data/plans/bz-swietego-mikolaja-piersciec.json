@@ -1,0 +1,1167 @@
+{
+ "id": "bz-swietego-mikolaja-piersciec",
+ "parish": "Parafia Świętego Mikołaja – Pierściec",
+ "source": "https://sanktuariummikolaja.pl/aktualnosci/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Tulipanów",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gromadzka",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaułek",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gromadzka",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rudzicka",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dojazdowa",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 16,
+     "to": 23
+    },
+    {
+     "date": "2026-12-29",
+     "from": 4,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Sarnia",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 11,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 5,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 8,
+     "to": 43
+    }
+   ]
+  },
+  {
+   "name": "Łabędzia",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Rzeką",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolny Bór",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "64"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 67,
+     "to": 79
+    },
+    {
+     "date": "2026-12-29",
+     "from": 93,
+     "to": 101
+    },
+    {
+     "date": "2026-12-29",
+     "from": 107,
+     "to": 109
+    }
+   ]
+  },
+  {
+   "name": "Bławatkowa",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "name": "Pisarnik",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 6,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Kowali",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 4,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 6
+    },
+    {
+     "date": "2026-12-30",
+     "from": 7,
+     "to": 13
+    },
+    {
+     "date": "2026-12-30",
+     "from": 20,
+     "to": 52
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Łagodna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Pierściecka",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "32",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Landecka",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 4,
+     "to": 11
+    },
+    {
+     "date": "2026-12-31",
+     "from": 31,
+     "to": 47
+    },
+    {
+     "date": "2026-12-31",
+     "from": 22,
+     "to": 28
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 64,
+     "to": 98
+    },
+    {
+     "date": "2027-01-07",
+     "from": 52,
+     "to": 59
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "107"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 44,
+     "to": 53
+    }
+   ]
+  },
+  {
+   "name": "Skoczowska",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 60,
+     "to": 66
+    },
+    {
+     "date": "2027-01-09",
+     "from": 10,
+     "to": 69
+    }
+   ]
+  },
+  {
+   "name": "Jerzego Tomanka",
+   "locality": "",
+   "city": "Pierściec",
+   "aliases": [
+    "Tomanka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 9,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "3",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 10,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 3,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Brzimowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "21",
+      "17",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 9,
+     "to": 15
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "17",
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 5,
+     "to": 11
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "42",
+      "38",
+      "36",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 19,
+     "to": 32
+    },
+    {
+     "date": "2027-01-09",
+     "from": 6,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Winogradzka",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "106"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Na Łomy",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzeziny",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 20,
+     "to": 47
+    }
+   ]
+  },
+  {
+   "name": "Wichrowa",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "name": "Prezydencka",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirowa",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbożowa",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozy",
+   "locality": "",
+   "city": "Kowale",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Dębiną",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "Kormoranów",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Kiczyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 15,
+     "to": 53
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 21,
+     "to": 25
+    },
+    {
+     "date": "2027-01-15",
+     "from": 7,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "name": "Siewna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 5,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Roztropice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 4,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Azaliowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Bajerką",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "from": 16,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "name": "Przysiółek",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "from": 5,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Uchylany",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 28,
+     "to": 108,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 6,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 3,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "name": "Górnioki",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 6,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Porębisko",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 3,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "name": "Sołecka",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Roztropicka",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "19",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 2,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 2,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "name": "Marii Wardas",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 24,
+     "to": 34
+    },
+    {
+     "date": "2027-01-16",
+     "from": 5,
+     "to": 11
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "18",
+      "19",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skowronkowa",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "name": "Pszenna",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 3,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 2,
+     "to": 31
+    },
+    {
+     "date": "2027-01-16",
+     "from": 30,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Pierściec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Księdza Henryka Sobeckiego",
+   "locality": "",
+   "city": "Pierściec",
+   "aliases": [
+    "Ks. Sobeckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 3,
+     "to": 31
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zakresy numerów (np. \"Owocowa 23 – 16\") przyjęto jako wszystkie numery w przedziale, bez podziału na strony; wyjątek: Uchylany 13.01 \"lewa strona, od 28 – 108\" - przyjęto numery parzyste.",
+  "Kowale 27.12 (\"prawa strona, od Dróżdż do Holisz – Błahut\") i 12.01 (\"lewa strona, od Świnczyk do Gruszka\") - opis nazwiskami, bez ulicy; nie wpisano (prawdopodobnie ul. Centralna).",
+  "Roztropice (28.12, 30.12, 8.01) - trasy opisane nazwiskami, ulice podane w nawiasach (Lipowa, Słoneczna, Rudzicka, Dojazdowa, Polna, Pierściecka, Graniczna, Widokowa, Leśna) wpisano jako całe ulice; \"Roztropice Siedlacza (od Lubas do Zachradnik)\" i \"Balcar\" 28.12 bez ulic.",
+  "Kiczyce Łomy 2.01 (Długa, Winogradzka) i Kiczyce Podlesie 4.01 (Pod Dębiną, Kormoranów, Partyzantów) - trasy opisane nazwiskami; przyjęto całe ulice. Długa wpisana w Kiczycach i Pierśćcu.",
+  "Ulice z planu \"Kiczyce\" 27.12 (Pogodna, Przemysłowa, Zaułek, Gromadzka) i Źródlana z \"Kowale Stawy\" 29.12 przypisano do miejscowości, w której leżą w danych.",
+  "Prezydencka 3.01 i Myśliwska 10.01 wymienione kilka razy (z numerami i bez) - wpisano całe ulice; Landecka 14.01 wymieniona bez numerów obok nr 107 - wpisano tylko 107.",
+  "17.01.2027 kolęda dodatkowa - bez adresów."
+ ]
+}

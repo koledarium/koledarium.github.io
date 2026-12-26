@@ -1,0 +1,91 @@
+{
+ "id": "26",
+ "parish": "Parafia pw. Świętego Wojciecha Biskupa i Męczennika",
+ "source": "https://boleslaw.diecezja.tarnow.pl/ogloszenia.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Grądy",
+   "locality": "",
+   "city": "Grądy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanna",
+   "locality": "",
+   "city": "Kanna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Bolesław",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ul. Południowa"
+   ]
+  },
+  {
+   "name": "Tonia",
+   "locality": "",
+   "city": "Tonia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlipie",
+   "locality": "",
+   "city": "Podlipie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strojców",
+   "locality": "",
+   "city": "Strojców",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Grądy: 28.12 cz. 1 (Kacze Niwy, Załazie, od pp. Wesołowskich do pp. Kołodziejów), 30.12 cz. 2 (od pp. Sukienników do pp. Łosowskich)",
+  "Kanna: 28.12 tylko cz. 1 - droga do Samocic do pp. Ząbków",
+  "Bolesław: 29.12 tylko ul. Południowa od pp. Ziemianów do końca",
+  "Podlipie: 30.12 tylko cz. 1 - od Połaci, następnie od Samocic do pp. Kowalów"
+ ]
+}

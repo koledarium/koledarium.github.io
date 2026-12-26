@@ -1,0 +1,202 @@
+{
+ "id": "216",
+ "parish": "Parafia pw. Świętego Marcina Biskupa",
+ "source": "https://www.parafia-mogilno.pl/koleda-20262027.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Posadowa Mogilska",
+   "locality": "",
+   "city": "Posadowa Mogilska",
+   "aliases": [
+    "Posadowa",
+    "Podlesie",
+    "Wieś",
+    "Centrum",
+    "Poddziale"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mogilno",
+   "locality": "",
+   "city": "Mogilno",
+   "aliases": [
+    "Kawiory",
+    "Podlesie",
+    "Łąki",
+    "Górki",
+    "Dalnie Pola",
+    "Centrum",
+    "Mostki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "314",
+      "315"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Koniuszowa",
+   "locality": "",
+   "city": "Koniuszowa",
+   "aliases": [
+    "Podlesie",
+    "Nad Brzeziną",
+    "Zagóra",
+    "Półrolki",
+    "Kretówki",
+    "od Paszyna"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan według przysiółków i rodzin – nie da się przypisać numerów, podano wszystkie terminy danej wsi; Mogilno 15.01 – tylko bloki nr 314 i 315.",
+  "Posadowa: 28.12 i 7.01 Podlesie, 29.12 Wieś, 30.12 i 16.01 Centrum, 31.12 Poddziale II, 2.01 Poddziale I.",
+  "Mogilno: 28.12 i 11.01 Kawiory, 29.12 i 7.01 Podlesie, 31.12 Łąki i Górki, 2.01 Dalnie Pola, 5.01 centrum; 9.01 Mostki – przyjęto, że to część Mogilna.",
+  "Koniuszowa: 28.12 Podlesie II, 29.12 Nad Brzeziną i Zagóra, 30.12 i 8.01 Półrolki, 4.01 od krzyżówki, 5.01 Kretówki, 9.01 od Paszyna, 16.01 Podlesie I."
+ ]
+}

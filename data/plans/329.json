@@ -1,0 +1,52 @@
+{
+ "id": "329",
+ "parish": "Parafia pw. Świętego Stanisława Biskupa i Męczennika",
+ "source": "https://parafiasienna.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Jelna",
+   "locality": "",
+   "city": "Jelna",
+   "aliases": [
+    "Targowiska",
+    "Niwy",
+    "Działy"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Jelna według rodzin – nie da się przypisać numerów: 28.12 strona prawa, 29.12 strona lewa, 30.12 od Rodz. Świderskich, 31.12 Targowiska, 2.01 Niwy (w ogłoszeniu błędnie rok 2007), 9.01 Działy.",
+  "W tym roku kolęda tylko w Jelnej; dla mieszkańców Siennej i Lipia zamiast odwiedzin Msze św. 14.01.2027 (Sienna 17.00, Lipie 18.00)."
+ ]
+}

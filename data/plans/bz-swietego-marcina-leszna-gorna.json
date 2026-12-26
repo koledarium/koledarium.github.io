@@ -1,0 +1,235 @@
+{
+ "id": "bz-swietego-marcina-leszna-gorna",
+ "parish": "Parafia Świętego Marcina – Leszna Górna",
+ "source": "https://leszna.diecezjabielsko.pl/aktualnosci/odwiedziny-duszpasterskie-2026",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 83,
+     "to": 104
+    },
+    {
+     "date": "2026-12-28",
+     "from": 46,
+     "to": 48
+    },
+    {
+     "date": "2026-12-29",
+     "from": 18,
+     "to": 40
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "50",
+      "56",
+      "69",
+      "70"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 12
+    },
+    {
+     "date": "2026-12-28",
+     "from": 17,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 3
+    },
+    {
+     "date": "2026-12-30",
+     "from": 4,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mołczyn",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasieczna",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kropiowicka",
+   "locality": "",
+   "city": "Leszna Górna",
+   "aliases": [
+    "Kropiowiecka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księżycowa",
+   "locality": "",
+   "city": "Leszna Górna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano plan tylko do 30.12.2026; dalsze terminy będą podawane w ogłoszeniach.",
+  "Spacerowa 30.12 - przyjęto numery od 4 wzwyż (nr 1-3 29.12)."
+ ]
+}

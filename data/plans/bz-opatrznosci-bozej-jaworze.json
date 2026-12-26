@@ -1,0 +1,3069 @@
+{
+ "id": "bz-opatrznosci-bozej-jaworze",
+ "parish": "Parafia Opatrzności Bożej – Jaworze",
+ "source": "https://www.katolikjaworze.pl/images/news/do%20druku%20koleda%202026-27.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-05",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Nad Rudawką",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malwowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszczela",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrowotna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ukryta",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koralowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zimowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Stoku",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagajnikowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cedrowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąwóz",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zajęcza",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Schowana",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Brzegiem",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lasem",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krokusowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romantyczna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wschodnia",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Astrów",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łukowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kryształowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dzwonkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Promienista",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulipanowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rodzinna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nagietkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonia Górna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bażantów",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spadzista",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaczeńcowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pelchrim",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Goruszką",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Palenicą",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rumiankowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawinowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Relaksowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Storczyków",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrodowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabka",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górecka",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Panoramiczna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borsucza",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lecznicza",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pałacowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sielska",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Kościelna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niewielka",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narcyzowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Motylkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wypoczynkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskółcza",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowicza",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skowronków",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Polami",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letniskowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Irysów",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnolii",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ustronna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stokrotek",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarnia",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morwowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ładna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Młyńską Kępą",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Harendą",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miętowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowikowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzoskwiniowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Azaliowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aksamitna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbożowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Groszkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maków",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bławatkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawilcowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bratków",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasienicka",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smrekowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złocista",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kokosowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pagórkowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "numbers": [
+      "190",
+      "2A",
+      "216",
+      "6",
+      "233",
+      "234",
+      "235",
+      "57",
+      "75",
+      "326",
+      "323",
+      "23"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "numbers": [
+      "341",
+      "26",
+      "28",
+      "34",
+      "237",
+      "36",
+      "41",
+      "43",
+      "44",
+      "259",
+      "48B",
+      "328",
+      "48A",
+      "48",
+      "4",
+      "51",
+      "11",
+      "305",
+      "110",
+      "694",
+      "108",
+      "262",
+      "58",
+      "147",
+      "67C",
+      "130",
+      "69C",
+      "69B",
+      "69D",
+      "111"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Średnia",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "numbers": [
+      "645",
+      "107",
+      "49",
+      "40",
+      "94",
+      "168",
+      "36B",
+      "151",
+      "1",
+      "253",
+      "34B",
+      "62",
+      "34A",
+      "235",
+      "184",
+      "63",
+      "6",
+      "33",
+      "31",
+      "296",
+      "122",
+      "27"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "88",
+      "85",
+      "85A",
+      "83",
+      "335",
+      "81",
+      "79",
+      "191",
+      "123",
+      "66A",
+      "95",
+      "746",
+      "238",
+      "174",
+      "69",
+      "325",
+      "203",
+      "54a",
+      "54b",
+      "608",
+      "52",
+      "50",
+      "57",
+      "284",
+      "53"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "217",
+      "254",
+      "255",
+      "21",
+      "21A",
+      "77",
+      "302",
+      "17",
+      "353",
+      "11",
+      "601",
+      "13",
+      "7A",
+      "12",
+      "278",
+      "100"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "numbers": [
+      "113",
+      "64E",
+      "725",
+      "35",
+      "68",
+      "72C",
+      "107",
+      "72B",
+      "74C",
+      "55",
+      "133",
+      "78",
+      "39",
+      "86B",
+      "86A",
+      "86",
+      "125",
+      "49",
+      "94C",
+      "65",
+      "94B",
+      "94D",
+      "94A",
+      "105",
+      "98",
+      "50",
+      "40",
+      "129"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "6",
+      "740a",
+      "8",
+      "740b",
+      "10",
+      "52",
+      "34",
+      "15",
+      "721",
+      "32",
+      "96",
+      "33",
+      "13",
+      "37",
+      "41",
+      "119",
+      "224A",
+      "54C",
+      "665",
+      "54a",
+      "67",
+      "54",
+      "130",
+      "100",
+      "720",
+      "126",
+      "56B",
+      "702",
+      "58A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "35",
+      "136",
+      "328",
+      "110",
+      "34",
+      "283",
+      "33",
+      "148",
+      "301",
+      "246",
+      "284",
+      "363",
+      "742",
+      "72",
+      "367",
+      "320",
+      "145",
+      "121",
+      "31",
+      "204",
+      "252",
+      "104",
+      "59",
+      "70",
+      "299",
+      "68"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "107",
+      "173",
+      "99",
+      "86",
+      "60",
+      "354",
+      "62",
+      "144",
+      "29",
+      "327",
+      "65",
+      "317",
+      "48B",
+      "613",
+      "48A",
+      "51",
+      "69",
+      "75",
+      "316",
+      "32",
+      "41",
+      "597",
+      "41B",
+      "39M",
+      "39D",
+      "39F",
+      "39G",
+      "39H",
+      "760",
+      "761",
+      "39C",
+      "342",
+      "213",
+      "272"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "21",
+      "37",
+      "359",
+      "318",
+      "18",
+      "341",
+      "697",
+      "294",
+      "26",
+      "155",
+      "17",
+      "23D",
+      "23",
+      "23A",
+      "364",
+      "691",
+      "186",
+      "53",
+      "52",
+      "103",
+      "49",
+      "48",
+      "632",
+      "47",
+      "607",
+      "10b",
+      "10A",
+      "321",
+      "6A",
+      "298",
+      "355",
+      "192",
+      "279",
+      "300",
+      "157",
+      "350",
+      "14",
+      "150"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wapienicka",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "107C",
+      "109B",
+      "107D",
+      "113",
+      "109C",
+      "107E",
+      "143",
+      "64",
+      "109D",
+      "291",
+      "283",
+      "120A",
+      "120",
+      "10",
+      "67",
+      "180",
+      "91",
+      "16",
+      "182",
+      "133",
+      "713",
+      "9",
+      "69",
+      "142",
+      "15",
+      "74"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "40",
+      "476",
+      "77",
+      "121",
+      "128",
+      "348",
+      "54",
+      "317",
+      "167",
+      "756",
+      "324",
+      "61",
+      "62A",
+      "364",
+      "64B",
+      "66B",
+      "66A",
+      "66",
+      "178",
+      "55",
+      "68",
+      "127",
+      "267",
+      "72",
+      "269",
+      "189",
+      "277",
+      "83",
+      "85",
+      "87",
+      "81",
+      "350",
+      "82",
+      "295",
+      "93",
+      "274",
+      "757",
+      "86",
+      "52",
+      "222",
+      "135",
+      "617",
+      "279",
+      "309",
+      "310",
+      "232",
+      "107A",
+      "104A",
+      "690"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "41",
+      "16",
+      "174",
+      "214",
+      "181",
+      "66",
+      "219",
+      "120",
+      "163",
+      "29",
+      "27",
+      "162"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "196",
+      "268",
+      "643",
+      "267",
+      "357",
+      "154",
+      "291",
+      "173",
+      "288",
+      "286",
+      "290",
+      "287",
+      "285"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "273",
+      "279",
+      "515",
+      "278",
+      "489",
+      "728",
+      "10",
+      "667",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "70",
+      "158",
+      "156",
+      "683",
+      "157",
+      "114",
+      "115",
+      "36",
+      "104",
+      "149",
+      "142B",
+      "17",
+      "7",
+      "71",
+      "121",
+      "140A",
+      "45",
+      "102",
+      "611",
+      "112",
+      "625",
+      "106",
+      "137A",
+      "5",
+      "75",
+      "135",
+      "118",
+      "723",
+      "133B",
+      "129",
+      "129B",
+      "60",
+      "125",
+      "9",
+      "119",
+      "93",
+      "93A",
+      "115A",
+      "115B",
+      "113B",
+      "113A",
+      "111B",
+      "94",
+      "111A",
+      "107",
+      "92",
+      "248"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "191",
+      "24",
+      "747",
+      "336",
+      "183C",
+      "76",
+      "332",
+      "67",
+      "68",
+      "22",
+      "31",
+      "116",
+      "290",
+      "109",
+      "91",
+      "280",
+      "30",
+      "20",
+      "132",
+      "19",
+      "18",
+      "250",
+      "103",
+      "14",
+      "66",
+      "759",
+      "12",
+      "699",
+      "220",
+      "224D",
+      "224E",
+      "8",
+      "111",
+      "48",
+      "212A",
+      "42",
+      "202",
+      "680",
+      "131",
+      "128",
+      "198A",
+      "127",
+      "196B",
+      "194",
+      "44",
+      "188",
+      "37",
+      "82",
+      "178A",
+      "178B",
+      "83",
+      "57",
+      "51",
+      "56",
+      "33",
+      "70",
+      "158",
+      "156",
+      "683",
+      "157",
+      "114",
+      "115",
+      "36",
+      "104",
+      "149",
+      "142B",
+      "17",
+      "7",
+      "71",
+      "121",
+      "140A",
+      "45",
+      "102",
+      "611",
+      "112",
+      "625",
+      "106",
+      "137A",
+      "5",
+      "75",
+      "135",
+      "118",
+      "723",
+      "133B",
+      "129",
+      "129B",
+      "60",
+      "125",
+      "9",
+      "119",
+      "93",
+      "93A",
+      "115A",
+      "115B",
+      "113B",
+      "113A",
+      "111B",
+      "94",
+      "111A",
+      "107",
+      "92",
+      "248",
+      "95",
+      "90",
+      "184",
+      "183",
+      "63",
+      "61",
+      "59",
+      "330",
+      "169"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "31",
+      "116",
+      "290",
+      "109",
+      "91",
+      "280",
+      "30",
+      "20",
+      "132",
+      "19",
+      "18",
+      "250",
+      "103",
+      "14",
+      "66",
+      "759"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "12",
+      "699",
+      "220",
+      "224D",
+      "224E",
+      "8",
+      "111",
+      "48",
+      "212A",
+      "42",
+      "202",
+      "680",
+      "131",
+      "128",
+      "198A",
+      "127",
+      "196B",
+      "194",
+      "44",
+      "188",
+      "37",
+      "82",
+      "178A",
+      "178B",
+      "83",
+      "57",
+      "51",
+      "56",
+      "33"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "68",
+      "76",
+      "56",
+      "54",
+      "416",
+      "225",
+      "196",
+      "179",
+      "184",
+      "269A",
+      "131",
+      "521",
+      "237",
+      "195",
+      "397",
+      "263",
+      "488",
+      "49",
+      "513",
+      "48",
+      "192"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "138",
+      "90",
+      "164",
+      "533"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "43",
+      "555",
+      "604",
+      "686",
+      "146B",
+      "146C",
+      "45",
+      "146E",
+      "144B",
+      "681",
+      "596",
+      "42",
+      "415",
+      "139",
+      "38",
+      "157A",
+      "157B",
+      "157C",
+      "157D",
+      "36",
+      "239",
+      "122",
+      "39",
+      "41",
+      "111",
+      "464",
+      "40",
+      "37",
+      "34",
+      "480",
+      "33",
+      "578",
+      "560",
+      "32",
+      "31",
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "78",
+      "186A",
+      "186",
+      "93",
+      "107",
+      "113",
+      "87",
+      "81",
+      "109",
+      "82",
+      "85",
+      "106",
+      "266",
+      "235",
+      "249",
+      "238",
+      "218",
+      "318",
+      "518",
+      "473",
+      "432",
+      "334",
+      "35",
+      "35A",
+      "13",
+      "666",
+      "485",
+      "355",
+      "275A",
+      "275"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "68"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "221",
+      "319",
+      "280",
+      "170",
+      "133",
+      "133a",
+      "387",
+      "96",
+      "700",
+      "83",
+      "435"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "153",
+      "207",
+      "71",
+      "255",
+      "172",
+      "116",
+      "143",
+      "141",
+      "139",
+      "132",
+      "64",
+      "175",
+      "56",
+      "137",
+      "136",
+      "322",
+      "45",
+      "266",
+      "112",
+      "149"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "128",
+      "126A",
+      "82",
+      "89",
+      "118",
+      "333",
+      "114",
+      "622",
+      "79",
+      "637",
+      "258",
+      "77A",
+      "77B",
+      "312",
+      "90",
+      "270",
+      "314",
+      "201",
+      "203",
+      "131"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "78",
+      "54",
+      "28",
+      "63",
+      "74",
+      "62",
+      "170A",
+      "117",
+      "87",
+      "147A",
+      "61",
+      "72",
+      "145",
+      "41",
+      "160",
+      "641",
+      "110",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "numbers": [
+      "51",
+      "55",
+      "59",
+      "84",
+      "22",
+      "96",
+      "731",
+      "14",
+      "344",
+      "34",
+      "81",
+      "245",
+      "46",
+      "87",
+      "48",
+      "91",
+      "741",
+      "609",
+      "366",
+      "52"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "83",
+      "56",
+      "85",
+      "751",
+      "754",
+      "123",
+      "730",
+      "115",
+      "351",
+      "614",
+      "124",
+      "340",
+      "92",
+      "130",
+      "342",
+      "70",
+      "98",
+      "102A",
+      "145",
+      "33",
+      "147",
+      "116",
+      "154",
+      "112",
+      "250",
+      "136",
+      "144",
+      "155",
+      "142",
+      "157"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "302",
+      "424",
+      "423",
+      "400",
+      "204",
+      "156",
+      "168",
+      "164",
+      "172A",
+      "564",
+      "171",
+      "176A",
+      "178",
+      "176B",
+      "232",
+      "506",
+      "511",
+      "190",
+      "192",
+      "200",
+      "198",
+      "196",
+      "399",
+      "562",
+      "202",
+      "181A",
+      "183",
+      "481",
+      "185",
+      "259",
+      "181B",
+      "353",
+      "172",
+      "585",
+      "389",
+      "216",
+      "63",
+      "333",
+      "709",
+      "331",
+      "201",
+      "86",
+      "252",
+      "207a",
+      "207b",
+      "520",
+      "398",
+      "236",
+      "211",
+      "207G",
+      "57",
+      "219",
+      "223"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kolonia Dolna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "173",
+      "41",
+      "37",
+      "38",
+      "45",
+      "36",
+      "595",
+      "358",
+      "32",
+      "25B",
+      "330",
+      "43",
+      "142",
+      "21",
+      "92",
+      "93",
+      "14",
+      "112",
+      "131",
+      "280",
+      "306",
+      "365",
+      "3",
+      "202"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "5",
+      "144",
+      "288",
+      "66",
+      "132",
+      "266",
+      "125",
+      "321",
+      "145",
+      "79",
+      "357",
+      "121",
+      "172",
+      "86",
+      "120",
+      "139",
+      "65A",
+      "199",
+      "166",
+      "76",
+      "80",
+      "150",
+      "165",
+      "72",
+      "55",
+      "89",
+      "53",
+      "90",
+      "171",
+      "109",
+      "116",
+      "103",
+      "98",
+      "60",
+      "647",
+      "50a",
+      "52",
+      "50b",
+      "46",
+      "68"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "97",
+      "156",
+      "93",
+      "344",
+      "191",
+      "158",
+      "3",
+      "148",
+      "148A",
+      "4",
+      "95",
+      "639",
+      "5",
+      "144",
+      "81",
+      "81",
+      "250",
+      "140",
+      "661",
+      "44",
+      "37",
+      "119",
+      "117",
+      "116",
+      "215",
+      "208"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "39",
+      "31",
+      "29",
+      "113",
+      "115",
+      "15",
+      "11",
+      "58",
+      "60",
+      "698",
+      "695",
+      "750",
+      "72",
+      "74",
+      "8",
+      "42",
+      "40",
+      "26",
+      "32",
+      "18",
+      "30",
+      "16",
+      "14",
+      "358",
+      "61"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kalwaria",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "177",
+      "116",
+      "16A",
+      "18A",
+      "20A",
+      "16",
+      "22A",
+      "18",
+      "20",
+      "22",
+      "160",
+      "437",
+      "26A"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "342",
+      "29A",
+      "157",
+      "29D",
+      "187",
+      "33",
+      "187A",
+      "258",
+      "34",
+      "216",
+      "44",
+      "36",
+      "752",
+      "61",
+      "729",
+      "40",
+      "621",
+      "208",
+      "87",
+      "599",
+      "185",
+      "59",
+      "64B",
+      "472",
+      "199",
+      "620",
+      "572",
+      "67",
+      "70A",
+      "70B",
+      "72",
+      "704",
+      "73",
+      "78",
+      "80"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "numbers": [
+      "15",
+      "21",
+      "18",
+      "541",
+      "10",
+      "735",
+      "26",
+      "687",
+      "28",
+      "30",
+      "33",
+      "231",
+      "32B",
+      "35",
+      "35B",
+      "35A",
+      "421",
+      "38",
+      "37",
+      "576",
+      "210",
+      "347",
+      "58",
+      "46",
+      "48",
+      "45",
+      "222",
+      "47C",
+      "221",
+      "623"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "55",
+      "56",
+      "551",
+      "616",
+      "244",
+      "549",
+      "512",
+      "539",
+      "64D",
+      "550",
+      "64A",
+      "64C",
+      "217",
+      "66D",
+      "547",
+      "534",
+      "466",
+      "329",
+      "71",
+      "642",
+      "73",
+      "73",
+      "73A",
+      "262",
+      "75",
+      "76",
+      "573",
+      "78",
+      "370",
+      "84",
+      "197",
+      "313",
+      "87A",
+      "86",
+      "727",
+      "196",
+      "479",
+      "93",
+      "234",
+      "95",
+      "627",
+      "97",
+      "99",
+      "102",
+      "198",
+      "101",
+      "522",
+      "535",
+      "366",
+      "108",
+      "203",
+      "110",
+      "718",
+      "493",
+      "114",
+      "450",
+      "223",
+      "118",
+      "247",
+      "246",
+      "117A",
+      "227",
+      "436",
+      "354",
+      "568",
+      "215",
+      "127A",
+      "130",
+      "612",
+      "205",
+      "168",
+      "134",
+      "314",
+      "181",
+      "219",
+      "307",
+      "135",
+      "369",
+      "368",
+      "320",
+      "512"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "248",
+      "213",
+      "212",
+      "193"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "126",
+      "145",
+      "308",
+      "166",
+      "193a",
+      "55",
+      "363",
+      "361",
+      "14",
+      "362",
+      "25",
+      "8",
+      "21",
+      "21",
+      "194",
+      "162",
+      "182",
+      "211",
+      "174",
+      "144",
+      "364",
+      "364b",
+      "140",
+      "183",
+      "7",
+      "6",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łubinowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "10",
+      "11",
+      "14",
+      "16",
+      "245",
+      "34",
+      "42",
+      "44",
+      "46",
+      "51",
+      "51A",
+      "260",
+      "56",
+      "62",
+      "327",
+      "69A",
+      "733"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Jaworze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "6C",
+      "9",
+      "10A",
+      "11",
+      "418",
+      "548"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "16",
+      "169"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Granice odcinków ulic (np. 'od Miodowej do Średniej') przypisano do numerów według położenia domów.",
+  "Średnia: punkt 'Atareks' przyjęto przy ul. Spokojnej.",
+  "Turystyczna i Podgórska: punkt 'Leśniczówka' przyjęto na końcu ulicy.",
+  "Wapienicka 28.12 'od Storczyków do Świerkowej' - przyjęto odcinek od Świerkowej do Średniej.",
+  "Bielska 30.12 'od Średniej do Kokosowej' - przyjęto odcinek od Średniej do Kryształowej.",
+  "Leszczynowa 13.12 'od p. Brzeźnego do p. Łacioka' - przyjęto całą ulicę.",
+  "Słoneczna 16.01 bez podanego odcinka - nie przypisano numerów.",
+  "12.12 'Duży blok', 08.01 Dom w Sanatorium Dziecięcym, 28.01 Dom p. Czadera - nie przypisano adresów.",
+  "Łubinowa 14.01 (od Miętowej do Pod Młyńską Kępą) - brak domów z numerami w danych na tym odcinku.",
+  "Kolęda dodatkowa 06.02.2027."
+ ]
+}

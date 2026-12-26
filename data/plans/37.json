@@ -1,0 +1,151 @@
+{
+ "id": "37",
+ "parish": "Parafia pw. Trójcy Przenajświętszej",
+ "source": "https://parafiaokocim.pl/ogloszenia-duszpasterskie/swieto-sw-szczepana-ii-dzien-swiat-bozego-n-26-12-2026",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Zalesie",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zalesie"
+   ]
+  },
+  {
+   "name": "Czerwona Droga",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagórze",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Jana"
+   ]
+  },
+  {
+   "name": "Osiedle Kamieniec",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kamieniec"
+   ]
+  },
+  {
+   "name": "Łazy",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cesarski Gościniec",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Bocheńcem",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanki",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karpacka",
+   "locality": "",
+   "city": "Okocim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Porządek tylko na najbliższe dni; dalszy zostanie podany 3.01.2027.",
+  "Zagrody: odcinki od rodziny do rodziny 29.12 i 2.01 - bez numerów, podano oba dni dla całej ulicy.",
+  "Karpacka 4.01 dwoma odcinkami od rodziny do rodziny - przyjęto całą ulicę."
+ ]
+}

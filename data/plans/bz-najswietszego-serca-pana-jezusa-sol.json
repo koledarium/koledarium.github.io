@@ -1,0 +1,63 @@
+{
+ "id": "bz-najswietszego-serca-pana-jezusa-sol",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa – Sól",
+ "source": "http://nspjsol.pl/plan-wizyty-duszpasterskiej-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Sól",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i nazwiska rodzin, bez numerów domów - dla wsi podano wszystkie terminy.",
+  "28.12 Ceglina, Walatki, Klimasy, Płowuchy; 29.12 Dudysi, Miki, do p. Dziurosz; 30.12 Zagajka, Zadział; 2.01 Madlówka, Łaski, do p. Łajczak; 4.01 Wojciechy, Jonecki, Brysie, do p. Bryś; 5.01 od kaplicy górnej do p. Piekarz; 7.01 Pod Rachowiec, Goryle, Potoki, do p. D. i R. Brączków; 8.01 od przedszkola do p. Janiny Kośniewskiej; 9.01 od dzwonnicy do kościoła; 11.01 od kościoła do leśniczówki."
+ ]
+}

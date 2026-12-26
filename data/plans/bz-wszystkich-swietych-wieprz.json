@@ -1,0 +1,118 @@
+{
+ "id": "bz-wszystkich-swietych-wieprz",
+ "parish": "Parafia Wszystkich Świętych – Wieprz",
+ "source": "https://parafia-wieprz.pl/ogloszenia-20-12-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 396,
+     "to": 543
+    },
+    {
+     "date": "2026-12-30",
+     "from": 360,
+     "to": 501
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęg",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórze",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 48
+    }
+   ]
+  },
+  {
+   "name": "Biała Droga",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Wieprz (gm. Wieprz)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają tylko numery rejonów (28.12 rejon 12, 29.12 rejon 14, 30.12 rejon 11, 31.12 rejon 23, 2.01 rejon 1); ulice rejonów wzięto z planu spowiedzi adwentowej 2026 parafii.",
+  "Rejon 12: Beskidzka od nr 543 do 396 z ul. Lipową; rejon 11: Beskidzka od nr 501 do 360 z ul. Klonową - zakresy numerów zachodzą na siebie, więc część domów ma dwie daty.",
+  "Kapłan wchodzi tylko tam, gdzie zapraszają gospodarze.",
+  "Opublikowano plan do 2.01.2027; dalsze dni w kolejnych ogłoszeniach."
+ ]
+}

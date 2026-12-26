@@ -1,0 +1,217 @@
+{
+ "id": "251",
+ "parish": "Parafia pw. Wniebowzięcia Najświętszej Maryi Panny",
+ "source": "https://parafiawisnicz.pl/porzadek-wizyty-duszpasterskiej-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Połom Duży",
+   "locality": "",
+   "city": "Połom Duży",
+   "aliases": [
+    "Rękaw",
+    "Wólka",
+    "Sośliny",
+    "Granice"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leksandrowa",
+   "locality": "",
+   "city": "Leksandrowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łomna",
+   "locality": "",
+   "city": "Łomna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "aliases": [
+    "Kazimierz Wlk."
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 9998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Profesora Stanisława Fischera",
+   "locality": "",
+   "city": "Nowy Wiśnicz",
+   "aliases": [
+    "Fischera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rejony opisane nazwiskami rodzin – przyjęto całe ulice/wsie; Połom Duży 28.12 i 29.12, Leksandrowa 29.12 i 30.12 w kilku rejonach.",
+  "Rynek: 27.12 (z ul. Zamkową, od p. Janiszów do Dźwigajów) i 2.01 (z ul. Nową i blokami, od p. Filipków do p. Tomaszewskich) – nie wiadomo, które numery.",
+  "Głowackiego 3.01: dwa rejony (od p. Romańskich do p. Mirtyńskich oraz z Fischera od cmentarza żydowskiego do Domu Nauczyciela)."
+ ]
+}

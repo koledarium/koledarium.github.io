@@ -1,0 +1,31 @@
+{
+ "id": "164",
+ "parish": "Parafia pw. Matki Bożej Bolesnej",
+ "source": "https://www.lukowa.diecezja.tarnow.pl/index.php/parafia/ogloszenia-parafialne/2026",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Łukowa",
+   "locality": "",
+   "city": "Łukowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Łukowa: 29.12 Polany od pp. Muchów do pp. Schabów, 30.12 od pp. Jakubowskich do pp. Kiwiorów - bez numerów domów",
+  "Plan ogłoszony tylko na bieżący tydzień"
+ ]
+}

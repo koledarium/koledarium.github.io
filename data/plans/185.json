@@ -1,0 +1,258 @@
+{
+ "id": "185",
+ "parish": "Parafia pw. Matki Bożej Różańcowej",
+ "source": "https://parafialegzamoscie.pl/2026/11/21/koleda-wizyta-duszpasterska-2026-2027-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-05",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    },
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "aliases": [
+    "św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowska",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaszkolna",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamościa",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Łęg Tarnowski",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": "Plan opisuje odcinki ulic nazwiskami mieszkańców (np. „od P. Sikora do P. Niemczyk”), bez numerów domów, dlatego każda ulica ma wszystkie terminy, w których pojawia się w planie. Ul. Zamościa odwiedzana jest po jednej stronie w kolejnych dniach (23, 29 i 30.01). Większości ulic z planu (m.in. Dolna, Dąbrowska, Zamościa, Kościelna) brak w danych adresowych dla Łęgu Tarnowskiego, więc nazwy podano tak jak w planie."
+}

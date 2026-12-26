@@ -1,0 +1,103 @@
+{
+ "id": "27",
+ "parish": "Borowa – Świętego Mikołaja Biskupa",
+ "source": "http://parafiaborowa2.pl/category/ogloszenia-borowa/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Sadkowa Góra",
+   "locality": "",
+   "city": "Sadkowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orłów",
+   "locality": "",
+   "city": "Orłów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gliny Wielkie",
+   "locality": "",
+   "city": "Gliny Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gliny Małe",
+   "locality": "",
+   "city": "Gliny Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pławo",
+   "locality": "",
+   "city": "Pławo",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki wsi nazwiskami rodzin, więc dla każdej wsi podano wszystkie terminy: 27.12 Sadkowa Góra od Łysakówka (od Gnidów do Kapinosów), Orłów (od Śpiewaków do D. Rokoszak); 28.12 Gliny Wielkie (od Górek, od Wójcickich do Jurkowskich, od Trzpisów do Dziadziów), Gliny Wielkie - Powiśle i Gliny Małe (od Trzpisów do Czyżowskich), Orłów (od Cebulów do końca); 29.12 Gliny Wielkie (od Bujaków do Mazurków, od Leśniaków do Grzelak), Gliny Małe (od Piątkowskich do Drewniaków), Pławo (od Sudoł do Zakręckich); 30.12 Gliny Małe (od Mieszkowskich do Naprawów przy szkole, druga strona od Kiwiorów do Siweckich), Sadkowa Góra (od Pazdrów - domy przy wale i wokół Borimexu - do Bujaków, od Borowców do Podleszańskiego), Pławo (od A. Trzpisa do P. Miłosia); 31.12 Sadkowa Góra (od Szymczyków do Zająców), Pławo (od D. Miłosia do J. Stafieja).",
+  "Ogłoszono tylko porządek na 27-31.12.2026; Borowa, Górki, Łysakówek, Surowa i Wola Pławska bez terminów - dalszy porządek w kolejnych ogłoszeniach."
+ ]
+}

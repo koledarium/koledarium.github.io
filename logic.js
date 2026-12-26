@@ -241,9 +241,13 @@ function assessAddress(index, address, parishes, plans) {
   const nearby = plans.filter((p) => own(p) === 0 || local.has(p.id) || !anywhere.has(p.id));
   const hit = firstPlanDates(nearby.sort((a, b) => own(a) - own(b)), address.street.norm, address.street.localityNorm, address.nr.toLowerCase(), address.street.cityNorm);
   if (hit) return { ...fromPlan(hit), address };
-  const id = address.parishes.find((p) => parishes[p]) ?? null;
-  if (!id) return { kind: 'none', address };
-  const p = parishes[id];
+  const known = address.parishes.filter((p) => parishes[p]);
+  if (!known.length) return { kind: 'none', address };
+  // The parish of the address is not known for sure (no boundary data for its street).
+  if (known.length > 1) {
+    return { kind: 'several_parishes', address, parishes: known.map((id) => ({ name: parishes[id].name, source: parishes[id].visit_url ?? parishes[id].website })) };
+  }
+  const p = parishes[known[0]];
   // Plan published but not transcribed into the data yet: point to the parish website.
   const kind = p.status === 'plan_published' && !p.plan ? 'plan_on_website' : PARISH_STATUS[p.status] ?? 'none';
   return { kind, address, parish: { name: p.name, source: p.visit_url ?? p.website } };
@@ -255,10 +259,10 @@ function knownPlaces(index) {
   return placeSets.get(index);
 }
 
-const resultKey = (r) => [r.kind, ...(r.dates ?? []), r.parish?.name ?? ''].join('|');
+const resultKey = (r) => [r.kind, ...(r.dates ?? []), r.parish?.name ?? '', ...(r.parishes ?? []).map((p) => p.name)].join('|');
 
 // Result: { kind: 'dates' | 'no_plan' | 'plan_on_website' | 'no_visit_info' | 'no_website' | 'none'
-//           | 'need_number' | 'ambiguous', address?, dates?, parish? }
+//           | 'several_parishes' | 'need_number' | 'ambiguous', address?, dates?, parish?, parishes? }
 export function check(index, parishes, plans, input) {
   const { street, number, places } = parseAddress(input);
   if (!street) return { kind: 'none' };
