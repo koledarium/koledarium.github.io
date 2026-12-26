@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseAddress, buildIndex, suggest, check, dateState } from '../logic.js';
+import { parseAddress, buildIndex, addNumbers, filesFor, suggest, check, dateState } from '../logic.js';
 
 const load = (file) => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url)));
 const index = buildIndex(load('krakow.json'));
@@ -73,6 +73,26 @@ test('statuses of parishes without a plan and addresses outside the data', () =>
   assert.equal(dates('Krakowska'), 'need_number');
   assert.equal(dates('Krakowska 54'), 'ambiguous'); // Dojazdów has a date, Osiedle Dębowe does not
   assert.deepEqual(dates('ul. Rzepakowa 5'), ['2026-12-28']); // the only Rzepakowa in the data
+});
+
+// The archdiocese outside krakow.json: house numbers come from per-locality files.
+const region = buildIndex(load('krakow.json'), load('places.json'));
+const prepare = (input, purpose) => {
+  for (const file of filesFor(region, input, purpose)) addNumbers(region, file, load(`places/${file}.json`));
+};
+const regionCheck = (input) => { prepare(input, 'check'); return check(region, parishes, plans, input); };
+
+test('region: locality files are loaded only for the matching streets', () => {
+  assert.equal(suggest(region, 'brzezie 10').items.length, 0); // not loaded yet
+  assert.ok(filesFor(region, 'brzezie 10').includes('brzezie-gm-klaj'));
+  prepare('brzezie 10', 'suggest');
+  assert.equal(suggest(region, 'brzezie 10').items[0].label, 'Brzezie 10, Brzezie (gm. Kłaj)');
+});
+
+test('region: localities of the same name in different gminas', () => {
+  assert.equal(regionCheck('Brzezie 100, Brzezie (gm. Kłaj)').parish.name, 'Parafia Przemienienia Pańskiego w Brzeziu');
+  assert.equal(regionCheck('Brzezie 100, Brzezie (gm. Zabierzów)').kind, 'none');
+  assert.equal(regionCheck('Kasztanowa 1, Brzezie (gm. Zabierzów)').parish.name, 'Parafia Najświętszej Maryi Panny Matki Kościoła w Brzeziu');
 });
 
 test('visit date state relative to today', () => {

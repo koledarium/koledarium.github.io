@@ -39,18 +39,37 @@ function nameMatches(nameNorm, input) {
   return !!input && (nameNorm === input || nameNorm.endsWith(` ${input}`) || input.endsWith(` ${nameNorm}`));
 }
 
-export function buildIndex(krakow) {
-  return krakow.streets.map(([name, locality, byParish, cityIndex]) => {
-    const numbers = Object.entries(byParish).flatMap(([p, nrs]) =>
-      nrs.map((nr) => ({ nr, parishes: p ? p.split(',') : [] })));
-    numbers.sort((a, b) => parseInt(a.nr, 10) - parseInt(b.nr, 10) || a.nr.localeCompare(b.nr));
-    const city = krakow.cities[cityIndex];
-    return {
-      name, locality, city, numbers,
-      norm: stripPrefixes(normalize(name)), full: normalize(name),
-      localityNorm: normalize(locality), cityNorm: normalize(city),
-    };
-  });
+const sortNumbers = (numbers) =>
+  numbers.sort((a, b) => parseInt(a.nr, 10) - parseInt(b.nr, 10) || a.nr.localeCompare(b.nr));
+
+const toNumbers = (byParish) => sortNumbers(Object.entries(byParish).flatMap(([p, nrs]) =>
+  nrs.map((nr) => ({ nr, parishes: p ? p.split(',') : [] }))));
+
+function row(name, locality, city) {
+  return {
+    name, locality, city,
+    norm: stripPrefixes(normalize(name)), full: normalize(name),
+    localityNorm: normalize(locality), cityNorm: normalize(city),
+  };
+}
+
+// krakow: rows with house numbers; places (optional): an index of rows whose house numbers
+// are in per-locality files, loaded on demand (see filesFor and addNumbers).
+export function buildIndex(krakow, places) {
+  const index = krakow.streets.map(([name, locality, byParish, cityIndex]) =>
+    ({ ...row(name, locality, krakow.cities[cityIndex]), numbers: toNumbers(byParish) }));
+  for (const [name, locality, cityIndex, count] of places?.streets ?? []) {
+    const [city, file] = places.cities[cityIndex];
+    index.push({ ...row(name, locality, city), numbers: null, file, count });
+  }
+  return index;
+}
+
+// Fills in the house numbers of the rows of one locality file ({streets: [byParish]}, index order).
+export function addNumbers(index, file, data) {
+  const rows = index.filter((s) => s.file === file);
+  rows.forEach((s, i) => { s.numbers = toNumbers(data.streets[i] ?? {}); });
+  cityParishes.delete(index);
 }
 
 // "Street 1, District, City"; the city is skipped when it repeats the locality or the name
@@ -79,19 +98,20 @@ function narrow(streets, places) {
   return result;
 }
 
-// Suggestions for the address field: "krak" → all addresses on streets starting with "krak",
-// "krakowska 1" → house numbers starting with "1".
-export function suggest(index, input, limit = 200) {
+function parseQuery(input) {
   const [main, ...rest] = input.split(',');
   const places = rest.map(normalize).filter(Boolean);
   const words = stripPrefixes(normalize(main)).split(' ').filter(Boolean);
-  if (!words.length) return { items: [], more: false };
   let number = '';
   if (words.length > 1 && NUMBER.test(words.at(-1))) number = words.pop();
   else if (words.length > 2 && /^\d+$/.test(words.at(-2)) && /^[a-z]{1,2}$/.test(words.at(-1))) number = words.splice(-2).join('');
-  const q = words.join(' ');
-  if (q.length < 2 && !/\d/.test(q)) return { items: [], more: false };
+  return { q: words.join(' '), number, places };
+}
 
+// Streets for the suggestions, best first.
+function suggestedStreets(index, input) {
+  const { q, number, places } = parseQuery(input);
+  if (!q || (q.length < 2 && !/\d/.test(q))) return { streets: [], number };
   const hits = [];
   for (const s of index) {
     let score = -1;
@@ -103,10 +123,43 @@ export function suggest(index, input, limit = 200) {
   }
   hits.sort((a, b) => a.score - b.score || a.s.name.localeCompare(b.s.name, 'pl')
     || a.s.city.localeCompare(b.s.city, 'pl') || a.s.locality.localeCompare(b.s.locality, 'pl'));
+  return { streets: hits.map((h) => h.s), number };
+}
 
+// Streets for checking an address: the typed name, narrowed by the typed places.
+function namedStreets(index, street, places) {
+  return narrow(index.filter((s) => nameMatches(s.norm, street) || nameMatches(s.full, street)), places);
+}
+
+// Locality files to load before suggest() or check() can answer for this input.
+export function filesFor(index, input, purpose = 'suggest', limit = 200, maxFiles = 60) {
+  let streets;
+  let enough = () => false;
+  if (purpose === 'check') {
+    const { street, places } = parseAddress(input);
+    streets = street ? namedStreets(index, street, places) : [];
+  } else {
+    const found = suggestedStreets(index, input);
+    streets = found.streets;
+    // Without a typed number the address counts tell how many files fill the list.
+    let shown = 0;
+    if (!found.number) enough = (s) => (shown += s.numbers?.length ?? s.count) >= limit;
+  }
+  const files = new Set();
+  for (const s of streets) {
+    if (!s.numbers && files.size < maxFiles) files.add(s.file);
+    if (enough(s)) break;
+  }
+  return [...files];
+}
+
+// Suggestions for the address field: "krak" → all addresses on streets starting with "krak",
+// "krakowska 1" → house numbers starting with "1". Streets whose files are not loaded are skipped.
+export function suggest(index, input, limit = 200) {
+  const { streets, number } = suggestedStreets(index, input);
   const items = [];
-  for (const { s } of hits) {
-    for (const n of s.numbers) {
+  for (const s of streets) {
+    for (const n of s.numbers ?? []) {
       if (number && !n.nr.toLowerCase().startsWith(number)) continue;
       if (items.length === limit) return { items, more: true };
       items.push({ label: label(s, n.nr), street: s, nr: n.nr, parishes: n.parishes });
@@ -154,10 +207,30 @@ const PARISH_STATUS = {
   plan_published: 'no_plan',
 };
 
-function assessAddress(address, parishes, plans) {
-  // The plan of the address's own OSM parish first, then plans of neighbouring parishes.
+// Parishes with addresses in each city (village, town), from the loaded house numbers;
+// the key '' holds all of them.
+const cityParishes = new WeakMap();
+function parishesIn(index, cityNorm) {
+  if (!cityParishes.has(index)) {
+    const byCity = new Map([['', new Set()]]);
+    for (const s of index) {
+      if (!byCity.has(s.cityNorm)) byCity.set(s.cityNorm, new Set());
+      for (const n of s.numbers ?? []) n.parishes.forEach((p) => { byCity.get(s.cityNorm).add(p); byCity.get('').add(p); });
+    }
+    cityParishes.set(index, byCity);
+  }
+  return cityParishes.get(index).get(cityNorm) ?? new Set();
+}
+
+function assessAddress(index, address, parishes, plans) {
+  // The plan of the address's own OSM parish first, then plans of neighbouring parishes
+  // in the same city, which plans do not name. A parish without an OSM boundary has no
+  // addresses, so its plan may apply anywhere.
   const own = (p) => (address.parishes.includes(p.id) ? 0 : 1);
-  const hit = firstPlanDates([...plans].sort((a, b) => own(a) - own(b)), address.street.norm, address.street.localityNorm, address.nr.toLowerCase());
+  const local = parishesIn(index, address.street.cityNorm);
+  const anywhere = parishesIn(index, '');
+  const nearby = plans.filter((p) => own(p) === 0 || local.has(p.id) || !anywhere.has(p.id));
+  const hit = firstPlanDates(nearby.sort((a, b) => own(a) - own(b)), address.street.norm, address.street.localityNorm, address.nr.toLowerCase());
   if (hit) return { ...fromPlan(hit), address };
   const id = address.parishes.find((p) => parishes[p]) ?? null;
   if (!id) return { kind: 'none', address };
@@ -165,6 +238,12 @@ function assessAddress(address, parishes, plans) {
   // Plan published but not transcribed into the data yet: point to the parish website.
   const kind = p.status === 'plan_published' && !p.plan ? 'plan_on_website' : PARISH_STATUS[p.status] ?? 'none';
   return { kind, address, parish: { name: p.name, source: p.visit_url ?? p.website } };
+}
+
+const placeSets = new WeakMap();
+function knownPlaces(index) {
+  if (!placeSets.has(index)) placeSets.set(index, new Set(index.flatMap((s) => [s.localityNorm, s.cityNorm])));
+  return placeSets.get(index);
 }
 
 const resultKey = (r) => [r.kind, ...(r.dates ?? []), r.parish?.name ?? ''].join('|');
@@ -185,9 +264,11 @@ export function check(index, parishes, plans, input) {
   if (unknownPlace) {
     const hit = firstPlanDates(plans, street, unknownPlace, number);
     if (hit) return fromPlan(hit);
+    // A known locality without this street: not the same name somewhere else.
+    if (knownPlaces(index).has(unknownPlace)) return { kind: 'none' };
   }
 
-  const addresses = streets.flatMap((s) => s.numbers.filter((n) => n.nr.toLowerCase() === number).map((n) => ({ street: s, ...n })));
+  const addresses = streets.flatMap((s) => (s.numbers ?? []).filter((n) => n.nr.toLowerCase() === number).map((n) => ({ street: s, ...n })));
   if (!addresses.length) {
     // A number unknown to OSM: look it up in plans, but only in localities where this street lies.
     const localities = unknownPlace || !streets.length ? [unknownPlace ?? ''] : [...new Set(streets.map((s) => s.localityNorm))];
@@ -195,7 +276,7 @@ export function check(index, parishes, plans, input) {
     if (new Set(results.map(resultKey)).size > 1) return { kind: 'ambiguous' };
     return results[0] ?? { kind: 'none' };
   }
-  const results = addresses.map((a) => assessAddress(a, parishes, plans));
+  const results = addresses.map((a) => assessAddress(index, a, parishes, plans));
   if (new Set(results.map(resultKey)).size > 1) return { kind: 'ambiguous' };
   return results[0];
 }

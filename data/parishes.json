@@ -220,6 +220,13 @@
    "visit_url": null,
    "status": "no_visit_info"
   },
+  "01028": {
+   "name": "Parafia Narodzenia Świętego Jana Chrzciciela w Korzkwi",
+   "website": "https://parafiakorzkiew.pl/",
+   "visit_url": "https://parafiakorzkiew.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "Brak planu kolędy w ogłoszeniach z 6, 13 i 20.12.2026; strona aktualna. Adres w OSM pusty, strona z katalogu diecezji."
+  },
   "01029": {
    "name": "Parafia św. Jadwigi Królowej",
    "website": "https://jadwiga.eparafia.pl/",
@@ -246,6 +253,27 @@
    "visit_url": "https://parafiatonie.pl/?page_id=191",
    "status": "no_visit_info"
   },
+  "01033": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Zielonkach",
+   "website": "https://parafiazielonki.pl/",
+   "visit_url": "https://parafiazielonki.pl/ogloszenia/porzadek-koledy/",
+   "status": "plan_published",
+   "notes": "Strona 'Porządek Kolędy 2026/2027' z dniami i ulicami. Adres z OSM (parafia-nnmp-zielonki.pl) nieaktualny – domena na sprzedaż."
+  },
+  "01034": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Bibicach",
+   "website": "https://parafiabibice.pl/",
+   "visit_url": "https://parafiabibice.pl/2025/12/27/ogloszenia-duszpasterskie-26-xii-2025-r/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Strona za ochroną Cloudflare; sprawdzone przez Web Archive. Plan kolędy (ulice, daty) w ogłoszeniach z 26.12.2025, kolęda na zaproszenie. Planu 2026/2027 nie dało się sprawdzić."
+  },
+  "01035": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski w Michałowicach",
+   "website": "https://parafiamichalowice.pl/",
+   "visit_url": "https://parafiamichalowice.pl/ogloszenia/",
+   "status": "plan_published",
+   "notes": "Plan kolędy (dni, ulice, kapłani) w ogłoszeniach z 20.12.2026 – pierwszy tydzień; dalsze terminy prawdopodobnie w kolejnych ogłoszeniach."
+  },
   "01036": {
    "name": "Parafia Pana Jezusa Dobrego Pasterza",
    "website": "https://www.dobrypasterz.krakow.pl/",
@@ -258,6 +286,13 @@
    "visit_url": "https://www.janchrzciciel.eu/?page_id=32464",
    "status": "plan_published",
    "plan": "plans/01037.json"
+  },
+  "01038": {
+   "name": "Parafia Świętej Małgorzaty w Raciborowicach",
+   "website": "https://www.parafia-raciborowice.pl/",
+   "visit_url": "https://www.parafia-raciborowice.pl/wizyta-duszpasterska-2026-2027-rok/",
+   "status": "plan_published",
+   "notes": "Osobna kategoria 'Wizyta Duszpasterska – Kolęda'; wpis 2026/2027 z datami i ulicami (od 29.11.2026). Archiwum planów od 2023/2024."
   },
   "01039": {
    "name": "Parafia Najświętszego Imienia Maryi",
@@ -279,6 +314,13 @@
    "visit_url": "https://www.mbostrobramska.pl/index.php/informator/kalendarium-i-ogloszenia-parafialne/1958-koleda-2026-27",
    "status": "plan_published",
    "plan": "plans/01041.json"
+  },
+  "01042": {
+   "name": "Parafia Świętego Jakuba Apostoła w Więcławicach Starych",
+   "website": "http://www.swjakub.pl/",
+   "visit_url": "http://www.swjakub.pl/ogloszenia-parafia-sw-jakuba",
+   "status": "page_without_plan",
+   "notes": "Ogłoszenia aktualne (do 20.12.2026), brak planu kolędy; w dniach 19–25.12.2026 misje parafialne. Na serwerze jest grafika 'koledaa.png' z 2025, ale nie znaleziono wpisu z planem."
   },
   "01043": {
    "name": "Parafia Matki Bożej Zwycięskiej",
@@ -326,6 +368,13 @@
    "website": null,
    "visit_url": null,
    "status": "no_website"
+  },
+  "01050": {
+   "name": "Parafia Ducha Świętego w Podstolicach",
+   "website": "https://parafiapodstolice.pl/",
+   "visit_url": "https://parafiapodstolice.pl/aktualnosci/lecz-aniol-rzekl-nie-bojcie-sie-koleda-202627,70",
+   "status": "plan_published",
+   "notes": "Harmonogram wizyty duszpasterskiej 2026/27 opublikowany 24.12.2026 w aktualnościach (daty, ulice, rodziny)."
   },
   "01051": {
    "name": "Parafia Opatrzności Bożej",
@@ -482,12 +531,943 @@
    "status": "plan_published",
    "plan": "plans/01074.json"
   },
+  "01075": {
+   "name": "Parafia Matki Bożej Wspomożenia Wiernych w Krakowie-Prusach",
+   "website": "http://parafia-prusy.pl/",
+   "visit_url": "http://parafia-prusy.pl/",
+   "status": "page_without_plan",
+   "notes": "Ogłoszenia na stronie głównej (20.12.2026) bez planu kolędy; w archiwum (ogłoszenia 18.01.2026) też brak planu."
+  },
   "01076": {
    "name": "Parafia Miłosierdzia Bożego",
    "website": "https://wzgorza.diecezja.krakow.pl/",
    "visit_url": "https://wzgorza.diecezja.krakow.pl/plan-koledy-2027/",
    "status": "plan_published",
    "plan": "plans/01076.json"
+  },
+  "01077": {
+   "name": "Parafia Stygmatów Świętego Franciszka z Asyżu w Alwerni",
+   "website": "https://alwernia.bernardyni.pl/",
+   "visit_url": "https://alwernia.bernardyni.pl/ogloszenia-duszpasterskie/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Tygodniowy plan kolędy (bloki, ulice) w ogłoszeniach – sprawdzone w Web Archive (ogłoszenia z 11.01.2026). Ogłoszenia z 20.12.2026 jeszcze bez planu 2026/2027; strona nadpisuje ogłoszenia co tydzień."
+  },
+  "01078": {
+   "name": "Parafia Wszystkich Świętych w Babicach",
+   "website": "https://parafiababice.pl/",
+   "visit_url": "https://parafiababice.pl/ogloszenia/ogloszenia.php?w=363",
+   "status": "plan_published",
+   "notes": "Ogłoszenia z 20.12.2026: kolęda 27.12–30.01, szczegółowy plan (ulice) na 28–30.12.2026; kolejne dni zapewne w następnych ogłoszeniach."
+  },
+  "01079": {
+   "name": "Parafia Ducha Świętego w Grojcu",
+   "website": "http://www.parafiagrojec.npx.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "Adres z katalogu diecezji (parafiagrojec.npx.pl) pokazuje domyślną stronę serwera Plesk – brak treści (także w Web Archive 11.2026). parafiagrojec.pl to inna parafia (św. Wawrzyńca)."
+  },
+  "01080": {
+   "name": "Parafia Świętego Stanisława Kostki w Kwaczale",
+   "website": "https://parafiakwaczala.pl/",
+   "visit_url": "https://parafiakwaczala.pl/2025/12/koleda-2026/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Wpis 'kolęda 2026' z pełnym planem (daty, rodziny/rejony). W ogłoszeniach z 20.12.2026 zapowiedź, że plan kolędy 2026/2027 będzie na stronie – jeszcze nie opublikowany."
+  },
+  "01081": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Mętkowie",
+   "website": "https://parafiametkow.pl/",
+   "visit_url": "https://parafiametkow.pl/2026/01/wizyta-duszpasterska-2025-2026/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Wpis 'Wizyta duszpasterska 2025/2026' (daty, ulice) z 3.01.2026. Ogłoszenia z 20.12.2026 bez planu 2026/2027."
+  },
+  "01082": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Okleśnej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w OSM i w katalogu diecezji (tylko e-mail parafiambwoklesnej@onet.pl); nie znaleziono strony parafii."
+  },
+  "01083": {
+   "name": "Parafia Świętego Marcina w Porębie Żegocie",
+   "website": "https://www.swmarcin.info/",
+   "visit_url": "https://www.swmarcin.info/index.php/aktualnosci/ogloszenia-parafialne/433-2-niedziela-zwykla-18-stycznia-2026.html",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Plan 'Wizyta duszpasterska 2025/2026' (daty, miejscowości, ulice) dołączany do cotygodniowych ogłoszeń od 4.01.2026. Ogłoszenia z 20.12.2026 bez planu 2026/2027. Adres z OSM wskazywał na stary katalog diecezji."
+  },
+  "01084": {
+   "name": "Parafia Świętego Wawrzyńca w Regulicach",
+   "website": "https://www.parafiaregulice.pl/",
+   "visit_url": "https://www.parafiaregulice.pl/ogloszenia,10.html",
+   "status": "page_without_plan",
+   "notes": "Strona nadpisuje ogłoszenia co tydzień; w ogłoszeniach z 20.12.2026 (i z 12.2025 w Web Archive) brak planu kolędy. Adres z OSM wskazywał na stary katalog diecezji."
+  },
+  "01085": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Zagórzu",
+   "website": "https://parafiazagorze.pl/",
+   "visit_url": "https://parafiazagorze.pl/wizyta-duszpasterska-14-01-15-02-2025/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Strona obecnie nie odpowiada (timeout 25.12.2026); w Web Archive wpis 'Wizyta duszpasterska 14.01–15.02.2025' z datami i ulicami. Planu 2025/2026 ani 2026/2027 nie znaleziono. OSM bez adresu, strona z katalogu diecezji."
+  },
+  "01086": {
+   "name": "Parafia Świętych Apostołów Szymona i Judy Tadeusza w Białce Tatrzańskiej",
+   "website": "https://www.parafiabialkatatrzanska.pl/",
+   "visit_url": "https://www.parafiabialkatatrzanska.pl/aktualne-ogloszenia",
+   "status": "plan_published",
+   "notes": "Ogłoszenia z 25.12.2026: plan kolędy na pierwszy tydzień (28.12–2.01, osiedla/ulice); dalsze terminy zapewne w kolejnych ogłoszeniach."
+  },
+  "01087": {
+   "name": "Parafia Świętego Antoniego w Brzegach",
+   "website": "https://parafiabrzegi.pl/",
+   "visit_url": "https://parafiabrzegi.pl/",
+   "status": "page_without_plan",
+   "notes": "Strona bez ogłoszeń parafialnych (tylko intencje w PDF, wpisy z lat 2020–2023); brak informacji o kolędzie. Jest też Facebook (brzegi.tatry)."
+  },
+  "01088": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Bukowinie Tatrzańskiej",
+   "website": "http://parafia-bukowinatatrzanska.pl/",
+   "visit_url": "http://parafia-bukowinatatrzanska.pl/2023/12/25/koleda-2022/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Najnowszy znaleziony plan: wpis 'Kolęda 2024' (daty, osiedla, księża; od 2.01.2024). Ogłoszenia z 19.12.2026 bez planu 2026/2027; nowszych planów nie znaleziono."
+  },
+  "01089": {
+   "name": "Parafia Przemienienia Pańskiego w Czarnej Górze",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak własnej strony parafii; katalog diecezji odsyła do portalu wsi czarnagora24.pl (strona parafii 404, sekcja 'Ogłoszenia parafialne' bez treści i linku dla parafii Czarna Góra – Zagóra)."
+  },
+  "01090": {
+   "name": "Parafia Przemienienia Pańskiego w Gliczarowie Górnym",
+   "website": "https://www.parafiagliczarow.pl/",
+   "visit_url": "https://www.parafiagliczarow.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "Ogłoszenia z 20.12.2026 oraz z 12.2025–01.2026 (archiwum) bez planu kolędy – tylko wzmianka o 'okresie kolędowym'."
+  },
+  "01091": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Gronkowie",
+   "website": "https://parafiagronkow.pl/",
+   "visit_url": "https://parafiagronkow.pl/aktualnosci",
+   "status": "plan_published",
+   "notes": "Aktualność 'Wizyta duszpasterska (kolęda)' z 20.12.2026: daty, rejony i numery domów (strona SPA, treść z API PocketBase)."
+  },
+  "01092": {
+   "name": "Parafia Świętego Jacka w Groniu-Leśnicy",
+   "website": "http://lesnicagron.pl/",
+   "visit_url": null,
+   "status": "page_without_plan",
+   "notes": "Prosta strona wizytówkowa (msze, historia, kontakt) bez ogłoszeń i informacji o kolędzie; aktualności prawdopodobnie na Facebooku (profile.php?id=100064617372095)."
+  },
+  "01093": {
+   "name": "Parafia Świętego Sebastiana w Jurgowie",
+   "website": "https://parafiajurgow.pl/",
+   "visit_url": "https://parafiajurgow.pl/ogloszenia.html",
+   "status": "page_without_plan",
+   "notes": "Strona Ogłoszenia (osadzony CMS isystemb.webd.pl) ma ostatni wpis z 16.02.2026, bez planu kolędy 2026/2027; stara domena parafia-jurgów.pl nie odpowiada."
+  },
+  "01095": {
+   "name": "Parafia Świętej Elżbiety Węgierskiej w Trybszu",
+   "website": "http://www.parafiatrybsz.bnx.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "Adres z katalogu diecezji (parafiatrybsz.bnx.pl) pokazuje domyślną stronę serwera Plesk – brak treści (także w Web Archive 10.2026)."
+  },
+  "01096": {
+   "name": "Parafia Miłosierdzia Bożego w Bańskiej Niżnej",
+   "website": "https://parafiabanskanizna.pl/",
+   "visit_url": "https://parafiabanskanizna.pl/ogloszenia-parafialne/",
+   "status": "plan_published",
+   "notes": "Ogłoszenia z 20.12.2026: 'Porządek kolędy – wizyty duszpasterskiej (2026/27)' z ulicami na kolejne dni (pierwsza część). Strony brak w OSM i katalogu – domena odgadnięta."
+  },
+  "01097": {
+   "name": "Parafia Matki Bożej Królowej Aniołów w Białym Dunajcu",
+   "website": "https://www.parafiabialydunajec.pl/",
+   "visit_url": null,
+   "status": "page_without_plan",
+   "notes": "WordPress z galerią i stroną O Parafii; brak ogłoszeń i wpisów o kolędzie (wyszukiwanie w API WP: 0 wyników). Strony brak w OSM i katalogu – domena odgadnięta."
+  },
+  "01099": {
+   "name": "Parafia Przemienienia Pańskiego w Maruszynie",
+   "website": "http://www.maruszyna.parafia.info.pl/",
+   "visit_url": "http://www.maruszyna.parafia.info.pl/index.php?p=showart&id=60&ak=1&what=79",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; Strona nie odpowiada 25.12.2026 (timeout), działała jeszcze 10.12.2026 (Web Archive). Tabela 'Wizyta duszpasterska 2025/26' (daty, osiedla, ulice) przy ogłoszeniach z 28.12.2025. Planu 2026/2027 nie dało się sprawdzić."
+  },
+  "01100": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej w Murzasichlu",
+   "website": "https://www.parafiamurzasichle.pl/",
+   "visit_url": "https://www.parafiamurzasichle.pl/index.html",
+   "status": "page_without_plan",
+   "notes": "Ogłoszenia duszpasterskie na stronie głównej (IV Niedziela Adwentu, 20.12.2026) bez planu kolędy."
+  },
+  "01101": {
+   "name": "Parafia Świętej Marii Magdaleny w Poroninie",
+   "website": "https://www.parafiaporonin.pl/",
+   "visit_url": "https://www.parafiaporonin.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "brak planu kolędy w ogłoszeniach z 20.12.2026 ani osobnej strony o kolędzie"
+  },
+  "01102": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Skrzypnem",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; nie znaleziono strony parafii"
+  },
+  "01103": {
+   "name": "Parafia Świętego Andrzeja Apostoła w Szaflarach",
+   "website": "https://www.parafia.szaflary.info/",
+   "visit_url": "https://www.parafia.szaflary.info/2026/12/20/ogloszenia-duszpasterskie-20-12-2026r/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy"
+  },
+  "01104": {
+   "name": "Parafia Świętego Wojciecha w Zaskalu",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; zaskale.pl pusta, nie znaleziono strony parafii"
+  },
+  "01105": {
+   "name": "Parafia Świętej Anny w Zębie",
+   "website": "http://zab.parafia.info.pl/",
+   "visit_url": "http://zab.parafia.info.pl/?p=main&what=2",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy"
+  },
+  "01106": {
+   "name": "Parafia Miłosierdzia Bożego w Bęble",
+   "website": "https://boze-milosierdzie.pl/",
+   "visit_url": "https://boze-milosierdzie.pl/ogloszenia.html",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia adwentowe 2026 bez planu kolędy; dawna domena parafia.beblo-czajowice.pl nie działa; FB: facebook.com/parafiabeblo"
+  },
+  "01107": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej w Będkowicach",
+   "website": "https://parafiabedkowice.pl/",
+   "visit_url": "https://parafiabedkowice.pl/2026/12/20/ogloszenia-parafialne20-12-27-12-2026-r/",
+   "status": "plan_published",
+   "notes": "w ogłoszeniach z 20.12.2026 plan tylko na pierwsze 3 dni (28–30.12, ulice); pełny plan ma być ogłoszony w święta"
+  },
+  "01108": {
+   "name": "Parafia Świętego Mikołaja w Białym Kościele",
+   "website": "https://bialy-kosciol.pl/",
+   "visit_url": null,
+   "status": "page_without_plan",
+   "notes": "strona działa, brak bieżących ogłoszeń i informacji o kolędzie (wyszukiwanie 'kolęda' bez wyników)"
+  },
+  "01109": {
+   "name": "Parafia Świętych Apostołów Piotra i Pawła w Bolechowicach",
+   "website": "https://parafiabolechowice.pl/",
+   "visit_url": "https://parafiabolechowice.pl/koleda-2024-2025/",
+   "status": "plan_published",
+   "notes": "kalendarium wizyty duszpasterskiej 2026/2027 z datami, kapłanami i ulicami"
+  },
+  "01110": {
+   "name": "Parafia Najświętszej Maryi Panny Matki Kościoła w Brzeziu",
+   "website": "https://www.mkbrzezie.pl/",
+   "visit_url": "https://www.mkbrzezie.pl/2026/12/20/4-niedziela-adwentu-20-12-2026/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026: kolęda od 28.12, ale bez planu; w 2025 harmonogram tylko w kalendarzu parafialnym (druk)"
+  },
+  "01111": {
+   "name": "Parafia Świętego Idziego w Giebułtowie",
+   "website": "http://www.parafiagiebultow.pl/",
+   "visit_url": "http://www.parafiagiebultow.pl/ogloszenia/",
+   "status": "plan_published",
+   "notes": "tabela 'KOLĘDA 2027' w ogłoszeniach z 19/20.12.2026 – na razie 28–31.12 (Trojanowice, Giebułtów, ulice)"
+  },
+  "01112": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Kobylanach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony parafii"
+  },
+  "01113": {
+   "name": "Parafia Świętego Wojciecha i Matki Bożej Bolesnej w Modlnicy",
+   "website": "https://www.modlnica.pl/",
+   "visit_url": "https://www.modlnica.pl/ogloszenia-duszpasterskie/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej (proboszcz i wikariusz) w ogłoszeniach z 20.12.2026, Modlnica i Szyce z ulicami"
+  },
+  "01114": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Racławicach",
+   "website": "https://raclawiceparafia.pl/",
+   "visit_url": "https://raclawiceparafia.pl/ogloszenia/",
+   "status": "plan_published",
+   "notes": "grafik kolędy 2026/2027 w ogłoszeniach z 20.12.2026 (Racławice, Czubrowice, numery domów)"
+  },
+  "01115": {
+   "name": "Parafia Świętego Maksymiliana Kolbego w Szklarach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony parafii"
+  },
+  "01116": {
+   "name": "Parafia Świętego Franciszka z Asyżu w Zabierzowie",
+   "website": "https://www.franciszek-zabierzow.pl/",
+   "visit_url": "https://www.franciszek-zabierzow.pl/wizyta-duszpasterska-koleda-2026-2027/",
+   "status": "plan_published",
+   "notes": "porządek kolędy 28.12.2026–02.01.2027 (ulice), także PDF; strona z 16.12.2026"
+  },
+  "01117": {
+   "name": "Parafia Chrystusa Króla w Balinie",
+   "website": "https://parafiabalin.pl/start/",
+   "visit_url": "https://parafiabalin.pl/start/2026/12/25/wizyta-duszpasterska-2025-2026/",
+   "status": "plan_published",
+   "notes": "wpis 'Wizyta duszpasterska 2026-2027' z 25.12.2026, tabela dat i ulic"
+  },
+  "01118": {
+   "name": "Parafia Najświętszej Maryi Panny Matki Kościoła w Bolęcinie",
+   "website": "https://parafiabolecin.pl/",
+   "visit_url": "https://parafiabolecin.pl/ogloszenia/iv-niedziela-adwentu,186",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z IV niedzieli Adwentu 2026 bez wzmianki o kolędzie; brak strony o kolędzie"
+  },
+  "01119": {
+   "name": "Parafia Świętego Mikołaja w Chrzanowie",
+   "website": "https://mikolajchrzanow.pl/",
+   "visit_url": "https://mikolajchrzanow.pl/aktualnosc/wizyta-duszpasterska-w-naszej-parafii/",
+   "status": "plan_published",
+   "notes": "harmonogram kolędy 2026/2027 z dniami, godzinami i ulicami; adres z katalogu (mikolajchrzanow.diecezja.pl) zwraca 403"
+  },
+  "01120": {
+   "name": "Parafia Matki Bożej Różańcowej w Chrzanowie",
+   "website": "https://rozancowa-chrzanow.pl/",
+   "visit_url": "https://rozancowa-chrzanow.pl/wizyta-duszpasterska/",
+   "status": "plan_published",
+   "notes": "wpis 'Wizyta duszpasterska' z 25.12.2026 – plan wg adresów bloków i godzin"
+  },
+  "01121": {
+   "name": "Parafia Świętej Rodziny w Chrzanowie",
+   "website": "http://rodzinachrzanow.pl/",
+   "visit_url": "http://rodzinachrzanow.pl/parafia/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia: kolęda od 29.12, porządek ma być podany 26.12 i zamieszczony na stronie; na razie brak planu"
+  },
+  "01122": {
+   "name": "Parafia Świętego Jana Chrzciciela w Chrzanowie",
+   "website": "http://www.koscielec.org/",
+   "visit_url": "http://www.koscielec.org/ogloszenia.html",
+   "status": "no_visit_info",
+   "notes": "strona nieaktualna – ogłoszenia z 28.05.2023, link do harmonogramu wizyty wyłączony (404)"
+  },
+  "01123": {
+   "name": "Parafia Matki Bożej Ostrobramskiej w Chrzanowie",
+   "website": "https://parafiarospontowa.pl/",
+   "visit_url": "https://parafiarospontowa.pl/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026: kolęda na zgłoszenie (karteczka z adresem do skrzynki), brak planu"
+  },
+  "01124": {
+   "name": "Parafia Świętej Anny w Luszowicach",
+   "website": "https://www.parafialuszowice.pl/",
+   "visit_url": "https://www.parafialuszowice.pl/578-program-wizyty-duszpasterskiej-w-luszowicach-2026-2027",
+   "status": "plan_published",
+   "notes": "program wizyty duszpasterskiej 2026/2027 z ulicami i rodzinami"
+  },
+  "01125": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Płazie",
+   "website": "http://www.plaza.diecezja-krakow.pl/",
+   "visit_url": "http://www.plaza.diecezja-krakow.pl/index.php?option=com_content&view=article&id=27&Itemid=29",
+   "status": "plan_published",
+   "notes": "strona 'Kolęda' – plan kolędy 2026-2027 wg księży, dni i ulic"
+  },
+  "01126": {
+   "name": "Parafia Świętego Jacka w Chochołowie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i Wikipedii; chocholow.parafia.pl prowadzi do parafii w Klikuszowej"
+  },
+  "01127": {
+   "name": "Parafia Świętego Józefa Robotnika w Cichem",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony parafii"
+  },
+  "01128": {
+   "name": "Parafia Przenajświętszej Trójcy w Czarnym Dunajcu",
+   "website": "http://www.czarnydunajec.parafia.info.pl/",
+   "visit_url": "http://www.czarnydunajec.parafia.info.pl/?p=main&what=1393",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; ostatni plan na stronie: 'Wizyta duszpasterska 2024/25' (ulice, dni); brak planu 2025/2026 i 2026/2027"
+  },
+  "01129": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Czerwiennem",
+   "website": "http://www.bachledowka.com",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu (bachledowka.com, sanktuarium paulinów) nie odpowiada (502/timeout)"
+  },
+  "01130": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Dzianiszu",
+   "website": "https://parafiadzianisz.pl/",
+   "visit_url": "https://parafiadzianisz.pl/ogloszenia-parafialne",
+   "status": "plan_published",
+   "notes": "tabela 'KOLĘDA – DZIANISZ 2026/27' w ogłoszeniach (rejony, numery domów, kolędnicy)"
+  },
+  "01131": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski w Miętustwie",
+   "website": "https://www.mietustwo.pl/",
+   "visit_url": "https://www.mietustwo.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach z 20.12.2026 brak planu kolędy; brak osobnej strony o kolędzie"
+  },
+  "01132": {
+   "name": "Parafia Świętego Jana Chrzciciela w Nowym Bystrym",
+   "website": "http://www.nowebystre.parafia.info.pl/",
+   "visit_url": "http://www.nowebystre.parafia.info.pl/?p=main&what=2",
+   "status": "page_without_plan",
+   "notes": "w ostatnich ogłoszeniach (Adwent 2026) brak planu kolędy"
+  },
+  "01133": {
+   "name": "Parafia Świętej Marii Magdaleny w Odrowążu",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezja.pl i OSM; nie znaleziono strony parafii (parafiaodrowaz.pl to domena na sprzedaż)"
+  },
+  "01134": {
+   "name": "Parafia Matki Bożej Bolesnej w Pieniążkowicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezja.pl i OSM; nie znaleziono strony parafii"
+  },
+  "01135": {
+   "name": "Parafia Matki Bożej Bolesnej w Podczerwonym",
+   "website": "https://parafia.podczerwone.pl/",
+   "visit_url": "https://parafia.podczerwone.pl/ogloszenia/ogloszenia-20-12-2026/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy"
+  },
+  "01136": {
+   "name": "Parafia Matki Bożej Szkaplerznej w Witowie",
+   "website": "http://www.witow.sdb.org.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "oficjalna strona (salezjanie) blokowana przez Cloudflare (403); parafiawitow.pl to strona informacyjna bez ogłoszeń i kolędy"
+  },
+  "01137": {
+   "name": "Parafia Przenajświętszej Trójcy w Czernichowie",
+   "website": "http://www.parafiaczernichow.pl/",
+   "visit_url": "https://www.parafiaczernichow.pl/?view=category&id=8",
+   "status": "plan_published",
+   "notes": "plan pierwszych dni kolędy w ogłoszeniach z 20.12.2026 (Podgórki, Zakamycze, Podlesie, Ratanice, Kępa, Pasieka)"
+  },
+  "01138": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski w Dąbrowie Szlacheckiej",
+   "website": "http://www.parafiadabrowaszlachecka.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu diecezja.pl blokowana przez Cloudflare (403), treści nie da się sprawdzić"
+  },
+  "01139": {
+   "name": "Parafia Miłosierdzia Bożego w Jeziorzanach",
+   "website": "https://parafiajeziorzany.pl/",
+   "visit_url": "https://parafiajeziorzany.pl/post/iv-niedziela-adwentu-20-12-2026",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 w ogłoszeniach z 20.12.2026 (na razie Ściejowice, 28-31.12)"
+  },
+  "01140": {
+   "name": "Parafia Opieki Matki Bożej w Kamieniu",
+   "website": "https://parafia-kamien.pl/",
+   "visit_url": "https://parafia-kamien.pl/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy"
+  },
+  "01141": {
+   "name": "Parafia Matki Bożej Różańcowej w Kaszowie",
+   "website": "https://www.parafiakaszow.pl/",
+   "visit_url": "https://www.parafiakaszow.pl/wizyta-duszpasterska-2026-27/",
+   "status": "plan_published",
+   "notes": "osobny wpis 'Wizyta duszpasterska 2026/27' z 13.12.2026, daty i części wsi"
+  },
+  "01142": {
+   "name": "Parafia Świętego Mikołaja w Liszkach",
+   "website": "https://parafialiszki.pl/",
+   "visit_url": "https://parafialiszki.pl/koleda",
+   "status": "plan_published",
+   "notes": "osobne strony kolędy proboszcza i wikariusza, daty i ulice"
+  },
+  "01143": {
+   "name": "Parafia Świętego Brata Alberta w Mnikowie",
+   "website": "https://mnikow.diecezja.pl/",
+   "visit_url": "https://mnikow.diecezja.pl/koleda-2026/",
+   "status": "plan_published",
+   "notes": "wpis 'KOLĘDA 2026' z 25.12.2026, plan na pierwsze dni z ulicami"
+  },
+  "01144": {
+   "name": "Parafia Świętego Bartłomieja Apostoła w Morawicy",
+   "website": "http://www.parafia.morawica.net/",
+   "visit_url": "http://www.parafia.morawica.net/index.php/2-uncategorised/738-wizyta-duszpasterska-2026-2027",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 jako dwa obrazki PNG; zakresu dat nie odczytano"
+  },
+  "01145": {
+   "name": "Parafia Matki Bożej Wspomożenia Wiernych w Nowej Wsi Szlacheckiej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezja.pl i OSM; nie znaleziono strony parafii"
+  },
+  "01146": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Rącznej",
+   "website": "https://www.parafiaraczna.pl/",
+   "visit_url": "https://www.parafiaraczna.pl/index.php/2026/01/04/msze-swiete-koledowe-2026/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; kolęda w formie Mszy kolędowych z błogosławieństwem dla ulic (wpis z 04.01.2026); brak planu na 2026/2027"
+  },
+  "01147": {
+   "name": "Parafia Świętego Kazimierza w Rybnej",
+   "website": "https://parafiarybna.pl/",
+   "visit_url": "https://parafiarybna.pl/2026/12/23/koleda-rybna-2026-2027/",
+   "status": "plan_published",
+   "notes": "tabela kolędy 2026/2027 (data, godzina, ulice, ksiądz), wpis z 23.12.2026"
+  },
+  "01149": {
+   "name": "Parafia Matki Bożej Wspomożenia Wiernych w Dobczycach",
+   "website": "https://www.parafiadobczyce.pl/",
+   "visit_url": "https://www.parafiadobczyce.pl/ogloszenia-parafialne",
+   "status": "plan_published",
+   "notes": "plan kolędy (3 księży, ulice/osiedla) w ogłoszeniach przedświątecznych 2026"
+  },
+  "01150": {
+   "name": "Parafia Macierzyństwa Najświętszej Maryi Panny w Dziekanowicach",
+   "website": "https://www.dziekanowice.pl/",
+   "visit_url": "https://www.dziekanowice.pl/ogloszenia-parafialne/4-Niedziela-Adwentu_1997/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z IV Niedzieli Adwentu 2026 bez planu kolędy"
+  },
+  "01151": {
+   "name": "Parafia Rozesłania Apostołów w Gruszowie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezja.pl i OSM; nie znaleziono strony parafii"
+  },
+  "01152": {
+   "name": "Parafia Miłosierdzia Bożego w Kornatce",
+   "website": "https://parafiakornatka.pl/",
+   "visit_url": "https://parafiakornatka.pl/ogloszenia/2026-12-20/",
+   "status": "no_visit_info",
+   "notes": "strona działa, ale ogłoszenia z 20.12.2026 są tylko jako 5 obrazów WEBP – nie udało się odczytać, czy zawierają plan kolędy"
+  },
+  "01153": {
+   "name": "Parafia Świętego Jakuba Apostoła w Raciechowicach",
+   "website": "https://parafia-raciechowice.pl/",
+   "visit_url": "https://parafia-raciechowice.pl/",
+   "status": "plan_published",
+   "notes": "'Plan kolędy – wizyty duszpasterskiej' w ogłoszeniach na stronie głównej (przed Bożym Narodzeniem 2026), miejscowości i rodziny"
+  },
+  "01154": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Stadnikach",
+   "website": "https://stadniki.scj.pl/",
+   "visit_url": "https://stadniki.scj.pl/strony/plan-wizyty-koledowej-2026-7",
+   "status": "plan_published",
+   "notes": "'Plan wizyty kolędowej 2026/7' z 20.12.2026, miejscowości i numery domów"
+  },
+  "01155": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Węglówce",
+   "website": "https://parafiaweglowka.pl/",
+   "visit_url": "https://parafiaweglowka.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "ostatnie ogłoszenia z 13.12.2026, brak planu kolędy"
+  },
+  "01156": {
+   "name": "Parafia Świętego Marcina w Wiśniowej",
+   "website": "https://parafia-wisniowa.pl/",
+   "visit_url": "https://parafia-wisniowa.pl/wp-content/uploads/2026/12/20261220.pdf",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia PDF z 20.12.2026: kolęda od poniedziałku po świętach, zaczyna od Kobielnik i Wierzbanowa; brak szczegółowego planu"
+  },
+  "01157": {
+   "name": "Parafia Świętej Anny w Chyżnem",
+   "website": "https://chyzne.karmelici.pl/",
+   "visit_url": "https://chyzne.karmelici.pl/4-niedziela-adwentu-20-12-2026/",
+   "status": "plan_published",
+   "notes": "porządek kolędy wg numerów domów w ogłoszeniach z 20.12.2026"
+  },
+  "01158": {
+   "name": "Parafia Przemienienia Pańskiego w Jabłonce",
+   "website": "https://parafiajablonka.katolicki.eu/",
+   "visit_url": "https://parafiajablonka.katolicki.eu/index.php/aktualnosci/z-zycia-parafii/koleda-2026-27.html",
+   "status": "plan_published",
+   "notes": "osobny wpis 'Kolęda 2026/27' z planem proboszcza i wikariuszy (daty, ulice/osiedla)"
+  },
+  "01159": {
+   "name": "Parafia Świętego Stefana w Lipnicy Małej",
+   "website": "http://www.parafia.lipnicamala.pl/",
+   "visit_url": "http://www.parafia.lipnicamala.pl/index.php?go=ogloszenia",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy"
+  },
+  "01160": {
+   "name": "Parafia Świętego Łukasza Ewangelisty w Lipnicy Wielkiej",
+   "website": "http://www.parafia-lipnicawielka.pl/",
+   "visit_url": "http://www.parafia-lipnicawielka.pl/ogloszenia-parafialne",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia przedświąteczne 2026 bez planu kolędy"
+  },
+  "01161": {
+   "name": "Parafia Świętego Jana Chrzciciela w Orawce",
+   "website": "https://parafiaorawka.pl/",
+   "visit_url": "https://parafiaorawka.pl/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach tylko: kolęda od 28.12 (Góra), program wywieszony w gablocie, brak planu na stronie"
+  },
+  "01162": {
+   "name": "Parafia Świętego Jakuba Apostoła w Piekielniku",
+   "website": "https://www.parafia-piekielnik.pl/",
+   "visit_url": "https://www.parafia-piekielnik.pl/ogloszenia-pl/",
+   "status": "page_without_plan",
+   "notes": "Brak planu kolędy w ogłoszeniach z 13 i 20.12.2026 ani na stronie głównej"
+  },
+  "01163": {
+   "name": "Parafia Świętej Rozalii w Podszkle",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji i w Wikipedii; domena podszkle.pl to pusty hosting"
+  },
+  "01164": {
+   "name": "Parafia Świętego Marcina w Podwilku",
+   "website": "https://parafia-podwilk.pl/",
+   "visit_url": "https://parafia-podwilk.pl/koleda-2026-2027/",
+   "status": "plan_published",
+   "notes": "Plan kolędy 2026/2027 (dni i rejony od rodziny do rodziny), opublikowany 19.12.2026"
+  },
+  "01165": {
+   "name": "Parafia Matki Bożej Szkaplerznej w Zubrzyy Dolnej",
+   "website": "https://parafiazubrzycadolna.pl/",
+   "visit_url": "https://parafiazubrzycadolna.pl/wizyta-duszpasterska-20262027/",
+   "status": "plan_published",
+   "notes": "Plan wizyty 2026/2027 wg rejonów i numerów domów; stara domena parafia.zubrzycadolna.pl przekierowuje na nową; jest też strona 'Rejony kolędowe'"
+  },
+  "01166": {
+   "name": "Parafia Świętego Michała Archanioła w Zubrzycy Górnej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji, Wikipedii i na stronie gminy Jabłonka"
+  },
+  "01167": {
+   "name": "Parafia Świętego Marcina w Bystrej Podhalańskiej",
+   "website": "http://www.bystraparafia.eu/",
+   "visit_url": "http://www.bystraparafia.eu/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "W ogłoszeniach z 20.12.2026 tylko info o indywidualnej kolędzie (wolne terminy), brak planu ulic/dat"
+  },
+  "01168": {
+   "name": "Parafia Przenajświętszej Trójcy w Jordanowie",
+   "website": "https://jordanowskiesanktuarium.diecezja.krakow.pl/",
+   "visit_url": "https://jordanowskiesanktuarium.diecezja.krakow.pl/ogloszenia-parafialne/",
+   "status": "no_visit_info",
+   "notes": "Strona z katalogu diecezji to pusty szablon WordPress (tylko wpis 'Witaj, świecie!'), strona ogłoszeń pusta"
+  },
+  "01169": {
+   "name": "Parafia Świętych Apostołów Szymona i Judy Tadeusza w Łętowni",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji i Wikipedii; parafialetownia.pl dotyczy innej Łętowni (św. Katarzyny)"
+  },
+  "01170": {
+   "name": "Parafia Świętego Mikołaja w Sidzinie",
+   "website": "https://parafiasidzina.pl/",
+   "visit_url": "https://parafiasidzina.pl/koleda-2026-27/",
+   "status": "plan_published",
+   "notes": "Plan kolędy 2026/27 (tabela: data, godzina, role/rejony) z 17.12.2026; adres w katalogu diecezji (sidzina.parafia.info.pl) nie działa"
+  },
+  "01171": {
+   "name": "Parafia Świętego Sebastiana w Skomielnej Białej",
+   "website": "https://parafiaskomielna.pl/",
+   "visit_url": "https://parafiaskomielna.pl/wizyta-duszpasterska-2026-2027/",
+   "status": "plan_published",
+   "notes": "Wpis 'Wizyta duszpasterska 2026/2027' z 28.11.2026 z harmonogramem w formie grafik (osobno dla proboszcza i kanonika); zakresu dat nie odczytano; strona znaleziona przez Wikipedię"
+  },
+  "01172": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Skomielnej Czarnej",
+   "website": "https://www.skomielnaczarna.kapucyni.pl/",
+   "visit_url": "https://www.skomielnaczarna.kapucyni.pl/index.php/e-kancelaria/item/1130-wizyta-duszpasterska-2025-2026",
+   "status": "plan_published",
+   "notes": "Plan kolędy 2026/2027 wg dni i ról (przysiółków), także PDF do druku (Plan_koledy_2026-2027.pdf)"
+  },
+  "01173": {
+   "name": "Parafia Najświętszej Maryi Panny Matki Kościoła w Toporzysku",
+   "website": "https://parafiatoporzysko.pl/",
+   "visit_url": "https://parafiatoporzysko.pl/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "Brak planu kolędy w ogłoszeniach z IV Niedzieli Adwentu (20.12.2026) ani na stronie głównej"
+  },
+  "01174": {
+   "name": "Parafia Miłosierdzia Bożego w Barwałdzie Górnym",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony pod typowymi domenami (wyszukiwarki niedostępne)"
+  },
+  "01175": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Brodach",
+   "website": "https://brody.bernardyni.pl/",
+   "visit_url": "https://brody.bernardyni.pl/aktualnosci",
+   "status": "plan_published",
+   "notes": "Aktualność 'Program wizyty duszpasterskiej' z 13.12.2026 z dniami i numerami domów (strona SPA, treść z /api/news)"
+  },
+  "01176": {
+   "name": "Parafia Świętego Józefa w Kalwarii Zebrzydowskiej",
+   "website": "https://parafiakalwaria.pl/",
+   "visit_url": "https://parafiakalwaria.pl/ogloszenia-parafialne/959/",
+   "status": "plan_published",
+   "notes": "Plan kolędy w ogłoszeniach z IV Niedzieli Adwentu (20.12.2026): ulice na pierwsze dni (28.12–5.01), kolejne zapewne w następnych ogłoszeniach"
+  },
+  "01177": {
+   "name": "Parafia Narodzenia Świętego Jana Chrzciciela w Lanckoronie",
+   "website": "http://www.parafia.lanckorona.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "Adres z katalogu diecezji pokazuje pusty szablon WordPress (new.interhead.info, 'Witaj świecie'); brak treści parafii"
+  },
+  "01178": {
+   "name": "Parafia Świętych Apostołów Piotra i Pawła w Leńczach",
+   "website": "http://www.parafia.lencze.eu/",
+   "visit_url": "http://www.parafia.lencze.eu/index.php/ogloszenia-parafialne/1417-ogloszenia-duszpasterskie-20-12-2026",
+   "status": "plan_published",
+   "notes": "Kolęda ogłaszana tygodniowo w ogłoszeniach; w ogłoszeniach z 20.12.2026 tylko pierwszy dzień (28.12, Zarzyce Wielkie od sklepu do strażnicy)"
+  },
+  "01179": {
+   "name": "Parafia Przenajświętszej Trójcy w Przytkowicach",
+   "website": "https://parafiaprzytkowice.pl/",
+   "visit_url": "https://parafiaprzytkowice.pl/wizyta-duszpasterska-2026-27/",
+   "status": "plan_published",
+   "notes": "Pełny plan wizyty duszpasterskiej 2026/27: dni, księża, przysiółki i numery domów"
+  },
+  "01180": {
+   "name": "Parafia Świętego Joachima w Skawinkach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony pod typowymi domenami (wyszukiwarki niedostępne)"
+  },
+  "01181": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Stanisławie Górnym",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony pod typowymi domenami (wyszukiwarki niedostępne)"
+  },
+  "01182": {
+   "name": "Parafia Świętego Stanisława Biskupa Męczennika w Stanisławie Dolnym",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony pod typowymi domenami (wyszukiwarki niedostępne)"
+  },
+  "01183": {
+   "name": "Parafia Świętej Anny w Zakrzowie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Katalog diecezji podaje tylko Facebook (facebook.com/Parafia.Zakrzow); parafiazakrzow.pl to inna parafia (św. Mikołaja)"
+  },
+  "01184": {
+   "name": "Parafia Świętego Michała Archanioła w Zebrzydowicach",
+   "website": "https://parafia-zebrzydowice.pl/",
+   "visit_url": "https://parafia-zebrzydowice.pl/plan-koledy-2026-27/",
+   "status": "plan_published",
+   "notes": "Strona 'Plan Kolędy 2026/27' z dniami i rejonami; strona znaleziona przez Wikipedię"
+  },
+  "01185": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Filipowicach",
+   "website": "https://www.parafiafilipowice.pl/",
+   "visit_url": "https://www.parafiafilipowice.pl/",
+   "status": "page_without_plan",
+   "notes": "Strona bez działu ogłoszeń, ostatnie aktualności z kwietnia 2025; brak informacji o kolędzie; parafia ma Facebook (facebook.com/parafiafilipowice)"
+  },
+  "01186": {
+   "name": "Parafia Świętego Mikołaja w Gorenicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Brak strony w katalogu diecezji i Wikipedii; nie znaleziono strony pod typowymi domenami (wyszukiwarki niedostępne)"
+  },
+  "01187": {
+   "name": "Parafia Świętego Marcina w Krzeszowicach",
+   "website": "https://marcinkrzeszowice.pl/",
+   "visit_url": "https://marcinkrzeszowice.pl/koleda-wizyta-duszpasterska-2026-27/",
+   "status": "plan_published",
+   "notes": "Wpis 'Kolęda – wizyta duszpasterska 2026/27' z 20.12.2026: dni, godziny, ulice/miejscowości"
+  },
+  "01188": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Nawojowwej Górzr",
+   "website": "https://www.parafianawojowagora.pl/",
+   "visit_url": "https://www.parafianawojowagora.pl/20-12-2026",
+   "status": "page_without_plan",
+   "notes": "Brak w katalogu diecezji; strona (Wix) z ogłoszeniami z 20.12.2026: kolęda na podstawie zgłoszeń, brak planu dat/ulic"
+  },
+  "01189": {
+   "name": "Parafia Zesłania Ducha Świętego w Nowej Górze",
+   "website": "https://parafianowagora.pl/",
+   "visit_url": "https://parafianowagora.pl/aktualnosci/ogloszenia-duszpasterskie-20-12-2026-iv-niedziela-adwentu/",
+   "status": "page_without_plan",
+   "notes": "Brak planu kolędy w ogłoszeniach z 20.12.2026 ani na stronie głównej"
+  },
+  "01190": {
+   "name": "Parafia Świętej Faustyny Kowalskiej w Ostrężnicy",
+   "website": "http://www.parafia-ostreznica-lany.pl/",
+   "visit_url": "http://www.parafia-ostreznica-lany.pl/index.php?page=pod&s=37",
+   "status": "page_without_plan",
+   "notes": "W ogłoszeniach z 25.12.2026 tylko informacja o rozpoczęciu kolędy 28.12.2026 od Łanów, bez szczegółowego planu"
+  },
+  "01191": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Paczółtowicach",
+   "website": "https://www.parafiapaczoltowice.pl/",
+   "visit_url": "https://www.parafiapaczoltowice.pl/ogloszenia_parafialne.html",
+   "status": "plan_published",
+   "notes": "Plan na najbliższy tydzień w ogłoszeniach z 27.12.2026 (Żary, Dębnik); wg ogłoszeń z 20.12 pełny plan w gablocie i na Facebooku"
+  },
+  "01192": {
+   "name": "Parafia Wszystkich Świętych w Rudawie",
+   "website": "https://parafiarudawa.pl/",
+   "visit_url": "https://parafiarudawa.pl/wizyta-duszpasterska-w-parafii-pw-wszystkich-swietych-2026-27-cz-1/",
+   "status": "plan_published",
+   "notes": "plan cz. 1 z 12.12.2026 (Rudawa, Nielepice, Brzezinka, Niegoszowice), dni, ulice i godziny; strona wg katalogu diecezji"
+  },
+  "01193": {
+   "name": "Parafia Świętego Jakuba Apostoła w Sance",
+   "website": "https://parafiasanka.pl/",
+   "visit_url": "https://parafiasanka.pl/ogloszenia-i-intencje/",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach z 20.12.2026 tylko info: kolęda od 28.12 zaczyna się od Frywałdu; brak szczegółowego planu"
+  },
+  "01194": {
+   "name": "Parafia Świętej Katarzyny w Tenczynku",
+   "website": "https://parafiatenczynek.pl/",
+   "visit_url": "https://parafiatenczynek.pl/2026/12/23/plan-koledy/",
+   "status": "plan_published",
+   "notes": "plan kolędy z 23.12.2026: Tenczynek i Rudno, dni i ulice wg księży"
+  },
+  "01195": {
+   "name": "Parafia Świętego Maksymiliana Marii Kolbego w Woli Filipowskiej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w OSM i katalogu diecezji; wyszukiwarki zablokowane (anomaly/403), zgadywane domeny nie istnieją"
+  },
+  "01196": {
+   "name": "Parafia Świętej Marii Magdaleny i Świętego Andrzeja Apostoła w Zalesiu",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "parafia w Zalasie (katalog: zalas-parafia-sw-marii-magdaleny) bez strony w katalogu i OSM; wyszukiwarki zablokowane, zgadywane domeny nie istnieją"
+  },
+  "01197": {
+   "name": "Parafia Przenajświętszej Trójcy w Bobrku",
+   "website": "https://parafiabobrek.pl/",
+   "visit_url": "https://parafiabobrek.pl/informacje/komunikaty/wizyta-duszpasterska-koleda-2026-2027-bobrek/",
+   "status": "plan_published",
+   "notes": "komunikat z 13.12.2026, dni i ulice"
+  },
+  "01198": {
+   "name": "Parafia Świętej Jadwigi Królowej w Gorzowie",
+   "website": "https://parafiawgorzowie.pl/",
+   "visit_url": "https://parafiawgorzowie.pl/ogloszenia",
+   "status": "plan_published",
+   "notes": "plan kolędy w ogłoszeniach z 20.12.2026, dni i ulice"
+  },
+  "01199": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski w Chełmku",
+   "website": "https://parafianmpchelmek.pl/",
+   "visit_url": "https://parafianmpchelmek.pl/intencje-i-ogloszenia/ogloszenia-parafialne/ogloszenie-parafialne-2012-2026",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026: kolęda od 28.12 do końca stycznia, 'plan na stronie parafii', ale planu na stronie nie znaleziono"
+  },
+  "01200": {
+   "name": "Parafia Miłosierdzia Bożego w Chełmku",
+   "website": "http://www.misericordias.pl/",
+   "visit_url": "http://www.misericordias.pl/parafia/ogloszenia-parafialne",
+   "status": "plan_published",
+   "notes": "'Kalendarium kolędy 2026/2027' w ogłoszeniach z 20.12.2026 (tabela: data, godzina, ulice i nr domów); osobna strona /koleda-2023-2024 nieaktualna"
+  },
+  "01201": {
+   "name": "Parafia Świętej Barbary w Libiążu",
+   "website": "https://swbarbara.pl/",
+   "visit_url": "https://swbarbara.pl/wizyta-duszpasterska-2026-2027/",
+   "status": "plan_published",
+   "notes": "strona 'Wizyta Duszpasterska 2026/2027', dni i ulice"
+  },
+  "01202": {
+   "name": "Parafia Przemienienia Pańskiego w Libiążu",
+   "website": "http://www.przemienienie.libiaz.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu diecezji (przemienienie.libiaz.pl) nie odpowiada (brak połączenia); wyszukiwarki zablokowane"
+  },
+  "01203": {
+   "name": "Parafia Świętego Stanisława Biskupa Męczennika w Żarkach",
+   "website": "https://swstanislaw-zarki.pl/",
+   "visit_url": "https://swstanislaw-zarki.pl/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez informacji o kolędzie; brak strony z planem"
+  },
+  "01204": {
+   "name": "Parafia Matki Bożej Królowej Rodzin w Białce Górnej",
+   "website": "http://www.parafiabialka.pl/",
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "domena parafiabialka.pl przekierowuje na Facebook (facebook.com/parafia.bialka); brak strony www"
+  },
+  "01205": {
+   "name": "Parafia Matki Bożej Pocieszenia w Juszczynie",
+   "website": "https://www.matkibozejpocieszenia-juszczyn.pl/",
+   "visit_url": "https://www.matkibozejpocieszenia-juszczyn.pl/ogloszenia.html",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez informacji o kolędzie; brak strony z planem"
+  },
+  "01206": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Kojszówce-Wieprzcu",
+   "website": "https://kojszowkawieprzec.com.pl/",
+   "visit_url": "https://kojszowkawieprzec.com.pl/4-niedziela-adwentu/",
+   "status": "plan_published",
+   "notes": "plan pierwszych dni kolędy (osiedla) w ogłoszeniach z 20.12.2026; domena z katalogu (kojszowkawieprzec.pl) wystawiona na sprzedaż, aktualna .com.pl"
+  },
+  "01207": {
+   "name": "Parafia Przemienienia Pańskiego w Makowie Podhalańskim",
+   "website": "https://parafiamakowska.pl/",
+   "visit_url": "https://parafiamakowska.pl/wizyta-duszpasterska-2026-2027-harmonogram/",
+   "status": "plan_published",
+   "notes": "harmonogram z 12.12.2026 osadzony z aplikacji koleda.lsogo.pl (osiedla/rejony, daty, godziny)"
+  },
+  "01208": {
+   "name": "Parafia Świętych Apostołów Filipa i Jakuba w Osielcu",
+   "website": "https://www.parafiaosielec.pl/",
+   "visit_url": "https://www.parafiaosielec.pl/",
+   "status": "plan_published",
+   "notes": "'Porządek kolędowy na rok 2026/27' na stronie głównej (daty, osiedla, godziny)"
+  },
+  "01209": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Skawicy",
+   "website": "https://www.parafiaskawica.pl/",
+   "visit_url": "https://www.parafiaskawica.pl/pliki/319/pliki/555-26-12-23-11-27-14-koleda-2026-27.pdf",
+   "status": "plan_published",
+   "notes": "PDF 'Kolęda 2026/27' w dziale Ogłoszenia PDF (daty, przysiółki)"
+  },
+  "01210": {
+   "name": "Parafia Świętego Klemensa w Zawoi",
+   "website": "https://parafiazawoja.pl/",
+   "visit_url": "https://parafiazawoja.pl/aktualnosci/wizyta-duszpasterska-20262027,138",
+   "status": "plan_published",
+   "notes": "aktualność z 05.12.2026 z planem jako grafika; ogłoszenia 20.12.2026: plan do 9 stycznia na stronie"
+  },
+  "01211": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Zawoi Górnej",
+   "website": "https://parafiazawojagorna.pl/",
+   "visit_url": "https://parafiazawojagorna.pl/ogloszenia-duszpasterskie-iv-niedziela-adwentu-20-12-2026-r/",
+   "status": "plan_published",
+   "notes": "plan pierwszych dni kolędy (rejony) w ogłoszeniach z 20.12.2026"
   },
   "01213": {
    "name": "Parafia Narodzenia Najświętszej Maryi Panny w Gaju",
@@ -496,11 +1476,32 @@
    "status": "plan_published",
    "plan": "plans/01213.json"
   },
+  "01214": {
+   "name": "Parafia Świętej Marii Magdaleny w Głogoczowie",
+   "website": "https://glogoczow.parafialnastrona.pl/",
+   "visit_url": "https://glogoczow.parafialnastrona.pl/",
+   "status": "plan_published",
+   "notes": "plan 'Kolęda – tydzień I' w ogłoszeniach z 20.12.2026 (strona SPA, dane z /api/announcements); kolęda ogłaszana co niedzielę"
+  },
+  "01215": {
+   "name": "Parafia Świętej Anny w Krzyszkowicach",
+   "website": "https://krzyszkowice.eu/joomla/",
+   "visit_url": "https://krzyszkowice.eu/joomla/index.php/ogloszenia-parafialne/wizyta-duszpasterska-2026-2027",
+   "status": "plan_published",
+   "notes": "'Wizyta duszpasterska 2026/2027' z 19.12.2026, dni i rejony (nazwiska od-do)"
+  },
   "01216": {
    "name": "Libertów, Parafia św. Brata Alberta",
    "website": "https://parafia-libertow.pl/",
    "visit_url": "https://parafia-libertow.pl/ogloszenia/koleda/",
    "status": "plan_published"
+  },
+  "01217": {
+   "name": "Parafia Świętego Bartłomieja Apostoła w Mogilanach",
+   "website": "http://www.mog.katolicki.eu/",
+   "visit_url": "http://www.mog.katolicki.eu/index.php/ogloszenia-parafialne/wydarzenia/zyczenia-i-koleda.html",
+   "status": "plan_published",
+   "notes": "'Plan Kolędy 2026/2027' na stronie 'Życzenia i Kolęda' (daty, godziny, ulice)"
   },
   "01218": {
    "name": "Parafia św. Maksymiliana Kolbego",
@@ -508,12 +1509,1006 @@
    "visit_url": null,
    "status": "no_visit_info"
   },
+  "01219": {
+   "name": "Parafia Świętego Jana Chrzciciela w Rzeszotarach",
+   "website": "http://parafia.rzeszotary.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "brak strony w katalogu/OSM; domena parafia.rzeszotary.pl to pusty szablon WordPress (tylko 'Hello world')"
+  },
+  "01220": {
+   "name": "Parafia Świętego Michała Archanioła w Sieprawiu",
+   "website": "https://www.sanktuarium-siepraw.katolicki.eu/",
+   "visit_url": "https://www.sanktuarium-siepraw.katolicki.eu/index.php/parafia-sw-michala-archaniola/ogloszenia/koleda-2026-27",
+   "status": "plan_published",
+   "notes": "strona 'Kolęda 2026/27' (daty, godziny, ulice z numerami)"
+  },
+  "01221": {
+   "name": "Parafia Świętego Stanisława Biskupa Męczennika w Świątnikach Górnych",
+   "website": "https://parafia-swiatniki.pl/",
+   "visit_url": "https://parafia-swiatniki.pl/2026/12/koleda-wizyta-duszpasterska-od-domu-do-domu/",
+   "status": "plan_published",
+   "notes": "wpis z 12.2026 'Kolęda 2026/2027' wg księży, ulice i numery domów"
+  },
+  "01222": {
+   "name": "Parafia Matki Bożej Królowej Polski w Włosaniu",
+   "website": "https://www.wlosan.katolicki.eu/",
+   "visit_url": "https://www.wlosan.katolicki.eu/index.php/aktualnosci/aktualnosci/plan-koledy-2026.html",
+   "status": "plan_published",
+   "notes": "'Plan Kolędy 2026/27' jako grafika; początek (29-30.12, ulice) także w ogłoszeniach"
+  },
+  "01224": {
+   "name": "Parafia Świętej Marii Magdaleny w Kasinie Wielkiej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu/OSM; kasinawielka.pl to pusta strona hostingu; wyszukiwarki zablokowane"
+  },
+  "01225": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Kasince Małej",
+   "website": "https://www.parafiakasinkamala.eu/",
+   "visit_url": "https://www.parafiakasinkamala.eu/index.php/aktualnosci/1011-20251228.html",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; plan 2026/2027 jeszcze nie opublikowany (ogłoszenia 20.12.2026 bez kolędy); ostatni 'Porządek wizyty duszpasterskiej 2025/2026' w ogłoszeniach z 28.12.2025 (daty, przysiółki)"
+  },
+  "01226": {
+   "name": "Parafia Świętego Józefa Oblubieńca Najświętszej Maryi Panny w Lubomierzu",
+   "website": "https://lubomierz.franciszkanie.pl/",
+   "visit_url": "https://lubomierz.franciszkanie.pl/aktualnosci/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia (Boże Narodzenie 2026) bez planu kolędy; www. ma błędny certyfikat, działa bez www"
+  },
+  "01227": {
+   "name": "Parafia Matki Bożej Królowej Polski w Łętowem",
+   "website": "https://letowe.saletyni.pl/",
+   "visit_url": "https://letowe.saletyni.pl/plan-wizyty-duszpasterskiej/",
+   "status": "plan_published",
+   "notes": "strona 'Plan kolędy' (16.12.2026): przysiółki z godzinami i księżmi na 28-31.12.2026, prawdopodobnie ciąg dalszy później"
+  },
+  "01228": {
+   "name": "Parafia Świętego Michała Archanioła w Mszanie Dolnej",
+   "website": "https://www.mszanasanktuarium.pl/",
+   "visit_url": "https://www.mszanasanktuarium.pl/aktualnosci/plan-koledy.html",
+   "status": "plan_published",
+   "notes": "strona 'Plan Kolędy 2026/2027' zawiera 3 obrazy (plan wg księży: Proboszcz, ks. Szymon, ks. Marcin); treści obrazów nie odczytano, zakresu dat nie ustalono"
+  },
+  "01229": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Mszanie Górnej",
+   "website": "https://parafiamszanagorna.pl/",
+   "visit_url": "https://parafiamszanagorna.pl/ogloszenia/iv-niedziela-adwentu-20-grudnia-2026-r,95",
+   "status": "plan_published",
+   "notes": "strona znaleziona po domenie (brak w katalogu); ogłoszenia 20.12.2026 pkt 15: daty i osiedla 28.12-16.01 + 18.01 kolęda dodatkowa; jest też strona 'Kolęda 2025/26'"
+  },
+  "01230": {
+   "name": "Parafia Świętego Sebastiana w Niedźwiedziu",
+   "website": "https://www.parafianiedzwiedz.pl/",
+   "visit_url": "https://www.parafianiedzwiedz.pl/ogloszenia-28-12-2025/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; plan kolędy podawany co tydzień w ogłoszeniach (np. 28.12.2025: przysiółki i księża); w ogł. 20.12.2026: kolęda od 28.12.2026, plan zostanie podany w ogłoszeniach 27.12.2026"
+  },
+  "01231": {
+   "name": "Parafia Świętego Jana Chrzciciela w Olszówce",
+   "website": "https://parafia-olszowka.pl/",
+   "visit_url": "https://parafia-olszowka.pl/ogloszenia-duszpasterskie-iv-niedziela-adwentu-2/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia (PDF z 20.12.2026): plan kolędy 'w gablotce oraz internecie', więcej info w następną niedzielę; planu na stronie nie znaleziono"
+  },
+  "01232": {
+   "name": "Parafia Matki Bożej Fatimskiej w Porębie Wielkiej",
+   "website": "https://parafiakoninki.pl/",
+   "visit_url": "https://parafiakoninki.pl/2026/01/01/ogloszenia-28-12-2025/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; plan kolędy (osiedla i daty) w ogłoszeniach z 28.12.2025 i kolejnych; w ogł. 20.12.2026 brak jeszcze planu na 2026/2027"
+  },
+  "01233": {
+   "name": "Parafia Świętego Józefa Robotnika w Rabie Niżnej",
+   "website": "https://parafiarabanizna.pl/",
+   "visit_url": "https://parafiarabanizna.pl/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "aktualne ogłoszenia (przed Bożym Narodzeniem 2026) bez informacji o kolędzie; brak osobnej strony kolędy"
+  },
+  "01234": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Borzęcie",
+   "website": "https://parafiaborzeta.pl/",
+   "visit_url": "https://parafiaborzeta.pl/ogloszenia.php",
+   "status": "no_visit_info",
+   "notes": "strona działa, ale ostatnie ogłoszenia z 4.10.2026 (archiwum od 09.2026) – nieaktualna, brak informacji o kolędzie"
+  },
+  "01235": {
+   "name": "Parafia Matki Bożej Królowej Polski w Brzączowicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; nie znaleziono strony (sprawdzone domeny parafiabrzaczowice.pl, parafia-brzaczowice.pl; wyszukiwarki niedostępne)"
+  },
+  "01236": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Bysinie",
+   "website": "https://parafiabysina.pl/parafia/",
+   "visit_url": "https://parafiabysina.pl/parafia/main/ogloszenia",
+   "status": "plan_published",
+   "notes": "ogłoszenie 'Plan Kolędy 2026/27' (strona Angular, dane z /parafia/api/ads/): daty i przysiółki 28.12-19.01"
+  },
+  "01237": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Jaworniku",
+   "website": "https://parafiawjaworniku.pl/",
+   "visit_url": "https://parafiawjaworniku.pl/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "strona działa, w zakładce Ogłoszenia brak aktualnych ogłoszeń i planu kolędy"
+  },
+  "01238": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Myślenicach",
+   "website": "https://sanktuarium.myslenice.pl/",
+   "visit_url": "https://sanktuarium.myslenice.pl/wizyta-duszpasterska-koleda-2026-2027/",
+   "status": "plan_published",
+   "notes": "wpis z 19.12.2026: tabela ksiądz/godzina/ulice z numerami domów na 28.12.2026-2.01.2027"
+  },
+  "01239": {
+   "name": "Parafia Świętego Brata Alberta w Myślenicach",
+   "website": "http://www.parafiamyslenice.pl/",
+   "visit_url": "http://www.parafiamyslenice.pl/?ogloszenia,37",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia: kolęda od 28.12.2026, 'grafik w gablotce i na stronie internetowej', ale grafiku na stronie nie znaleziono"
+  },
+  "01240": {
+   "name": "Parafia Świętego Franciszka z Asyżu w Myślenicach",
+   "website": "https://www.zarabie.com/",
+   "visit_url": "https://www.zarabie.com/ogloszenia,pokaz,469,ogloszenia-duszpasterskie-na-iv-niedziele-adwentu-20-12-2026-r",
+   "status": "plan_published",
+   "notes": "ogłoszenia z 20.12.2026: początek kolędy 28.12 ul. Krótka i Piłsudskiego, 29.12 ul. Mostowa, 2.01 Chełm (Łazy, Chmielówka...); dalszy plan w kolejnych ogłoszeniach"
+  },
+  "01241": {
+   "name": "Parafia Świętego Wojciecha Biskupa Męczennika w Osieczanach",
+   "website": "https://parafiaosieczany.pl/",
+   "visit_url": "https://parafiaosieczany.pl/ogloszenia-parafialne-27-grudnia-2026/",
+   "status": "plan_published",
+   "notes": "ogłoszenia 27.12.2026: 'Kolęda na najbliższe dni' (rejony, od-do numerów/rodzin, księża); orientacyjny program i mapa rejonów (targeo) na stronie"
+  },
+  "01242": {
+   "name": "Parafia Świętego Klemensa Papieża Męczennika w Trzemeśni",
+   "website": "https://www.parafia-trzemesnia.pl/",
+   "visit_url": "https://www.parafia-trzemesnia.pl/index.php/ogloszenia/2228-iv-niedziela-adwentu-20-12-2026",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia 20.12.2026: kolęda od 28.12, pełny plan zostanie umieszczony na stronie w najbliższym tygodniu – jeszcze nie znaleziono"
+  },
+  "01243": {
+   "name": "Parafia Wszystkich Świętych w Zakliczynie",
+   "website": "https://parafiazakliczyn.pl/",
+   "visit_url": "https://parafiazakliczyn.pl/ogloszenia-duszpasterskie/",
+   "status": "plan_published",
+   "notes": "strona znaleziona po domenie (brak w katalogu); ogłoszenia 20.12.2026: plan kolędy z rejonami i rodzinami od-do na 27.12-4.01"
+  },
+  "01244": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Zawadzie",
+   "website": "https://www.zawadaparafia.pl/",
+   "visit_url": "https://www.zawadaparafia.pl/wizyta-duszpasterska",
+   "status": "plan_published",
+   "notes": "strona 'Wizyta duszpasterska 2026/2027': tabela data/godzina/przysiółki 28.12.2026-30.01.2027"
+  },
+  "01245": {
+   "name": "Parafia Świętego Michała Archanioła w Dębnie",
+   "website": "https://debno-podhalanskie.pl/",
+   "visit_url": "https://debno-podhalanskie.pl/news/iv-niedziela-adwentu---20-12-2026-r",
+   "status": "plan_published",
+   "notes": "ogłoszenia 20.12.2026: ulice i rodziny od-do na 27-31.12.2026, dalszy plan w kolejnych ogłoszeniach"
+  },
+  "01246": {
+   "name": "Parafia Świętego Jana Chrzciciela w Dursztynie",
+   "website": "https://dursztyn.pl/",
+   "visit_url": "https://dursztyn.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 25.12.2026 bez informacji o kolędzie"
+  },
+  "01247": {
+   "name": "Parafia Świętego Stanisława Biskupa Męczennika we Frydmanie",
+   "website": "https://frydman.com.pl/parafia/",
+   "visit_url": null,
+   "status": "page_without_plan",
+   "notes": "strona wsi z działem parafii, brak ogłoszeń parafialnych i planu kolędy; jest Facebook"
+  },
+  "01248": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Harklowej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu; parafiaharklowa.pl to inna Harklowa (38-243, Podkarpacie), harklowa.pl – pusta domena"
+  },
+  "01249": {
+   "name": "Parafia Wszystkich Świętych w Kacwinie",
+   "website": "https://parafiakacwin.pl/",
+   "visit_url": "https://parafiakacwin.pl/ogloszenia/",
+   "status": "plan_published",
+   "notes": "strona znaleziona po domenie (brak w katalogu); 'Porządek kolędy 2026/27' na stronie ogłoszeń: daty, godziny, ulice z numerami"
+  },
+  "01250": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Kluszkowcach",
+   "website": "https://www.parafiakluszkowce.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona zwraca tylko błędy PHP (WordPress), brak treści"
+  },
+  "01251": {
+   "name": "Parafia Świętego Marcina w Krempachach",
+   "website": "https://krempachy.pl/",
+   "visit_url": "https://krempachy.pl/2026/12/19/iv-niedziela-adwentu-ogloszenia-4/",
+   "status": "page_without_plan",
+   "notes": "portal wsi z kategorią Parafia (ogłoszenia, intencje); ogłoszenia 20.12.2026 bez planu kolędy"
+  },
+  "01252": {
+   "name": "Parafia Świętego Kwiryna w Łapszach Niżnych",
+   "website": "https://lapsze.pijarzy.pl/",
+   "visit_url": "https://lapsze.pijarzy.pl/news,1275.html",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia 20.12.2026 bez informacji o kolędzie"
+  },
+  "01253": {
+   "name": "Parafia Świętych Apostołów Piotra i Pawła w Łapszach Wyżnych",
+   "website": "https://lapsze.saletyni.pl/",
+   "visit_url": "https://lapsze.saletyni.pl/?p=9168",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia 20.12.2026: tylko wzmianka o uzgodnieniu kolędy z ministrantami, brak planu"
+  },
+  "01254": {
+   "name": "Parafia Przenajświętszej Trójcy w Łopusznej",
+   "website": "http://www.parafialopuszna.pl/",
+   "visit_url": "http://www.parafialopuszna.pl/koleda.html",
+   "status": "plan_published",
+   "notes": "strona 'Kolęda 2026/2027': daty, godziny i rejony 28.12.2026-19.01.2027"
+  },
+  "01255": {
+   "name": "Parafia Świętego Mikołaja w Maniowach",
+   "website": "https://www.parafia.maniowy.net/",
+   "visit_url": "https://www.parafia.maniowy.net/koleda",
+   "status": "plan_published",
+   "notes": "strona 'Plan kolędy' (tytuł nadal 2025/26, ale daty 28.12.2026-12.01.2027): ulice z godzinami"
+  },
+  "01256": {
+   "name": "Parafia Świętego Bartłomieja Apostoła w Niedzicy",
+   "website": "https://parafianiedzica.pl/",
+   "visit_url": "https://parafianiedzica.pl/2026/12/20/program-wizyty-duszpasterskiej/",
+   "status": "plan_published",
+   "notes": "wpis 'Program Wizyty Duszpasterskiej' z 20.12.2026: ulice na 26-31.12.2026"
+  },
+  "01257": {
+   "name": "Parafia Świętej Katarzyny Aleksandryjskiej w Nowej Białej",
+   "website": "https://nowabiala24.pl/parafia/",
+   "visit_url": "https://nowabiala24.pl/2025/12/harmonogram-wizyt-duszpasterskich-2025/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; harmonogram kolędy 2025/2026 z ulicami na portalu wsi nowabiala24.pl (strona podana w katalogu archidiecezji); planu 2026/2027 jeszcze brak"
+  },
+  "01258": {
+   "name": "Parafia Świętego Stanisłxawa Biskupa Męczennika w Sromowcach Wyżnych",
+   "website": "https://www.parafiasromowce.pl/",
+   "visit_url": "https://www.parafiasromowce.pl/ogloszenia-duszpasterskie",
+   "status": "no_visit_info",
+   "notes": "strona nieaktualna – ostatnie ogłoszenia z 7.05.2023, brak informacji o kolędzie"
+  },
+  "01259": {
+   "name": "Parafia Świętego Marcina w Biskupicach",
+   "website": "https://parafiabiskupice.pl/",
+   "visit_url": "https://parafiabiskupice.pl/koleda-2027/",
+   "status": "plan_published",
+   "notes": "wpis 'Kolęda 2027' z 18.12.2026 z planem kolędy w formie obrazków (JPG); daty niewyodrębnione"
+  },
+  "01260": {
+   "name": "Parafia Przemienienia Pańskiego w Brzeziu",
+   "website": "https://parafia-brzezie.com.pl/",
+   "visit_url": "https://parafia-brzezie.com.pl/koleda-2024/",
+   "status": "plan_published",
+   "notes": "strona 'Kolęda 2026/2027' z PDF planu (rejony, ulice, od rodziny do rodziny), Brzezie i Zborczyce"
+  },
+  "01261": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Gdowie",
+   "website": "https://parafiagdow.pl/",
+   "visit_url": "https://parafiagdow.pl/2025/12/25/koleda-a-d-2026/",
+   "status": "plan_published",
+   "notes": "wpis 'Kolęda A.D. 2027' z ulicami i numerami domów, Gdów i okoliczne wsie"
+  },
+  "01262": {
+   "name": "Parafia Matki Bożej Fatimskiej w Jaroszówce",
+   "website": "https://jaroszowka.parafialnastrona.pl/",
+   "visit_url": "https://jaroszowka.parafialnastrona.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "strona parafialnastrona.pl; moduł Kolęda pusty, w ogłoszeniach z 20.12.2026 brak planu kolędy"
+  },
+  "01263": {
+   "name": "Parafia Świętego Bartłomieja Apostoła w Łapanowie",
+   "website": "https://parafialapanow.pl/",
+   "visit_url": "https://parafialapanow.pl/swieto-swietej-rodziny-z-nazaretu-3/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; porządek kolędy na najbliższe dni w ogłoszeniach (27.12.2025); w ogłoszeniach z 20.12.2026 tylko lista miejscowości na 2026/2027 (Boczów, Brzezowa, Grabie, Łapanów), szczegóły w kolejnych ogłoszeniach"
+  },
+  "01264": {
+   "name": "Parafia Znalezienia Krzyża Świętego w Łazanach",
+   "website": "https://parafialazany.pl/",
+   "visit_url": "https://parafialazany.pl/5754-2/",
+   "status": "plan_published",
+   "notes": "plan kolędy 2026/2027 jako grafika we wpisie z 10.12.2026 (ogłoszenia 20.12.2026 odsyłają do strony); poprzedni plan 2025/2026 w HTML: https://parafialazany.pl/koleda-2025-26/ (27.12.2025–28.01.2026)"
+  },
+  "01265": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Niegowici",
+   "website": "https://niegowic.parafialnastrona.pl/",
+   "visit_url": "https://niegowic.parafialnastrona.pl/koleda",
+   "status": "plan_published",
+   "notes": "moduł Kolęda na parafialnastrona.pl: 29 dni, rejony wsi (np. Krakuszowice I, Niegowić II) z datami i księżmi"
+  },
+  "01266": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Tarnawie",
+   "website": "http://www.tarnawa.opoka.org.pl/",
+   "visit_url": "http://www.tarnawa.opoka.org.pl/index.php/8-ogloszenia-2016/1258-ogloszenia-20-grudnia-2026-r",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia aktualne (do 25.12.2026), brak planu kolędy; wspomniana tylko grupa kolędnicza"
+  },
+  "01267": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Grabiach",
+   "website": "http://www.parafiagrabie.ns48.pl/",
+   "visit_url": "http://www.parafiagrabie.ns48.pl/ogloszenia/iv-niedziela-adwentu-20-xii-2026r",
+   "status": "plan_published",
+   "notes": "plan kolędy 2026/2027 (Brzegi, Podgrabie, Grabie – ulice/rejony) w ogłoszeniach z 20.12.2026"
+  },
+  "01268": {
+   "name": "Parafia Świętego Józefa Robotnika w Kłaju",
+   "website": "http://parafiaklaj.pl/",
+   "visit_url": "http://parafiaklaj.pl/index.php/ogloszenia-i-intencje/836-wizyta-duszpasterska-3-i-2026-r",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; tygodniowe wpisy 'Wizyta duszpasterska' z ulicami (3.01–11.02.2026); planu 2026/2027 jeszcze brak (ogłoszenia z 20.12.2026 bez kolędy)"
+  },
+  "01269": {
+   "name": "Parafia Dziesięciu Tysięcy Męczenników w Niepołomicach",
+   "website": "https://parafianiepolomice.pl/",
+   "visit_url": "https://parafianiepolomice.pl/2026/12/05/koleda-2026-2027/",
+   "status": "plan_published",
+   "notes": "wpis 'Kolęda 2026/2027' z ulicami i księżmi; domena z katalogu (niepolomiceskb.diecezja.krakow.pl) nie działa"
+  },
+  "01270": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski w Podłężu",
+   "website": "http://parafiapodleze.pl/",
+   "visit_url": "http://parafiapodleze.pl/plan-wizyty-duszpasterskiej-2026-2027-koleda/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 z ulicami i rodzinami (wpis z 16.12.2026)"
+  },
+  "01272": {
+   "name": "Parafia Świętego Stanisława w Szarowie",
+   "website": "https://www.parafiasd.pl/",
+   "visit_url": "https://www.parafiasd.pl/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026: kolęda od 07.01.2027, harmonogram zostanie opublikowany; brak planu na stronie"
+  },
+  "01273": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Woli Batorskiej",
+   "website": "https://parafiawolabatorska.pl/",
+   "visit_url": "https://parafiawolabatorska.pl/ramowy-plan-wizyty-duszpasterskiej-2026-2027/",
+   "status": "plan_published",
+   "notes": "ramowy plan wizyty duszpasterskiej 2026/2027 z rejonami/przysiółkami i blokami"
+  },
+  "01274": {
+   "name": "Parafia Opieki Najświętszej Maryi Panny w Zabierzowie Bocheńskim",
+   "website": "https://parafiazabierzow.pl/",
+   "visit_url": "https://parafiazabierzow.pl/wp-content/uploads/2026/12/2026.12.20-IV-Ndz.-Adw.-B.pdf",
+   "status": "plan_published",
+   "notes": "plan kolędy do 6.01 (przysiółki, od rodziny do rodziny) w ogłoszeniach PDF z 20.12.2026"
+  },
+  "01275": {
+   "name": "Parafia Świętego Marcina w Klikuszowej",
+   "website": "https://www.parafia.pl/",
+   "visit_url": "https://www.parafia.pl/ogloszenia-parafialne/1056/iv-niedziela-adwentu",
+   "status": "page_without_plan",
+   "notes": "strona parafii pod domeną www.parafia.pl (w katalogu); ogłoszenia aktualne (20.12.2026), brak planu kolędy"
+  },
+  "01276": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Ludźmierzu",
+   "website": "https://mbludzm.pl/",
+   "visit_url": "https://mbludzm.pl/wizyta-duszpasterska-w-roku-2025/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; wpis 'Wizyta duszpasterska w roku 2025' z ulicami/osiedlami wg księży (pierwsze dni); w ogłoszeniach z 20.12.2026 brak planu 2026/2027"
+  },
+  "01277": {
+   "name": "Parafia Świętego Brata Alberta w Nowym Targu",
+   "website": "https://parafianiwa.pl/",
+   "visit_url": "https://parafianiwa.pl/index.php/2026/12/20/ogloszenia-duszpasterskie-iv-niedziela-adwentu/",
+   "status": "plan_published",
+   "notes": "porządek wizyty duszpasterskiej (osiedla, ulice, od rodziny do rodziny) w ogłoszeniach z 20.12.2026; ciąg dalszy w kolejnych ogłoszeniach"
+  },
+  "01278": {
+   "name": "Parafia Matki Bożej Anielskiej w Nowym Targu",
+   "website": "https://parafiakowaniec.pl/",
+   "visit_url": "https://parafiakowaniec.pl/ogloszenia/koleda-202627,70",
+   "status": "plan_published",
+   "notes": "strona 'Kolęda 2026/27' z osiedlami i numerami domów oraz księżmi"
+  },
+  "01279": {
+   "name": "Parafia Świętej Katarzyny w Nowym Targu",
+   "website": "https://katarzyna.nowytarg.org.pl/",
+   "visit_url": "https://katarzyna.nowytarg.org.pl/koleda-2024-2025/",
+   "status": "no_visit_info",
+   "notes": "strona nieaktualna – ogłoszenia z 20.07.2025; strona 'Kolęda 2024-2025' nadpisana intencjami"
+  },
+  "01280": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Nowym Targu",
+   "website": "https://parafianowytarg.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu chroniona weryfikacją antybotową – treści nie dało się sprawdzić"
+  },
+  "01282": {
+   "name": "Parafia Świętego Michała Archanioła w Ostrowsku",
+   "website": "http://www.parafiaostrowsko.pl/",
+   "visit_url": "http://www.parafiaostrowsko.pl/index.php/ogloszenia-parafialne",
+   "status": "no_visit_info",
+   "notes": "adres z katalogu (parafiaostrowsko.info/wordpress) zwraca błąd 500; parafiaostrowsko.pl nieaktualna (ogłoszenia z 2015)"
+  },
+  "01283": {
+   "name": "Parafia Świętego Jana Chrzciciela w Pyzówce",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w OSM i katalogu archidiecezji; nie znaleziono strony (wyszukiwarki zablokowane, zgadywane domeny bez skutku)"
+  },
+  "01284": {
+   "name": "Parafia Świętego Andrzeja Boboli w Rogoźniku",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w OSM i katalogu archidiecezji; parafiarogoznik.pl to inna parafia (św. Jadwigi Śląskiej)"
+  },
+  "01285": {
+   "name": "Parafia Świętej Jadwigi Śląskiej w Waksmundzie",
+   "website": "https://parafiawaksmund.pl/",
+   "visit_url": "https://parafiawaksmund.pl/2025/12/27/ogloszenia-duszpasterskie-138/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; plan 'Kolęda 2025/26' jako grafika w ogłoszeniach z 27.12.2025; do 20.12.2026 brak planu 2026/2027"
+  },
+  "01286": {
+   "name": "Parafia Świętego Stanisława Biskupa Męczennika w Krzczonowie",
+   "website": "https://www.krzczonow.katolicki.eu/",
+   "visit_url": "https://www.krzczonow.katolicki.eu/index.php/aktualnosci/ogloszenia-parafialne/638-iv-niedziela-adwentu.html",
+   "status": "plan_published",
+   "notes": "plan wizyty do końca 2026 (Zawadka, role) w ogłoszeniach z IV Niedzieli Adwentu; dalsza część w kolejnych ogłoszeniach"
+  },
+  "01287": {
+   "name": "Parafia Świętego Wojciecha w Krzeczowie",
+   "website": "https://parafiakrzeczow.pl/",
+   "visit_url": "https://parafiakrzeczow.pl/ogloszenia-parafialne/ogloszenia-duszpasterskie-20-12-2026-r-iv-niedziela-adwentu/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026: kolęda zaraz po Świętach, szczegóły za tydzień; planu brak"
+  },
+  "01288": {
+   "name": "Parafia Świętego Jana Chrzciciela w Lubieniu",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w OSM i katalogu archidiecezji; parafialubien.pl to parafia św. Mikołaja (inna)"
+  },
+  "01289": {
+   "name": "Parafia Świętego Mikołaja w Pcimiu",
+   "website": "https://www.parafiapcim.pl/",
+   "visit_url": "https://www.parafiapcim.pl/ogloszenia.html",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy; brak podstrony o kolędzie"
+  },
+  "01290": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski w Stróży",
+   "website": "https://parafiastroza.pl/",
+   "visit_url": "https://parafiastroza.pl/ogloszenia-parafialne-21/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy (strona znaleziona poza katalogiem diecezji)"
+  },
+  "01291": {
+   "name": "Parafia Matki Bożej Królowej Polski w Tenczynie",
+   "website": "https://tenczyn.kapucyni.pl/",
+   "visit_url": "https://tenczyn.kapucyni.pl/ogloszenia-duszpasterskie/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia: rozpiska kolędy w drukowanym 'Echu Tenczyna', brak online; link do 'wizyta-duszpasterska-2024' zwraca 404"
+  },
+  "01292": {
+   "name": "Parafia Matki Bożej Śnieżnej w Tokarni",
+   "website": "https://parafiatokarnia.pl/",
+   "visit_url": "https://parafiatokarnia.pl/?risen_event=11885",
+   "status": "plan_published",
+   "notes": "plan kolędy z datami i przysiółkami na stronie wydarzenia"
+  },
+  "01293": {
+   "name": "Parafia Świętej Marii Magdaleny w Trzebuni",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i w wyszukiwaniu; domena parafia.trzebunia.pl zwraca 403 (nie potwierdzono, że to strona parafii)"
+  },
+  "01295": {
+   "name": "Parafia Świętego Brata Alberta w Chabówce",
+   "website": "https://parafiachabowka.pl/",
+   "visit_url": "https://parafiachabowka.pl/index.php/ogloszenia-2/",
+   "status": "plan_published",
+   "notes": "pełny grafik 'Wizyta duszpasterska 2026/2027' z datami i rolami w ogłoszeniach"
+  },
+  "01296": {
+   "name": "Parafia Matki Bożej Królowej Polski w Ponicach",
+   "website": "http://www.ponice.sds.pl/",
+   "visit_url": "http://www.ponice.sds.pl/index.php/ogloszenia-parafialne",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia na IV niedzielę Adwentu 2026 bez planu kolędy"
+  },
+  "01297": {
+   "name": "Parafia Świętego Stanisława Biskupa Męczennika w Rabie Wyżnej",
+   "website": "https://parafiarabawyzna.pl/",
+   "visit_url": "https://parafiarabawyzna.pl/ogloszenia,parafialne,276.html",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy"
+  },
+  "01298": {
+   "name": "Parafia Świętej Marii Magdaleny w Rabce-Zdroju",
+   "website": "https://parafia-rabka.swmm.eu/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona (www.parafia.rabka.swmm.eu -> parafia-rabka.swmm.eu) zablokowana przez filtr sieciowy (403 Cisco), nie można sprawdzić"
+  },
+  "01299": {
+   "name": "Parafia Świętej Teresy od Dzieciątka Jezus w Rabce-Zdroju",
+   "website": "https://parafia.brat.pl/",
+   "visit_url": "https://parafia.brat.pl/2026/12/19/iv-niedziela-adwentu-20-grudnia-2026-r/",
+   "status": "plan_published",
+   "notes": "w ogłoszeniach z 20.12.2026 plan kolędy tylko na 28.12 (ulice/role); kolejne dni zapewne w następnych ogłoszeniach"
+  },
+  "01300": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Rabce-Zdroju",
+   "website": "https://parafia-zaryte.pl/",
+   "visit_url": "https://parafia-zaryte.pl/tekst_ogloszen_2026-12-27.htm",
+   "status": "plan_published",
+   "notes": "harmonogram kolędy (przysiółki) w ogłoszeniach z 20.12 i 27.12.2026; strony brak w katalogu diecezji"
+  },
+  "01301": {
+   "name": "Parafia Najświętszej Maryi Panny Matki Kościoła w Rdzawce",
+   "website": "https://rdzawka.marianie.pl/",
+   "visit_url": "https://rdzawka.marianie.pl/2026/12/plan-koledy-20262027-poniedziaek-28.html",
+   "status": "plan_published",
+   "notes": "osobny wpis 'Plan kolędy 2026/2027' z datami i rolami"
+  },
+  "01302": {
+   "name": "Parafia Miłosierdzia Bożego w Rokicinach Podhalańskich",
+   "website": "https://www.rokicinyparafia.pl/",
+   "visit_url": "https://www.rokicinyparafia.pl/ogloszenia-parafialne",
+   "status": "plan_published",
+   "notes": "plan kolędy na 28-31.12 w ogłoszeniach z 20.12.2026"
+  },
+  "01303": {
+   "name": "Parafia Świętego Antoniego w Sieniawie",
+   "website": "https://parafiasieniawa.pl/",
+   "visit_url": "https://parafiasieniawa.pl/intencje/2026/plan-koledy-2026-2027/",
+   "status": "plan_published",
+   "notes": "osobny wpis '[PLAN KOLĘDY 2026/2027]' z 21.12.2026: tabela ról i dni"
+  },
+  "01304": {
+   "name": "Parafia Matki Bożej Wspomożenia Wiernych w Skawie",
+   "website": "https://skawa.sdb.org.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona za blokadą Cloudflare (403 'Just a moment...'), treści nie da się sprawdzić"
+  },
+  "01305": {
+   "name": "Parafia Niepokalanego Poczęcia Najświętszej Maryi Panny w Spytkowicach",
+   "website": "https://parafiaspytkowice.eu/",
+   "visit_url": "https://parafiaspytkowice.eu/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez planu kolędy; brak podstrony o kolędzie"
+  },
+  "01306": {
+   "name": "Parafia Zwiastowania Pańskiego w Borku Szlacheckim",
+   "website": "https://parafiaborekszlachecki.pl/",
+   "visit_url": "https://parafiaborekszlachecki.pl/ogloszenia-duszpasterskie-4-niedziela-adwentu-20-12/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026: kolęda od 28.12, 'plan będzie dostępny na stronie' – jeszcze nie opublikowany"
+  },
+  "01307": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Brzeźnicy",
+   "website": "https://www.parafiabrzeznica.com/",
+   "visit_url": "https://www.parafiabrzeznica.com/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia na IV niedzielę Adwentu 20.12.2026 (na stronie głównej) bez planu kolędy"
+  },
+  "01308": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Krzęcinie",
+   "website": "https://parafiakrzecin.pl/",
+   "visit_url": "https://parafiakrzecin.pl/2026/12/20/plan-wizyty-duszpasterskiej-ad-2027/",
+   "status": "plan_published",
+   "notes": "wpis 'Plan wizyty duszpasterskiej A.D. 2027' z 20.12.2026; harmonogram (rejony, ulice, numery domów) jako 2 obrazy JPG"
+  },
+  "01309": {
+   "name": "Parafia Przemienienia Pańskiego w Paszkówce",
+   "website": "http://paszkowka.eu/",
+   "visit_url": "http://paszkowka.eu/ogloszenia-na-iv-niedziele-adwentu-20-12-2026/",
+   "status": "plan_published",
+   "notes": "plan kolędy (dni i przysiółki/ulice) w ogłoszeniach z 20.12.2026"
+  },
+  "01310": {
+   "name": "Parafia Świętego Wawrzyńca w Radziszowie",
+   "website": "https://parafiaradziszow.pl/",
+   "visit_url": "https://parafiaradziszow.pl/ogloszenia-parafialne-iv-niedziela-adwentu-21-grudnia-2025-r/",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; plan 2026/2027 jeszcze brak (ogłoszenia 20.12.2026); harmonogram 2025/2026 w ogłoszeniach z 21.12.2025, dalsze dni w kolejnych ogłoszeniach"
+  },
+  "01311": {
+   "name": "Parafia Matki Bożej Królowej Polski w Rzozowie",
+   "website": "https://parafiarzozow.pl/",
+   "visit_url": "https://parafiarzozow.pl/aktualnosci/ogloszenia-duszpasterskie/oloszenia-parafialne-20-12-2026/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026: kolęda na zgłoszenie (kartka w koszyku/zakrystia), brak planu"
+  },
   "01312": {
    "name": "Parafia Podwyższenia Krzyża Świętego",
    "website": "https://krakow-sidzina.pl/",
    "visit_url": "https://krakow-sidzina.pl/spotkania-koledowe-w-kosciele/",
    "status": "plan_published",
    "notes": "plan to terminy spotkań kolędowych w kościele, nie wizyt w domach"
+  },
+  "01313": {
+   "name": "Parafia Świętych Apostołów Szymona i Judy Tadeusza w Skawinie",
+   "website": "https://szymonijuda.pl/",
+   "visit_url": "https://szymonijuda.pl/2026/12/12/koleda-2026-2027/",
+   "status": "plan_published",
+   "notes": "osobny wpis 'Plan Kolędy 2026/2027' z ulicami i numerami domów, 5 tygodni"
+  },
+  "01314": {
+   "name": "Parafia Miłosierdzia Bożego w Skawinie",
+   "website": "https://www.milosierdzieskawina.org/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona za ochroną antybotową (403 'Checking Your Request'), treści nie da się sprawdzić"
+  },
+  "01315": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Woli Radziszowskiej",
+   "website": "https://parafiawolaradziszowska.pl/",
+   "visit_url": "https://parafiawolaradziszowska.pl/ogloszenia-parafialne/",
+   "status": "plan_published",
+   "notes": "plan kolędy (przysiółki) na 28-31.12 w ogłoszeniach z 20.12.2026"
+  },
+  "01316": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Hucisku",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "w katalogu diecezji tylko Facebook: facebook.com/parafiahucisko"
+  },
+  "01317": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Krzeszowie",
+   "website": "https://www.parafiakrzeszow.pl/",
+   "visit_url": "https://www.parafiakrzeszow.pl/aktualnosci/ogloszenia-duszpasterskie.html",
+   "status": "plan_published",
+   "notes": "kolęda od Adwentu; plan na kolejne dni (osiedla, numery domów) w cotygodniowych ogłoszeniach, ostatnie z 20.12.2026"
+  },
+  "01318": {
+   "name": "Parafia Świętego Józefa Robotnika w Kurowie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; parafiakurow.pl to inna parafia (Kurów, archidiecezja lubelska)"
+  },
+  "01319": {
+   "name": "Parafia Świętych Apostołów Piotra i Pawła w Lachowicach",
+   "website": "http://www.parafia-lachowice.pl/",
+   "visit_url": "http://www.parafia-lachowice.pl/",
+   "status": "plan_published",
+   "notes": "plan kolędy na najbliższy tydzień (przysiółki) w ogłoszeniach z 20.12.2026 na stronie głównej"
+  },
+  "01320": {
+   "name": "Parafia Świętej Anny w Stryszawie",
+   "website": "http://www.stryszawa-swanna.pl/",
+   "visit_url": "http://www.stryszawa-swanna.pl/ogloszenia-duszpasterskie-1/",
+   "status": "plan_published",
+   "notes": "rozkład kolędy (osiedla) w ogłoszeniach z 20.12.2026"
+  },
+  "01321": {
+   "name": "Parafia Świętego Stanisława w Stryszawie Dolnej",
+   "website": "https://parafiastryszawa.pl/",
+   "visit_url": "https://parafiastryszawa.pl/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach z 13 i 20.12.2026 (docx): kolęda jak w ubiegłym roku w kościele, spotkania modlitewne po Nowym Roku; brak planu ulic"
+  },
+  "01322": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Suchej Beskidzkiej",
+   "website": "https://parafiasucha.eu/",
+   "visit_url": "https://parafiasucha.eu/ogloszenia.php",
+   "status": "page_without_plan",
+   "notes": "OSM parafiasucha.pl zwraca 403; strona z katalogu diecezji parafiasucha.eu; ogłoszenia do IV Niedzieli Adwentu 2026 bez planu kolędy"
+  },
+  "01323": {
+   "name": "Parafia Narodzenia Świętego Jana Chrzciciela w Ślemieniu",
+   "website": "https://parafiaslemien.pl/",
+   "visit_url": "https://parafiaslemien.pl/plan-koledy-2026-2027/",
+   "status": "plan_published",
+   "notes": "strona 'Plan kolędy 2026-2027' z datami i ulicami (Ślemień, Kocoń, Jasna Górka)"
+  },
+  "01324": {
+   "name": "Parafia Świętego Jana Kantego w Tarnawie Dolnej",
+   "website": "https://www.parafia-td.pl/",
+   "visit_url": "https://www.parafia-td.pl/koleda",
+   "status": "plan_published",
+   "notes": "podstrona 'Plan wizyty duszpasterskiej (Kolęda)' z planem jako obraz (plan_koleda1.png, wersja ~23.12.2026); dat nie odczytano z obrazu, sezon zakładany"
+  },
+  "01325": {
+   "name": "Parafia Świętego Jana Chrzciciela w Zembrzycach",
+   "website": "https://parafiazembrzyce.pl/",
+   "visit_url": "https://parafiazembrzyce.pl/koleda-a-d-2026-27/",
+   "status": "plan_published",
+   "notes": "wpis 'KOLĘDA A.D. 2026/27' z 13.12.2026, plan jako obraz PNG"
+  },
+  "01326": {
+   "name": "Parafia Przenajświętszej Trójcy w Bieńkówce",
+   "website": "https://parafia.bienkowka.pl/",
+   "visit_url": "https://parafia.bienkowka.pl/ogloszenia-parafialne",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez informacji o kolędzie"
+  },
+  "01327": {
+   "name": "Parafia Matki Bożej Pocieszenia w Budzowie",
+   "website": "http://parafiabudzow.com.pl",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu diecezji parafiabudzow.com.pl nie odpowiada; parafiabudzow.pl (Wikipedia) przekierowuje na inną parafię (Naprawa)"
+  },
+  "01328": {
+   "name": "Parafia Najświętszego Imienia Maryi w Harbutowicach",
+   "website": "https://parafiaharbutowice.pl/",
+   "visit_url": "https://parafiaharbutowice.pl/2026/12/20/4-niedziela-adwentu-20-12-2026-r",
+   "status": "plan_published",
+   "notes": "w ogłoszeniach z 20.12.2026 tylko jedna pozycja: kolęda dla mieszkańców Granic 27.12 po sumie; plan częściowy, pełnego planu brak"
+  },
+  "01329": {
+   "name": "Parafia Świętej Małgorzaty w Izdebniku",
+   "website": "https://parafiaizdebnik.wordpress.com/",
+   "visit_url": "https://parafiaizdebnik.wordpress.com/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "strona z Wikipedii; ogłoszenia na IV Niedzielę Adwentu 2026 tylko jako obraz JPG – nie odczytano, brak osobnej strony z planem kolędy"
+  },
+  "01330": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Jachówce",
+   "website": "https://parafiajachowka.pl/",
+   "visit_url": "https://parafiajachowka.pl/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "strona znaleziona pod parafiajachowka.pl (brak w OSM/katalogu); ogłoszenia do 20.12.2026 bez planu kolędy; jest też Facebook"
+  },
+  "01331": {
+   "name": "Parafia Świętej Anny w Jasienicy",
+   "website": "https://www.parafiajasienica.malopolska.pl/",
+   "visit_url": "https://www.parafiajasienica.malopolska.pl/index.php/wizyta",
+   "status": "plan_published",
+   "notes": "podstrona 'Plan Wizyty Duszpasterskiej 2026/27' – rejony z datami i numerami domów"
+  },
+  "01332": {
+   "name": "Parafia Trójcy Przenajświętszej w Krzywaczce",
+   "website": "https://krzywaczka.pl/",
+   "visit_url": "https://krzywaczka.pl/aktualnosci/parafia-trojcy-przenajswietszej/43-wizyta-duszpasterska/1421-plan-wizyty-duszpasterskiej-2026-2027.html",
+   "status": "plan_published",
+   "notes": "plan na stronie wsi krzywaczka.pl w dziale parafii; brak osobnej strony parafii"
+  },
+  "01333": {
+   "name": "Parafia Matki Bożej Wspomożenia Wiernych w Palczy",
+   "website": null,
+   "visit_url": "https://budzow.pl/parafia-rzymsko-katolicka-w-palczy/",
+   "status": "no_website",
+   "notes": "brak strony parafii; tylko opis na stronie gminy budzow.pl i Facebook (facebook.com/parafiapalcza)"
+  },
+  "01334": {
+   "name": "Parafia Świętego Maksymiliana Marii Kolbego w Rudniku",
+   "website": "https://www.parafiarudnik.pl/",
+   "visit_url": "https://www.parafiarudnik.pl/aktualnosci/ogloszenia-duszpasterskie-2.html",
+   "status": "page_without_plan",
+   "notes": "ostatnie ogłoszenia z 6.12.2026 bez planu kolędy"
+  },
+  "01335": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Sułkowicach",
+   "website": "https://parafiasulkowice.com/",
+   "visit_url": "https://parafiasulkowice.com/plan-wizyty-duszpasterskiej-2026-2027/",
+   "status": "plan_published",
+   "notes": "strona 'Plan wizyty duszpasterskiej 2026/2027' z ulicami i numerami domów"
+  },
+  "01336": {
+   "name": "Parafia Matki Bożej Szkaplerznej w Karniowicach",
+   "website": "https://parafiakarniowicedulowa.pl/",
+   "visit_url": "https://parafiakarniowicedulowa.pl/index.php/2025/11/03/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia z 20.12.2026 bez informacji o kolędzie"
+  },
+  "01337": {
+   "name": "Parafia Chrystusa Króla w Lgocie",
+   "website": "https://parafialgota.pl/",
+   "visit_url": "https://parafialgota.pl/",
+   "status": "plan_published",
+   "notes": "plan 'Wizyta duszpasterska (28 grudnia 2026 – 5 stycznia 2027)' na stronie głównej z ulicami"
+  },
+  "01338": {
+   "name": "Parafia Świętego Józefa Robotnika w Młoszowej",
+   "website": "http://www.parafiamloszowa.pl/",
+   "visit_url": "http://www.parafiamloszowa.pl/ogloszenia-parafialne/",
+   "status": "plan_published",
+   "notes": "plan 'Wizyta duszpasterska 2026/2027r.' z ulicami na stronie ogłoszeń"
+  },
+  "01339": {
+   "name": "Parafia Matki Bożej Królowej Polski w Myślachowicach",
+   "website": "http://parafia.myslachowice.pl/",
+   "visit_url": "http://parafia.myslachowice.pl/aktualnosci/wizyta-duszpasterska-koleda-2026-2027/",
+   "status": "plan_published",
+   "notes": "wpis 'Wizyta duszpasterska (kolęda) 2026/2027' z ulicami"
+  },
+  "01340": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Płokach",
+   "website": "https://sanktuariumploki.pl/",
+   "visit_url": "https://sanktuariumploki.pl/aktualnosci/wizyta-duszpasterska-2026-2027/",
+   "status": "plan_published",
+   "notes": "wpis 'Wizyta duszpasterska 2026/2027' z ulicami"
+  },
+  "01341": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Psarach",
+   "website": "https://parafiapsary.ns48.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu diecezji/Wikipedii parafiapsary.ns48.pl zwraca błąd 500"
+  },
+  "01342": {
+   "name": "Parafia Świętych Apostołów Piotra i Pawła w Trzebini",
+   "website": "https://www.parafia.trzebinia.pl/",
+   "visit_url": "https://www.parafia.trzebinia.pl/aktualnosci/wizyta-duszpasterska-2026-27-czesc-1/",
+   "status": "plan_published",
+   "notes": "'Wizyta duszpasterska 2026/27 - część 1' (wg deklaracji do 13.12.2026), ulice na 28-30.12; kolejne części zapowiadane"
+  },
+  "01343": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Trzebini",
+   "website": "https://www.trzebinia.sds.pl/",
+   "visit_url": "https://www.trzebinia.sds.pl/ogoszenia-parafialne-2",
+   "status": "page_without_plan",
+   "notes": "parafia salwatorianów; ogłoszenia do IV Niedzieli Adwentu 2026 bez planu kolędy"
+  },
+  "01344": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Trzebini",
+   "website": "https://www.parafiatrzebinia-siersza.pl/",
+   "visit_url": "https://www.parafiatrzebinia-siersza.pl/program-wizyty-duszpasterskiej-2026-2027/",
+   "status": "plan_published",
+   "notes": "'Program wizyty duszpasterskiej 2026/2027' jako PDF (Koleda-26.pdf) i obraz"
+  },
+  "01345": {
+   "name": "Parafia Świętej Barbary w Trzebini",
+   "website": "https://barbarakrystynow.pl/",
+   "visit_url": "http://wodnapar.webd.pro/wp-content/uploads/2025/12/Plan-wizyty-duszpasterskiej-2026.pdf",
+   "status": "page_without_plan",
+   "notes": "brak planu na sezon 2026/2027; na stronie głównej plan 2025/2026 (PDF); planu 2026/2027 brak, ostatnie ogłoszenia z maja 2026"
+  },
+  "01346": {
+   "name": "Parafia Narodzenia Świętego Jana Chrzciciela w Chocznii",
+   "website": "https://chocznia.pl/",
+   "visit_url": "https://chocznia.pl/aktualnosci/ogloszenia-duszpasterskie/",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach z 20.12.2026: plan wizyty duszpasterskiej będzie wywieszony w Boże Narodzenie; na stronie archiwalne plany do 2019/2020"
+  },
+  "01347": {
+   "name": "Parafia Świętych Archaniołów Michała, Gabriela i Rafała we Frydrychowicach",
+   "website": "http://www.parafia-frydrychowice.pl/",
+   "visit_url": "http://www.parafia-frydrychowice.pl/index.php/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "strona działa (intencje 30.11-6.12.2026), ale ogłoszenia puste; brak informacji o kolędzie"
+  },
+  "01348": {
+   "name": "Parafia Świętego Marcina w Marcyporębie",
+   "website": "https://parafiamarcyporeba.pl/",
+   "visit_url": "https://parafiamarcyporeba.pl/index.php/2026/12/20/koleda-2027/",
+   "status": "plan_published",
+   "notes": "wpis 'Kolęda 2027' z 20.12.2026 z przysiółkami/ulicami i godzinami"
+  },
+  "01349": {
+   "name": "Parafia Przemienienia Pańskiego w Radoczy",
+   "website": "https://www.parafiaradocza.pl/",
+   "visit_url": "https://www.parafiaradocza.pl/ogloszenia",
+   "status": "plan_published",
+   "notes": "'Plan Kolędy 2026/27' w ogłoszeniach z 20.12.2026, z rodzinami/rejonami"
+  },
+  "01350": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Tłuczani",
+   "website": "http://www.tluczan.com/parafia.html",
+   "visit_url": "http://www.tluczan.com/parafia.html",
+   "status": "page_without_plan",
+   "notes": "strona parafii na tluczan.com zawiera tylko intencje (21-27.12.2026); brak ogłoszeń i planu kolędy"
+  },
+  "01351": {
+   "name": "Parafia Świętych Joachima i Anny w Tomicach",
+   "website": "https://www.tomice.com",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu diecezji (tomice.com) zwraca pustą stronę"
+  },
+  "01352": {
+   "name": "Parafia Ofiarowania Najświętszej Maryi Panny w Wadowicach",
+   "website": "https://www.wadowicejp2.pl",
+   "visit_url": "https://www.wadowicejp2.pl/2026/12/wizyta-duszpasterska-2026-2027/",
+   "status": "plan_published",
+   "notes": "plan kolędy 2026/2027 (ulice, daty) w poście z 21.12.2026"
+  },
+  "01353": {
+   "name": "Parafia Świętego Mikołaja w Witanowicach",
+   "website": "https://parafiawitanowice.pl",
+   "visit_url": "https://parafiawitanowice.pl/koleda/",
+   "status": "plan_published",
+   "notes": "strona KOLĘDA 2026/2027 – rejony (Babica, Lgota, Witanowice, Wyźrał) z datami"
+  },
+  "01354": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Woźnikach",
+   "website": "https://parafiawozniki.pl",
+   "visit_url": "https://parafiawozniki.pl/ogloszenia/iv-niedziela-adwentu-20-grudnia-2026/",
+   "status": "plan_published",
+   "notes": "plan na pierwszy tydzień kolędy (ulice) w ogłoszeniach z 20.12.2026; strony brak w katalogu diecezji"
+  },
+  "01355": {
+   "name": "Parafia Świętej Marii Magdaleny w Wysokiej",
+   "website": "https://wysokamagdalena.pl",
+   "visit_url": "https://wysokamagdalena.pl/2026/12/18/plan-wizyty-duszpasterskiej-2026-2027/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 opublikowany 18.12.2026"
+  },
+  "01356": {
+   "name": "Parafia Świętego Erazma w Barwałdzie Dolnym",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i nie znaleziono strony parafii"
+  },
+  "01357": {
+   "name": "Parafia Świętego Izydora w Jaroszowicach",
+   "website": "https://www.parafiajaroszowice.pl",
+   "visit_url": "https://www.parafiajaroszowice.pl/kategoria/ogloszenia/parafialne/",
+   "status": "plan_published",
+   "notes": "w ogłoszeniach z 19.12.2026 plan kolędy na pierwsze dni (28–30.12.2026) z ulicami/numerami"
+  },
+  "01358": {
+   "name": "Parafia Świętego Wawrzyńca w Kleczy",
+   "website": "https://parafiaklecza.pl",
+   "visit_url": "https://parafiaklecza.pl/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach zapowiedź: plan kolędy będzie wywieszony w gablocie i na stronie; jeszcze nieopublikowany"
+  },
+  "01359": {
+   "name": "Parafia Świętego Józefa Robotnika w Łękawicy",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; domena parafialekawica.pl zablokowana przez proxy – nie zweryfikowano"
+  },
+  "01360": {
+   "name": "Parafia Świętego Wojciecha w Mucharzu",
+   "website": "https://parafiamucharz.pl",
+   "visit_url": "https://parafiamucharz.pl/ogloszenia-parafialne",
+   "status": "page_without_plan",
+   "notes": "brak planu kolędy w ogłoszeniach z 20.12 i 25.12.2026"
+  },
+  "01361": {
+   "name": "Parafia Świętego Aleksego w Ponikiewie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i nie znaleziono strony parafii"
+  },
+  "01362": {
+   "name": "Parafia Świętego Jana Kantego w Stryszowie",
+   "website": "https://parafiastryszow.pl",
+   "visit_url": "https://parafiastryszow.pl/wp-content/uploads/2026/12/Wizyta-duszpasterska-2026-2027-A3.pdf",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026-2027 w PDF (przysiółki, rodziny, daty)"
+  },
+  "01363": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Śleszowicach",
+   "website": "https://parafia-sleszowice.org",
+   "visit_url": "https://parafia-sleszowice.org/?page_id=239",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach parafialnych brak planu kolędy"
+  },
+  "01364": {
+   "name": "Parafia Świętego Piotra Apostoła w Wadowicach",
+   "website": "http://swpiotrwadowice.pl",
+   "visit_url": "http://swpiotrwadowice.pl/index.php/ogloszenia/832-wizyta-duszpasterska-2026-2027",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 (ulice, daty); stara domena swpiotr.wadowice.pl nie działa"
+  },
+  "01365": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Biórkowie Wielkim",
+   "website": "https://parafiabiorkowwielki.pl",
+   "visit_url": "https://parafiabiorkowwielki.pl/",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach tylko info: wizyta po świętach obejmie Wronin i Skrzeszowice, bez dat; strona SPA (dane z /api/content)"
   },
   "01366": {
    "name": "Parafia Świętego Mikołaja w Czulicach",
@@ -528,12 +2523,257 @@
    "visit_url": null,
    "status": "no_visit_info"
   },
+  "01368": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Igołomi",
+   "website": "https://www.igolomiaparafia.pl",
+   "visit_url": "https://www.igolomiaparafia.pl/?p=7432",
+   "status": "plan_published",
+   "notes": "post 'Wizyta duszpasterska 28.12-2.01' z 25.12.2026, porządek z miejscowościami"
+  },
+  "01369": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Luborzycy",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "w katalogu diecezji tylko Facebook: facebook.com/parafialuborzyca"
+  },
+  "01370": {
+   "name": "Parafia Świętego Wojciecha w Pobiedniku Małym",
+   "website": "http://www.parafiapobiednik.pl",
+   "visit_url": "http://www.parafiapobiednik.pl/",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia na stronie głównej bez planu kolędy (tylko zbiórka kolędowa ministrantów)"
+  },
   "01371": {
    "name": "Parafia św. Grzegorza Wielkiego w Krakowie-Ruszczy",
    "website": "http://www.ruszcza.parafia.info.pl/",
    "visit_url": "http://www.ruszcza.parafia.info.pl/?p=main&what=129",
    "status": "plan_published",
    "plan": "plans/01371.json"
+  },
+  "01372": {
+   "name": "Parafia Świętej Marii Magdaleny w Wawrzeńczycach",
+   "website": "https://www.wawrzenczyce.katolicki.eu",
+   "visit_url": "https://www.wawrzenczyce.katolicki.eu/index.php/4-niedziela-adwentu-4.html",
+   "status": "page_without_plan",
+   "notes": "brak planu kolędy w ogłoszeniach z IV Niedzieli Adwentu 2026"
+  },
+  "01373": {
+   "name": "Parafia Świętych Apostołów Piotra i Pawła w Bodzanowie",
+   "website": "https://parafia-bodzanow.pl",
+   "visit_url": "https://parafia-bodzanow.pl/2026/12/18/plan-wizyty-duszpasterskiej-2026-2027/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 z 18.12.2026"
+  },
+  "01374": {
+   "name": "Parafia Matki Bożej Pocieszenia w Czarnochowicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i nie znaleziono strony parafii"
+  },
+  "01376": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Gorzkowie",
+   "website": "https://gorzkow.michalici.pl",
+   "visit_url": "https://gorzkow.michalici.pl/wizyty-duszpasterskie",
+   "status": "plan_published",
+   "notes": "strona KOLĘDA 2026/2027 z programem kolędy (28.12–19.01.2027)"
+  },
+  "01377": {
+   "name": "Parafia Podwyższenia Krzyża Świętego w Janowicach",
+   "website": "https://www.parafia.janowice.com.pl",
+   "visit_url": "https://www.parafia.janowice.com.pl/ogloszenia.php",
+   "status": "page_without_plan",
+   "notes": "brak planu kolędy w ogłoszeniach z 20.12.2026"
+  },
+  "01378": {
+   "name": "Parafia Trójcy Przenajświętszej w Koźmicach Wielkich",
+   "website": "https://www.parafiakozmicewielkie.pl",
+   "visit_url": "https://www.parafiakozmicewielkie.pl/aktualnosci/",
+   "status": "plan_published",
+   "notes": "PLAN KOLĘDY w aktualnościach (22.12.2026) – pierwsze dni z rejonami/rodzinami"
+  },
+  "01379": {
+   "name": "Parafia Matki Bożej Pocieszenia w Świnnej Porębie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i nie znaleziono strony parafii"
+  },
+  "01380": {
+   "name": "Parafia Świętego Michała Archanioła w Pawlikowicach",
+   "website": "https://pawlikowice.michalici.pl",
+   "visit_url": "https://pawlikowice.michalici.pl/aktualnosc/parafii/wizyta-duszpasterska-2027-1",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 na stronie michalici.pl"
+  },
+  "01382": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Strumianach",
+   "website": "https://parafia-strumiany.pl",
+   "visit_url": "https://parafia-strumiany.pl/harmonogram-wizyty-duszpasterskiej-2026-2027/",
+   "status": "plan_published",
+   "notes": "harmonogram wizyty 2026-2027 z rejonami (plik Google Drive), opublikowany 24.12.2026; numery domów mają być podane później"
+  },
+  "01383": {
+   "name": "Parafia Świętego Franciszka z Asyżu w Wieliczce",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "domena z katalogu diecezji (franciszkaniewieliczka.pl) jest zaparkowana; innej strony nie znaleziono"
+  },
+  "01384": {
+   "name": "Parafia Świętego Klemensa w Wieliczce",
+   "website": "https://wieliczkaklemens.pl",
+   "visit_url": "https://wieliczkaklemens.pl/wizyta-duszpasterska-2026-2027/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027, ulice i godziny"
+  },
+  "01385": {
+   "name": "Parafia Świętego Sebastiana w Wieliczce",
+   "website": "http://www.kosciol-sebastian.pl",
+   "visit_url": "http://www.kosciol-sebastian.pl/pl/koleda-2026-27",
+   "status": "plan_published",
+   "notes": "strona KOLĘDA 2026/27 z datami i ulicami"
+  },
+  "01386": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Sierczy",
+   "website": "https://parafiasiercza.pl/",
+   "visit_url": "https://parafiasiercza.pl/wizyta-duszpasterska-2026-27/2026/",
+   "status": "plan_published",
+   "notes": "plan kolędy 2026/27 jako PDF i obraz (rejony/przysiółki z datami)"
+  },
+  "01387": {
+   "name": "Parafia Najświętszej Maryi Panny Matki Zbawiciela w Zakopanem-Antałówce",
+   "website": "http://antalowka.sds.pl/",
+   "visit_url": "http://antalowka.sds.pl/koleda-2027/",
+   "status": "plan_published",
+   "notes": "strona 'Kolęda 2027' z ulicami i datami (formularz zgłoszeń) oraz grafika planu"
+  },
+  "01388": {
+   "name": "Parafia Świętego Antoniego Padewskiego w Zakopanem-Bystrem",
+   "website": "https://zakopane.bernardyni.pl/",
+   "visit_url": "https://zakopane.bernardyni.pl/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "bernardyni; ogłoszenia publikowane tylko jako obrazki, brak osobnego planu kolędy na stronie"
+  },
+  "01389": {
+   "name": "Parafia Miłosierdzia Bożego w Zakopanem",
+   "website": "https://www.chramcowki.pl/",
+   "visit_url": "http://chramcowki.pl/ogloszenia.html",
+   "status": "page_without_plan",
+   "notes": "parafia na Chramcówkach (przypisanie wg liczby adresów); w ogłoszeniach brak planu kolędy"
+  },
+  "01390": {
+   "name": "Parafia Miłosierdzia Bożego w Zakopanem",
+   "website": "https://www.cyrhla.wiara.org.pl/",
+   "visit_url": "https://www.cyrhla.wiara.org.pl/aktualnosci/ogloszenia-duszpasterskie.html",
+   "status": "page_without_plan",
+   "notes": "parafia na Cyrhli (przypisanie wg liczby adresów); w ogłoszeniach tylko info, że kolęda od 7.01.2027, bez planu"
+  },
+  "01391": {
+   "name": "Parafia Świętego Jana Apostoła i Ewangelisty w Zakopanem",
+   "website": "https://parafiaharenda.pl/",
+   "visit_url": "https://parafiaharenda.pl/ogloszenia",
+   "status": "page_without_plan",
+   "notes": "Harenda; w ogłoszeniach brak planu kolędy"
+  },
+  "01392": {
+   "name": "Parafia Świętego Kazimierza w Kościelisku",
+   "website": "https://parafiakoscielisko.pl/",
+   "visit_url": "https://parafiakoscielisko.pl/aktualnosci/wizyta-duszpasterska-20252026,22",
+   "status": "plan_published",
+   "notes": "plan kolędy 2026/2027 z numerami domów (wpis z 20.12.2026, tytuł strony nadal '2025/2026')"
+  },
+  "01393": {
+   "name": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Zakopanem",
+   "website": "https://smbf.pl/",
+   "visit_url": "https://smbf.pl/wizyta-duszpasterska-28-30-grudnia-2026/",
+   "status": "plan_published",
+   "notes": "Krzeptówki; program wizyty duszpasterskiej (PDF/obraz) na 28-30.12.2026, kolejne części prawdopodobnie później"
+  },
+  "01394": {
+   "name": "Parafia Świętego Krzyża w Zakopanem",
+   "website": "https://swkrzyz-zakopane.pl/",
+   "visit_url": "https://swkrzyz-zakopane.pl/index.php/2026/12/20/plan-wizyty-duszpasterskiej-2026-27/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/27 (ulice, daty, godziny), wpis z 20.12.2026"
+  },
+  "01395": {
+   "name": "Parafia Najświętszej Maryi Panny Niepokalanej Objawiającej Cudowny Medalik w Zakopanem",
+   "website": "https://misjonarze-zakopane.pl/",
+   "visit_url": "https://misjonarze-zakopane.pl/index.php/ogloszenia/",
+   "status": "page_without_plan",
+   "notes": "Olcza (misjonarze); w ogłoszeniach z 20 i 25.12.2026 brak planu kolędy"
+  },
+  "01396": {
+   "name": "Parafia Najświętszej Rodziny w Zakopanem",
+   "website": "https://swrodzina.net/",
+   "visit_url": "https://swrodzina.net/wizyta-duszpasterska-202627/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/27 z ulicami i blokami, wpis z 19.12.2026"
+  },
+  "01397": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Bachowicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i nie znaleziono strony parafii"
+  },
+  "01398": {
+   "name": "Parafia Świętego Andrzeja Apostoła w Graboszycach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i nie znaleziono strony parafii"
+  },
+  "01399": {
+   "name": "Parafia Matki Bożej Anielskiej w Łączanach",
+   "website": "https://parafia.laczany.pl/",
+   "visit_url": "https://parafia.laczany.pl/wizyta-duszpasteska-koleda-2026-2027-harmonoram/",
+   "status": "page_without_plan",
+   "notes": "wpis 'Kolęda 2026/2027 – harmonogram': start 28.12.2026, szczegółowy plan ma być publikowany na bieżąco (na razie brak dni/ulic w tekście)"
+  },
+  "01400": {
+   "name": "Parafia Świętego Jakuba Apostoła w Palczowicach",
+   "website": "https://parafiapalczowice.pl/",
+   "visit_url": "https://parafiapalczowice.pl/ogloszenia_duszpasterskie/program-wizyty-duszpasterskiej-koledy-w-palczowicach-2027,389",
+   "status": "plan_published",
+   "notes": "osobne programy kolędy dla Grodziska, Smolic i Palczowic (ulice, daty), opubl. 20.12.2026"
+  },
+  "01401": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Piotrowicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; parafiapiotrowice.pl to pusty szablon WordPress niezwiązany z parafią"
+  },
+  "01402": {
+   "name": "Parafia Narodzenia Świętego Jana Chrzciciela w Przeciszowie",
+   "website": "https://parafiaprzeciszow.pl/",
+   "visit_url": "https://parafiaprzeciszow.pl/",
+   "status": "page_without_plan",
+   "notes": "w katalogu diecezji tylko Facebook (facebook.com/ParafiaPrzeciszow); strona parafiaprzeciszow.pl ma ogłoszenia z 20.12.2026 bez planu kolędy"
+  },
+  "01403": {
+   "name": "Parafia Matki Bożej Królowej Polski w Ryczowie",
+   "website": "https://parafiaryczow.pl/",
+   "visit_url": "https://parafiaryczow.pl/aktualnosci/wizyta-duszpasterska-2027,415",
+   "status": "plan_published",
+   "notes": "wpis 'Wizyta Duszpasterska 2027' (19.12.2026) z grafiką programu; ogłoszenia: start 28.12 od Półwsi, program całej wizyty na stronie"
+  },
+  "01404": {
+   "name": "Parafia Świętej Katarzyny w Spytkowicach",
+   "website": "http://www.spytkowiceparafia.pl/",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "spytkowiceparafia.pl zwraca 403 (blokada), nie da się sprawdzić"
+  },
+  "01405": {
+   "name": "Parafia Świętego Wojciecha i Świętego Jerzego w Zatorze",
+   "website": "https://parafiazator.pl/",
+   "visit_url": "https://parafiazator.pl/aktualnosci/wizyta-duszpasterska/",
+   "status": "plan_published",
+   "notes": "strona 'Wizyta duszpasterska 2027' z planem (ulice/miejscowości, godziny)"
   },
   "06415": {
    "name": "Golkowice, Parafia Matki Bożej Fatimskiej",
@@ -546,6 +2786,13 @@
    "website": "https://parafia.nowohuckie.pl/",
    "visit_url": "https://parafia.nowohuckie.pl/ogloszenia-parafialne-20-12-2026-r/",
    "status": "page_without_plan"
+  },
+  "06417": {
+   "name": "Parafia Świętej Jadwigi Królowej w Nowym Targu",
+   "website": "https://jadwiga.nowytarg.pl/",
+   "visit_url": "https://jadwiga.nowytarg.pl/2026/12/12/wizyta-koledowa-2026-27/",
+   "status": "plan_published",
+   "notes": "porządek kolędy 2026/27 (ulice, bloki), wpis z 12.12.2026"
   },
   "09925": {
    "name": "Parafia św. Rafała Kalinowskiego",
@@ -587,6 +2834,125 @@
    "status": "plan_published",
    "plan": "plans/09931.json"
   },
+  "09932": {
+   "name": "Parafia Matki Bożej Fatimskiej w Bańskiej Wyżnej",
+   "website": "https://parafia.banska.pl/",
+   "visit_url": "https://parafia.banska.pl/?cat=6",
+   "status": "no_visit_info",
+   "notes": "strona nieaktualizowana, ostatnie ogłoszenia z 2020 r."
+  },
+  "09933": {
+   "name": "Parafia Miłosierdzia Bożego w Chrzanowie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "Chrzanów-Kąty; domena z katalogu (milosierdzie.info) jest zaparkowana, innej strony nie znaleziono"
+  },
+  "09934": {
+   "name": "Parafia Świętej Rodziny w Balicach",
+   "website": "https://parafiabalice.pl/",
+   "visit_url": "https://parafiabalice.pl/iv-niedziela-adwentu-2026-r/",
+   "status": "page_without_plan",
+   "notes": "w ogłoszeniach z 20.12.2026 tylko info: kolęda od 4.01.2027 od Balic, bez szczegółowego planu"
+  },
+  "09935": {
+   "name": "Parafia Świętej Jadwigi Królowej w Lipniku",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; parafialipnik.pl to inna parafia (Narodzenia NMP)"
+  },
+  "09936": {
+   "name": "Parafia Świętego Jana Pawła II w Podsarniu",
+   "website": "https://parafiapodsarnie.pl/",
+   "visit_url": "https://parafiapodsarnie.pl/",
+   "status": "page_without_plan",
+   "notes": "na stronie brak informacji o kolędzie (posty o roratach, pasterce)"
+  },
+  "09937": {
+   "name": "Parafia Świętej Siostry Faustyny Kowalskiej w Naprawie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "parafianaprawa.pl to obecnie nieoficjalny serwis informacyjny (deklaruje, że nie jest stroną parafii); oficjalnej strony nie znaleziono"
+  },
+  "09938": {
+   "name": "Parafia Nawiedzenia Najświętszej Maryi Panny w Wysokiej",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji; parafiawysoka.pl to Wysoka w diecezji sosnowieckiej"
+  },
+  "09939": {
+   "name": "Parafia Najświętszego Serca Pana Jezusa w Żarnówce",
+   "website": "https://parafiazarnowka.pl/",
+   "visit_url": "https://parafiazarnowka.pl/index.php/2026/12/20/plan-odwiedzin-duszpasterskich-koledy-2/",
+   "status": "plan_published",
+   "notes": "plan odwiedzin duszpasterskich (przysiółki z datami), wpis z 20.12.2026"
+  },
+  "09940": {
+   "name": "Parafia Świętego Stanisława Biskupa Męczennika w Koninie",
+   "website": "https://www.parafiakonina.pl/",
+   "visit_url": "https://www.parafiakonina.pl/ogloszenia-i-intencje-20-12-2026/",
+   "status": "page_without_plan",
+   "notes": "strona znaleziona (parafiakonina.pl); w ogłoszeniach z 20.12.2026 brak planu kolędy"
+  },
+  "09941": {
+   "name": "Parafia Miłosierdzia Bożego w Mszanie Dolnej",
+   "website": "http://www.mszanamilosierdzie.pl",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona z katalogu diecezji zablokowana przez filtr sieciowy (Cisco SSE, 403) – nie dało się sprawdzić"
+  },
+  "09942": {
+   "name": "Parafia Świętego Jana Pawła II w Nowym Targu",
+   "website": "https://parafia.nowytarg.pl",
+   "visit_url": "https://parafia.nowytarg.pl/hoarmonogram-wizyty-duszpasterskiej-koledy-2026-2027/",
+   "status": "plan_published",
+   "notes": "harmonogram kolędy 2026/2027 opublikowany jako obraz (grudzień 2026)"
+  },
+  "09943": {
+   "name": "Parafia Wniebowstąpienia Pańskiego w Facimiechu",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i w wyszukiwaniu"
+  },
+  "09944": {
+   "name": "Parafia Najświętszej Maryi Panny Matki Kościoła w Jaśkowicach",
+   "website": "https://parafia.jaskowice.pl",
+   "visit_url": "https://parafia.jaskowice.pl/ogloszenia-parafialne/",
+   "status": "page_without_plan",
+   "notes": "zamiast kolędy po domach Msze kolędowe dla rejonów (27.12.2026, 1.01.2027, 3.01.2027...); odwiedziny tylko na życzenie"
+  },
+  "09945": {
+   "name": "Parafia Matki Bożej Nieustającej Pomocy w Kopance",
+   "website": "http://www.kopanka.pl",
+   "visit_url": "http://www.kopanka.pl/",
+   "status": "plan_published",
+   "notes": "plan w ogłoszeniach z 20.12.2026 (ulice, od 28.XII)"
+  },
+  "09946": {
+   "name": "Parafia Matki Bożej Różańcowej w Biertowicach",
+   "website": "https://www.biertowice.katolicki.eu",
+   "visit_url": "https://www.biertowice.katolicki.eu/index.php/aktualnosci/ogloszenia-parafialne.html",
+   "status": "page_without_plan",
+   "notes": "ogłoszenia do 20.12.2026 bez planu kolędy"
+  },
+  "09947": {
+   "name": "Parafia Świętego Brata Alberta w Radwanowicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "rektorat; brak strony w katalogu diecezji; radwanowice.pl zablokowane przez filtr sieciowy"
+  },
+  "09948": {
+   "name": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Sułkowie",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "tylko Facebook (facebook.com/parafia.sulkow) wg katalogu diecezji"
+  },
   "10123": {
    "name": "Parafia św. Jana Pawła II",
    "website": "https://jp2nowyruczaj.pl/",
@@ -612,6 +2978,104 @@
    "website": null,
    "visit_url": null,
    "status": "no_website"
+  },
+  "10163": {
+   "name": "Parafia Świętej Jadwigi Królowej w Lipnicy Wielkiej-Murowanicy",
+   "website": "http://www.jadwiga-lipnicawielka.pl",
+   "visit_url": "http://www.jadwiga-lipnicawielka.pl/ogloszenia.html",
+   "status": "plan_published",
+   "notes": "plan wizyty 2026/27 w ogłoszeniach z 20.12.2026 (od rodziny do rodziny/numery domów)"
+  },
+  "10164": {
+   "name": "Parafia Matki Boskiej Różańcowej w Niepołomicach",
+   "website": "https://parafiambrniepolomice.pl",
+   "visit_url": "https://parafiambrniepolomice.pl/plan-wizyty-duszpasterskiej-2026-2027/",
+   "status": "plan_published",
+   "notes": "plan wizyty duszpasterskiej 2026/2027 z ulicami"
+  },
+  "10165": {
+   "name": "Parafia Matki Bożej Ostrobramskiej w Lesie",
+   "website": "https://parafialas.pl",
+   "visit_url": "https://parafialas.pl/2026/12/20/iv-niedziela-adwentu-2025-2026-20-xii-2026/",
+   "status": "plan_published",
+   "notes": "plan kolędy 2026/2027 w ogłoszeniach z 20.12.2026 (od rodziny do rodziny); daty z literówkami"
+  },
+  "10169": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Woli Zachariaszowskiej",
+   "website": "http://www.wola-zachariaszowska.pl",
+   "visit_url": "http://www.wola-zachariaszowska.pl/Koleda_2026_2027.html",
+   "status": "plan_published",
+   "notes": "osobna strona Koleda_2026_2027 z ulicami i numerami"
+  },
+  "10170": {
+   "name": "Parafia Najświętszej Maryi Panny Królowej Polski w Pogorzycach",
+   "website": "http://www.parafia-pogorzyce.pl",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "strona zablokowana przez filtr sieciowy (Cisco SSE, 403) – nie dało się sprawdzić"
+  },
+  "10171": {
+   "name": "Parafia Pana Jezusa Dobrego Pasterza w Sygneczowie",
+   "website": "https://parafiasygneczow.pl",
+   "visit_url": "https://parafiasygneczow.pl/2026/12/ogloszenia-duszpasterskie-20-grudzien-2026/",
+   "status": "plan_published",
+   "notes": "plan na ostatnie dni roku w ogłoszeniach z 20.12.2026"
+  },
+  "10172": {
+   "name": "Parafia Świętego Pawła Apostoła w Wieliczce",
+   "website": "https://swpawel.wieliczka.pl",
+   "visit_url": "https://swpawel.wieliczka.pl/parafia/koleda-2026-2027-plan-wizyty-duszpasterskiej/",
+   "status": "plan_published",
+   "notes": "pełny plan kolędy 2026/2027 z ulicami i numerami"
+  },
+  "10174": {
+   "name": "Parafia Matki Bożej Częstochowskiej w Bęczarce",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony parafii; tylko podstrona na wiejskim portalu beczarka.pl"
+  },
+  "10177": {
+   "name": "Parafia Świętego Jana Chrzciciela w Polance",
+   "website": "https://parafiapolanka.pl",
+   "visit_url": "https://parafiapolanka.pl/index.php/2026/12/12/koeda/",
+   "status": "plan_published",
+   "notes": "wpis KOLĘDA z 12.12.2026 z plakatem planu (jpg)"
+  },
+  "10178": {
+   "name": "Parafia Świętego Jana Pawła II w Krzeszowicach",
+   "website": "http://www.jp2krzeszowice.pl",
+   "visit_url": null,
+   "status": "no_visit_info",
+   "notes": "domena przejęta – strona kasyna internetowego"
+  },
+  "10179": {
+   "name": "Parafia Matki Boskiej Różańcowej w Gromcu",
+   "website": "https://parafiagromiec.pl",
+   "visit_url": "https://parafiagromiec.pl/ogloszenia-parafialne/i-niedziela-po-narodzeniu-panskim-27-12-2026-r/",
+   "status": "plan_published",
+   "notes": "plan tygodniowy w ogłoszeniach z 27.12.2026"
+  },
+  "10180": {
+   "name": "Parafia Narodzenia Najświętszej Maryi Panny w Rusocicach",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website",
+   "notes": "brak strony w katalogu diecezji i w wyszukiwaniu"
+  },
+  "10181": {
+   "name": "Parafia Świętego Brata Alberta w Jabłonce",
+   "website": "http://jablonka-bory.pl",
+   "visit_url": "http://jablonka-bory.pl/",
+   "status": "page_without_plan",
+   "notes": "strona aktywna (grudzień 2026), brak planu kolędy"
+  },
+  "10431": {
+   "name": "Parafia Miłosierdzia Bożego w Modlniczce",
+   "website": "https://parafia-modlniczka.pl",
+   "visit_url": "https://parafia-modlniczka.pl/wizyta-duszpasterska-koleda-2026-2027/",
+   "status": "plan_published",
+   "notes": "plan kolędy 2026/2027 w obrazkach (png) z 18.12.2026"
   },
   "x-950": {
    "name": "Parafia św. Floriana",

@@ -1,12 +1,21 @@
-import { buildIndex, suggest, check, label, dateState, formatDate, todayIso } from './logic.js';
+import { buildIndex, addNumbers, filesFor, suggest, check, label, dateState, formatDate, todayIso } from './logic.js';
 
 const load = (file) => fetch(`data/${file}`).then((r) => r.json());
 
 const data = (async () => {
-  const [krakow, { parishes }] = await Promise.all([load('krakow.json'), load('parishes.json')]);
+  const [krakow, places, { parishes }] = await Promise.all([load('krakow.json'), load('places.json'), load('parishes.json')]);
   const plans = await Promise.all(Object.values(parishes).filter((p) => p.plan).map((p) => load(p.plan)));
-  return { index: buildIndex(krakow), parishes, plans };
+  return { index: buildIndex(krakow, places), parishes, plans };
 })();
+
+// House numbers outside Krakow come in one file per locality, loaded when the input needs them.
+const loaded = new Map();
+async function loadFiles(index, input, purpose) {
+  await Promise.all(filesFor(index, input, purpose).map((file) => {
+    if (!loaded.has(file)) loaded.set(file, load(`places/${file}.json`).then((d) => addNumbers(index, file, d)));
+    return loaded.get(file);
+  }));
+}
 
 // ?date=YYYY-MM-DD shows the page as if today were that day
 const today = new URLSearchParams(location.search).get('date') ?? todayIso();
@@ -53,8 +62,10 @@ function choose(i) {
 
 async function showSuggestions() {
   const { index } = await data;
-  if (document.activeElement !== field) return;
-  const result = suggest(index, field.value);
+  const input = field.value;
+  await loadFiles(index, input, 'suggest');
+  if (document.activeElement !== field || field.value !== input) return;
+  const result = suggest(index, input);
   closeList();
   if (!result.items.length) return;
   items = result.items;
@@ -147,5 +158,7 @@ form.addEventListener('submit', async (e) => {
   e.preventDefault();
   closeList();
   const { index, parishes, plans } = await data;
-  show(check(index, parishes, plans, field.value));
+  const input = field.value;
+  await loadFiles(index, input, 'check');
+  show(check(index, parishes, plans, input));
 });

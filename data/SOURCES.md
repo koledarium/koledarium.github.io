@@ -15,6 +15,23 @@
   parafii niż Ruszcza, a plan Ruszczy ją obejmuje), dlatego opublikowany plan
   parafii ma pierwszeństwo.
 
+## Adresy reszty archidiecezji – `places.json`, `places/`
+
+- © autorzy OpenStreetMap, licencja ODbL; zrzut Geofabrik (małopolskie)
+  z 2026-12-24, przetworzony skryptem `tools/build_region.py`.
+- Zakres: adresy w granicach dekanatów i parafii Archidiecezji Krakowskiej
+  z OSM, poza adresami Krakowa (miasto i gmina), które są w `krakow.json`.
+  Adresy z `krakow.json` (Kraków i okoliczne wsie) nie są powtarzane.
+- Miejscowość to `addr:city`, a dla adresów bez ulicy `addr:place`; gdy
+  brakuje obu, najbliższa miejscowość (miasto, wieś, przysiółek) z OSM.
+- Nazwy miejscowości powtarzające się w kilku gminach mają gminę
+  w nawiasie. Grupy adresów o tej samej nazwie leżące do 4 km od siebie
+  traktowano jako jedną miejscowość przeciętą granicą gminy; pojedyncze
+  adresy (mniej niż 10) z nazwą dużej miejscowości dołączono do niej
+  (adres pocztowy).
+- 17 granic parafii i dekanatów w OSM (głównie w Krakowie) jest
+  niepoprawnych; ich adresy mają parafię nieznaną.
+
 ## Ruszcza – parafia św. Grzegorza Wielkiego (`plans/01371.json`)
 
 - Plan: http://www.ruszcza.parafia.info.pl/?p=main&what=129
@@ -48,8 +65,15 @@ i położenia tych punktów:
 
 ## Statusy parafii (`parishes.json`)
 
-Stan stron parafii sprawdzono 25.12.2026 (95 parafii, których granice
-obejmują adresy z `krakow.json`). Pominięto rektoraty, kapelanie i parafię
+Stan stron parafii sprawdzono 25.12.2026: najpierw 95 parafii, których
+granice obejmują adresy z `krakow.json`, potem 352 pozostałe parafie
+Archidiecezji Krakowskiej z OSM. Liczy się tylko plan na sezon 2026/2027 –
+parafie, które mają na stronie wyłącznie plan z wcześniejszych lat, mają
+status `page_without_plan` z notatką. Strony za zaporą (np. Cloudflare,
+filtr sieciowy) mają status `no_visit_info`. Wyszukiwarki blokowały
+zapytania automatyczne, więc część parafii ze statusem `no_website` może
+mieć stronę, której nie znaleziono (szukano w katalogu archidiecezji,
+w OSM, w Wikipedii i po typowych nazwach domen). Pominięto rektoraty, kapelanie i parafię
 wojskową. Ręcznie, w przeglądarce, sprawdzono strony, których nie dało się
 odczytać automatycznie:
 
