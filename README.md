@@ -82,3 +82,26 @@ a poza Krakowem „ulica numer, przysiółek, wieś”. Miejscowości o tej same
 nazwie w różnych gminach mają gminę w nawiasie, np. „Brzezie (gm. Kłaj)”.
 
 Skąd pochodzą dane i co jest niepewne: [`data/SOURCES.md`](data/SOURCES.md).
+
+## Aktualizacja terminów
+
+`tools/check_updates.py` sprawdza strony wszystkich parafii z
+`data/parishes.json` (pobiera je przez `tools/fetch_pages.py` do
+`~/.cache/koledarium/pages`) i wypisuje tylko te, w których treść
+o kolędzie zmieniła się od ostatniego sprawdzenia. Raport
+`report.md` dzieli je na grupy: nowy plan u parafii bez planu, zmiana
+w parafii z planem, inne zmiany i strony niedostępne.
+
+```bash
+# pierwsze uruchomienie: zapisuje obecny stan wszystkich stron
+python3 tools/check_updates.py --baseline
+# kolejne (np. co tydzień w sezonie kolędowym):
+python3 tools/check_updates.py --batches 8
+# przejrzyj ~/.cache/koledarium/pages/report.md, zaktualizuj
+# data/plans i data/parishes.json, przebuduj plans.json, a potem:
+python3 tools/check_updates.py --done ID [ID ...]   # albo --done all
+```
+
+`--batches N` dzieli parafie do przejrzenia na N plików
+`batches/batch-NN.json`, żeby pracę dało się rozdzielić.
+`--report-only` odtwarza raport bez ponownego pobierania stron.
