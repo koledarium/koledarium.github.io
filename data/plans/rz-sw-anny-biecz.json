@@ -1,0 +1,186 @@
+{
+ "id": "rz-sw-anny-biecz",
+ "parish": "Parafia pw. św. Anny (Biecz)",
+ "source": "https://www.franciszkaniebiecz.pl/index.php/klasztor/aktualnosci/wizyta-duszpasterska-2",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Belna Dolna",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Belna Górna",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedmieście Dolne",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 22
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Reformacka",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witolda Fuska",
+   "locality": "",
+   "city": "Biecz",
+   "aliases": [
+    "Fuska"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ligęzów",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Biecz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "6",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "2",
+      "8",
+      "10",
+      "12",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "14",
+      "18",
+      "18A",
+      "20",
+      "24",
+      "26"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Belna Dolna, Belna Górna i Przedmieście Dolne podane wg nazwisk mieszkańców – przypisano całym ulicom.",
+  "Parkowa: podane numery bloków; 4.01 także budynek internatu."
+ ]
+}

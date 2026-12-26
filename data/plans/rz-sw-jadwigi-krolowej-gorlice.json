@@ -1,0 +1,326 @@
+{
+ "id": "rz-sw-jadwigi-krolowej-gorlice",
+ "parish": "Parafia pw. św. Jadwigi Królowej (Gorlice)",
+ "source": "https://www.jadwiga.gorlice.pl/index.php/2-uncategorised/1061-wizyta-duszpasterska-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Dukielska",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 76
+    },
+    {
+     "date": "2026-12-30",
+     "from": 77,
+     "to": 123
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "14",
+      "16",
+      "18",
+      "18A",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Biechońskiego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Biechońskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sokolska",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lodownią",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "9",
+      "12",
+      "16",
+      "19",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "23",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "24A",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "26A",
+      "26B",
+      "34",
+      "34A",
+      "34B",
+      "34C"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "24",
+      "26A",
+      "26B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Broniewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 32,
+     "except": [
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Stanisława Reymonta",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Orzeszkowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lenartowiczów",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapitana Jana Klimkowicza",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Klimkowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Dukielska: podział numerów między 28 a 30 grudnia przybliżony (od mostu do Domu Osiedlowego / osiedle POM-u).",
+  "Bloki podano z numerem bloku; numery mieszkań (m.) nie są rozróżniane, a niektóre bloki mają kilka terminów.",
+  "Domy prywatne przy Żeromskiego, Broniewskiego, Pod Lodownią – numery dobrane jako pozostałe poza blokami."
+ ]
+}

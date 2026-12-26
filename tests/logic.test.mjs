@@ -112,6 +112,12 @@ test('region: Podkarpacie addresses get dates from parish plans', () => {
   assert.deepEqual(r.dates, ['2026-12-28']);
 });
 
+test('region: Małopolska addresses of the Kielce diocese get dates from parish plans', () => {
+  const r = regionCheck('Ojcowska 5, Skała (gm. Skała)');
+  assert.equal(r.kind, 'dates');
+  assert.deepEqual(r.dates, ['2026-12-29']);
+});
+
 test('region: an address shared by several parishes without a plan lists them all', () => {
   const r = regionCheck('Architektów 3, Bielsko-Biała');
   assert.equal(r.kind, 'several_parishes');

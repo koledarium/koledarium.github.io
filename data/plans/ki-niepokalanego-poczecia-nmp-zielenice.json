@@ -1,0 +1,71 @@
+{
+ "id": "ki-niepokalanego-poczecia-nmp-zielenice",
+ "parish": "Parafia pw. Niepokalanego Poczęcia NMP (Zielenice)",
+ "source": "https://sanktuariumzielenice.pl/wizyta-duszpasterska-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Zielenice",
+   "locality": "",
+   "city": "Zielenice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemęczanki",
+   "locality": "",
+   "city": "Przemęczanki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemęczany",
+   "locality": "",
+   "city": "Przemęczany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janikowice",
+   "locality": "",
+   "city": "Janikowice (gm. Słomniki)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dodów",
+   "locality": "",
+   "city": "Dodów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Program prognozowany; wsie odwiedzane w 2-3 częściach wg nazwisk rodzin (Zielenice 29-31.12, Przemęczanki 4-5.01, Przemęczany 7-8.01, Janikowice 11-12.01, Dodów 13-15.01) - przypisano pierwszy dzień.",
+  "Plan nie obejmuje Dziewięcioł."
+ ]
+}

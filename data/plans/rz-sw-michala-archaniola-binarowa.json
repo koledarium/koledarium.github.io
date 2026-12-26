@@ -1,0 +1,44 @@
+{
+ "id": "rz-sw-michala-archaniola-binarowa",
+ "parish": "Parafia pw. św. Michała Archanioła (Binarowa)",
+ "source": "https://www.parafiabinarowa.pl/ogloszenia/dodatkowe-informacje?wpis=342",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-07"
+ },
+ "streets": [
+  {
+   "name": "Binarowa",
+   "locality": "",
+   "city": "Binarowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 146,
+     "to": 167
+    },
+    {
+     "date": "2026-12-30",
+     "from": 120,
+     "to": 142
+    },
+    {
+     "date": "2027-01-04",
+     "from": 261,
+     "to": 426
+    },
+    {
+     "date": "2027-01-05",
+     "from": 65,
+     "to": 81
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dzieli wieś na części (Kamieniec, Wygon, Zielona Ulica, Potoki, Nagórze, Nadole, Lechowe Potoki, Kurpiel, Szarowicza Pola, Maślakowice, Wanatówka, Rynek); numery podano tylko dla Nadola i Nagórza, więc pozostałe części nie mają przypisanych numerów.",
+  "Pominięte terminy: 28.12 (Kamieniec, Wygon, Zielona Ulica), 29.12 (Potoki i Nagórze Północ), 30.12 (Nagórze Północ nr 43–489), 2.01 (Lechowe Potoki, Kurpiel, Szarowicza Pola), 5.01 (Maślakowice), 7.01 (Wanatówka, Rynek).",
+  "Numeracja Nadola i Nagórza traktowana jako część wspólnej numeracji Binarowej."
+ ]
+}

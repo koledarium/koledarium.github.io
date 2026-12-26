@@ -12072,6 +12072,699 @@
    "website": "https://werchrata.pl",
    "visit_url": null,
    "status": "no_visit_info"
+  },
+  "so-sw-malgorzaty-bydlin": {
+   "name": "Parafia pw. św. Małgorzaty (Bydlin)",
+   "website": "https://parafia-bydlin.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-narodzenia-nmp-chechlo": {
+   "name": "Parafia pw. Narodzenia NMP (Chechło)",
+   "website": "https://www.parafia.chechlo.com.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-stanislawa-bm-cieslin": {
+   "name": "Parafia pw. św. Stanisława BM (Cieślin)",
+   "website": "https://www.parafia-cieslin.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-nmp-wspomozenia-wiernych-jaroszowiec": {
+   "name": "Parafia pw. NMP Wspomożenia Wiernych (Jaroszowiec)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-nmp-nieustajacej-pomocy-klucze": {
+   "name": "Parafia pw. NMP Nieustającej Pomocy (Klucze)",
+   "website": "https://parafiaklucze.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-najswietszego-serca-pana-jezusa-kwasniow": {
+   "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Kwaśniów)",
+   "website": "https://parafiakwasniow.pl",
+   "visit_url": "https://parafiakwasniow.pl/category/ogloszenia/",
+   "status": "plan_published",
+   "plan": "plans/so-najswietszego-serca-pana-jezusa-kwasniow.json"
+  },
+  "so-nmp-czestochowskiej-rodaki": {
+   "name": "Parafia pw. NMP Częstochowskiej (Rodaki)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-swietej-trojcy-braciejowka": {
+   "name": "Parafia pw. Świętej Trójcy (Braciejówka)",
+   "website": "https://parafiabraciejowka.pl",
+   "visit_url": "https://parafiabraciejowka.pl/harmonogram-wizyty-duszpasterskiej-w-parafii-braciejowka-tradycyjnie-zwanej-koleda-rok-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/so-swietej-trojcy-braciejowka.json"
+  },
+  "so-sw-barbary-olkusz-pomorzany": {
+   "name": "Parafia pw. św. Barbary (Olkusz-Pomorzany)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-jezusa-chrystusa-dobrego-pasterza-olkusz": {
+   "name": "Parafia pw. Jezusa Chrystusa Dobrego Pasterza (Olkusz)",
+   "website": "https://dobrypasterz.net",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-andrzeja-apostola-olkusz": {
+   "name": "Parafia pw. św. Andrzeja Apostoła (Olkusz)",
+   "website": "https://www.bazylika.pl",
+   "visit_url": "https://www.bazylika.pl/aktualnosci.html",
+   "status": "page_without_plan"
+  },
+  "so-sw-maksymiliana-marii-kolbego-olkusz": {
+   "name": "Parafia pw. św. Maksymiliana Marii Kolbego (Olkusz)",
+   "website": "https://maksymilian.net.pl",
+   "visit_url": "https://maksymilian.net.pl/ogloszenia/",
+   "status": "page_without_plan"
+  },
+  "so-nmp-krolowej-swiata-osiek": {
+   "name": "Parafia pw. NMP Królowej Świata (Osiek)",
+   "website": "https://osiekparafia.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-podwyzszenia-krzyza-swietego-strzegowa": {
+   "name": "Parafia pw. Podwyższenia Krzyża Świętego (Strzegowa)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-macierzynstwa-nmp-boleslaw": {
+   "name": "Parafia pw. Macierzyństwa NMP (Bolesław)",
+   "website": "https://www.parafiaboleslaw.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-jana-chrzciciela-bukowno-stare": {
+   "name": "Parafia pw. św. Jana Chrzciciela (Bukowno Stare)",
+   "website": "https://www.janbukowno.pl",
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "05850": {
+   "name": "Parafia pw. NMP Wspomożycielki Wiernych (Bukowno-Bór Biskupi)",
+   "website": "https://www.bor-biskupi.wiara.org.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-andrzeja-boboli-bukowno": {
+   "name": "Parafia pw. św. Andrzeja Boboli (Bukowno)",
+   "website": "https://bobolabukowno.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-swietych-apostolow-piotra-i-pawla-krzykawka": {
+   "name": "Parafia pw. świętych Apostołów Piotra i Pawła (Krzykawka)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-sw-bartlomieja-apostola-jerzmanowice": {
+   "name": "Parafia pw. św. Bartłomieja Apostoła (Jerzmanowice)",
+   "website": "https://parjerzmanowice.iap.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-nmp-czestochowskiej-kosmolow": {
+   "name": "Parafia pw. NMP Częstochowskiej (Kosmolów)",
+   "website": "https://kosmolow.parafeo.pl",
+   "visit_url": "https://kosmolow.parafeo.pl/ogloszenia-duszpasterskie/ogloszenia-duszpasterskie-z-niedzieli-20-grudnia-2026/",
+   "status": "page_without_plan"
+  },
+  "so-najswietszego-zbawiciela-przeginia": {
+   "name": "Parafia pw. Najświętszego Zbawiciela (Przeginia)",
+   "website": "https://zbawicielprzeginia.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-katarzyny-saspow": {
+   "name": "Parafia pw. św. Katarzyny (Sąspów)",
+   "website": "https://parafia-saspow.pl",
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "05826": {
+   "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Sułoszowa)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-sw-marcina-zadroze": {
+   "name": "Parafia pw. św. Marcina (Zadroże)",
+   "website": "https://parafiazadroze.org",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-mikolaja-dluzec": {
+   "name": "Parafia pw. św. Mikołaja (Dłużec)",
+   "website": "https://www.parafiadluzec.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-wniebowziecia-nmp-jezowka": {
+   "name": "Parafia pw. Wniebowzięcia NMP (Jeżówka)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-milosierdzia-bozego-kapiele-wielkie": {
+   "name": "Parafia pw. Miłosierdzia Bożego (Kąpiele Wielkie)",
+   "website": "https://milosierdziebozekapielewielkie.eu",
+   "visit_url": "https://milosierdziebozekapielewielkie.eu/ogloszenia-duszpasterskie/",
+   "status": "plan_published",
+   "plan": "plans/so-milosierdzia-bozego-kapiele-wielkie.json"
+  },
+  "so-sw-marcina-poreba-dzierzna": {
+   "name": "Parafia pw. św. Marcina (Poręba Dzierżna)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-narodzenia-nmp-szreniawa": {
+   "name": "Parafia pw. Narodzenia NMP (Szreniawa)",
+   "website": "https://parafiaszreniawa.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-katarzyny-wolbrom": {
+   "name": "Parafia pw. św. Katarzyny (Wolbrom)",
+   "website": "https://www.parafiawolbrom.pl",
+   "visit_url": "https://www.parafiawolbrom.pl/koleda/",
+   "status": "plan_published",
+   "plan": "plans/so-sw-katarzyny-wolbrom.json"
+  },
+  "so-sw-marii-magdaleny-golaczewy": {
+   "name": "Parafia pw. św. Marii Magdaleny (Gołaczewy)",
+   "website": "https://www.parafia.golaczewy.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "so-sw-jana-chrzciciela-jangrot": {
+   "name": "Parafia pw. św. Jana Chrzciciela (Jangrot)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-nmp-czestochowskiej-mostek": {
+   "name": "Parafia pw. NMP Częstochowskiej (Mostek)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-sw-jana-chrzciciela-poreba-gorna": {
+   "name": "Parafia pw. św. Jana Chrzciciela (Poręba Górna)",
+   "website": "https://parafiaporebagorna.pl",
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-sw-katarzyny-ulina-wielka": {
+   "name": "Parafia pw. św. Katarzyny (Ulina Wielka)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "so-podwyzszenia-krzyza-swietego-wolbrom": {
+   "name": "Parafia pw. Podwyższenia Krzyża Świętego (Wolbrom)",
+   "website": "https://krzyz-wolbrom.pl",
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "rz-bozego-ciala-biecz": {
+   "name": "Parafia pw. Bożego Ciała (Biecz)",
+   "website": "http://www.fara.biecz.pl",
+   "visit_url": "https://farabiecz.pl/wizyta-duszpasterska-2026-27/",
+   "status": "plan_published",
+   "plan": "plans/rz-bozego-ciala-biecz.json"
+  },
+  "rz-sw-anny-biecz": {
+   "name": "Parafia pw. św. Anny (Biecz)",
+   "website": "http://www.franciszkaniebiecz.pl",
+   "visit_url": "https://www.franciszkaniebiecz.pl/index.php/klasztor/aktualnosci/wizyta-duszpasterska-2",
+   "status": "plan_published",
+   "plan": "plans/rz-sw-anny-biecz.json"
+  },
+  "rz-sw-michala-archaniola-binarowa": {
+   "name": "Parafia pw. św. Michała Archanioła (Binarowa)",
+   "website": "http://parafiabinarowa.pl",
+   "visit_url": "https://www.parafiabinarowa.pl/ogloszenia/dodatkowe-informacje?wpis=342",
+   "status": "plan_published",
+   "plan": "plans/rz-sw-michala-archaniola-binarowa.json"
+  },
+  "rz-matki-bozej-saletynskiej-kleczany": {
+   "name": "Parafia pw. Matki Bożej Saletyńskiej (Klęczany)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "04960": {
+   "name": "Parafia pw. Matki Bożej Królowej Polski (Kryg)",
+   "website": "https://kryg.parafialnastrona.pl",
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "04961": {
+   "name": "Parafia pw. Narodzenia NMP (Libusza)",
+   "website": "http://libusza.rzeszow.opoka.org.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "rz-wniebowziecia-nmp-lipinki": {
+   "name": "Parafia pw. Wniebowzięcia NMP (Lipinki)",
+   "website": "http://sanktuarium.lipinki.org",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "rz-najswietszego-serca-pana-jezusa-pagorzyna": {
+   "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Pagorzyna)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "04964": {
+   "name": "Parafia pw. św. Andrzeja Apostoła (Rożnowice)",
+   "website": "http://parafiaroznowice.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "04965": {
+   "name": "Parafia pw. św. Bartłomieja Apostoła (Wójtowa)",
+   "website": "https://parafiawojtowa.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "05009": {
+   "name": "Parafia pw. Narodzenia św. Jana Chrzciciela (Gładyszów)",
+   "website": "http://www.parafia-gladyszow.pl",
+   "visit_url": "https://parafia-gladyszow.pl/plan-koledy/",
+   "status": "page_without_plan"
+  },
+  "rz-matki-bozej-nieustajacej-pomocy-gorlice": {
+   "name": "Parafia pw. Matki Bożej Nieustającej Pomocy (Gorlice)",
+   "website": "http://www.nieustajacejpomocy.gorlice.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "rz-narodzenia-nmp-gorlice": {
+   "name": "Parafia pw. Narodzenia NMP (Gorlice)",
+   "website": "http://www.bazylikagorlice.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "rz-sw-andrzeja-boboli-gorlice": {
+   "name": "Parafia pw. św. Andrzeja Boboli (Gorlice)",
+   "website": "http://www.bobolagorlice.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "rz-sw-jadwigi-krolowej-gorlice": {
+   "name": "Parafia pw. św. Jadwigi Królowej (Gorlice)",
+   "website": "http://www.jadwiga.gorlice.pl",
+   "visit_url": "https://www.jadwiga.gorlice.pl/index.php/2-uncategorised/1061-wizyta-duszpasterska-2026-2027",
+   "status": "plan_published",
+   "plan": "plans/rz-sw-jadwigi-krolowej-gorlice.json"
+  },
+  "05014": {
+   "name": "Parafia pw. św. Jana Chrzciciela (Kobylanka)",
+   "website": "http://www.kobylanka.saletyni.pl",
+   "visit_url": "https://kobylanka.saletyni.pl/2026/12/05/ogloszenia-duszpasterskie-2-niedziela-adwentu-2/",
+   "status": "page_without_plan"
+  },
+  "05015": {
+   "name": "Parafia pw. Wniebowzięcia NMP (Małastów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "05016": {
+   "name": "Parafia pw. śś. Kosmy i Damiana (Męcina Wielka)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "rz-milosierdzia-bozego-ropica-polska": {
+   "name": "Parafia pw. Miłosierdzia Bożego (Ropica Polska)",
+   "website": "http://www.parafia.ropica.pl",
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "05018": {
+   "name": "Parafia pw. św. Józefa Oblubieńca NMP (Sękowa)",
+   "website": "http://www.sekowa.rzeszow.opoka.org.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "05019": {
+   "name": "Parafia pw. św. Michała Archanioła (Smerekowiec)",
+   "website": "http://parafiasmerekowiec.pl/",
+   "visit_url": "https://parafiasmerekowiec.pl/category/ogloszenia-prafialne/",
+   "status": "page_without_plan"
+  },
+  "ki-niepokalanego-serca-nmp-antolka": {
+   "name": "Parafia pw. Niepokalanego Serca NMP (Antolka)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-matki-bozej-rozancowej-charsznica": {
+   "name": "Parafia pw. Matki Bożej Różańcowej (Charsznica)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-jana-chrzciciela-chodow": {
+   "name": "Parafia pw. Św. Jana Chrzciciela (Chodów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-wniebowziecia-nmp-golcza": {
+   "name": "Parafia pw. Wniebowzięcia NMP (Gołcza)",
+   "website": "http://www.parafia.golcza.com.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-imienia-nmp-kalina-wielka": {
+   "name": "Parafia pw. Imienia NMP (Kalina Wielka)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-grobu-bozego-miechow": {
+   "name": "Parafia pw. Grobu Bożego (Miechów)",
+   "website": "http://www.bazylikamiechow.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-sw-wita-modesta-i-krescencji-mm-nasiechowice": {
+   "name": "Parafia pw. Św. Wita, Modesta i Krescencji mm. (Nasiechowice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-nmp-matki-kosciola-przeslawice": {
+   "name": "Parafia pw. NMP Matki Kościoła (Przesławice)",
+   "website": "http://www.parafiaprzeslawice.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-sw-jadwigi-krolowej-pstroszyce": {
+   "name": "Parafia pw. Św. Jadwigi Królowej (Pstroszyce)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-piotra-i-pawla-app-raclawice": {
+   "name": "Parafia pw. Św. Piotra i Pawła App. (Racławice)",
+   "website": "https://parafiaraclawice.pl/",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-sw-wojciecha-b-m-slawice": {
+   "name": "Parafia pw. Św. Wojciecha b. m. (Sławice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-anny-matki-nmp-bobin": {
+   "name": "Parafia pw. Św. Anny – Matki NMP (Bobin)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-podwyzszenia-krzyza-swietego-dobranowice": {
+   "name": "Parafia pw. Podwyższenia Krzyża Świętego (Dobranowice)",
+   "website": "http://www.parafiadobranowice.pl",
+   "visit_url": "https://parafiadobranowice.pl/ogloszenia/iv-niedziela-adwentu/",
+   "status": "page_without_plan"
+  },
+  "ki-wniebowziecia-nmp-hebdow": {
+   "name": "Parafia pw. Wniebowzięcia NMP (Hebdów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-nmp-krolowej-polski-klimontow": {
+   "name": "Parafia pw. NMP Królowej Polski (Klimontów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-piotra-i-pawla-app-koniusza": {
+   "name": "Parafia pw. Św. Piotra i Pawła App. (Koniusza)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-wojciecha-b-m-koscielec": {
+   "name": "Parafia pw. Św. Wojciecha b. m. (Kościelec)",
+   "website": "http://www.parafia-koscielec.pl",
+   "visit_url": "https://parafia-koscielec.pl/aktualnosci/wizyte-duszpasterska-czyli-tzw-kolede-rozpoczniemy-od-poniedzialku-28-grudnia-2026/",
+   "status": "page_without_plan"
+  },
+  "ki-wszystkich-swietych-nowe-brzesko": {
+   "name": "Parafia pw. Wszystkich Świętych (Nowe Brzesko)",
+   "website": "http://www.nowebrzeskoparafia.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-wniebowziecia-nmp-proszowice": {
+   "name": "Parafia pw. Wniebowzięcia NMP (Proszowice)",
+   "website": "http://www.parafiaproszowice.com.pl",
+   "visit_url": "https://parafiaproszowice.com.pl/2026/12/20/ogloszenia-parafialne-iv-niedzieli-adwentu-20-12-2026/",
+   "status": "plan_published",
+   "plan": "plans/ki-wniebowziecia-nmp-proszowice.json"
+  },
+  "ki-matki-bozej-czestochowskiej-sieroslawice": {
+   "name": "Parafia pw. Matki Bożej Częstochowskiej (Sierosławice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-stanislawa-b-m-zebocin": {
+   "name": "Parafia pw. Św. Stanisława b. m. (Żębocin)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-wawrzynca-diak-m-goszcza": {
+   "name": "Parafia pw. Św. Wawrzyńca diak. m. (Goszcza)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-matki-bozej-czestochowskiej-kacice": {
+   "name": "Parafia pw. Matki Bożej Częstochowskiej (Kacice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-trojcy-swietej-letkowice": {
+   "name": "Parafia pw. Trójcy Świętej (Łętkowice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-wojciecha-b-m-niedzwiedz": {
+   "name": "Parafia pw. Św. Wojciecha b. m. (Niedźwiedź)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-jakuba-ap-niegardow": {
+   "name": "Parafia pw. Św. Jakuba Ap. (Niegardów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-jana-chrzciciela-prandocin": {
+   "name": "Parafia pw. Św. Jana Chrzciciela (Prandocin)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-stanislawa-b-m-radziemice": {
+   "name": "Parafia pw. Św. Stanisława b. m. (Radziemice)",
+   "website": "http://www.stanislaw-radziemice.pl",
+   "visit_url": "https://stanislaw-radziemice.pl/koleda-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/ki-sw-stanislawa-b-m-radziemice.json"
+  },
+  "ki-bozego-ciala-slomniki": {
+   "name": "Parafia pw. Bożego Ciała (Słomniki)",
+   "website": "https://parafiaslomniki.pl/",
+   "visit_url": "https://parafiaslomniki.pl/index.php/aktualnosci/12-kolumna1/136-wizyta-duszpasterska-2026-27",
+   "status": "plan_published",
+   "plan": "plans/ki-bozego-ciala-slomniki.json"
+  },
+  "ki-sw-piotra-i-pawla-app-widoma": {
+   "name": "Parafia pw. Św. Piotra i Pawła App. (Widoma)",
+   "website": "http://www.widoma.kielce.opoka.org.pl",
+   "visit_url": "https://www.widoma.kielce.opoka.org.pl/plan-wizyty-duszpasterskiej-w-roku-2024-2024/",
+   "status": "plan_published",
+   "plan": "plans/ki-sw-piotra-i-pawla-app-widoma.json"
+  },
+  "ki-sw-andrzeja-ap-wrocimowice": {
+   "name": "Parafia pw. Św. Andrzeja Ap. (Wrocimowice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-niepokalanego-poczecia-nmp-zielenice": {
+   "name": "Parafia pw. Niepokalanego Poczęcia NMP (Zielenice)",
+   "website": "https://sanktuariumzielenice.pl/",
+   "visit_url": "https://sanktuariumzielenice.pl/wizyta-duszpasterska-2027/",
+   "status": "plan_published",
+   "plan": "plans/ki-niepokalanego-poczecia-nmp-zielenice.json"
+  },
+  "ki-sw-bartlomieja-ap-czaple-wielkie": {
+   "name": "Parafia pw. Św. Bartłomieja Ap. (Czaple Wielkie)",
+   "website": "http://www.czapleparafia.kielce.opoka.org.pl",
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-benedykta-op-imbramowice": {
+   "name": "Parafia pw. Św. Benedykta op. (Imbramowice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-trojcy-swietej-iwanowice": {
+   "name": "Parafia pw. Trójcy Świętej (Iwanowice)",
+   "website": "http://www.parafiaiwanowice.pl",
+   "visit_url": "https://www.parafiaiwanowice.pl/ogloszenia",
+   "status": "page_without_plan"
+  },
+  "ki-narodzenia-nmp-minoga": {
+   "name": "Parafia pw. Narodzenia NMP (Minoga)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-matki-bozej-szkaplerznej-narama": {
+   "name": "Parafia pw. Matki Bożej Szkaplerznej (Narama)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-wniebowziecia-nmp-i-sw-jozefa-rzemieslni-ojcow-grodzisko": {
+   "name": "Parafia pw. Wniebowzięcia NMP i Św. Józefa Rzemieślnika (Ojców-Grodzisko)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-andrzeja-ap-sieciechowice": {
+   "name": "Parafia pw. Św. Andrzeja Ap. (Sieciechowice)",
+   "website": "http://www.parafiasieciechowice.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-sw-mikolaja-b-w-skala": {
+   "name": "Parafia pw. Św. Mikołaja b. w. (Skała)",
+   "website": "http://www.parafiaskala.pl",
+   "visit_url": "https://parafiaskala.pl/wizyta-duszpastderska-rodzin-w-roku-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/ki-sw-mikolaja-b-w-skala.json"
+  },
+  "ki-matki-bozej-rozancowej-smardzowice": {
+   "name": "Parafia pw. Matki Bożej Różańcowej (Smardzowice)",
+   "website": "http://www.parafiasmardzowice.pl",
+   "visit_url": "https://www.parafiasmardzowice.pl/n/63-Program-Koledy-20262027.html",
+   "status": "plan_published",
+   "plan": "plans/ki-matki-bozej-rozancowej-smardzowice.json"
+  },
+  "ki-sw-mikolaja-b-w-wysocice": {
+   "name": "Parafia pw. Św. Mikołaja b. w. (Wysocice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "03669": {
+   "name": "Parafia pw. Św. Marii Magdaleny (Koszyce)",
+   "website": "http://www.parafiakoszyce.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "03670": {
+   "name": "Parafia pw. Wniebowzięcia NMP (Książnice Wielkie)",
+   "website": "http://ksiaznicewielkie.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "03768": {
+   "name": "Parafia pw. Św. Katarzyny dz. m. (Przemyków)",
+   "website": "http://www.parafiaprzemykow.ns48.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-narodzenia-nmp-rachwalowice": {
+   "name": "Parafia pw. Narodzenia NMP (Rachwałowice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "03668": {
+   "name": "Parafia pw. Trójcy Świętej (Witów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-jakuba-starszego-ap-palecznica": {
+   "name": "Parafia pw. Św. Jakuba Starszego Ap. (Pałecznica)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-mikolaja-b-w-slaboszow": {
+   "name": "Parafia pw. Św. Mikołaja b. w. (Słaboszów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-narodzenia-nmp-ksiaz-maly": {
+   "name": "Parafia pw. Narodzenia NMP (Książ Mały)",
+   "website": "http://www.ksiazmaly.opw.pl",
+   "visit_url": null,
+   "status": "no_visit_info"
+  },
+  "ki-sw-wojciecha-b-m-ksiaz-wielki": {
+   "name": "Parafia pw. Św. Wojciecha b. m. (Książ Wielki)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-matki-bozej-nieustajacej-pomocy-przybyslawice": {
+   "name": "Parafia pw. Matki Bożej Nieustającej Pomocy (Przybysławice)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-podwyzszenia-krzyza-swietego-kozlow-miechowski": {
+   "name": "Parafia pw. Podwyższenia Krzyża Świętego (Kozłów Miechowski)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-idziego-tczyca": {
+   "name": "Parafia pw. Św. Idziego (Tczyca)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
+  },
+  "ki-sw-wita-uniejow": {
+   "name": "Parafia pw. Św. Wita (Uniejów)",
+   "website": null,
+   "visit_url": null,
+   "status": "no_website"
   }
  }
 }

@@ -1,0 +1,228 @@
+{
+ "id": "so-najswietszego-serca-pana-jezusa-kwasniow",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Kwaśniów)",
+ "source": "https://parafiakwasniow.pl/category/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Hucisko (gm. Klucze)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 87,
+     "to": 166
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 56
+    },
+    {
+     "date": "2026-12-31",
+     "from": 57,
+     "to": 86
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rodacka",
+   "locality": "",
+   "city": "Kwaśniów Dolny",
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rodacka",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 28
+    },
+    {
+     "date": "2027-01-04",
+     "from": 29,
+     "to": 113
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Kwaśniów Dolny",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wschodnia",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kwaśniów Górny",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Kwaśniów Dolny",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Kwaśniów Dolny",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 44,
+     "to": 106
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 43
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Kwaśniów Dolny",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieślińska",
+   "locality": "",
+   "city": "Kwaśniów Dolny",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Kwaśniów Dolny",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podział numerów na ul. Długiej, Polnej i Głównej między poszczególne dni jest przybliżony (plan podaje tylko kierunek i jeden numer graniczny).",
+  "ul. Główna 6 stycznia (od p. Brodzińskich do p. Kosim) – bez numerów, pominięta.",
+  "ul. Rodacka i Kościelna biegną przez Kwaśniów Dolny i Górny – termin przypisano obu częściom.",
+  "Plan może ulec zmianie (zapowiedź parafii)."
+ ]
+}

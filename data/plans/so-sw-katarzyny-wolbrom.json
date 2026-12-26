@@ -1,0 +1,929 @@
+{
+ "id": "so-sw-katarzyny-wolbrom",
+ "parish": "Parafia pw. św. Katarzyny (Wolbrom)",
+ "source": "https://www.parafiawolbrom.pl/koleda/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Łobzów",
+   "locality": "",
+   "city": "Łobzów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lgota Wolbromska",
+   "locality": "",
+   "city": "Lgota Wolbromska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaogrodzie",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hektary",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa Łąka",
+   "locality": "",
+   "city": "Zabagnie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Zabagnie",
+   "aliases": [
+    "Stara Wieś"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Zabagnie",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "B. Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "15",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wymysłów",
+   "locality": "",
+   "city": "Wymysłów (gm. Wolbrom)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Władysława Łokietka",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Os. W. Łokietka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "3",
+      "13",
+      "14",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "2",
+      "4",
+      "7",
+      "16",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "8",
+      "18",
+      "19",
+      "20",
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Żwirki i Wigury"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kotliny",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miechowska",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "47"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "47"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pompka",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Stoku",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Orzeszkowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Staszica",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Staszica"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozówka",
+   "locality": "",
+   "city": "Brzozówka (gm. Wolbrom)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Kilińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "29 Listopada",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garbarska",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawia",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Konstantego Ordona",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Ordona"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "20 Straconych",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mariacka",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Moniuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Nowakowskiego",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Nowakowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabłoniowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "aliases": [
+    "Jabłonowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gliniana",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cegielniana",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "from": 27,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Wolbrom",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Łobzów: plan dzieli wieś na kolonie i strony drogi (Kolonia Kąpielska, Stara Wieś, Mamlochy, I–V Kolonia) – wszystkie terminy przypisano całej wsi.",
+  "Zaogrodzie i Hektary – brak w danych map, przypisano do Wolbromia.",
+  "Bloki przy Chrobrego, Łokietka, Wiejskiej i Miechowskiej podane jako numery bloków; Miechowska 18.01 – od strony Castello.",
+  "Wiejska 13.01: bloki 26, 28, 30 oraz domy prywatne tego samego dnia."
+ ]
+}

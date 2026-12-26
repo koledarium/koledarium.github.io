@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the region data: addresses (OSM) of the Archdiocese of Krakow, of the
-dioceses of Tarnow and Bielsko-Zywiec and of the parishes of the Podkarpackie
-voivodeship (Przemysl, Rzeszow, Sandomierz, Zamosc-Lubaczow) outside
-data/krakow.json, split into one file per locality.
+dioceses of Tarnow and Bielsko-Zywiec and of the other parishes of the Malopolskie
+(Kielce, Sosnowiec, Rzeszow) and Podkarpackie (Przemysl, Rzeszow, Sandomierz,
+Zamosc-Lubaczow) voivodeships outside data/krakow.json, split into one file per locality.
 
 Output:
 - data/places.json: {cities: [[name, file]], streets: [[name, locality, city index,
@@ -41,7 +41,8 @@ import shapely.wkb
 
 DIOCESE = "Archidiecezja krakowska"
 TERRITORY_DIOCESES = {"Diecezja tarnowska", "Diecezja bielsko-żywiecka", "Archidiecezja przemyska",
-                      "Diecezja rzeszowska", "Diecezja sandomierska", "Diecezja zamojsko-lubaczowska"}
+                      "Diecezja rzeszowska", "Diecezja sandomierska", "Diecezja zamojsko-lubaczowska",
+                      "Diecezja kielecka", "Diecezja sosnowiecka"}
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data")
 PLACE_TYPES = {"city", "town", "village", "hamlet"}
 
@@ -126,11 +127,11 @@ def krakow_keys():
     return keys
 
 
-def label_cities(groups, max_km=4):
+def label_cities(groups, max_km=4, postal_km=20):
     """Name of each (locality, gmina) group. Groups of one name lying close to each other
     are one locality split by a gmina border; distinct localities get the gmina of their
-    largest group in brackets. A few addresses far from a large locality of their name
-    are treated as part of it (postal address)."""
+    largest group in brackets. A few addresses up to postal_km from a large locality of
+    their name are treated as part of it (postal address)."""
     by_name = defaultdict(list)
     for (city, gmina), (sx, sy, n) in groups.items():
         by_name[city].append((gmina, sx / n, sy / n, n))
@@ -141,7 +142,8 @@ def label_cities(groups, max_km=4):
         for gmina, x, y, n in parts:
             near = next((c for c in clusters
                          if ((c[1] - x) * 71.5) ** 2 + ((c[2] - y) * 111.2) ** 2 <= max_km ** 2), None)
-            if not near and n < 10 and parts[0][3] >= 100:
+            if (not near and n < 10 and parts[0][3] >= 100
+                    and ((clusters[0][1] - x) * 71.5) ** 2 + ((clusters[0][2] - y) * 111.2) ** 2 <= postal_km ** 2):
                 near = clusters[0]
             if near:
                 near[3].append(gmina)
@@ -282,7 +284,7 @@ def main():
     index = {
         "source": "OpenStreetMap (© OpenStreetMap contributors, ODbL)",
         "osm_date": osm_date,
-        "description": "Addresses of the Archdiocese of Krakow, the dioceses of Tarnow and Bielsko-Zywiec and the Podkarpackie parishes outside krakow.json; house numbers in places/<file>.json",
+        "description": "Addresses of the Archdiocese of Krakow, the dioceses of Tarnow and Bielsko-Zywiec and the other parishes of the Malopolskie and Podkarpackie voivodeships outside krakow.json; house numbers in places/<file>.json",
         "cities": cities,
         "streets": streets,
     }

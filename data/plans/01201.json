@@ -384,7 +384,7 @@
   {
    "name": "11 Listopada",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2026-12-29",
@@ -518,7 +518,7 @@
   {
    "name": "Górnicza",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2026-12-31",
@@ -666,7 +666,7 @@
   {
    "name": "Generała Władysława Sikorskiego",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "aliases": [
     "Sikorskiego"
    ],
@@ -786,7 +786,7 @@
   {
    "name": "Obieżowa",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-03",
@@ -803,7 +803,7 @@
   {
    "name": "Obieżowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-03",
@@ -885,7 +885,7 @@
   {
    "name": "Chabrowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-06",
@@ -907,7 +907,7 @@
   {
    "name": "Irysowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-06",
@@ -929,7 +929,7 @@
   {
    "name": "Krakowska",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-06",
@@ -962,7 +962,7 @@
   {
    "name": "Wąska",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-06",
@@ -987,7 +987,7 @@
   {
    "name": "Władysława Andersa",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "aliases": [
     "Andersa"
    ],
@@ -1012,7 +1012,7 @@
   {
    "name": "Polna",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-06",
@@ -1065,7 +1065,7 @@
   {
    "name": "Melchiora Wańkowicza",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "aliases": [
     "Wańkowicza"
    ],
@@ -1183,7 +1183,7 @@
   {
    "name": "Świętej Barbary",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -1197,7 +1197,7 @@
   {
    "name": "Brzozowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -1219,7 +1219,7 @@
   {
    "name": "Górna",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -1241,7 +1241,7 @@
   {
    "name": "Przyrodnicza",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-09",
@@ -1332,7 +1332,7 @@
   {
    "name": "Liliowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-10",
@@ -1343,7 +1343,7 @@
   {
    "name": "Krokusowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-10",
@@ -1409,7 +1409,7 @@
   {
    "name": "1 Stycznia",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-13",
@@ -1564,7 +1564,7 @@
   {
    "name": "Wojska Polskiego",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-13",
@@ -1758,7 +1758,7 @@
   {
    "name": "Przedszkolna",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-16",
@@ -1780,7 +1780,7 @@
   {
    "name": "Słonecznikowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-16",
@@ -1791,7 +1791,7 @@
   {
    "name": "Makowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-16",
@@ -1802,7 +1802,7 @@
   {
    "name": "Konwaliowa",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-16",
@@ -1813,7 +1813,7 @@
   {
    "name": "Różana",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-16",
@@ -1989,7 +1989,7 @@
   {
    "name": "1 Maja",
    "locality": "",
-   "city": "Skotnica",
+   "city": "Skotnica (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -2039,7 +2039,7 @@
   {
    "name": "25 Stycznia",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -2064,7 +2064,7 @@
   {
    "name": "Stanisława Konarskiego",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "aliases": [
     "Konarskiego"
    ],
@@ -2078,7 +2078,7 @@
   {
    "name": "Słowiańska",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -2089,7 +2089,7 @@
   {
    "name": "Wandy",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -2100,7 +2100,7 @@
   {
    "name": "Lecha",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -2111,7 +2111,7 @@
   {
    "name": "Wiślan",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-23",
@@ -2122,7 +2122,7 @@
   {
    "name": "Ziemowita",
    "locality": "",
-   "city": "Moczydło",
+   "city": "Moczydło (gm. Libiąż)",
    "visits": [
     {
      "date": "2027-01-23",

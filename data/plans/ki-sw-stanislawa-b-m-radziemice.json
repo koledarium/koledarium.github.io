@@ -1,0 +1,51 @@
+{
+ "id": "ki-sw-stanislawa-b-m-radziemice",
+ "parish": "Parafia pw. Św. Stanisława b. m. (Radziemice)",
+ "source": "https://stanislaw-radziemice.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Radziemice",
+   "locality": "",
+   "city": "Radziemice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wola Gruszowska",
+   "locality": "",
+   "city": "Wola Gruszowska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błogocice",
+   "locality": "",
+   "city": "Błogocice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Radziemice odwiedzane 29-31.12 w częściach według nazwisk (m.in. bloki, Lecznica); przypisano pierwszy dzień.",
+  "Błogocice 14-16.01 w częściach według nazwisk; przypisano pierwszy dzień.",
+  "Plan jest grafiką; obejmuje też Przemęczany (4.01), Nową Wieś, Pieczonogi i Ibramowice, których nie ma w danych tej parafii.",
+  "Wola Gruszowska od godz. 10.30."
+ ]
+}

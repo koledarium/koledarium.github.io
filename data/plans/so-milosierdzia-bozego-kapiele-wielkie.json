@@ -1,0 +1,74 @@
+{
+ "id": "so-milosierdzia-bozego-kapiele-wielkie",
+ "parish": "Parafia pw. Miłosierdzia Bożego (Kąpiele Wielkie)",
+ "source": "https://milosierdziebozekapielewielkie.eu/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Kąpiele Wielkie",
+   "locality": "",
+   "city": "Kąpiele Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 259,
+     "to": 269
+    },
+    {
+     "date": "2026-12-29",
+     "from": 237,
+     "to": 256
+    },
+    {
+     "date": "2026-12-30",
+     "from": 206,
+     "to": 235
+    },
+    {
+     "date": "2027-01-04",
+     "from": 169,
+     "to": 201
+    },
+    {
+     "date": "2027-01-05",
+     "from": 138,
+     "to": 168
+    },
+    {
+     "date": "2027-01-07",
+     "from": 98,
+     "to": 137
+    },
+    {
+     "date": "2027-01-08",
+     "from": 76,
+     "to": 137
+    },
+    {
+     "date": "2027-01-09",
+     "from": 60,
+     "to": 75
+    },
+    {
+     "date": "2027-01-11",
+     "from": 33,
+     "to": 59
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 31
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Terminy szacunkowe; plan podaje części wsi (Domy przy szosie, Domiarki, Sarnie Doły, Przeczna Droga, Stara Wieś, Syber) z zakresami numerów – przypisano je do numeracji Kąpiel Wielkich.",
+  "Stara Wieś: 7.01 strona kościoła nr 98–137; 8.01 od Miechówki do nr 76 (przyjęto 76–137, druga strona) i domy na Skałkach; 9.01 od szkoły do nr 60 (Kąpiołki) – przyjęto 60–75.",
+  "13.01 – termin dodatkowy bez wskazania miejscowości."
+ ]
+}

@@ -112,7 +112,7 @@ const DATE_TEXTS = {
 };
 
 const MESSAGES = {
-  none: 'Brak danych dla podanego adresu. Baza obejmuje parafie Archidiecezji Krakowskiej, diecezji tarnowskiej i bielsko-żywieckiej oraz województwa podkarpackiego.',
+  none: 'Brak danych dla podanego adresu. Baza obejmuje parafie województw małopolskiego i podkarpackiego (Archidiecezja Krakowska, diecezje tarnowska, bielsko-żywiecka, rzeszowska, przemyska, kielecka, sosnowiecka i inne).',
   no_website: 'Nie znaleziono strony internetowej Twojej parafii',
   no_visit_info: 'Na stronie internetowej Twojej parafii nie znaleziono danych o wizycie duszpasterskiej',
   no_plan: 'Na stronie internetowej Twojej parafii nie opublikowano jeszcze planu wizyty duszpasterskiej dla Twojego adresu',

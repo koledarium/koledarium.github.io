@@ -22,7 +22,7 @@
   `tools/build_region.py`.
 - Zakres: adresy w granicach dekanatów i parafii Archidiecezji Krakowskiej
   z OSM oraz adresy parafii diecezji tarnowskiej, bielsko-żywieckiej
-  i województwa podkarpackiego
+  i pozostałych parafii województw małopolskiego i podkarpackiego
   (granice z OSM albo `territory.json`), poza adresami Krakowa (miasto
   i gmina), które są w `krakow.json`.
   Adresy z `krakow.json` (Kraków i okoliczne wsie) nie są powtarzane.
@@ -74,6 +74,26 @@
   Jasło, Tarnobrzeg, Łańcut) adres dostaje kilka możliwych parafii.
 - Statusy parafii sprawdzono 26.12.2026 na stronach pobranych skryptem
   `tools/fetch_pages.py`.
+
+## Pozostała część województwa małopolskiego – `territory.json`
+
+- Listy parafii: katalogi diecezji kieleckiej (diecezja.kielce.pl, przez
+  kopię w web.archive.org), sosnowieckiej (diecezja.sosnowiec.pl)
+  i rzeszowskiej (diecezja.rzeszow.pl), pobrane 26.12.2026 – 113 parafii
+  z terenu województwa: 55 kieleckich (powiaty miechowski, proszowicki
+  i część krakowskiego), 37 sosnowieckich (okolice Olkusza i Wolbromia)
+  i 21 rzeszowskich (dekanaty gorlicki i biecki).
+- Strony parafii: z katalogów i z OSM; 49 parafii nie ma znanej strony.
+- Terytorium: granice parafii z OSM (16 parafii), poza nimi siedziba
+  parafii, większość adresów w granicach z OSM albo wymienienie wsi na
+  stronie parafii; pozostałe wsie przypisano do najbliższej siedziby
+  parafii i takie przypisania są niepewne. W miastach z kilkoma parafiami
+  bez granic (Olkusz, Wolbrom, Gorlice, Bukowno, Biecz) adres dostaje kilka
+  możliwych parafii.
+- Przy tej okazji uzupełniono kilka wsi Archidiecezji Krakowskiej
+  i diecezji tarnowskiej, które wypadały poza granice parafii z OSM
+  (m.in. Rząska, Modlniczka, Zerwana, Wilczkowice, Zegartowice, Łęg
+  Tarnowski, Gaboń); Krzesławice w gminie Raciechowice zostały bez parafii.
 
 ## Ruszcza – parafia św. Grzegorza Wielkiego (`plans/01371.json`)
 
@@ -132,7 +152,8 @@ Tego samego dnia przepisano 225 planów diecezji tarnowskiej
 i bielsko-żywieckiej. Część parafii bielsko-żywieckich odwiedza domy już
 w adwencie, od końca listopada – te terminy też są w planach.
 Także 26.12.2026 przepisano 55 planów parafii z województwa
-podkarpackiego. Źródłem są strony parafii
+podkarpackiego. Następnie przepisano 15 planów parafii diecezji
+kieleckiej, sosnowieckiej i rzeszowskiej z województwa małopolskiego. Źródłem są strony parafii
 (tekst, PDF, obrazki), przepisane na reguły ulic i numerów. Gdy plan
 opisuje odcinki słownie („do kapliczki”, „domy prywatne”, części I/II bez
 numerów), numery przyjęto z OSM, a ulica może mieć kilka możliwych dat.

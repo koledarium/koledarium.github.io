@@ -1,0 +1,97 @@
+{
+ "id": "ki-sw-piotra-i-pawla-app-widoma",
+ "parish": "Parafia pw. Św. Piotra i Pawła App. (Widoma)",
+ "source": "https://www.widoma.kielce.opoka.org.pl/plan-wizyty-duszpasterskiej-w-roku-2024-2024/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-02-05"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Domiarki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Kamieniec",
+   "locality": "",
+   "city": "Maszków",
+   "aliases": [
+    "Kamieniec"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Maszków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Widoma",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Zaborze (gm. Słomniki)",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Zalesie (gm. Iwanowice)",
+   "visits": [
+    {
+     "date": "2027-02-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wola Więcławska",
+   "locality": "",
+   "city": "Wola Więcławska",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje wsie z terminami według nazwisk gospodarzy (bez numerów domów); w pliku podano pierwszy dzień wizyty w danej wsi",
+  "Domiarki: 29-31.12; Maszków: 08-09.01 (Kamieniec 02.01); Widoma: 11-15.01 i 20.01 (domy przy E-7); Firlejów: 21-22.01; Wola Więcławska: 23.01; Zaborze: 25-29.01; Zalesie: 01-05.02",
+  "Plan może ulec zmianie"
+ ]
+}

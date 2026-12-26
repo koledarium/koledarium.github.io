@@ -1,0 +1,202 @@
+{
+ "id": "so-swietej-trojcy-braciejowka",
+ "parish": "Parafia pw. Świętej Trójcy (Braciejówka)",
+ "source": "https://parafiabraciejowka.pl/harmonogram-wizyty-duszpasterskiej-w-parafii-braciejowka-tradycyjnie-zwanej-koleda-rok-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Podlesie (gm. Olkusz)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "20A",
+      "20B",
+      "20D"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 14
+    },
+    {
+     "date": "2026-12-30",
+     "from": 15,
+     "to": 25
+    },
+    {
+     "date": "2027-01-04",
+     "from": 26,
+     "to": 37
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "61"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "38",
+      "61A"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 62,
+     "to": 104
+    },
+    {
+     "date": "2027-01-07",
+     "from": 39,
+     "to": 47
+    },
+    {
+     "date": "2027-01-08",
+     "from": 48,
+     "to": 60
+    }
+   ]
+  },
+  {
+   "name": "Kolonia Zimkówka",
+   "locality": "",
+   "city": "Kolonia Zimkówka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braciejówka",
+   "locality": "",
+   "city": "Braciejówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "date": "2027-01-12",
+     "from": 21,
+     "to": 38
+    },
+    {
+     "date": "2027-01-13",
+     "from": 39,
+     "to": 59
+    },
+    {
+     "date": "2027-01-14",
+     "from": 60,
+     "to": 80
+    },
+    {
+     "date": "2027-01-15",
+     "from": 81,
+     "to": 102
+    },
+    {
+     "date": "2027-01-18",
+     "from": 103,
+     "to": 120
+    },
+    {
+     "date": "2027-01-19",
+     "from": 121,
+     "to": 140,
+     "except": [
+      "140a",
+      "140b"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "from": 141,
+     "to": 164
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "140a",
+      "140b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Braciejówka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Troks",
+   "locality": "",
+   "city": "Troks",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 21,
+     "except": [
+      "21a"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "from": 22,
+     "to": 45
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "21a"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 46,
+     "to": 56
+    },
+    {
+     "date": "2027-01-25",
+     "from": 57,
+     "to": 77
+    },
+    {
+     "date": "2027-01-26",
+     "from": 78,
+     "to": 104
+    },
+    {
+     "date": "2027-01-27",
+     "from": 105,
+     "to": 125
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podlesie: podział numerów według opisu (domy po drugiej stronie ulicy dołączone do sąsiednich numerów); ul. Na Bagnie 5.01",
+  "Leśniczówka i Łazy (28.12) oraz dwa domy w Michałówce (12.01) – brak w danych adresowych",
+  "28.01 – kolęda dodatkowa dla chętnych",
+  "Numery 39, 60, 81, 140 i 140A-B przypisano do sąsiednich dni na podstawie przybliżonych zakresów"
+ ]
+}
