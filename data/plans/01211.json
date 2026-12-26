@@ -1,0 +1,90 @@
+{
+ "id": "01211",
+ "parish": "Parafia Matki Bożej Nieustającej Pomocy w Zawoi Górnej",
+ "source": "https://parafiazawojagorna.pl/ogloszenia-duszpasterskie-iv-niedziela-adwentu-20-12-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Zawoja",
+   "locality": "",
+   "city": "Zawoja",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czatoża",
+   "locality": "",
+   "city": "Zawoja",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miłosierna",
+   "locality": "",
+   "city": "Zawoja",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wełczoń",
+   "locality": "",
+   "city": "Zawoja",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franule",
+   "locality": "",
+   "city": "Zawoja",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Składy",
+   "locality": "",
+   "city": "Zawoja",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony (przysiółki) bez numerów domów - wsi przypisano wszystkie dni kolędy; rejony podano osobno.",
+  "Opublikowano tylko pierwsze dni kolędy (do 2.01); Franule 'aż po Kąkolową'. Dalsze terminy w kolejnych ogłoszeniach."
+ ]
+}

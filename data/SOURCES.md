@@ -83,14 +83,27 @@ odczytać automatycznie:
 
 ## Plany w `data/plans/`
 
-Plany 44 parafii przepisano 25.12.2026 ze stron parafii (tekst, PDF,
-obrazki) na reguły ulic i numerów. Gdy plan opisuje odcinki słownie
-(„do kapliczki”, „domy prywatne”, części I/II bez numerów), numery
-przyjęto z OSM, a ulica może mieć kilka możliwych dat. Każde takie
-założenie jest w polu `uncertain` danego pliku. Część parafii opublikowała
-dopiero pierwszy tydzień kolędy.
+Plany 44 parafii przepisano 25.12.2026, a plany kolejnych 155 parafii
+26.12.2026 – razem 200 planów (w tym Ruszcza). Źródłem są strony parafii
+(tekst, PDF, obrazki), przepisane na reguły ulic i numerów. Gdy plan
+opisuje odcinki słownie („do kapliczki”, „domy prywatne”, części I/II bez
+numerów), numery przyjęto z OSM, a ulica może mieć kilka możliwych dat.
+Każde takie założenie jest w polu `uncertain` danego pliku. Część parafii
+opublikowała dopiero pierwszy tydzień kolędy.
 
-Pominięto plany św. Wojciecha (01022) i Sidziny (01312), bo podają
-terminy spotkań kolędowych w kościele, a nie wizyt w domach.
+Poza Krakowem wiele parafii planuje kolędę według przysiółków, części wsi
+albo kolejnych rodzin, bez numerów domów. Nazwy przysiółków zwykle nie
+występują w adresach OSM, dlatego wieś dostaje wszystkie dni kolędy w tej
+wsi. Gdy takich dni jest więcej niż trzy, strona pokazuje ich zakres
+i odsyła po dokładny dzień do planu parafii. Wpisy planów spoza Krakowa
+mają pole `city` – plan dotyczy wtedy tylko tej miejscowości.
 
-Stan 25.12.2026: termin ma 30 453 z 81 904 adresów (37%).
+Bez planu w danych zostały parafie:
+
+- św. Wojciecha (01022) i Sidzina (01312) – terminy spotkań kolędowych
+  w kościele, a nie wizyt w domach;
+- Ślemień (01323) – plan jest, ale jego miejscowości leżą w województwie
+  śląskim, poza danymi adresowymi;
+- MB Ostrobramskiej w Lesie (10165) – plan wymienia tylko rodziny.
+
+Stan 26.12.2026: termin ma 34 916 z 81 904 adresów `krakow.json` (43%).

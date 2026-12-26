@@ -1,0 +1,341 @@
+{
+ "id": "01035",
+ "parish": "Parafia Najświętszej Maryi Panny Królowej Polski w Michałowicach",
+ "source": "https://parafiamichalowice.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Zerwana",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Wola Więcławska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 100,
+     "to": 270
+    },
+    {
+     "date": "2026-12-31",
+     "from": 10,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "Komora",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 100,
+     "to": 270
+    },
+    {
+     "date": "2026-12-31",
+     "from": 10,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 100,
+     "to": 270
+    }
+   ]
+  },
+  {
+   "name": "Zdrowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warszawka",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołkowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Komora",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Michałowice",
+   "aliases": [
+    "Radości"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Truskawkowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowskich",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąsiedzka",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podedworze",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koźlica",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Dworem",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "NMP",
+   "locality": "",
+   "city": "Michałowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wizyta u rodzin, które zaprosiły kapłana. Opublikowano tylko terminy do 2.01.2027; dalsze w kolejnych ogłoszeniach.",
+  "„Radości” przypisano do ul. Radosnej; „NMP” – brak takiej ulicy w danych.",
+  "ul. Graniczna 100-270 przypisana także do Górnej Wsi (nr 108d)."
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "01328",
+ "parish": "Parafia Najświętszego Imienia Maryi w Harbutowicach",
+ "source": "https://parafiaharbutowice.pl/2026/12/20/4-niedziela-adwentu-20-12-2026-r",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-27"
+ },
+ "streets": [
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Harbutowice",
+   "aliases": [
+    "Granice"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia z 20.12.2026 podają tylko kolędę dla mieszkańców Granic (27.12 po sumie); przypisano ją do ul. Granicznej - zasięg części wsi Granice niepewny. Dalsze terminy będą ogłaszane w kolejnych ogłoszeniach."
+ ]
+}

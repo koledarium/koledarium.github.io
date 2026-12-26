@@ -1,0 +1,312 @@
+{
+ "id": "01184",
+ "parish": "Parafia Świętego Michała Archanioła w Zebrzydowicach",
+ "source": "https://parafia-zebrzydowice.pl/plan-koledy-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Zebrzydowice",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brody",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bieńkowice",
+   "locality": "",
+   "city": "Bieńkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy szkole",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za cmentarzem",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górka Dolna",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Konwencie",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy pałacu",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solca",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "OPAX",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Cedronem",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad plebanią",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Brzegu",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad winiarnią",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra",
+   "locality": "",
+   "city": "Bieńkowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górka Górna",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad pomnikiem",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wipów",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Sużywie",
+   "locality": "",
+   "city": "Brody",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod lasem",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy strażnicy",
+   "locality": "",
+   "city": "Zebrzydowice",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi i odcinki od rodziny do rodziny, bez numerów domów - każdej wsi przypisano wszystkie jej dni, części wsi osobno.",
+  "Solca (2.01, od p. Karelus) - przypisano do Zebrzydowic, przynależność niepewna.",
+  "Bieńkowice: 9.01 od granicy z Kalwarią, 16.01 Bieńkowice Góra od granicy z Kępkami w stronę kościoła."
+ ]
+}

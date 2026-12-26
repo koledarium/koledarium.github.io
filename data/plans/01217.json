@@ -1,0 +1,1626 @@
+{
+ "id": "01217",
+ "parish": "Parafia Świętego Bartłomieja Apostoła w Mogilanach",
+ "source": "http://www.mog.katolicki.eu/index.php/ogloszenia-parafialne/wydarzenia/zyczenia-i-koleda.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-31"
+ },
+ "streets": [
+  {
+   "name": "Świątnicka",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębina",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Doboszyńskiego",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krajobrazowa",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnowiec",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowska",
+   "locality": "",
+   "city": "Chorowice",
+   "aliases": [
+    "Bukowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "date": "2027-01-05",
+     "from": 51,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiła",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gościnna",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Kopań",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Polski",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radziszowska",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myślenicka",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 54,
+     "except": [
+      "46",
+      "48",
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "46",
+      "48",
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "from": 55,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Żary",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakopiańska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 88,
+     "to": 130,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "60"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 35,
+     "to": 69,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 62,
+     "to": 86,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 58,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "from": 71,
+     "to": 101,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-30",
+     "from": 29,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skawińska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 26,
+     "to": 43
+    },
+    {
+     "date": "2027-01-25",
+     "from": 1,
+     "to": 25
+    },
+    {
+     "date": "2027-01-25",
+     "from": 44,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Celiny",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Mazurka",
+   "locality": "",
+   "city": "Mogilany",
+   "aliases": [
+    "Mazurka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mogilańska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "from": 1,
+     "to": 41,
+     "except": [
+      "2A",
+      "2B"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 42,
+     "to": 999
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "2A",
+      "2B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wschodnia",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Palmowa",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Markoszów",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świątnicka",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bajkowa",
+   "locality": "",
+   "city": "Buków",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kolorowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porzeczkowa",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grądy",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzymska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "date": "2027-01-13",
+     "from": 25,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oskara Kolberga",
+   "locality": "",
+   "city": "Mogilany",
+   "aliases": [
+    "Kolberga"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "3",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "48",
+      "50"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Błogosławionej Anieli Salawy",
+   "locality": "",
+   "city": "Konary",
+   "aliases": [
+    "Bł. Anieli Salawy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "30",
+      "34",
+      "36",
+      "53"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "30",
+      "34",
+      "36",
+      "53"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Konary",
+   "aliases": [
+    "Św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Skale",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Włosań",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Polski",
+   "locality": "",
+   "city": "Włosań",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świątnicka",
+   "locality": "",
+   "city": "Włosań",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 81,
+     "to": 158
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Parkowe Wzgórze",
+   "locality": "",
+   "city": "Mogilany",
+   "aliases": [
+    "Parkowe Wzgórze"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działy",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrzyszów",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "from": 47,
+     "to": 999
+    },
+    {
+     "date": "2027-01-21",
+     "from": 2,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana Pawła II",
+   "locality": "",
+   "city": "Kulerzów",
+   "aliases": [
+    "Jana Pawła II"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 30
+    },
+    {
+     "date": "2027-01-23",
+     "from": 31,
+     "to": 69
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bonifraterska",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podedworze",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 36
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "from": 37,
+     "to": 999,
+     "except": [
+      "39"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konarska",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 33,
+     "to": 112
+    },
+    {
+     "date": "2027-01-23",
+     "from": 7,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "Łobzowska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnoliowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gubałówka",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Konary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagórska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowy",
+   "locality": "",
+   "city": "Chorowice",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszka Białego",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grodzka",
+   "locality": "",
+   "city": "Mogilany",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Bartłomieja Apostoła",
+   "locality": "",
+   "city": "Mogilany",
+   "aliases": [
+    "Św. Bartłomieja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łobzowska",
+   "locality": "",
+   "city": "Włosań",
+   "visits": [
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wiele ulic odwiedzanych częściami w różne dni (np. Długa w Bukowie, Świątnicka, Krakowska i Żary w Mogilanach, Doboszyńskiego, Krajobrazowa, Zacisze, Spacerowa i Sosnowa w Chorowicach) - podano wszystkie terminy dla całej ulicy.",
+  "Zakopiańska: części opisane od/do ulic lub Rynku przybliżono numerami; 30.01 także 'część Zakopiańskiej' bez numerów.",
+  "Myślenicka 2.01 'przy Zakopiance' przyjęto nr 1-54; Skawińska 5.01 nr 26-43 (plan: Chorowice Podbuków), reszta 25.01.",
+  "Kulerzów: cz. Górna do ul. Jana Pawła II 30 (19.01), cz. Dolna od nr 69 do nr 11 (23.01) - granica przybliżona; pozostałe ulice Kulerzowa bez przypisania.",
+  "Konary: Grudza, Spółdzielnia, 'pod figurą', Glinik i środek wsi - opisy wg ulic z planu; Widokowa w Konarach poza danymi.",
+  "6.01 'od Agronomówki do ul. Dębowej' - przypisano tylko ul. Dębową; 10.01 Buków 'nowe domy za szkołą' - tylko ul. Bajkowa.",
+  "Włosań: ul. Słoneczna, Świątnicka 81-158, Królowej Polski (osiedle) 16.01 i Łobzowska 31.01 według planu parafii Mogilany."
+ ]
+}

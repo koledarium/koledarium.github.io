@@ -1,0 +1,265 @@
+{
+ "id": "01120",
+ "parish": "Parafia Matki Bożej Różańcowej w Chrzanowie",
+ "source": "https://rozancowa-chrzanow.pl/wizyta-duszpasterska/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Broniewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "10B"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "12B",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kardynała Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mieszka I",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Trzebińska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "15",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bagnista",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działkowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanałowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Kazimierza Sosnkowskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Sosnkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berłowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Stanisława Maczka",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Generała Maczka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orla",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żmudna",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano dotąd plan tylko na 28.12.2026–3.01.2027."
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "01240",
+ "parish": "Parafia Świętego Franciszka z Asyżu w Myślenicach",
+ "source": "https://www.zarabie.com/ogloszenia,pokaz,469,ogloszenia-duszpasterskie-na-iv-niedziele-adwentu-20-12-2026-r",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Myślenice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Myślenice",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Myślenice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazy",
+   "locality": "",
+   "city": "Myślenice",
+   "aliases": [
+    "Chełm - Łazy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chmielówka",
+   "locality": "",
+   "city": "Myślenice",
+   "aliases": [
+    "Chełm - Chmielówka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Litwowa",
+   "locality": "",
+   "city": "Myślenice",
+   "aliases": [
+    "Chełm - Litwowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Patykowa",
+   "locality": "",
+   "city": "Myślenice",
+   "aliases": [
+    "Chełm - Patykowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Piłsudskiego - tylko część ulicy należąca do parafii (bez numerów w ogłoszeniu).",
+  "2.01 Chełm: tylko przysiółki Łazy, Chmielówka, Litwowa, Patykowa - nie wiadomo, które numery Chełmu to obejmuje.",
+  "Dalsza część planu ma być podawana w kolejnych ogłoszeniach."
+ ]
+}

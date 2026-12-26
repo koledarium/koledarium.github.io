@@ -1,0 +1,621 @@
+{
+ "id": "01024",
+ "parish": "Rząska, Parafia św. Antoniego z Padwy",
+ "source": "https://antonirzaska.pl/koleda-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-28"
+ },
+ "streets": [
+  {
+   "name": "Ekranowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Profesora Adama Rożańskiego",
+   "locality": "",
+   "city": "Modlniczka",
+   "aliases": [
+    "Rożańskiego",
+    "Różańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Handlowców",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Krakowskie Przedmieście",
+   "locality": "",
+   "city": "Modlniczka",
+   "aliases": [
+    "os. Krakowskie Przedmieście"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Strugi",
+   "locality": "Podkamyk",
+   "city": "Rząska",
+   "aliases": [
+    "Strugi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Na Stoku",
+   "locality": "",
+   "city": "Rząska",
+   "aliases": [
+    "Feniks I"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półkole",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sucha",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagruszcze",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 10
+    },
+    {
+     "date": "2027-01-27",
+     "from": 11,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 8,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Wapienna",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kardynała Sapiehy",
+   "locality": "",
+   "city": "Rząska",
+   "aliases": [
+    "os. Zielona Rząska"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaski",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegowa",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 7,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 3,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Oświecenia",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzyżowa",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "Podkamyk",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "Rząska",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siewna",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Wąwozem",
+   "locality": "Podkamyk",
+   "city": "Rząska",
+   "aliases": [
+    "Feniks II"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Sarni Stok",
+   "locality": "",
+   "city": "Rząska",
+   "aliases": [
+    "os. Sarni Stok"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rędzińska",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klubowa",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "Podkamyk",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balicka",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Rząska",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Krakowska odwiedzana odcinkami w kilku terminach (30.12 do wiaduktu, 7.01 od Zagruszcza do UR, 8.01 od kapliczki do sióstr, 12.01 od Ośrodka Zdrowia do kapliczki, 18.01 od Zagruszcza do kościoła, 22.01 od wiaduktu do szkoły, 25.01 od szkoły do kościoła) – bez numerów.",
+  "ul. Półkole: 4.01 bez osiedla, 28.01 osiedle przy ul. Półkole.",
+  "ul. Zagruszcze: „od nr 10 do Krakowskiej” (7.01) przyjęto jako nr 1–10, „od nr 11 do końca” (27.01).",
+  "ul. Spacerowa: nr 2 (20.01), pozostałe od Lipowej do Prostej (14.01); ul. Akacjowa i Lipowa podzielone wg numerów z planu.",
+  "Nad Potokiem i Krótka przypisane do Rząski zgodnie z planem."
+ ]
+}

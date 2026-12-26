@@ -1,0 +1,105 @@
+{
+ "id": "01141",
+ "parish": "Parafia Matki Bożej Różańcowej w Kaszowie",
+ "source": "https://www.parafiakaszow.pl/wizyta-duszpasterska-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Górka",
+   "locality": "",
+   "city": "Kaszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podogrodzie",
+   "locality": "",
+   "city": "Kaszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarzecze",
+   "locality": "",
+   "city": "Kaszów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łysa Góra",
+   "locality": "",
+   "city": "Kaszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wielka Droga",
+   "locality": "",
+   "city": "Kaszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zastawie",
+   "locality": "",
+   "city": "Kaszów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje części wsi (strony drogi, nazwiska rodzin), nie ulice; ujęto tylko części nazwane",
+  "Górka: 2.01 strona północna (od rodz. Kałuskich), 15.01 strona południowa – nie wiadomo, które numery",
+  "Łysa Góra do mostu: 4.01 strona północna, 8.01 strona południowa",
+  "Wielka Droga: 29.12 od Czernichowa do p. Sochów str. płn., 7.01 od Czernichowa str. płd., 9.01 od Liszek do przystanku str. płd., 18.01 od Liszek do pp. Sochów str. płn.",
+  "Nieprzypisane: 28.12 od Zająców do Czułówka; 30.12 domy wokół kościoła; 31.12 od rodz. Zygmanków do starej szkoły (w planie '31.01'); 11.01 od mostu do GS str. płd.; 12.01 od mostu do szkoły str. płn.; 13.01 od Czułówka do rodz. Misiów str. płn."
+ ]
+}

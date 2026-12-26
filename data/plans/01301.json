@@ -1,0 +1,290 @@
+{
+ "id": "01301",
+ "parish": "Parafia Najświętszej Maryi Panny Matki Kościoła w Rdzawce",
+ "source": "https://rdzawka.marianie.pl/2026/12/plan-koledy-20262027-poniedziaek-28.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Rdzawka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Obidowa",
+   "locality": "",
+   "city": "Obidowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rola",
+   "locality": "",
+   "city": "Rola",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zającówka",
+   "locality": "",
+   "city": "Zającówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Srokówka",
+   "locality": "",
+   "city": "Srokówka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stermachówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polakówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieślówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stachnikówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieligówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Laskówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kubanówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rusnakówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nogówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młynarzówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśniakówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piątkówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudkówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sołtysówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magierówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Papieżówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ziębówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Buloskówka",
+   "locality": "",
+   "city": "Rdzawka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i odcinki 'od P. X do P. Y' bez numerów domów - wsi Rdzawka przypisano wszystkie dni kolędy, a przysiółkom ich dni.",
+  "28.12 Obidowa - tylko domy należące do parafii (od P. Mąka i PP Słońskich, od P. Marka Traczyka do PP. Jurzec, od PP Kowalczyk do PP. Przała, od P. Andrzeja Świdra do P. Adama Starmacha).",
+  "30.12 także 'od Młyna do Nogówki włącznie'; 5.01 'Papieżówka do Ziębówki' (dwóch księży)."
+ ]
+}

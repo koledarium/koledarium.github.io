@@ -1,0 +1,222 @@
+{
+ "id": "01337",
+ "parish": "Parafia Chrystusa Króla w Lgocie",
+ "source": "https://parafialgota.pl/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabłoniowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wita Stwosza",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 24,
+     "to": 999
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamionkowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płocka",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionkowa",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzebińska",
+   "locality": "",
+   "city": "Lgota (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 63,
+     "parity": "odd"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Trzebińska po prawej stronie odwiedzana fragmentami 28.12 (do rodz. Wallentin), 29.12 (do rodz. Kałczuga), 30.12 (do kapliczki i do rodz. Jeleń) i 4.01 (między ul. Kościelną a Jesionową) - plan nie podaje numerów, dlatego tych dni nie przypisano do numerów domów. Lewa strona do nr 63 - 5.01 (przyjęto numery nieparzyste).",
+  "Klonowa: 29.12 od rodz. Kurkowskich (nr 24) w stronę Ostrężnicy, 30.12 pozostałe domy - podział niepewny."
+ ]
+}

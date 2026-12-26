@@ -1,0 +1,27 @@
+{
+ "id": "01178",
+ "parish": "Parafia Świętych Apostołów Piotra i Pawła w Leńczach",
+ "source": "http://www.parafia.lencze.eu/index.php/ogloszenia-parafialne/1417-ogloszenia-duszpasterskie-20-12-2026",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Zarzyce Wielkie",
+   "locality": "",
+   "city": "Zarzyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "28.12 tylko część Zarzyc Wielkich: od sklepu do strażnicy - numery domów nieznane.",
+  "Kolęda ogłaszana co tydzień; kolejne dni w następnych ogłoszeniach."
+ ]
+}

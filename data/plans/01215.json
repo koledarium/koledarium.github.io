@@ -1,0 +1,443 @@
+{
+ "id": "01215",
+ "parish": "Parafia Świętej Anny w Krzyszkowicach",
+ "source": "https://krzyszkowice.eu/joomla/index.php/ogloszenia-parafialne/wizyta-duszpasterska-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-02-01"
+ },
+ "streets": [
+  {
+   "name": "Krzyszkowice",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    },
+    {
+     "date": "2027-01-27",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    },
+    {
+     "date": "2027-02-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzeg 2",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół A",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra 1",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Od Sieprawia",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudzino 1",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudzino 2",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Od Zawady 1",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Od Zawady 2",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Od Zawady 3",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Gaikiem 1",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra 4",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Dębiną",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzeg 1",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół D",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół C",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Od Pustaci",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Las I",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół G",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Las II",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Od Włosani",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Gaikiem",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół Y",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Las III",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlas",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra 3",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół F",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra 2",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół Q Pod Bugajem",
+   "locality": "",
+   "city": "Krzyszkowice",
+   "visits": [
+    {
+     "date": "2027-02-01",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony wsi z nazwiskami rodzin (od-do), bez numerów domów - wsi przypisano wszystkie dni kolędy; rejony podano osobno.",
+  "Plan ma charakter roboczy i może ulec zmianie."
+ ]
+}

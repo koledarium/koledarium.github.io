@@ -1,0 +1,48 @@
+{
+ "id": "01157",
+ "parish": "Parafia Świętej Anny w Chyżnem",
+ "source": "https://chyzne.karmelici.pl/4-niedziela-adwentu-20-12-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Chyżne",
+   "locality": "",
+   "city": "Chyżne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 96
+    },
+    {
+     "date": "2026-12-29",
+     "from": 97,
+     "to": 170
+    },
+    {
+     "date": "2026-12-30",
+     "from": 171,
+     "to": 230
+    },
+    {
+     "date": "2026-12-31",
+     "from": 231,
+     "to": 259
+    },
+    {
+     "date": "2027-01-04",
+     "from": 260,
+     "to": 298
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki wg numerów domów (od rodziny do rodziny): 28.12 nr 2A–44 i 49–96, 29.12 98–128 i 133–170, 30.12 171a–230, 31.12 231–259, 4.01 Bugaj 262–280 i Zawodzie 281–291.",
+  "Numery pominięte w planie (45–48, 97, 129–132, 171, 248, 260–261) dołączono do sąsiedniego dnia; numery 292–298 przypisano do 4.01."
+ ]
+}

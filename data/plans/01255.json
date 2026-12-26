@@ -1,0 +1,422 @@
+{
+ "id": "01255",
+ "parish": "Parafia Świętego Mikołaja w Maniowach",
+ "source": "https://www.parafia.maniowy.net/koleda",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Huba",
+   "locality": "",
+   "city": "Huba",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księża Droga",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hubka",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Prusa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Limierzyska",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kąciki",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Poniatowskiego",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Poniatowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węgliska",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węgliszczak",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Stanisława Reymonta",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Kasprowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Orkana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dzioł",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Antoniego Siudy",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Ks. Siudy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Krasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pienińska",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Kraszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gorczańska",
+   "locality": "",
+   "city": "Maniowy",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Maniowy",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje kierunek przejścia ulic (od końca, od str. Mizernej, od Reymonta, od Pienińskiej), bez numerów - przyjęto całe ulice.",
+  "5.01 także DPS."
+ ]
+}

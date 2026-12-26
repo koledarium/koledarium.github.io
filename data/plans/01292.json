@@ -1,0 +1,850 @@
+{
+ "id": "01292",
+ "parish": "Parafia Matki Bożej Śnieżnej w Tokarni",
+ "source": "https://parafiatokarnia.pl/?risen_event=11885",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-26"
+ },
+ "streets": [
+  {
+   "name": "Tokarnia",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Blychy",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Dolne",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dom Nauczyciela",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ośrodek Zdrowia",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Apteka",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkoła",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jurczaki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Debenosy",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanie",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gębki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kostruchy",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Granica",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parchule",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierdonki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Madonie",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kusiki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mizery",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziubras Górny",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bierówki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Byle",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dział Niżny",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Wysokiej",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przymiarki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnów",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Górne",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polana",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hanuski",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Knapy",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działek",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jątyki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Perły",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawlaki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Domy nad Kacprem",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziubras Dolny",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyny",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kudły",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasperki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluski",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szewcy",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziury",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kocury",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Proszki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fuły",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urbany",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bugaje",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kiełtyki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Durki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chlebierzówka",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Molosy",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Guzówka",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koty",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Lipki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hoboty",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwiżdże",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegi",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Florki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banasiówka",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Górą",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morgi",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łucki",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Luberdy",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Domy Pod Lasem",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przysop",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dział Wyżny",
+   "locality": "",
+   "city": "Tokarnia",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki/role bez numerów domów - wsi Tokarnia przypisano wszystkie dni kolędy, a każdemu przysiółkowi jego dzień.",
+  "28.12 Osiedle Dolne od Państwa Kowalików; 9.01 Dział Niżny od Franciszka Zadory; 11.01 Osiedle Górne od Państwa Funek do Państwa Cudak.",
+  "Knapy: 12.01 część roli (od Państwa Bednarz do Państwa Kluska), 14.01 od Państwa Jurczaków do końca roli."
+ ]
+}

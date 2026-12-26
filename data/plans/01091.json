@@ -1,0 +1,150 @@
+{
+ "id": "01091",
+ "parish": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Gronkowie",
+ "source": "https://parafiagronkow.pl/aktualnosci",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-29"
+ },
+ "streets": [
+  {
+   "name": "Gronków",
+   "locality": "",
+   "city": "Gronków",
+   "aliases": [
+    "Gronik – kościół",
+    "Klejówka",
+    "Nowotarska",
+    "Gronków Dolny",
+    "Gronków Górny",
+    "Pod Kobylarzówką"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 224,
+     "to": 260
+    },
+    {
+     "date": "2026-12-29",
+     "from": 256,
+     "to": 269
+    },
+    {
+     "date": "2026-12-30",
+     "from": 202,
+     "to": 263
+    },
+    {
+     "date": "2027-01-04",
+     "from": 206,
+     "to": 218
+    },
+    {
+     "date": "2027-01-05",
+     "from": 149,
+     "to": 211
+    },
+    {
+     "date": "2027-01-07",
+     "from": 122,
+     "to": 172
+    },
+    {
+     "date": "2027-01-08",
+     "from": 20,
+     "to": 31
+    },
+    {
+     "date": "2027-01-11",
+     "from": 22,
+     "to": 46
+    },
+    {
+     "date": "2027-01-12",
+     "from": 50,
+     "to": 81
+    },
+    {
+     "date": "2027-01-13",
+     "from": 71,
+     "to": 88
+    },
+    {
+     "date": "2027-01-14",
+     "from": 96,
+     "to": 145
+    },
+    {
+     "date": "2027-01-15",
+     "from": 118,
+     "to": 125
+    },
+    {
+     "date": "2027-01-18",
+     "from": 426,
+     "to": 431
+    },
+    {
+     "date": "2027-01-19",
+     "from": 404,
+     "to": 405
+    },
+    {
+     "date": "2027-01-20",
+     "from": 346,
+     "to": 390
+    },
+    {
+     "date": "2027-01-21",
+     "from": 345,
+     "to": 377
+    },
+    {
+     "date": "2027-01-22",
+     "from": 437,
+     "to": 446
+    },
+    {
+     "date": "2027-01-25",
+     "from": 286,
+     "to": 317
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "450A"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "from": 455,
+     "to": 480
+    }
+   ]
+  },
+  {
+   "name": "Kobylarzówka",
+   "locality": "",
+   "city": "Groń",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "from": 17,
+     "to": 48
+    },
+    {
+     "date": "2027-01-27",
+     "from": 11,
+     "to": 16
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony i rodziny (od domu do domu); zakresy numerów wyznaczono z numerów domów skrajnych rodzin, mogą się nakładać i nie obejmować wszystkich domów.",
+  "Termin „29.12.2006 (wtorek)” odczytano jako 29.12.2026.",
+  "Kobylarzówka cz. 1 (26.01): od p. Maciczek do nr 48 – przyjęto nr 17–48; Pod Kobylarzówką cz. 1 (28.01): od p. Mroszczak do nr 450A."
+ ]
+}

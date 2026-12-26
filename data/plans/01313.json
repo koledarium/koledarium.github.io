@@ -1,0 +1,1726 @@
+{
+ "id": "01313",
+ "parish": "Parafia Świętych Apostołów Szymona i Judy Tadeusza w Skawinie",
+ "source": "https://szymonijuda.pl/2026/12/12/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Żwirowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gościnna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Korabnicka",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 94,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 92,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 71,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 69,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "69A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tyniecka",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "5",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "95"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radziszowska",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Groble",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Górą",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Falbówki",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Walentego Troski",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Troski"
+   ]
+  },
+  {
+   "name": "Walentego Troski",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Troski"
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2A"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2A"
+     ]
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Batorego"
+   ]
+  },
+  {
+   "name": "Węgierska",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Sobieskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sobieskiego"
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kopernika"
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "5",
+      "5a",
+      "5b",
+      "5c",
+      "5d"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5",
+      "5a"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "5b",
+      "5c",
+      "5d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Feliksa Pukły",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pukły"
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gałczyńskiego"
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Torowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Torowa-Boczna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Torowa Boczna"
+   ]
+  },
+  {
+   "name": "Skawińska",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podwale",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 28,
+     "to": 74,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Żychonia",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łanowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "21",
+      "23",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 32,
+     "except": [
+      "21",
+      "23",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "from": 33,
+     "to": 57
+    },
+    {
+     "date": "2027-01-25",
+     "from": 1,
+     "to": 32,
+     "except": [
+      "21",
+      "23",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "from": 55,
+     "to": 66
+    },
+    {
+     "date": "2027-01-30",
+     "from": 67,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "24",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "36",
+      "36B",
+      "38",
+      "40",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "16",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "26",
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "33",
+      "35",
+      "41"
+     ]
+    }
+   ],
+   "aliases": [
+    "Piłsudskiego"
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Asnyka"
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    }
+   ],
+   "aliases": [
+    "Pułaskiego"
+   ]
+  },
+  {
+   "name": "Żwirki i Wigury",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "19",
+      "21",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "19",
+      "21",
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jerzego Popiełuszki",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "4",
+      "6",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "4"
+     ]
+    }
+   ],
+   "aliases": [
+    "Popiełuszki"
+   ]
+  },
+  {
+   "name": "Józefa Poniatowskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10"
+     ]
+    }
+   ],
+   "aliases": [
+    "Poniatowskiego"
+   ]
+  },
+  {
+   "name": "Nad Wodą",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała Droga",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębca",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Słowackiego"
+   ]
+  },
+  {
+   "name": "Babetty",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Estery",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ojca Adama Studzińskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "10"
+     ]
+    }
+   ],
+   "aliases": [
+    "Studzińskiego"
+   ]
+  },
+  {
+   "name": "Jagielnia",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 999,
+     "parity": "even",
+     "except": [
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 8,
+     "to": 10,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "3",
+      "5"
+     ]
+    }
+   ],
+   "aliases": [
+    "Dąbrowskiego"
+   ]
+  },
+  {
+   "name": "Wyrwisko",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hutników",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąsiedzka",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "2A",
+      "2a",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2A",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "1"
+     ]
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Feliksa Pachla",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pachla"
+   ]
+  },
+  {
+   "name": "Pisary",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "4",
+      "8a",
+      "8b",
+      "3",
+      "14",
+      "10",
+      "5",
+      "16",
+      "22",
+      "18",
+      "20",
+      "5a",
+      "7",
+      "9",
+      "9g",
+      "9/1",
+      "13a",
+      "15",
+      "17",
+      "19",
+      "61/1",
+      "19g",
+      "21",
+      "21e",
+      "21a"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "29",
+      "31",
+      "33",
+      "33c",
+      "33b",
+      "33a",
+      "35",
+      "37",
+      "39",
+      "41",
+      "32",
+      "28",
+      "26",
+      "51/1",
+      "51/2",
+      "53a",
+      "30",
+      "57/1",
+      "59/2",
+      "34",
+      "28a"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "19d",
+      "19b",
+      "23",
+      "19c",
+      "21c",
+      "21f",
+      "21d",
+      "21b",
+      "21h",
+      "21i",
+      "23n",
+      "23m",
+      "23c",
+      "23b",
+      "23a",
+      "27e",
+      "27f",
+      "23f",
+      "27g",
+      "23d",
+      "27a",
+      "27b",
+      "27",
+      "23j",
+      "23h",
+      "25",
+      "25b",
+      "25c",
+      "25e",
+      "25a",
+      "25d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ],
+   "aliases": [
+    "Kilińskiego"
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hallerów",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bagienki",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórki",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "13",
+      "15",
+      "15/1"
+     ]
+    }
+   ],
+   "aliases": [
+    "Daszyńskiego"
+   ]
+  },
+  {
+   "name": "Marka Kublińskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kublińskiego"
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Konopnickiej"
+   ]
+  },
+  {
+   "name": "Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "29 Listopada",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skawińskich Sportowców",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Sikorskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Aleksandra Głowackiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6",
+      "10",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "7",
+      "9",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "8"
+     ]
+    }
+   ],
+   "aliases": [
+    "Głowackiego"
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    }
+   ],
+   "aliases": [
+    "Kraszewskiego"
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browarna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasternik",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  },
+  {
+   "name": "Korabnicka Boczna",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żeromskiego"
+   ]
+  },
+  {
+   "name": "Działkowców",
+   "locality": "",
+   "city": "Skawina",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "10"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Tyniecka: domy prywatne 'od końca do ronda' (28.12) i 'od ul. Skawińskiej do torów' (23.01) – podziału numerów nie ustalono, oba terminy dla całej ulicy",
+  "ul. Łanowa: odcinki 'od ul. Asnyka do pętli' (14.01) i 'od pętli do torów' (25.01) – przyjęto numery do 32 dla obu terminów; 'od nr 55 w kierunku Korabnickiej' (28.01) przyjęto 55-66",
+  "ul. Leśna: os. Prestige (9.01) i reszta ulicy (16.01) – numerów nie rozdzielono",
+  "ul. Jagielnia: bloki (10.01) przyjęto jako nr 8 i 10",
+  "ul. Krakowska nieparzyste (9.01): 'od Krakowa do nr 51 i od wiaduktu do małego kościółka' – przyjęto całą stronę nieparzystą",
+  "ul. Asnyka 'od torów', ul. Niepodległości 'początek od strony dworca', ul. Wyspiańskiego 'od początku', ul. Mickiewicza 'od mostu do końca', ul. Torowa 'od końca do wiaduktu' – przyjęto całe ulice",
+  "ul. Gałczyńskiego: tylko jeden dom (30.12)",
+  "ul. Lipowa, Żychonia, Łąkowa, Graniczna, Pasternik – brak w danych adresowych"
+ ]
+}

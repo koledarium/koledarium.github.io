@@ -1,0 +1,619 @@
+{
+ "id": "01200",
+ "parish": "Parafia Miłosierdzia Bożego w Chełmku",
+ "source": "http://www.misericordias.pl/parafia/ogloszenia-parafialne",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-28"
+ },
+ "streets": [
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4",
+      "4A"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "2A",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Przerwy-Tetmajera",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Tetmajera"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lucjana Rydla",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Rydla"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Orkana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gabrieli Zapolskiej",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Zapolskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "14",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Kosówki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Broniewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Dąbrowskiej",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Dąbrowskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "18",
+      "18b"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1A",
+      "2",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "4A"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 999
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Śląskich",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1a",
+      "1b",
+      "1d"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "4",
+      "4A",
+      "4B",
+      "4C",
+      "4D",
+      "4E",
+      "4F"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "3a",
+      "3b",
+      "3c",
+      "3D",
+      "3d"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "7a",
+      "7b",
+      "7c",
+      "7d",
+      "7E",
+      "7e",
+      "7f"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "6",
+      "6A",
+      "6B",
+      "6C",
+      "6D",
+      "6E",
+      "6F"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "2A"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "5a",
+      "5b",
+      "5c",
+      "5D",
+      "5d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "25 Stycznia",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2",
+      "4",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "4",
+      "5",
+      "6",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Kasprowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Andersa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Struga",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Struga"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Staffa",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Staffa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Chełmek",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Kosówki",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paprotnik",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ofiar Faszyzmu",
+   "locality": "",
+   "city": "Chełmek",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ofiar Faszyzmu",
+   "locality": "",
+   "city": "Kosówki",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Krakowska: plan podaje 2.01 'od pawilonu' i 5.01 'od torów do urzędu' bez numerów - oba terminy przypisane całej ulicy (poza nr 14 i 16, 15.01).",
+  "ul. Żeromskiego 5.01 'domki' - przyjęto wszystkie numery poza nr 1 (19.01).",
+  "ul. Powstańców Śląskich: numer bloku (np. 4) obejmuje też numery z literą (4A-4F); 2A osobno 20.01.",
+  "ul. Piłsudskiego 18 - w danych adresowych występuje jako 18b."
+ ]
+}

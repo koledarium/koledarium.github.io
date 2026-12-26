@@ -1,0 +1,215 @@
+{
+ "id": "01342",
+ "parish": "Parafia Świętych Apostołów Piotra i Pawła w Trzebini",
+ "source": "https://www.parafia.trzebinia.pl/aktualnosci/wizyta-duszpasterska-2026-27-czesc-1/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipcowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Jana Henryka Dąbrowskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Dąbrowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Piłsudskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Granice",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Na Skale",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Odwiedziny tylko u osób, które złożyły pisemne zaproszenie do 13.12.2026.",
+  "Opublikowano tylko część 1 planu (28-30.12); kolejne rejony i terminy mają być podane 27.12.2026."
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "01170",
+ "parish": "Parafia Świętego Mikołaja w Sidzinie",
+ "source": "https://parafiasidzina.pl/koleda-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Sidzina",
+   "locality": "",
+   "city": "Sidzina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    },
+    {
+     "date": "2027-01-27",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krupowa",
+   "locality": "",
+   "city": "Krupowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje role (przysiółki) i odcinki 'od rodziny X', bez numerów domów – całej wsi Sidzina przypisano wszystkie dni kolędy.",
+  "Rola Krupowa: 12.01, a 13.01 Ośrodek Zdrowia i Dom Nauczyciela."
+ ]
+}

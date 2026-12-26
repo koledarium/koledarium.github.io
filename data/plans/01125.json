@@ -1,0 +1,1148 @@
+{
+ "id": "01125",
+ "parish": "Parafia Podwyższenia Krzyża Świętego w Płazie",
+ "source": "http://www.plaza.diecezja-krakow.pl/index.php?option=com_content&view=article&id=27&Itemid=29",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Zakopiańska",
+   "locality": "",
+   "city": "Bolęcin",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 46,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Alpejska",
+   "locality": "",
+   "city": "Bolęcin",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalna",
+   "locality": "",
+   "city": "Bolęcin",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolęcińska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 19,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 5,
+     "to": 17,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 38,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 4,
+     "to": 36,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3",
+      "3A",
+      "3B",
+      "3C",
+      "3D"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Asnyka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Boya-Żeleńskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Boya-Żeleńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Reja"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Bąby",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Ks. Bąby"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lucjana Rydla",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Rydla"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Gałczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Batalionów Chłopskich",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosny Ludów",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "św. Jana Pawła II",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Jana Pawła II"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Racławicka",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościuszkowców",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 23,
+     "to": 27,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 15,
+     "to": 21,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 22,
+     "to": 40,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 4,
+     "to": 16,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "18",
+      "18A",
+      "20",
+      "29",
+      "29A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gabriela Narutowicza",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Narutowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Chłopickiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Chłopickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Jagiełły",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Jagiełły"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Batorego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Krzywoustego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Krzywoustego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Michałowskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Michałowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 33,
+     "to": 999
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "name": "Siemota",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlas",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamionka",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiertnicza",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żniwna",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowiecka",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 62,
+     "to": 92,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 63,
+     "to": 73,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 28,
+     "to": 48,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 17,
+     "to": 29,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 26,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 15,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 31,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 37,
+     "to": 57,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 50,
+     "to": 60,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Okólna",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadrzeczna",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gminna",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szarotki",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskółcza",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hetmańska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "17",
+      "17A",
+      "17B",
+      "17C",
+      "17D",
+      "17E"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "17A",
+      "17B",
+      "17C",
+      "17D",
+      "17E"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nieporaz",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Łokietka",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Łokietka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Czarnieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Żółkiewskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Żółkiewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Chodkiewicza",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Chodkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Role",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pocztowa",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czwartaków",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górzysta",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tenczyńska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Ściegiennego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Ściegiennego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łany",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koszykarska",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczysława Karłowicza",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Karłowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doktora Janusza Korczaka",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Długosza",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Długosza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Fredry"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 11
+    },
+    {
+     "date": "2026-12-30",
+     "from": 13,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Podgórze",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jacka Malczewskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Malczewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Solskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 3,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Bogusławskiego",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Bogusławskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Heleny Modrzejewskiej",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Modrzejewskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Woda",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starzyny",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Pogorzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szymanowskiego",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Płaza",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Kossaka",
+   "locality": "",
+   "city": "Płaza",
+   "aliases": [
+    "Kossaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Sobieskiego 'bloki' (13.01) – numery bloków nieznane, przyjęto tylko parzyste 22–40",
+  "Sobieskiego 'od 40 do 22' (13.01) – przyjęto numery parzyste",
+  "Kossaka 'od końca do Lewiatana' (8.01) – przyjęto całą ulicę",
+  "Bolęcińska nr 1 i Zakopiańska poniżej 46 nie występują w planie",
+  "Nieporaz – brak adresów w danych"
+ ]
+}

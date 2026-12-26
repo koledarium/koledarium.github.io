@@ -1,0 +1,208 @@
+{
+ "id": "01317",
+ "parish": "Parafia Matki Bożej Nieustającej Pomocy w Krzeszowie",
+ "source": "https://www.parafiakrzeszow.pl/aktualnosci/ogloszenia-duszpasterskie.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-01",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Targoszów",
+   "locality": "",
+   "city": "Targoszów",
+   "visits": [
+    {
+     "date": "2026-12-01",
+     "whole": true
+    },
+    {
+     "date": "2026-12-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Targoszów od Roli",
+    "Targoszów Snokówka, Centrum i Wieczorki"
+   ]
+  },
+  {
+   "name": "Rola",
+   "locality": "",
+   "city": "Targoszów",
+   "visits": [
+    {
+     "date": "2026-12-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Snokówka",
+   "locality": "",
+   "city": "Targoszów",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centrum",
+   "locality": "",
+   "city": "Targoszów",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieczorki",
+   "locality": "",
+   "city": "Targoszów",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarąbki Dolne",
+   "locality": "",
+   "city": "Tarnawa Górna",
+   "visits": [
+    {
+     "date": "2026-12-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnawa Górna",
+   "locality": "",
+   "city": "Tarnawa Górna",
+   "visits": [
+    {
+     "date": "2026-12-10",
+     "whole": true
+    },
+    {
+     "date": "2026-12-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Tarnawa Górna od szkoły",
+    "Tarnawa c.d."
+   ]
+  },
+  {
+   "name": "Krzeszów",
+   "locality": "",
+   "city": "Krzeszów",
+   "visits": [
+    {
+     "date": "2026-12-15",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krzeszów pod Pagórkiem",
+    "Krzeszów od Granicy do Kościoła"
+   ]
+  },
+  {
+   "name": "Pod Pagórkiem",
+   "locality": "",
+   "city": "Krzeszów",
+   "visits": [
+    {
+     "date": "2026-12-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kadelówka",
+   "locality": "",
+   "city": "Krzeszów",
+   "visits": [
+    {
+     "date": "2026-12-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drewienki",
+   "locality": "",
+   "city": "Krzeszów",
+   "visits": [
+    {
+     "date": "2026-12-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sikorowiec",
+   "locality": "",
+   "city": "Krzeszów",
+   "visits": [
+    {
+     "date": "2026-12-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górki Kukowskie",
+   "locality": "",
+   "city": "Kuków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuków",
+   "locality": "",
+   "city": "Kuków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 167,
+     "to": 196
+    }
+   ]
+  },
+  {
+   "name": "Górki Krzeszowskie",
+   "locality": "",
+   "city": "Krzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podawany w ogłoszeniach na kolejne dni; ogłoszono terminy do 30.12.2026, dalsze będą w kolejnych ogłoszeniach",
+  "Przysiółki (Rola, Snokówka, Centrum, Wieczorki, Zarąbki Dolne, Kadelówka, Drewienki, Sikorowiec, Górki Kukowskie, Górki Krzeszowskie) bez numerów domów; przypisanie Kadelówki, Drewienek i Sikorowca do Krzeszowa niepewne",
+  "Targoszów (1.12 i 3.12), Tarnawa Górna (10.12 i 15.12) i Krzeszów (15.12 i 30.12) odwiedzane w częściach – podziału numerów nie podano, oba terminy dla całej wsi",
+  "Kuków 167-196 (wzdłuż drogi na Żywiec) – 29.12"
+ ]
+}

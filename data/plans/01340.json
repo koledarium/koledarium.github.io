@@ -1,0 +1,406 @@
+{
+ "id": "01340",
+ "parish": "Parafia Narodzenia Najświętszej Maryi Panny w Płokach",
+ "source": "https://sanktuariumploki.pl/aktualnosci/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hrabiego Potockiego",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płocka",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olkuska",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Skalna",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórze",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasieczna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Michała Rapacza",
+   "locality": "",
+   "city": "Płoki",
+   "aliases": [
+    "ks. Michała Rapacza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jurajska",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 4,
+     "to": 40,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stoki",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilcza Woda",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Buczyną",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 3,
+     "to": 11,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Olkuska",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złotnicza",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Przyjęto, że prawa strona ulicy to numery parzyste, a lewa - nieparzyste.",
+  "Czyżówka, ul. Długa: lewa strona 30.12; prawa strona odwiedzana fragmentami 28.12 (do pp. Rząsów), 29.12 (od elektrowni do kaplicy) i 30.12 (od Płok do kaplicy) - bez numerów domów.",
+  "Czyżówka, ul. Studzienna: 28.12 oraz 30.12 (od pani Batóg) - podział nieznany, nie przypisano.",
+  "Płoki, ul. Główna: 2.01 (po obu stronach od pp. Żukowskich) i 5.01 - podział nieznany, nie przypisano.",
+  "Płoki, ul. Kasztanowa: lewa strona 4.01 od Leśniczówki do pp. Kasprzyków, pozostała część 5.01 od pp. Henców - podział nieznany; przypisano tylko prawą stronę nr 4-40 (4.01).",
+  "Płoki, ul. Pod Buczyną: 5.01 prawa strona od nr 2 i ponownie ul. Pod Buczyną; 8.01 lewa strona nr 3-11."
+ ]
+}

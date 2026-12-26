@@ -1,0 +1,746 @@
+{
+ "id": "01144",
+ "parish": "Parafia Świętego Bartłomieja Apostoła w Morawicy",
+ "source": "http://www.parafia.morawica.net/index.php/2-uncategorised/738-wizyta-duszpasterska-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koziary",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Popówka",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Hektary",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jurajska",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakątek",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Skałką",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potokowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siedliska",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Skołuby",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "aliases": [
+    "Skołuby Tadeusza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konopówka",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tresnaki",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Źródła",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrówki",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tenczyńskich",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "aliases": [
+    "Tęczyńskich"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamyk",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podkamycze",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Brzozami",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kleszczów",
+   "locality": "",
+   "city": "Kleszczów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bory Cholerzyńskie",
+   "locality": "",
+   "city": "Cholerzyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cholerzyn",
+   "locality": "",
+   "city": "Cholerzyn",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budzyń",
+   "locality": "",
+   "city": "Budzyń",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morawica",
+   "locality": "",
+   "city": "Morawica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Pod Lipkami",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "aliases": [
+    "Bloki osiedle pod Lipkami"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radziwiłłów",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczyńskich",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jurajska",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Młodych",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleksandrowice",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lasem",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bonerów",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Aleksandrowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chrosna",
+   "locality": "",
+   "city": "Chrosna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzemionki",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Brzoskwinia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kleszczów (30.12), Cholerzyn (4, 5, 7 i 9.01), Morawica (8, 11 i 14.01) – plan dzieli wieś na trasy (np. 'od Burowa', 'Zagumnie od nr 46', 'Morawica Mała od Chrosnej'); bez numerów podano wszystkie dni dla całej wsi",
+  "31.12: 'Domy Za Lasem' i 'Bory Olszanickie' – nie przypisano",
+  "Brzoskwinia: Tęczyńskich 29.12 (od Stromej w stronę kaplicy) i 2.01 (od ul. Stromej); 'Pod Skałką?' ze znakiem zapytania w planie; 'Dąbrówki Rynek' – Rynek bez adresów w danych",
+  "Krzemionki, Brzozowa, Wodna – w planie przy Chrosnej (16.01), w danych w Brzoskwini",
+  "Aleksandrowice 12.01: 'od szkoły drogą główną do Aleksandrowic, Radziwiłłów, Tęczyńskich'",
+  "Budzyń 7.01: druga droga, osiedla Zacisze i pierwsza droga przez Budzyń od Zalewu"
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "01355",
+ "parish": "Parafia Świętej Marii Magdaleny w Wysokiej",
+ "source": "https://wysokamagdalena.pl/2026/12/18/plan-wizyty-duszpasterskiej-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "aliases": [
+    "Dwór"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dział",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "aliases": [
+    "Dział I",
+    "Dział II",
+    "Dział III",
+    "Dział – Mrowica"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodnica",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "aliases": [
+    "Jagodnica I",
+    "Jagodnica II"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "aliases": [
+    "Osiedle- Wieś"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czerna",
+   "locality": "",
+   "city": "Stanisław Górny",
+   "aliases": [
+    "Czerna I",
+    "Czerna II"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Madoniówka",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "aliases": [
+    "Zielona I",
+    "Zielona II",
+    "Zielona- Rzyki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzyki",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarzecze",
+   "locality": "",
+   "city": "Wysoka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony (przysiółki) i rodziny; rejony wieloczęściowe (Dział, Jagodnica, Zielona) mają kilka dat bez podziału na numery.",
+  "Dwór (30.12) przypisano do ul. Dworskiej, Osiedle-Wieś (11.01) do ul. Osiedlowej.",
+  "Rejony nieprzypisane do ulic: Dolna I–III (28.12, 29.12, 02.01), Karbówka (30.12), Mosiurka-Las (04.01), Piecowisko/Wesoła (05.01), Rola (07.01), Fireckówka/Rola (22.01)."
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "id": "10431",
+ "parish": "Parafia Miłosierdzia Bożego w Modlniczce",
+ "source": "https://parafia-modlniczka.pl/wizyta-duszpasterska-koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Deptak",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "12",
+      "15",
+      "15A",
+      "15B",
+      "15C"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "12",
+      "15",
+      "15A",
+      "15B",
+      "15C"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "12",
+      "15",
+      "15A",
+      "15B",
+      "15C"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Brzezie",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiecista",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 49,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 2,
+     "to": 42,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 94,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 51,
+     "to": 69
+    },
+    {
+     "date": "2027-01-22",
+     "from": 85,
+     "to": 103
+    },
+    {
+     "date": "2027-01-26",
+     "from": 117,
+     "to": 149
+    },
+    {
+     "date": "2027-01-29",
+     "from": 44,
+     "to": 88,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Wrzosy",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaułek",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąwozowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 7,
+     "to": 37
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "42",
+      "42A",
+      "42B",
+      "42D"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 39,
+     "to": 103,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 106,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "38",
+      "38A",
+      "38B",
+      "38C",
+      "38D",
+      "38E",
+      "38F",
+      "38G",
+      "38H",
+      "38I",
+      "38J",
+      "40",
+      "40A",
+      "40B",
+      "40C",
+      "40D",
+      "40E",
+      "40F",
+      "40G",
+      "40H",
+      "40I",
+      "40J",
+      "40K",
+      "40L",
+      "40M"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Świętej Faustyny",
+   "locality": "",
+   "city": "Modlniczka",
+   "aliases": [
+    "św. Faustyny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okólna",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Sióstr Norbertanek",
+   "locality": "",
+   "city": "Modlniczka",
+   "aliases": [
+    "Plac Norbertanek"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Modlniczka",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "from": 1,
+     "to": 25
+    },
+    {
+     "date": "2027-01-28",
+     "from": 26,
+     "to": 9999
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki ulic „od Państwa ... do Państwa ...”; ulice odwiedzane w kilku terminach (Krakowska, Krótka, Na Brzezie, Miodowa) mają podane wszystkie terminy.",
+  "Słowiańska: 5.01 numery nieparzyste i 16.01 parzyste - „do kapliczki”; granicę przyjęto przy nr 44/51.",
+  "Wąwozowa: numery parzyste 2-36 i 44-104 poza wyraźnie podanymi zakresami - bez przypisanego terminu.",
+  "Wspólna: 27.01 od nr 1 z Osiedlem 25, 28.01 Osiedla 27, 31, 33, 35 i domy poza osiedlem - podział przybliżony."
+ ]
+}

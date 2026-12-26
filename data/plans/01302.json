@@ -1,0 +1,116 @@
+{
+ "id": "01302",
+ "parish": "Parafia Miłosierdzia Bożego w Rokicinach Podhalańskich",
+ "source": "https://www.rokicinyparafia.pl/ogloszenia-parafialne",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Rokiciny Podhalańskie",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeleniówka",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mirackówka",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpórnógówka",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brodakówka",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pykówka",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zgrody",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawlakówka",
+   "locality": "",
+   "city": "Rokiciny Podhalańskie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano dotąd plan na 28-31.12.2026; dalsze dni w kolejnych ogłoszeniach.",
+  "Plan podaje przysiółki bez numerów domów - wsi przypisano wszystkie dni, a przysiółkom ich dni. 30.12 Zgrody od p. Macioła."
+ ]
+}

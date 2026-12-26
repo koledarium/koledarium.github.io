@@ -1,0 +1,168 @@
+{
+ "id": "01354",
+ "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Woźnikach",
+ "source": "https://parafiawozniki.pl/ogloszenia/iv-niedziela-adwentu-20-grudnia-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lotników",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiczyna",
+   "locality": "",
+   "city": "Zygodowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Woźniki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Woźniki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grudki",
+   "locality": "",
+   "city": "Woźniki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Woźniki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Wzgórzach",
+   "locality": "",
+   "city": "Woźniki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko plan pierwszego tygodnia (29.12–05.01).",
+  "Odcinki ulic podane od rodziny do rodziny: Główna (29.12 od p. Bałys do p. Cichoń, 02.01 do kapliczki przy ul. Kaniowskiej), Jesionowa, Osiczyna, Wspólna, Grudki i Na Wzgórzach tylko częściowo.",
+  "ul. Górna (30.12) przypisana do Zygodowic."
+ ]
+}

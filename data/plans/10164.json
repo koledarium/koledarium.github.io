@@ -1,0 +1,325 @@
+{
+ "id": "10164",
+ "parish": "Parafia Matki Boskiej Różańcowej w Niepołomicach",
+ "source": "https://parafiambrniepolomice.pl/plan-wizyty-duszpasterskiej-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Suszówka",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Suszówka",
+   "locality": "",
+   "city": "Więcierzów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Grobli",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smutna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiła",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ples",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księżycowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oriona",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Syriusza",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ścieżka Głogowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kątowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Suszówka",
+   "locality": "",
+   "city": "Niepołomice",
+   "aliases": [
+    "os. Suszówka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Niepołomice",
+   "aliases": [
+    "Batorego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siostry Elżbiety Czackiej",
+   "locality": "",
+   "city": "Niepołomice",
+   "aliases": [
+    "Czacka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kaptarz",
+   "locality": "",
+   "city": "Niepołomice",
+   "aliases": [
+    "os. Kaptarz"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rumiankowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szałwiowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ziołowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nagietkowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "„Osiedle przy Okrężnej” (5.01.2027) - nie wiadomo, które numery; ul. Okrężna przypisana w całości do 30.12.2026.",
+  "Ulica Suszówka w Więcierzowie przypisana razem z ul. Suszówka (28.12.2026)."
+ ]
+}

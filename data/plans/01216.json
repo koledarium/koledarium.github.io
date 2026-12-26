@@ -1,0 +1,316 @@
+{
+ "id": "01216",
+ "parish": "Libertów, Parafia św. Brata Alberta",
+ "source": "https://parafia-libertow.pl/ogloszenia/koleda/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Promienna",
+   "locality": "Na Brzegu",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "Mirkówka",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielone Wzgórze",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartnicka",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maleniec",
+   "locality": "",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Jarem",
+   "locality": "Stawarzec",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mirkówki",
+   "locality": "Mirkówka",
+   "city": "Brzyczyna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabłoniowa",
+   "locality": "",
+   "city": "Libertów",
+   "aliases": [
+    "Jabłonowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przylesie",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 43,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Magnoliowa",
+   "locality": "Kapinoska",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra Libertowska",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 7,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "name": "Gwiezdna",
+   "locality": "Kapinoska",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zgodna",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 11,
+     "to": 52
+    },
+    {
+     "date": "2027-01-12",
+     "from": 56,
+     "to": 84
+    }
+   ]
+  },
+  {
+   "name": "Ważewskiego",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa Łąka",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowców",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 17
+    },
+    {
+     "date": "2027-01-12",
+     "from": 19,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Spacerowiczów",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Libertów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 6,
+     "to": 54
+    },
+    {
+     "date": "2027-01-13",
+     "from": 56,
+     "to": 110
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano plan do 13.01.2027; dalsze terminy zostaną ogłoszone później.",
+  "Bartnicka: tylko odcinek od ul. Zgodnej do ul. Korczynowej (przyjęto całą ulicę).",
+  "Jabłonowa (Jabłoniowa): od rodziny Czado do rodziny Siara (przyjęto całą ulicę).",
+  "Przylesie od nr 43, Góra Libertowska od nr 39 do nr 7 - zakresy wg rodzin, przybliżone."
+ ]
+}

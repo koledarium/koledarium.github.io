@@ -1,0 +1,843 @@
+{
+ "id": "01117",
+ "parish": "Parafia Chrystusa Króla w Balinie",
+ "source": "https://parafiabalin.pl/start/2026/12/25/wizyta-duszpasterska-2025-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-28"
+ },
+ "streets": [
+  {
+   "name": "Jesienna",
+   "locality": "",
+   "city": "Jaworzno",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jesienna",
+   "locality": "",
+   "city": "Morgi",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Jaworzno",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Herbowa",
+   "locality": "",
+   "city": "Jaworzno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cezarówka Górna",
+   "locality": "",
+   "city": "Jaworzno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Jaworzno",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Morgi",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazowa",
+   "locality": "",
+   "city": "Jaworzno",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworznicka",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Laurowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciasna",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okradziejówka",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Okradziejówka – Stacja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyjaźni",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stolarska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Traugutta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Zygmunta Sierakowskiego",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Sierakowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Sierakowskiego",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Sierakowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Maksymiliana Kolbego",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "O. Kolbego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Luszowicka",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morgowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morgowa",
+   "locality": "",
+   "city": "Morgi",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Morgi",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radki",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwardzistów",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kadetów",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sołecka",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielców",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Komisji Edukacji Narodowej",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "K. E. Narodowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaseczna",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Kasprzaka",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Kasprzaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warpie",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "22 Stycznia 1863 roku",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "22 Stycznia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Witkiewicza",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Witkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Niemcewicza",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Niemcewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Ursyna Niemcewicza",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Niemcewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chrzanowska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Promienna",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grochowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pańska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasterska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Emila Zegadłowicza",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Zegadłowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Staffa",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Staffa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Łukasiewicza",
+   "locality": "",
+   "city": "Balin",
+   "aliases": [
+    "Łukasiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaułek",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szewska",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wandy",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okopowa",
+   "locality": "",
+   "city": "Balin",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Jaworznicka: 2.01 od Koźmina do ul. Morgowej, 4.01 od ul. Morgowej do biblioteki, 5.01 od biblioteki do przystanku przy kościele – numery nieznane, podano wszystkie trzy terminy dla całej ulicy.",
+  "Wyzwolenia: 7.01 od Koźmina do rodziny Jedynak, 8.01 od rodziny Jedynak do ul. Chrzanowskiej – podano oba terminy dla całej ulicy.",
+  "Piaseczna od ul. Jaworznickiej występuje w planie 21.01 i 23.01 – podano oba terminy.",
+  "Okradziejówka – Stacja, Przyjaźni i Stolarska występują w planie 9.01 i 13.01 – podano oba terminy.",
+  "Luszowicka (12.01): od strony Luszowic; Chrzanowska (25.01): od strony Chrzanowa do plebanii; Łąkowa (23.01): od ul. Wyzwolenia – oznaczono całe ulice.",
+  "23.01 także domy koło plebanii – bez adresów."
+ ]
+}

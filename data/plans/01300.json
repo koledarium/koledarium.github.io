@@ -1,0 +1,287 @@
+{
+ "id": "01300",
+ "parish": "Parafia Matki Bożej Częstochowskiej w Rabce-Zdroju",
+ "source": "https://parafia-zaryte.pl/tekst_ogloszen_2026-12-27.htm",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Zaryte",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Folwark",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morgi",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ferdułówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dział",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śmietanówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Panoskówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rapaczówka Dolna",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rapaczówka Górna",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michałówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biernatówka Górna",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biernatówka Dolna",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalisne",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gackówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Domy za Torem",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawodzianka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki bez numerów domów - ulicy Zaryte przypisano wszystkie dni kolędy, a każdemu przysiółkowi jego dzień.",
+  "Adresy w Olszówce w granicach parafii - plan nie wymienia Olszówki."
+ ]
+}

@@ -64,7 +64,7 @@ test('statuses of parishes without a plan and addresses outside the data', () =>
   assert.equal(dates('Adama Bochenka 6, Piaski Wielkie, Kraków'), 'no_website');
   assert.equal(dates('Adolfa Aleksandrowicza 2, Wróblowice, Kraków'), 'no_visit_info');
   assert.equal(dates('Adama Chmiela 1, Łobzów, Kraków'), 'no_plan');
-  assert.equal(dates('Adama Prażmowskiego 3, Olszyny, Kraków'), 'plan_on_website'); // plan not transcribed
+  assert.equal(dates('Adama Prażmowskiego 3, Olszyny, Kraków'), 'no_visit_info'); // kolęda Masses, visits on invitation
   assert.equal(dates('Papierni Prądnickich 48B'), 'no_plan'); // the Gotyk plan does not list this street yet
   assert.equal(dates('Krakowska 1000, Dojazdów'), 'none');
   assert.deepEqual(dates('Bankowa 3, Dojazdów'), ['2026-12-30']); // not in OSM, the only Bankowa 3 is in Zielonki
@@ -93,6 +93,17 @@ test('region: localities of the same name in different gminas', () => {
   assert.equal(regionCheck('Brzezie 100, Brzezie (gm. Kłaj)').parish.name, 'Parafia Przemienienia Pańskiego w Brzeziu');
   assert.equal(regionCheck('Brzezie 100, Brzezie (gm. Zabierzów)').kind, 'none');
   assert.equal(regionCheck('Kasztanowa 1, Brzezie (gm. Zabierzów)').parish.name, 'Parafia Najświętszej Maryi Panny Matki Kościoła w Brzeziu');
+});
+
+test('region: plan entries are bound to their village', () => {
+  const plan = { id: '01260', parish: 'Brzezie', source: 'x', streets: [
+    { name: 'Brzezie', locality: '', city: 'Brzezie (gm. Kłaj)', visits: [{ date: '2027-01-05', from: 1, to: 200 }] },
+    { name: '', locality: '', city: 'Brzezie (gm. Zabierzów)', visits: [{ date: '2027-01-07', whole: true }] },
+  ] };
+  const withPlan = [plan, ...plans];
+  prepare('Brzezie 100, Brzezie (gm. Kłaj)', 'check');
+  assert.deepEqual(check(region, parishes, withPlan, 'Brzezie 100, Brzezie (gm. Kłaj)').dates, ['2027-01-05']);
+  assert.notDeepEqual(check(region, parishes, withPlan, 'Brzezie 300, Brzezie (gm. Kłaj)').dates, ['2027-01-07']);
 });
 
 test('visit date state relative to today', () => {

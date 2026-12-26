@@ -1,0 +1,1349 @@
+{
+ "id": "01352",
+ "parish": "Parafia Ofiarowania Najświętszej Maryi Panny w Wadowicach",
+ "source": "https://www.wadowicejp2.pl/2026/12/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-25"
+ },
+ "streets": [
+  {
+   "name": "Rokowska",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górnica",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rola",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rybacka",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rekreacyjna",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witanowicka",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgi",
+   "locality": "",
+   "city": "Roków",
+   "aliases": [
+    "Łęk"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miedzne",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Międzne"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle XX-lecia Konstytucji RP",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. XX-lecia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "11",
+      "13",
+      "20",
+      "5",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "14",
+      "15",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "7",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łazówka",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Barska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gimnazjalna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Bohaterów Getta",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "pl. Bohaterów Getta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karmelicka",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "67",
+      "69",
+      "71"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "67",
+      "69",
+      "71"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zatorska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podstawie",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Piastowskie",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. Piastowskie"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Krasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "31"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "7a",
+      "7b",
+      "7c",
+      "7d",
+      "7e",
+      "11a",
+      "11b",
+      "11c",
+      "11d",
+      "11e",
+      "11f"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "9a",
+      "9b",
+      "9c",
+      "9d",
+      "13a",
+      "13b",
+      "13c",
+      "13d",
+      "13e"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "10",
+      "11g",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "21",
+      "23",
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Łąki",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "ul. Łąki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaskawie",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Wolności",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "aleja Wolności"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielców",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Matki Bożej Fatimskiej",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "aleja MB Fatimskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Brunona Olbrychta",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Olbrychta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Słoneczne",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. Słoneczne"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Pułaskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mydlarska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jedność",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. Jedność"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jesionowe",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. Jesionowe"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trybunalska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Kościuszki",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "plac Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spadzista",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rodziny Nowobilskich",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Nowobilskich"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Obrońców Westerplatte",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. Westerplatte"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "5",
+      "6",
+      "11",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "13",
+      "14",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "16",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "20",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janiny Brzostowskiej",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Brzostowskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Roków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowców",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ady Sari",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "profesora Władysława Nikliborca",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Nikliborca"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Wadowity",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Wadowity",
+    "os. Wadowity"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "9a",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "7",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "9",
+      "9a",
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "26",
+      "28",
+      "30",
+      "32"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Konstytucji 3-go Maja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Wałów"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Iwańskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Iwańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "37"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Baśniowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Teatralna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Emilii i Karola Wojtyłów",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Wojtyłów"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Jana Pawła II",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "pl. Jana Pawła II"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Żwirki i Wigury"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Batorego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "23",
+      "27",
+      "31",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta I Starego",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Zygmunta Starego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Monte Cassino",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Podhalanin",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. Podhalanin"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Podstawie odwiedzana w dwóch częściach (30.12 od końca do rodziny Oszustowiczów, 02.01 od rodziny Warchał do końca) – bez podziału na numery.",
+  "ul. Krasińskiego 16.01: domy i bloki 15, 17, 19, 21, 23 – przyjęto wszystkie numery niewymienione w innych terminach.",
+  "os. Wadowity (bloki 1–9a, 22–32) przypisano do numerów przy ul. Marcina Wadowity; pozostałe domy ul. Wadowity 12.01 (razem z blokami 1, 2, 3)."
+ ]
+}

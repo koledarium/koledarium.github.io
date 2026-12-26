@@ -1,0 +1,97 @@
+{
+ "id": "10179",
+ "parish": "Parafia Matki Boskiej Różańcowej w Gromcu",
+ "source": "https://parafiagromiec.pl/ogloszenia-parafialne/i-niedziela-po-narodzeniu-panskim-27-12-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Bronisława Czecha",
+   "locality": "",
+   "city": "Gromiec",
+   "aliases": [
+    "Czecha"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Gromiec",
+   "aliases": [
+    "Czarneckiego",
+    "Czarnieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Czarneckiego",
+    "Czarnieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baśniowa",
+   "locality": "",
+   "city": "Gromiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baśniowa",
+   "locality": "",
+   "city": "W Ulicy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Husarska",
+   "locality": "",
+   "city": "Gromiec",
+   "aliases": [
+    "Husarsaka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "29.12.2026: także Szyjki od p. Kiepura (do p. Palków) - bez nazw ulic i numerów.",
+  "30.12.2026: także Dom Nauczyciela - bez adresu.",
+  "Plan ogłaszany co tydzień; opublikowano tylko terminy na 29-30.12.2026."
+ ]
+}

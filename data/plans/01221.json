@@ -1,0 +1,481 @@
+{
+ "id": "01221",
+ "parish": "Parafia Świętego Stanisława Biskupa Męczennika w Świątnikach Górnych",
+ "source": "https://parafia-swiatniki.pl/2026/12/koleda-wizyta-duszpasterska-od-domu-do-domu/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Księdza Stanisława Koniecznego",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "aliases": [
+    "Ks. Koniecznego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Wojciecha Zakulskiego",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "aliases": [
+    "Ks. Zakulskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Bielowicza",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "aliases": [
+    "Bielowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 54,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 58,
+     "to": 74
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Bielowicza",
+   "locality": "",
+   "city": "Pod Dębiną",
+   "aliases": [
+    "Bielowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 54,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Świętego Stanisława",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "aliases": [
+    "Św. Stanisława"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 4,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 57,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 36,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 59,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "aliases": [
+    "Kr. Jadwigi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Bruchnalskiego",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "aliases": [
+    "Bruchnalskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ekologiczna",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Wzgórzu",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myślenicka",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węgielnik",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karpacka",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Leńczowskich",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Kotarby",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "aliases": [
+    "J. Kotarby"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 27,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 3,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Pod Lasem",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świątników Wawelskich",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Metalowców",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Świątniki Górne",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bruchnalskiego: 4.01 od nr 82 od Konar do ronda, 8.01 od ronda do remizy - granica nieznana, podano oba terminy.",
+  "Św. Stanisława 16.01 'od ul. Polnej w stronę Sieprawia' - przyjęto numery niewymienione w innych dniach (parzyste od 36, nieparzyste od 59).",
+  "W planie przy ul. Św. Stanisława (parzyste 4-34) podano '30 grudnia 2027' - przyjęto 30.12.2026.",
+  "Graniczna: nr 19-25 i parzyste powyżej 17 nie są wymienione w planie."
+ ]
+}

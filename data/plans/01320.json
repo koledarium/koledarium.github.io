@@ -1,0 +1,593 @@
+{
+ "id": "01320",
+ "parish": "Parafia Świętej Anny w Stryszawie",
+ "source": "http://www.stryszawa-swanna.pl/ogloszenia-duszpasterskie-1/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-20"
+ },
+ "streets": [
+  {
+   "name": "Polańszczyki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworskie",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tomczyki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hucisko",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balcery",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Handzele",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mirkówka",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wsiórz",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bajkowskie",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lechówka",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Roztoki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gronik",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siwcówka",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Groń",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarleje",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janiki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojewody",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaczmarczyki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartoszki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Małysy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klimasary Górne",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klimasary Dolne",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bachorzówka",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jacki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Surówka",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartyle",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Burzy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowale",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kępy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogunie",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Matusy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pietrusy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzopy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magiery",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwaki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wygoda",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzysie",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wale",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jurki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biłki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkosze",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sejkówka",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Blechy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stachury",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Panki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sołtysiki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biernaciki",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pluchy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bujary",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Carzaki Stare",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Carzaki Nowe",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikusy",
+   "locality": "",
+   "city": "Stryszawa",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany osiedlami (przysiółkami), bez numerów domów",
+  "Świerkosze: 15.01 do państwa Łaciak i Klimasara, 16.01 od państwa Pietrusa i Sala – podziału numerów nie podano",
+  "Ksiądz odwiedza rodziny, które wyjdą przed dom i zaproszą go"
+ ]
+}

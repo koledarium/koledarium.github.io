@@ -1,0 +1,32 @@
+{
+ "id": "01274",
+ "parish": "Parafia Opieki Najświętszej Maryi Panny w Zabierzowie Bocheńskim",
+ "source": "https://parafiazabierzow.pl/wp-content/uploads/2026/12/PLAN-KOL%C4%98DY-2.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Chobot",
+   "locality": "",
+   "city": "Chobot",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano plan tylko do 6 stycznia; kolęda obejmuje rejony nieodwiedzone przed rokiem, pozostałe rejony zapraszane do kościoła po Trzech Królach.",
+  "Chobot: 29.12 od rodziny Jasiaków oraz od p. Sowy do rodziny Buczaków, 5.01 od p. Klimy do p. Gruca - bez numerów domów.",
+  "Rejony bez numerów i bez przypisania do miejscowości w danych adresowych: Sołtysie (28.12), kilka domów Woli Zabierzowskiej na początku Chobotu (29.12), Flaga (30.12), Ulica (2.01 i 4.01), Zakrzeniec (2.01), Psarka w stronę Chobotu (5.01)."
+ ]
+}

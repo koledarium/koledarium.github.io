@@ -1,0 +1,143 @@
+{
+ "id": "01111",
+ "parish": "Parafia Świętego Idziego w Giebułtowie",
+ "source": "http://www.parafiagiebultow.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Krakowskie Przedmieście",
+   "locality": "",
+   "city": "Trojanowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 243
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "243A",
+      "243B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Trojanowice",
+   "locality": "",
+   "city": "Trojanowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "243B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Trojanowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 97,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Prywatna",
+   "locality": "",
+   "city": "Trojanowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Trojanowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Muzyczna",
+   "locality": "",
+   "city": "Giebułtów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lipami",
+   "locality": "",
+   "city": "Giebułtów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Giebułtów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Giebułtów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Szkolne",
+   "locality": "",
+   "city": "Giebułtów",
+   "aliases": [
+    "os. Szkolne"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano dotąd plan tylko na 28–31.12.2026.",
+  "Krakowskie Przedmieście (28.12): od rodziny Rzepczyńskich do nr 243a,b – początkowy numer nieznany.",
+  "Krakowska (29.12): numery nieparzyste od rodziny Bubaków do nr 97 – początkowy numer nieznany.",
+  "Ogrodowa w Trojanowicach (30.12): od rodziny Sowickich – zakres numerów nieznany, oznaczono całą ulicę."
+ ]
+}

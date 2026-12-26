@@ -1,0 +1,170 @@
+{
+ "id": "01114",
+ "parish": "Parafia Narodzenia Najświętszej Maryi Panny w Racławicach",
+ "source": "https://raclawiceparafia.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Racławice",
+   "locality": "",
+   "city": "Racławice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 147,
+     "to": 171
+    },
+    {
+     "date": "2026-12-30",
+     "from": 172,
+     "to": 190
+    },
+    {
+     "date": "2027-01-02",
+     "from": 191,
+     "to": 216
+    },
+    {
+     "date": "2027-01-04",
+     "from": 217,
+     "to": 235
+    },
+    {
+     "date": "2027-01-04",
+     "from": 236,
+     "to": 260
+    },
+    {
+     "date": "2027-01-08",
+     "from": 261,
+     "to": 307
+    },
+    {
+     "date": "2027-01-08",
+     "from": 269,
+     "to": 306
+    },
+    {
+     "date": "2027-01-09",
+     "from": 308,
+     "to": 328
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "date": "2027-01-13",
+     "from": 21,
+     "to": 40
+    },
+    {
+     "date": "2027-01-16",
+     "from": 41,
+     "to": 60
+    },
+    {
+     "date": "2027-01-18",
+     "from": 61,
+     "to": 80
+    },
+    {
+     "date": "2027-01-23",
+     "from": 329,
+     "to": 410
+    },
+    {
+     "date": "2027-01-25",
+     "from": 81,
+     "to": 100
+    },
+    {
+     "date": "2027-01-26",
+     "from": 101,
+     "to": 120
+    },
+    {
+     "date": "2027-01-27",
+     "from": 121,
+     "to": 146
+    }
+   ]
+  },
+  {
+   "name": "Czubrowice",
+   "locality": "",
+   "city": "Czubrowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 108,
+     "to": 135
+    },
+    {
+     "date": "2026-12-29",
+     "from": 136,
+     "to": 167
+    },
+    {
+     "date": "2026-12-31",
+     "from": 168,
+     "to": 183
+    },
+    {
+     "date": "2027-01-05",
+     "from": 185,
+     "to": 210
+    },
+    {
+     "date": "2027-01-05",
+     "from": 194,
+     "to": 214
+    },
+    {
+     "date": "2027-01-07",
+     "from": 216,
+     "to": 243
+    },
+    {
+     "date": "2027-01-11",
+     "from": 246,
+     "to": 298
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 25
+    },
+    {
+     "date": "2027-01-15",
+     "from": 26,
+     "to": 45
+    },
+    {
+     "date": "2027-01-19",
+     "from": 46,
+     "to": 65
+    },
+    {
+     "date": "2027-01-20",
+     "from": 66,
+     "to": 86
+    },
+    {
+     "date": "2027-01-21",
+     "from": 87,
+     "to": 107
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Czubrowice nr 184, 215, 244–245 oraz numery powyżej 298 nie są wymienione w grafiku.",
+  "Racławice 8.01: nr 261–307 „dołem” i 269–306a „górą” – ten sam dzień."
+ ]
+}

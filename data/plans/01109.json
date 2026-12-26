@@ -1,0 +1,965 @@
+{
+ "id": "01109",
+ "parish": "Parafia Świętych Apostołów Piotra i Pawła w Bolechowicach",
+ "source": "https://parafiabolechowice.pl/koleda-2024-2025/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Jurajska",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 63,
+     "to": 177,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 150,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 154,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 179,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 179,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 51,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gaj",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąwozowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Gaju",
+   "locality": "",
+   "city": "Kobylany",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Kobylany",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kobylany",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 43
+    },
+    {
+     "date": "2027-01-09",
+     "from": 100,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 74,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 2,
+     "to": 72,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 137,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Zelków",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 66
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzemionka",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Winnica",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "58",
+      "60"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "58",
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona Boczna",
+   "locality": "",
+   "city": "Bolechowice",
+   "aliases": [
+    "Zielona boczna"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 3,
+     "to": 95,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 14,
+     "to": 78,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 80,
+     "to": 148,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Nad Stawem",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "from": 4,
+     "to": 10
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "4",
+      "6",
+      "7",
+      "8",
+      "10",
+      "62",
+      "64",
+      "66",
+      "70"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "62",
+      "64",
+      "66",
+      "70"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluczwody",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Strumykiem",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluczwody",
+   "locality": "",
+   "city": "Krawusiówka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzemieniec",
+   "locality": "",
+   "city": "Zelków",
+   "aliases": [
+    "Krzeminiec"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolinek Krakowskich",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ojcowska",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czyniec",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siedliski",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Krzyżem",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skalna",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rycerska",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skotnicka",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Górach",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Skałą",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Zelków",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolańska",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Bolechowice",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "from": 1,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-29",
+     "from": 2,
+     "to": 24,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Karniowice (gm. Zabierzów)",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "28.12 Gaj Karniowski i Kobylański: ulice Na Gaju, Krótka i Słoneczna przypisano do Kobylan, pozostałe do Karniowic.",
+  "Jurajska nieparzyste: 7.01 od ul. Skotnickiej do Karniowic, 19.01 od nr 179A do ul. Skotnickiej – numer przy ul. Skotnickiej nieznany, oba terminy podano dla nr 179 i wyższych.",
+  "Zielona nieparzyste: 30.12 bez nowego osiedla, 14.01 nowe osiedle (od Sobór do nr 137) – numery osiedla niepewne.",
+  "Turystyczna: plan obejmuje nr do 43 (29.12) i od nr 100 (9.01); numery pośrednie nie są wymienione.",
+  "Polna (3.01) – od nr 34 do ul. Nad Potokiem nr 2; oznaczono całą ulicę."
+ ]
+}

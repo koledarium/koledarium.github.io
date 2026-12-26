@@ -1,0 +1,458 @@
+{
+ "id": "01270",
+ "parish": "Parafia Najświętszej Maryi Panny Królowej Polski w Podłężu",
+ "source": "http://parafiapodleze.pl/plan-wizyty-duszpasterskiej-2026-2027-koleda/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Podłęże",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "782",
+      "783",
+      "784",
+      "785"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapliczna",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapliczna Boczna",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakościele",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wielicka",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Andrzeja Fidelusa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ul. Ks. Andrzeja Fidelusa"
+   ]
+  },
+  {
+   "name": "Grabska",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Torem",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sopoty",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balachówka",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaski",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Familijna",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Środkowa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kortowa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trawniki",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "782",
+      "783",
+      "784",
+      "785"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Staropocztowa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podcegielniana",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Podłęże (gm. Niepołomice)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wielicka",
+   "locality": "",
+   "city": "Ciemna Ulica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje ulice Podłęża odcinkami od rodziny do rodziny, bez numerów domów; domy w Podłężu mają numerację wiejską - dla adresów bez ulicy podano wszystkie dni kolędy.",
+  "Ul. Wielicka: 29.12 od p. Krupińskich do p. Grelów, 2.01 Sopoty i Balachówka, 18.01 prawa strona od p. Czaplak do p. Janiczak, 19.01 lewa strona od wiaduktu do ul. Kaplicznej.",
+  "Ul. Trawniki: 11.01 i 12.01 dwie połowy ulicy, 22.01 bloki nr 782-785.",
+  "Opublikowano tylko rejon Podłęże; brak planu dla Zakrzowa i Zakrzowca."
+ ]
+}

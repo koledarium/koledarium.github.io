@@ -1,0 +1,109 @@
+{
+ "id": "09945",
+ "parish": "Parafia Matki Bożej Nieustającej Pomocy w Kopance",
+ "source": "http://www.kopanka.pl/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Skawińska",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Ochodza",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Skawińska: 28.12 od p. Waligórów do skrzyżowania z ul. Kasztanową, 29.12 dalsza część \"od najniższego numeru\" - granica bez numerów, podano oba terminy.",
+  "Ochodza (31.12) - przyjęto całą miejscowość.",
+  "Plan z ogłoszeń z 20.12.2026 obejmuje dni 28.12-2.01; dalsze terminy będą podawane w kolejnych ogłoszeniach."
+ ]
+}

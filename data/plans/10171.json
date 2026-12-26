@@ -1,0 +1,112 @@
+{
+ "id": "10171",
+ "parish": "Parafia Pana Jezusa Dobrego Pasterza w Sygneczowie",
+ "source": "https://parafiasygneczow.pl/2026/12/ogloszenia-duszpasterskie-20-grudzien-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Sygneczów",
+   "locality": "",
+   "city": "Sygneczów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "102",
+      "207",
+      "162",
+      "334",
+      "62",
+      "148",
+      "17",
+      "45",
+      "18",
+      "57",
+      "137",
+      "65",
+      "136",
+      "35",
+      "33",
+      "94",
+      "16",
+      "178",
+      "339",
+      "175",
+      "16a",
+      "213",
+      "85",
+      "133",
+      "30",
+      "105",
+      "116",
+      "55",
+      "123",
+      "272",
+      "273A",
+      "274",
+      "186",
+      "50"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "44",
+      "125",
+      "243",
+      "25",
+      "314",
+      "317",
+      "182",
+      "184",
+      "154",
+      "151",
+      "153",
+      "32",
+      "52",
+      "318",
+      "322",
+      "319",
+      "149",
+      "323",
+      "61",
+      "201",
+      "20",
+      "257",
+      "180",
+      "312",
+      "27",
+      "130",
+      "291",
+      "60",
+      "241",
+      "68",
+      "220",
+      "166",
+      "164",
+      "68a",
+      "127",
+      "141",
+      "70",
+      "97",
+      "183",
+      "195",
+      "214",
+      "103",
+      "119",
+      "100"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "30.12.2026 - Sygneczów: od Pani Krystyny Korpan koło Krzyża, domy za kościołem, osiedla, do Pana Kazimierza Kaczor - bez numerów domów.",
+  "29.12.2026 również domy „Rampol” (bez numerów).",
+  "Plan opublikowany tylko na ostatnie dni 2026 r.; dalsze terminy będą ogłaszane."
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "id": "01158",
+ "parish": "Parafia Przemienienia Pańskiego w Jabłonce",
+ "source": "https://parafiajablonka.katolicki.eu/index.php/aktualnosci/z-zycia-parafii/koleda-2026-27.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-28"
+ },
+ "streets": [
+  {
+   "name": "Kurzaków",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kurzaki"
+   ]
+  },
+  {
+   "name": "Matonogi",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Matonogi"
+   ]
+  },
+  {
+   "name": "Guzówka",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasterska",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Pilcha",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pilcha"
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gęstych Domów",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wendelina Dziubka",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dziubka"
+   ]
+  },
+  {
+   "name": "Powroźniki",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Powroźniki"
+   ]
+  },
+  {
+   "name": "Hajciaki",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Hajciaki"
+   ]
+  },
+  {
+   "name": "Pełtników",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Borowego",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Borowego"
+   ]
+  },
+  {
+   "name": "Panowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orawska",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magurska",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Skarpie",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Moniuszki"
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chopina"
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "1-go MAJA"
+   ]
+  },
+  {
+   "name": "Doktora Pawlaka",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pawlaka"
+   ]
+  },
+  {
+   "name": "Kępowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadwodnia",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Babiogórska",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olejarska",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Prusa"
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sobieskiego"
+   ]
+  },
+  {
+   "name": "Na Równi",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Energetyków",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podhalańska",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lichosytowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pierogów",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biszczaków",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Ferdynanda Machaja",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Machajowa"
+   ]
+  },
+  {
+   "name": "Giądłowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Giądłowa"
+   ]
+  },
+  {
+   "name": "Oskwarkowa",
+   "locality": "",
+   "city": "Jabłonka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje ulice i odcinki bez numerów domów (np. 'Leśna od Dzikich do pp. Karlak', 'Energetyków do szkoły', 'Podhalańska od stacji benzynowej do centrum') – przypisano całe ulice.",
+  "Sobieskiego: 25.01 'od Biedronki z Domem Wojskowym i Magiel', 28.01 'do Urzędu Gminy' – cała ulica ma oba terminy.",
+  "27.12 'Dom Nauczyciela' i 2.01 'od kościoła do centrum' – bez nazwy ulicy, nie przypisano.",
+  "Opublikowany plan obejmuje tylko ks. proboszcza i ks. Grzegorza; pozostałe ulice parafii bez terminu.",
+  "Matonogi, Powroźniki, Hajciaki, Giądłowa – nazwy części wsi, brak takich ulic w danych adresowych."
+ ]
+}

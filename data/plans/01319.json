@@ -1,0 +1,97 @@
+{
+ "id": "01319",
+ "parish": "Parafia Świętych Apostołów Piotra i Pawła w Lachowicach",
+ "source": "http://www.parafia-lachowice.pl/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krale",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Buczonka",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mizioły",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kotliny",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojtaszki",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karczówka",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Karczówka do Państwa Pytlowskich"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany przysiółkami, bez numerów domów (Lachowice mają tylko numerację w obrębie wsi)",
+  "Karczówka (29.12) tylko do Państwa Pytlowskich – dalsza część później",
+  "Ogłoszono tylko 28-29.12.2026, dalsze terminy w kolejnych ogłoszeniach"
+ ]
+}

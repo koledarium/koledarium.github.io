@@ -182,20 +182,29 @@ function coversNumber(visit, number) {
 }
 
 // Dates from published plans. A plan takes precedence over the parish boundary from OSM.
-function* datesInPlans(plans, streetNorm, localityNorm, number) {
+// A plan street with a city (village, town) matches only there; one without a name covers
+// the whole city. cityNorm null: only the typed place is known (localityNorm).
+function* datesInPlans(plans, streetNorm, localityNorm, number, cityNorm = null) {
   for (const plan of plans) {
     for (const s of plan.streets) {
-      if (localityNorm && normalize(s.locality) !== localityNorm) continue;
-      const names = [s.name, ...(s.aliases ?? [])].map((n) => stripPrefixes(normalize(n)));
-      if (!names.some((n) => nameMatches(n, streetNorm))) continue;
+      const loc = normalize(s.locality ?? '');
+      if (s.city) {
+        const city = normalize(s.city);
+        if (city !== (cityNorm ?? localityNorm)) continue;
+        if (loc && loc !== localityNorm) continue;
+      } else if (localityNorm && loc !== localityNorm) continue;
+      if (s.name || !s.city) {
+        const names = [s.name, ...(s.aliases ?? [])].map((n) => stripPrefixes(normalize(n)));
+        if (!names.some((n) => nameMatches(n, streetNorm))) continue;
+      }
       const dates = [...new Set(s.visits.filter((v) => coversNumber(v, number)).map((v) => v.date))].sort();
       if (dates.length) yield { plan, dates };
     }
   }
 }
 
-function firstPlanDates(plans, streetNorm, localityNorm, number) {
-  return datesInPlans(plans, streetNorm, localityNorm, number).next().value ?? null;
+function firstPlanDates(plans, streetNorm, localityNorm, number, cityNorm = null) {
+  return datesInPlans(plans, streetNorm, localityNorm, number, cityNorm).next().value ?? null;
 }
 
 const fromPlan = ({ plan, dates }) => ({ kind: 'dates', dates, parish: { name: plan.parish, source: plan.source } });
@@ -230,7 +239,7 @@ function assessAddress(index, address, parishes, plans) {
   const local = parishesIn(index, address.street.cityNorm);
   const anywhere = parishesIn(index, '');
   const nearby = plans.filter((p) => own(p) === 0 || local.has(p.id) || !anywhere.has(p.id));
-  const hit = firstPlanDates(nearby.sort((a, b) => own(a) - own(b)), address.street.norm, address.street.localityNorm, address.nr.toLowerCase());
+  const hit = firstPlanDates(nearby.sort((a, b) => own(a) - own(b)), address.street.norm, address.street.localityNorm, address.nr.toLowerCase(), address.street.cityNorm);
   if (hit) return { ...fromPlan(hit), address };
   const id = address.parishes.find((p) => parishes[p]) ?? null;
   if (!id) return { kind: 'none', address };
@@ -271,8 +280,9 @@ export function check(index, parishes, plans, input) {
   const addresses = streets.flatMap((s) => (s.numbers ?? []).filter((n) => n.nr.toLowerCase() === number).map((n) => ({ street: s, ...n })));
   if (!addresses.length) {
     // A number unknown to OSM: look it up in plans, but only in localities where this street lies.
-    const localities = unknownPlace || !streets.length ? [unknownPlace ?? ''] : [...new Set(streets.map((s) => s.localityNorm))];
-    const results = localities.flatMap((l) => [...datesInPlans(plans, street, l, number)]).map(fromPlan);
+    const targets = unknownPlace || !streets.length ? [[unknownPlace ?? '', null]]
+      : [...new Map(streets.map((s) => [`${s.localityNorm}|${s.cityNorm}`, [s.localityNorm, s.cityNorm]])).values()];
+    const results = targets.flatMap(([l, c]) => [...datesInPlans(plans, street, l, number, c)]).map(fromPlan);
     if (new Set(results.map(resultKey)).size > 1) return { kind: 'ambiguous' };
     return results[0] ?? { kind: 'none' };
   }

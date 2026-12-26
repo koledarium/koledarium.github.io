@@ -1,0 +1,121 @@
+{
+ "id": "01331",
+ "parish": "Parafia Świętej Anny w Jasienicy",
+ "source": "https://www.parafiajasienica.malopolska.pl/index.php/wizyta",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Jasienica",
+   "locality": "",
+   "city": "Jasienica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "104",
+      "449"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "369",
+      "30"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "31",
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "47",
+      "411"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "251",
+      "500"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "85",
+      "433"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "311",
+      "434"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "358",
+      "124"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "277",
+      "142A"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "140",
+      "161"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "486",
+      "195"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "197",
+      "224"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "225",
+      "312"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "238",
+      "397"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje 14 rejonów jako trasę od domu do domu (od nr ... do nr ...) z nazwami przysiółków (Zurkówka, Kaniówka, Tobałówka, Setlówka, Baranówka, Pańska Droga, Zagroda, Pachurówka, Gatlikówka, Kurdzielówka, Ukraina, Strzelcówka, Babia Góra); numeracja domów nie jest ciągła, więc przypisano tylko numery domów początkowych i końcowych każdego rejonu. Pozostałe domy - wg planu na stronie parafii.",
+  "Babia Góra odwiedzana 16.01.2027 (do nr 312) i 18.01.2027 (od nr 238) - podział na domy niepewny."
+ ]
+}

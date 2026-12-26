@@ -1,0 +1,896 @@
+{
+ "id": "01142",
+ "parish": "Parafia Świętego Mikołaja w Liszkach",
+ "source": "https://parafialiszki.pl/koleda",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balicka",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błonia",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Groblach",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wenecka",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielańska",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Górą",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowiaków",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Skałą",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cichy Kącik",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Borem",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaolsze",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polnych Maków",
+   "locality": "",
+   "city": "Kryspinów",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budzyń",
+   "locality": "",
+   "city": "Budzyń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oświęcimska",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "35"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Czernichowska",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana Kantego",
+   "locality": "",
+   "city": "Liszki",
+   "aliases": [
+    "Jana Kantego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 64,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 66,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 66,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 66,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Kaszowska",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tyniecka",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 23,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 90,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 25,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 23,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Sali",
+   "locality": "",
+   "city": "Liszki",
+   "aliases": [
+    "Jana Sali"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siostry Faustyny",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Felicjanek",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Mazurowa",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lisiecka",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poległych 1943 roku",
+   "locality": "",
+   "city": "Liszki",
+   "aliases": [
+    "Poległych 1943 Roku"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Studzienki",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Adolfa Baścika",
+   "locality": "",
+   "city": "Liszki",
+   "aliases": [
+    "Ks. Baścika"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Kościołem",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maciejówka",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiła",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Mikołaja",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mały Rynek",
+   "locality": "",
+   "city": "Liszki",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borki",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Brzegu",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna Nowina",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Szlabanie",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browar",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sroki",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Górą",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lipą",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegi",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwe Wzgórze",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koreja",
+   "locality": "",
+   "city": "Piekary",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Piekary: rejony opisane przysiółkami, nazwiskami i numerami domów (endpointy tras), bez ulic; Centrum cz. I (20.01, nr 89–319), cz. III (23.01, nr 5–346, os. Gemini, Bielański Zaułek), cz. II (30.01, nr 175–147) i trasa 27.01 od nr 272 przy drodze gminnej – nie przypisano",
+  "Kryspinów 8.01: 'od Liszek do ronda prawą stroną; powrót od ronda do stacji gazowej' – nie podano ulicy; 24.01 Wspólnota West Park – brak adresu",
+  "Kryspinów: Urocza 28.12 (dokończenie od Michalaków) i 9.01 (do Państwa Kapusta); Osiedlowa 2.01 i 17.01 (bloki A i B); Zaolsze 11.01 lewa i 12.01 prawa strona; Balicka 28.12 tylko do ronda; Ogrodowa 2.01 do Państwa Kadula",
+  "Budzyń: cz. II 29.12 (od jeziora, domy przy ul. Balickiej), cz. I 25.01 (od Państwa Czarny do Pizzerii, do Delikatesów) – nie wiadomo, które numery",
+  "Liszki: św. Jana Kantego – 29.12 parzyste do 64, pozostałe części 4.01, 8.01 i 12.01 bez numerów; Oświęcimska 29.12 'od Państwa Such do ronda'",
+  "Liszki: Krakowska 2.01 (od nr 61 w kierunku Krakowa), 5.01 (prawa strona), 11.01 (od przystanku Liszki UG), 21.01 (osiedle 'Liszki') – nie wiadomo, które numery",
+  "Liszki: Tyniecka – 'początek' 30.12 i 18.01 przyjęto nieparzyste 1–23; 15.01 parzyste od kapliczki do nr 90; 16.01 nieparzyste od 'Strefy 549' do nr 25",
+  "Liszki: Szkolna 30.12 od Państwa Wierzbowskich w stronę kościoła; Słoneczna 8.01 nieparzyste do Państwa Wyroba"
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "01256",
+ "parish": "Parafia Świętego Bartłomieja Apostoła w Niedzicy",
+ "source": "https://parafianiedzica.pl/2026/12/20/program-wizyty-duszpasterskiej/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-26",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-26",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Niżni Koniec",
+   "visits": [
+    {
+     "date": "2026-12-26",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kąciki",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadwodnia",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanada",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanada",
+   "locality": "",
+   "city": "Kanada",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Rozalii",
+   "locality": "",
+   "city": "Niedzica",
+   "aliases": [
+    "Św. Rozalii"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browarna",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Niedzica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Bartłomieja",
+   "locality": "",
+   "city": "Niedzica",
+   "aliases": [
+    "Św. Bartłomieja"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Niedzica-Zamek",
+   "aliases": [
+    "Niedzica - Zamek"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Pod Taborem",
+   "locality": "",
+   "city": "Niedzica",
+   "aliases": [
+    "os. Pod Taborem"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. 3 Maja w trzech częściach bez numerów: 26.12 od końca i od ronda; 29.12 od mostu do początku; 30.12 od ronda do mostu (parzyste i nieparzyste).",
+  "Ul. Ogrodowa podana 28.12 i 30.12 - bez podziału numerów.",
+  "Kierunki przejścia (od końca, od początku) pominięto."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "10163",
+ "parish": "Parafia Świętej Jadwigi Królowej w Lipnicy Wielkiej-Murowanicy",
+ "source": "http://www.jadwiga-lipnicawielka.pl/ogloszenia.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Lipnica Wielka",
+   "locality": "",
+   "city": "Lipnica Wielka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "182",
+      "171"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "168"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "104D"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "148",
+      "130"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "123",
+      "139B"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany według rodzin („od rodziny ... do rodziny ...”); przypisano tylko numery domów wymienione w planie (domy początkowe i końcowe).",
+  "Pozostałe terminy bez numerów: 28.12.2026 od rodziny Żurek do rodziny Węgrzyn; 30.12 od Jeziora; 2.01.2027 od rodziny Czekaj do rodziny Stopiak; 5.01 od centrum (Jasiurka Karol) do Agronomówki; 7.01 drugą stroną od rodziny Plaszczak Marcin do rodziny Plaszczak Tadeusz; 16.01 od rodziny Karlak - „Koziorki”."
+ ]
+}

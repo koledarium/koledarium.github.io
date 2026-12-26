@@ -1,0 +1,444 @@
+{
+ "id": "01324",
+ "parish": "Parafia Świętego Jana Kantego w Tarnawie Dolnej",
+ "source": "https://www.parafia-td.pl/koleda",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-25"
+ },
+ "streets": [
+  {
+   "name": "Starczały II",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Salówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franiki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koźle",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żmije",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Basiówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starczałówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbyciaki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapłony",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mroskówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Patrysiaki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paleczni",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogacze",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnawska Góra",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nizień",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borkówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kulczaki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Walantówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bikówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pająki Górne",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pająki Dolne",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pustki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drabiki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Matuszyki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Proroki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cudziki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szafarczyki",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kupcy",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stypuły",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nosalówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaszyccy",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Rampą",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zadorówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dół Tarnawy",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konaszówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sitarzówka",
+   "locality": "",
+   "city": "Tarnawa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany przysiółkami (z nazwiskami gospodarzy, od których zaczyna się kolęda), bez numerów domów"
+ ]
+}

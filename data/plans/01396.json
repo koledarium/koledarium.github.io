@@ -1,0 +1,980 @@
+{
+ "id": "01396",
+ "parish": "Parafia Najświętszej Rodziny w Zakopanem",
+ "source": "https://swrodzina.net/wizyta-duszpasterska-202627/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-02-01"
+ },
+ "streets": [
+  {
+   "name": "Kościeliska",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Nowotarska",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "10C"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "10B"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "12F"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "12E"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "from": 2,
+     "to": 20,
+     "parity": "even",
+     "except": [
+      "10B",
+      "10C",
+      "12E",
+      "12F"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Walowa Góra",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gubałówka",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Gubałówka cz. 1"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Zborowskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Zborowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "3",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Strążyska",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Łukaszówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "7",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kasprusie",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "os. Kasprusie",
+    "Kasprusie bl."
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "9",
+      "10",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "15",
+      "16",
+      "17",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "8",
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "11",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kasprusie",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Gładkie",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogdańskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edwarda Bogdańskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Bogdańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Heleny Modrzejewskiej",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Modrzejewskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Wilcznik",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Gubałówkę",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Droga na Gubałówkę"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Stolarczyka",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Stolarczyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "8",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "8",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga do Daniela",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mariusza Zaruskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Zaruskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Niepodległości",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "pl. Niepodległości"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga do Rojów",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krupówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 83,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 46,
+     "to": 88,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-27",
+     "from": 2,
+     "to": 44,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Regle",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja 3 Maja",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Al. 3 Maja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "6",
+      "6a"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "5",
+      "6",
+      "6a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Weteranów Wojny",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cichej Wody",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Cicha Woda"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Kamockiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Kamockiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lipkami",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sobczakówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ubocz",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Kazimierza Sosnkowskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Sosnkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bilinówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Orkana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3a",
+      "3b",
+      "5a",
+      "5b",
+      "5c"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "3a",
+      "3b",
+      "5a",
+      "5b",
+      "5c"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "13",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "19",
+      "21",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Brzegi",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Brzegi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michała Małaszyńskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Małaszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skibówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "14d",
+      "14f"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "14d",
+      "14f"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Staszica",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Staszica"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Strugiem",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-28",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga na Wierch",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga do Wantuli",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Choćkowskie",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klimka Bachledy",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Kazimierza Kaszelewskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Kaszelewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szymaszkowa",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Szymoszkowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga na Szymaszkową",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Gubałówka: 29.12 tylko \"cz. 1\", bez wskazania numerów.",
+  "Bloki na os. Kasprusie (bl. 1-5, 8-18) przypisano do adresów Osiedle Kasprusie; \"Kasprusie nieparzyste/parzyste\" do ul. Kasprusie.",
+  "Nowotarska (2-20) 27.01 potraktowano jako numery parzyste 2-20 (bez bloków 10B, 10C, 12E, 12F odwiedzanych osobno).",
+  "W planie data \"Sobota - 02.01.26\" odczytana jako 02.01.2027."
+ ]
+}

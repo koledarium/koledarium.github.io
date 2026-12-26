@@ -1,0 +1,2140 @@
+{
+ "id": "01201",
+ "parish": "Parafia Świętej Barbary w Libiążu",
+ "source": "https://swbarbara.pl/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-29"
+ },
+ "streets": [
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Jawor",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "3-5",
+      "7-9",
+      "11-13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "3-5",
+      "7-9",
+      "11-13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "3-5",
+      "7-9",
+      "11-13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "Bigi",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "3-5",
+      "7-9",
+      "11-13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilgi",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowicza",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowicza",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drozdowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drozdowa",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "7",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "7",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "7",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Urzędnicza",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Urzędnicza",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 43
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 43
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Skotnica",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 43
+    }
+   ]
+  },
+  {
+   "name": "Skalników",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalników",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żywiczna",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żywiczna",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Obieżowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 2,
+     "to": 18
+    },
+    {
+     "date": "2027-01-06",
+     "from": 19,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Obieżowa",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 2,
+     "to": 18
+    },
+    {
+     "date": "2027-01-06",
+     "from": 19,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Obieżowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 2,
+     "to": 18
+    },
+    {
+     "date": "2027-01-06",
+     "from": 19,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Skarbnika",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ratowników Górniczych",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pilotów",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pilotów",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Irysowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Irysowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ariańska",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Andersa",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Andersa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Andersa",
+   "locality": "",
+   "city": "Moczydło",
+   "aliases": [
+    "Andersa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Melchiora Wańkowicza",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Wańkowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "1A",
+      "1B",
+      "3",
+      "3a-c",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Melchiora Wańkowicza",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "aliases": [
+    "Wańkowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "1A",
+      "1B",
+      "3",
+      "3a-c",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Melchiora Wańkowicza",
+   "locality": "",
+   "city": "Skotnica",
+   "aliases": [
+    "Wańkowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "1A",
+      "1B",
+      "3",
+      "3a-c",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wapienna",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Jawor",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Barbary",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "św. Barbary"
+   ]
+  },
+  {
+   "name": "Świętej Barbary",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "św. Barbary"
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyrodnicza",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyrodnicza",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bzowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szybowcowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szybowcowa",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Pieli",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ks. Pieli"
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Pieli",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ks. Pieli"
+   ]
+  },
+  {
+   "name": "9 Maja",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krokusowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskółcza",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskółcza",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Stycznia",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1 Stycznia",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chrzanowska",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chrzanowska",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rouvroy",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Jaworkowy",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wysoka",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sucha",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Jawor",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedszkolna",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedszkolna",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piłkarska",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juniorów",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawia",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawia",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bociania",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łabędzia",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skowrończa",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawia",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Skotnica",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Libiąż Mały",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "25 Stycznia",
+   "locality": "",
+   "city": "Libiąż",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "25 Stycznia",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Konarskiego",
+   "locality": "",
+   "city": "Libiąż",
+   "aliases": [
+    "Konarskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Konarskiego",
+   "locality": "",
+   "city": "Moczydło",
+   "aliases": [
+    "Konarskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wandy",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lecha",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiślan",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ziemowita",
+   "locality": "",
+   "city": "Moczydło",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Jaworowa: 28.12 'od lasu' i 30.12 'do Myśliwskiej' bez numerów - oba terminy przypisane domom poza blokami 3-13 (bloki 2.01).",
+  "ul. Leśna: 15.01 'od Ronda do Rouvroy' i 16.01 'od Rouvroy' - bez numerów, oba terminy przypisane całej ulicy.",
+  "Bloki odwiedzane w kilku dniach wg numerów mieszkań (np. Wojska Polskiego 5, 7, 9; 11 Listopada 6, 8) - podano wszystkie terminy dla bloku.",
+  "Na stronie '9 stycznia 2026 r. (sobota)' - przyjęto 9.01.2027."
+ ]
+}

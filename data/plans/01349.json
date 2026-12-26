@@ -1,0 +1,54 @@
+{
+ "id": "01349",
+ "parish": "Parafia Przemienienia Pańskiego w Radoczy",
+ "source": "https://www.parafiaradocza.pl/ogloszenia",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-19"
+ },
+ "streets": [
+  {
+   "name": "Widów",
+   "locality": "",
+   "city": "Radocza",
+   "aliases": [
+    "Widów 1",
+    "Widów 2"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Radocza",
+   "aliases": [
+    "Łęg 1",
+    "Łęg 2"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony (przysiółki) i rodziny, bez ulic. Przypisano tylko Widów (29–30.12) i Łęg jako ul. Łęgowa (14–15.01).",
+  "Rejony nieprzypisane do ulic: Ochentał i Pustki 04.01, Skawisko 05.01 i 07.01, Górna Wieś 08.01, Osiedle 09.01, Dolna Wieś 11.01 i 16.01, Szkoła Rolnicza 12.01, Redz 13.01, Spalenisko 18.01, Derpowizna 19.01."
+ ]
+}

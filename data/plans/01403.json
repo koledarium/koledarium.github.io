@@ -1,0 +1,548 @@
+{
+ "id": "01403",
+ "parish": "Parafia Matki Bożej Królowej Polski w Ryczowie",
+ "source": "https://parafiaryczow.pl/aktualnosci/wizyta-duszpasterska-2027,415",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Półwieś",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zatorska",
+   "locality": "",
+   "city": "Półwieś",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Półwieś",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3",
+      "7",
+      "13",
+      "17",
+      "28",
+      "34"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Półwieś",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Półwieś",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Półwieś",
+   "aliases": [
+    "Św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Półwieś",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kulowska",
+   "locality": "",
+   "city": "Półwieś",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "9",
+      "9a",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadwiślańska",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "74",
+      "43",
+      "98",
+      "61"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piwna",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Kani",
+   "locality": "",
+   "city": "Ryczów",
+   "aliases": [
+    "Ks. Kani"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Kani",
+   "locality": "",
+   "city": "Ryczów",
+   "aliases": [
+    "Ks. Kani"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stadionowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Ryczów",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "24",
+      "20",
+      "4",
+      "6",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 3,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oświęcimska",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spadzista",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Ryczów",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podzielony na rejony (Półwieś, Chałupki, Ryczów Górny, Miasteczko Nowe, Łęg, Miasteczko Stare, Kądzioły, Ryczów Dolny, Ryczów Środkowy) i opisuje odcinki według domów rodzin, bez numerów.",
+  "Półwieś 28.12: \"od strony lasu od p. Fryców, domy w kierunku dawnej kuźni i ul. Leśna\" - przypisano tylko ul. Leśną; pozostałe ulice Półwsi bez terminu.",
+  "Ul. Jana Pawła II: 5.01 numery parzyste i 9.01 nieparzyste (Ryczów Górny), 25.01 i 30.01 dalsze odcinki (Ryczów Dolny i Środkowy) bez numerów.",
+  "Ul. Nadwiślańska podzielona między 4.01 i 8.01 (granica: dom państwa Kozioł/Prorok); ul. Oświęcimska między 23.01 i 25.01.",
+  "Miasteczko Stare (20.01) - brak nazw ulic, nie przypisano.",
+  "Ul. Słoneczna \"32-3\" odczytana jako numery 3-32."
+ ]
+}

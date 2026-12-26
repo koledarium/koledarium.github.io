@@ -1,0 +1,441 @@
+{
+ "id": "01124",
+ "parish": "Parafia Świętej Anny w Luszowicach",
+ "source": "https://www.parafialuszowice.pl/578-program-wizyty-duszpasterskiej-w-luszowicach-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Xawerego Dunikowskiego",
+   "locality": "",
+   "city": "Luszowice",
+   "aliases": [
+    "Dunikowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Zelwerowicza",
+   "locality": "",
+   "city": "Luszowice",
+   "aliases": [
+    "Zelwerowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żołnierska",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Styczniowa",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podskarpie",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Warszawy",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bociania",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawia",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesienna",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zimowa",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sierszańska",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Skargi",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeziorki",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pionierów",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skotnica",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porzeczkowa",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Marcinkowskiego",
+   "locality": "",
+   "city": "Luszowice",
+   "aliases": [
+    "Marcinkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piwniczna",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Siemiradzkiego",
+   "locality": "",
+   "city": "Luszowice",
+   "aliases": [
+    "Siemieradzkiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chmielna",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gronowa",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Przybyszewskiego",
+   "locality": "",
+   "city": "Luszowice",
+   "aliases": [
+    "Przybyszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Conrada Korzeniowskiego",
+   "locality": "",
+   "city": "Luszowice",
+   "aliases": [
+    "Korzeniowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mroczna",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaski",
+   "locality": "",
+   "city": "Luszowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludomira Różyckiego",
+   "locality": "",
+   "city": "Luszowice",
+   "aliases": [
+    "Różyckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan wyznacza odcinki ulic według nazwisk rodzin i punktów orientacyjnych – numery nieznane, oznaczono całe ulice; ulice dzielone na kilka dni mają podane wszystkie terminy (Powstańców Warszawy, Sierszańska, Jeziorki, Skotnica).",
+  "W planie podano datę „16.01.2026 SOBOTA” – przyjęto 16.01.2027.",
+  "Pawia (2.01): bez ul. Wspólnej; Powstańców Warszawy 2.01 do ul. Zimowej (wyłącznie), 4.01 od ul. Strażackiej do sklepu.",
+  "Strażacka (18.01): od kaplicy do straży; Przybyszewskiego (16.01): od szkoły do ul. Wodnej."
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "id": "01229",
+ "parish": "Parafia Matki Bożej Nieustającej Pomocy w Mszanie Górnej",
+ "source": "https://parafiamszanagorna.pl/ogloszenia/iv-niedziela-adwentu-20-grudnia-2026-r,95",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Talarki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Talarki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Florki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Florki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowaki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Nowaki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dawce",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Dawce"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kubiki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Kubiki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Marki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa Wieś",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Nowa Wieś"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Murzyny",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Murzyny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pieczonki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Pieczonki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skiby",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Skiby"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzysztofy",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Krzysztofy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kopytki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Kopytki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wadele",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Wadele"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolisęgi",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Bolisęgi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Mszana Górna",
+   "aliases": [
+    "os. Zagrody"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mszana Górna",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje osiedla (przysiółki) bez numerów domów; dla adresów 'Mszana Górna' podano wszystkie terminy.",
+  "18.01.2027 - kolęda dodatkowa."
+ ]
+}

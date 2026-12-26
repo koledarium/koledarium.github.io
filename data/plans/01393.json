@@ -1,0 +1,210 @@
+{
+ "id": "01393",
+ "parish": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Zakopanem",
+ "source": "https://smbf.pl/wizyta-duszpasterska-28-30-grudnia-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Krzeptówki Potok",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Krzeptówki Potok",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Droga Krzeptówki Potok"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzeptówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Krzeptówki",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Krzeptówki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzeptówki Boczne",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przewodnika Józefa Krzeptowskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Krzeptowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szymona Zaryckiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Zaryckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szymona Zaryckiego",
+   "locality": "",
+   "city": "Bór",
+   "aliases": [
+    "Zaryckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skibówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skibówki",
+   "locality": "",
+   "city": "Bór",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kącina",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stare Krzeptówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga do Walczaków",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mraźnica",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga na Buńdówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje odcinki według domów rodzin i instytucji (np. od SS. Nazaretanek, od SS. Miłosierdzia do Sanktuarium), bez numerów; ulice podzielone między dni mają oba terminy.",
+  "Ul. Krzeptówki i ul. Krzeptowskiego: 28.12 część, 29.12 odcinek między SS. Miłosierdzia a Sanktuarium i od Sanktuarium do Mleczarni.",
+  "Opublikowano tylko program na 28-30.12.2026; dalsze terminy mogą zostać ogłoszone później.",
+  "Domy zakonne odwiedzane 30.12 nie są ujęte."
+ ]
+}

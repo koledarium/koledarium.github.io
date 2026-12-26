@@ -1,0 +1,106 @@
+{
+ "id": "01107",
+ "parish": "Parafia Najświętszej Maryi Panny Królowej w Będkowicach",
+ "source": "https://parafiabedkowice.pl/2026/12/20/ogloszenia-parafialne20-12-27-12-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Browar",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kawiory",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bzowskich",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lisowska",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano dotąd tylko plan na 28–30.12.2026; pełny plan kolędy ma być ogłoszony w święta.",
+  "Browar (28.12): tylko początek ulicy od cmentarza – zakres numerów nieznany, oznaczono całą ulicę.",
+  "Kawiory (29.12): tylko środkowa część ulicy (od rodziny Leśniak do rodziny Litewka) – numery nieznane, oznaczono całą ulicę.",
+  "Długa (30.12): tylko początek ulicy – numery nieznane, oznaczono całą ulicę."
+ ]
+}

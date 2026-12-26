@@ -1,0 +1,226 @@
+{
+ "id": "01273",
+ "parish": "Parafia Matki Bożej Nieustającej Pomocy w Woli Batorskiej",
+ "source": "https://parafiawolabatorska.pl/ramowy-plan-wizyty-duszpasterskiej-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Wola Batorska",
+   "locality": "",
+   "city": "Wola Batorska",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "615",
+      "632",
+      "633",
+      "634"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "628",
+      "629",
+      "630",
+      "631"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieś",
+   "locality": "",
+   "city": "Wola Batorska",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wola Btorska",
+   "locality": "",
+   "city": "Wola Btorska",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "615",
+      "632",
+      "633",
+      "634"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "628",
+      "629",
+      "630",
+      "631"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan ramowy według przysiółków, bez numerów domów: Ruskie rej. 1 (28.12), Ruskie 2 (29.12), Dąbrówka i Zamogilice rej. 1 (30.12), Zamogilice rej. 2 (2.01), Borek rej. 1 (4.01), Borek rej. 2 od Hysnego (5.01), Pagórki od Ruskiego do kościoła (7.01), Wychylówka i Tarnówka (8.01), Mikoniowiec i Pagórki do kościoła (9.01), Borek rej. 3 i Przyborów (11.01), Wieś rej. 1 od Ruskiego (12.01), Wieś rej. 2 od p. Adamskiej (13.01), Mikoniowiec II (14.01), Mikoniowiec I od kapliczki (15.01 i 16.01), Kępa, Koźlica, Więcierzów (19.01), Kolanów (20.01), Sitowiec i Iglopool bez nr 615 (23.01).",
+  "Numery podane w planie: nr 615 i bloki 632-634 (21.01), bloki 628-631 (22.01).",
+  "Plan ramowy - parafia zastrzega możliwe zmiany."
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "01116",
+ "parish": "Parafia Świętego Franciszka z Asyżu w Zabierzowie",
+ "source": "https://www.franciszek-zabierzow.pl/wizyta-duszpasterska-koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Rodziny Poganów",
+   "locality": "",
+   "city": "Zabierzów",
+   "aliases": [
+    "Rodz. Poganów"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Śliczna",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bociania",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 6,
+     "to": 232,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 205,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Kalwaryjska",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Na Stoku",
+   "locality": "",
+   "city": "Zabierzów",
+   "aliases": [
+    "Os. Na Stoku"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Na Stoku",
+   "locality": "Osiedle Na Stoku",
+   "city": "Zabierzów",
+   "aliases": [
+    "Os. Na Stoku"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "2a",
+      "2A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zawiła",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Zabierzów",
+   "aliases": [
+    "Os. Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Torze",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Józefa Elsnera",
+   "locality": "",
+   "city": "Zabierzów",
+   "aliases": [
+    "Elsnera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lotniskowa",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano dotąd plan tylko na 28.12.2026–2.01.2027.",
+  "Krakowska (29.12): od ul. Topolowej do nr 6 (parzyste) i do nr 1 (nieparzyste) – numer przy ul. Topolowej przyjęto w przybliżeniu (ok. 232 i 205).",
+  "Leśna (30.12): bez bloku 2a."
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "id": "01325",
+ "parish": "Parafia Świętego Jana Chrzciciela w Zembrzycach",
+ "source": "https://parafiazembrzyce.pl/koleda-a-d-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-25"
+ },
+ "streets": [
+  {
+   "name": "Janikówka",
+   "locality": "",
+   "city": "Marcówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Marcówka – Janikówka"
+   ]
+  },
+  {
+   "name": "Zarębki Skawieckie",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowy",
+   "locality": "",
+   "city": "Marcówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Marcówka-Dąbrowy, cz. 2",
+    "Dąbrowy cz. 1 od Stryszowa"
+   ]
+  },
+  {
+   "name": "Marcówka",
+   "locality": "",
+   "city": "Marcówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 214,
+     "to": 9999
+    }
+   ],
+   "aliases": [
+    "Marcówka-Dąbrowy, cz. 2 od numeru 214"
+   ]
+  },
+  {
+   "name": "Zarębek",
+   "locality": "",
+   "city": "Marcówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zarębek w Marcówce"
+   ]
+  },
+  {
+   "name": "Za Plebanią",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedla nad Stacją",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Kościołem",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnówka",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bołdysy",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarębki Marcowskie",
+   "locality": "",
+   "city": "Marcówka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Widokowe",
+   "locality": "",
+   "city": "Marcówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Osiedle Widokowe w Marcówce od lasu do numeru 160"
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krakowska – strona prawa od nr 715 wraz z Lecznicą",
+    "Krakowska – strona lewa od p. Barcików"
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kolejowa – strona prawa"
+   ]
+  },
+  {
+   "name": "Nowe Osiedle",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koźle",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bace",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbie",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krasińskiego",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mickiewicza",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowackiego",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kobyleckiego",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Kobyłeckiego – strona lewa",
+    "Ks. Kobyłeckiego – strona prawa"
+   ]
+  },
+  {
+   "name": "Za Garbarnią",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koniec",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piła",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamłynie",
+   "locality": "",
+   "city": "Zembrzyce",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany rejonami (przysiółkami), bez numerów domów; przypisanie Zarębek Skawieckich, Bołdysów, Koźla, Bac, Dąbia, Piły, Końca i Zamłynia do Zembrzyc, a Dąbrów i Zarębek do Marcówki – wg opisu w planie lub przybliżone",
+  "Marcówka 30.12: Dąbrowy cz. 2 od numeru 214 – przyjęto nr 214 i wyższe",
+  "Ulice Krakowska, Kolejowa, Kobyleckiego – plan dzieli je na strony (lewa/prawa) w różne dni, bez numerów; podano oba terminy dla całej ulicy",
+  "Osiedle Widokowe w Marcówce (12.01) – od lasu do numeru 160"
+ ]
+}

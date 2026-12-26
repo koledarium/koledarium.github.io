@@ -1,0 +1,995 @@
+{
+ "id": "01038",
+ "parish": "Parafia Świętej Małgorzaty w Raciborowicach",
+ "source": "https://www.parafia-raciborowice.pl/wizyta-duszpasterska-2026-2027-rok/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-01",
+  "to": "2027-01-10"
+ },
+ "streets": [
+  {
+   "name": "B1",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "",
+   "city": "Bosutów",
+   "visits": [
+    {
+     "date": "2026-12-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziekanowicka",
+   "locality": "Bosutów",
+   "city": "Bosutów",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skałeczna",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-04",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "from": 1,
+     "to": 127,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-07",
+     "from": 72,
+     "to": 132,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-08",
+     "numbers": [
+      "131",
+      "133",
+      "135",
+      "139"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Na Niwę",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Dziekanowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Zalewem",
+   "locality": "Pod Zastowem",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krajobrazowa",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krajobrazowa",
+   "locality": "Pod Zastowem",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "Pod Zastowem",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanonicza",
+   "locality": "Pod Zastowem",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "Pod Zastowem",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Długosza",
+   "locality": "",
+   "city": "Raciborowice",
+   "aliases": [
+    "Długosza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "from": 55,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-14",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-14",
+     "from": 1,
+     "to": 53,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Braci",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Radzikowskiego",
+   "locality": "Pod Zastowem",
+   "city": "Raciborowice",
+   "aliases": [
+    "Radzikowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieniawa",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Błonia",
+   "locality": "",
+   "city": "Raciborowice",
+   "aliases": [
+    "Na Błonie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyborna",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rycerza Racibora",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rycerza Racibora",
+   "locality": "",
+   "city": "Kończyce",
+   "visits": [
+    {
+     "date": "2026-12-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wawelska",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Papieska",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Małgorzaty",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosynierów",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-21",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Kopiec",
+   "locality": "Zastów",
+   "city": "Zastów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "Batowice",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wichrowe Wzgórze",
+   "locality": "Batowice",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "Batowice",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Matejki",
+   "locality": "",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Wojtyły",
+   "locality": "",
+   "city": "Batowice",
+   "aliases": [
+    "Wojtyły"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 99,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 101,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Karola Wojtyły",
+   "locality": "Spławy",
+   "city": "Batowice",
+   "aliases": [
+    "Wojtyły"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 99,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 101,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rodzinna",
+   "locality": "",
+   "city": "Batowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Landaus",
+   "locality": "",
+   "city": "Raciborowice",
+   "aliases": [
+    "Laudaus"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Rocha",
+   "locality": "",
+   "city": "Raciborowice",
+   "aliases": [
+    "Rocha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Pielgrzymowem",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Akacjami",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prawda",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 35
+    },
+    {
+     "date": "2027-01-10",
+     "from": 36,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wichrowa",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kopcem",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowiec",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malownicze Wzgórze",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plebańska",
+   "locality": "",
+   "city": "Raciborowice",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolęda rozpoczęła się 29.11.2026: Kończyce (Wzgórze, Zawiszy Czarnego, Skrzetuskiego, Kordeckiego, Wołodyjowskiego, Zagłoby, Godziejewskiego, Chodkiewicza, Podbipięty, Juranda, Jagienki, Czarnieckiego) – 29–30.11.2026, poza zakresem planu.",
+  "ul. Długosza: 13.12 nieparzyste od nr 55, 14.12 parzyste oraz nieparzyste do nr 53 – podział numerów przybliżony.",
+  "ul. Karola Wojtyły w Batowicach: nieparzyste do nr 99 (3.01), od nr 101 (4.01).",
+  "ul. Dziekanowicka (domy za torami) i Królewska przypisane także do Bosutowa; Rycerza Racibora także do Kończyc.",
+  "Nieobecni w danym terminie mogą umówić się indywidualnie po 11.01.2027."
+ ]
+}

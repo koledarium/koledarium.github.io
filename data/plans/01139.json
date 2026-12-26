@@ -1,0 +1,39 @@
+{
+ "id": "01139",
+ "parish": "Parafia Miłosierdzia Bożego w Jeziorzanach",
+ "source": "https://parafiajeziorzany.pl/post/iv-niedziela-adwentu-20-12-2026",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Ściejowice",
+   "locality": "",
+   "city": "Ściejowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ściejowice: plan opisuje rejony nazwiskami rodzin i opisem drogi (28.12 – od Taborskich za remizą w kierunku Podskala i boiska; 29.12 – od p. Gruca w kierunku remizy i Rącznej; 30.12 – od Nowaków, domy za skałą, za lasem, droga na Borki; 31.12 – Sowia Dolina); nie da się przypisać numerów, podano wszystkie cztery dni",
+  "Plan dla Jeziorzan nie został jeszcze ogłoszony"
+ ]
+}

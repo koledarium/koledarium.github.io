@@ -1,0 +1,97 @@
+{
+ "id": "01368",
+ "parish": "Parafia Narodzenia Najświętszej Maryi Panny w Igołomi",
+ "source": "https://www.igolomiaparafia.pl/?p=7432",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Igołomia",
+   "locality": "",
+   "city": "Igołomia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąsów",
+   "locality": "",
+   "city": "Wąsów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zofipole",
+   "locality": "",
+   "city": "Zofipole",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szarbia",
+   "locality": "",
+   "city": "Szarbia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Glewiec",
+   "locality": "",
+   "city": "Glewiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tropiszów",
+   "locality": "",
+   "city": "Tropiszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano plan na 28.12–02.01. Podano części wsi od rodziny do rodziny, bez numerów: Igołomia (28.12 Szosa od Złotnik do p. Paluch, 02.01 Stara Droga od p. Migas w stronę kościoła), Zofipole (29.12 i 30.12 od strony Pobiednika, 31.12 Stare Zofipole), Glewiec (30.12 i 31.12), Tropiszów (02.01 Dolna Kolonia), Szarbia (29.12), Wąsów (28.12)."
+ ]
+}

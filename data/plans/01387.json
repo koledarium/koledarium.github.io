@@ -1,0 +1,257 @@
+{
+ "id": "01387",
+ "parish": "Parafia Najświętszej Maryi Panny Matki Zbawiciela w Zakopanem-Antałówce",
+ "source": "http://antalowka.sds.pl/koleda-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Pardałówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2a"
+     ]
+    }
+   ],
+   "aliases": [
+    "Os. Pardałówka"
+   ]
+  },
+  {
+   "name": "Wenantego Piaseckiego",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 18,
+     "to": 20
+    },
+    {
+     "date": "2027-01-13",
+     "from": 22,
+     "to": 28
+    }
+   ],
+   "aliases": [
+    "Piaseckiego"
+   ]
+  },
+  {
+   "name": "Salwatoriańska",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antałówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antałówka na Wierch",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pardałówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pardałówka",
+   "locality": "",
+   "city": "Frąckówka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Broniewskiego"
+   ]
+  },
+  {
+   "name": "Kurierów Tatrzańskich",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bulwary Słowackiego",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Pardałówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zofii i Witolda Paryskich",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paryskich"
+   ]
+  },
+  {
+   "name": "Witolda i Zofii Paryskich",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paryskich"
+   ]
+  },
+  {
+   "name": "Zofii i Witolda Paryskich",
+   "locality": "",
+   "city": "Frąckówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paryskich"
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierchowa",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podhalańska",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Mieczysława Boruty-Spiechowicza",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Boruty-Spiechowicza"
+   ]
+  }
+ ],
+ "uncertain": [
+  "14.01 i 16.01 - kolęda uzupełniająca (bez wskazania ulic).",
+  "Parafia prosi o wcześniejsze zgłoszenie chęci przyjęcia księdza (najpóźniej tydzień przed kolędą)."
+ ]
+}

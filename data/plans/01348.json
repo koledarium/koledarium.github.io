@@ -1,0 +1,315 @@
+{
+ "id": "01348",
+ "parish": "Parafia Świętego Marcina w Marcyporębie",
+ "source": "https://parafiamarcyporeba.pl/index.php/2026/12/20/koleda-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-25"
+ },
+ "streets": [
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Marcyporęba",
+   "aliases": [
+    "św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalwaryjska",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Granice",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Machówka",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Marcyporęba",
+   "aliases": [
+    "Podpole"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Marcina",
+   "locality": "",
+   "city": "Marcyporęba",
+   "aliases": [
+    "św. Marcina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlas",
+   "locality": "",
+   "city": "Kopytówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Kopytówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wadowicka",
+   "locality": "",
+   "city": "Kopytówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalwaryjska",
+   "locality": "",
+   "city": "Kopytówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Popielizna",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Józefa",
+   "locality": "",
+   "city": "Kopytówka",
+   "aliases": [
+    "św. Józefa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marka Radwanity",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wadowicka",
+   "locality": "",
+   "city": "Nowe Dwory",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Nowe Dwory",
+   "aliases": [
+    "Gorki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Nowe Dwory",
+   "aliases": [
+    "Gorki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trawna Góra",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Marcyporęba",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki ulic od rodziny do rodziny; ulice dzielone (Kalwaryjska, Świętego Marcina, Wadowicka w Kopytówce, Świętego Floriana, Kamieniec) mają kilka dat bez podziału na numery.",
+  "Rejony bez nazw ulic nieprzypisane: 08.01 (od granicy z Brzeźnicą po SKR), 15.01 (od p. Kapusta do p. Jaromina), 18.01 (Nowe Dwory od Tłuczani), 20.01 (Zalas), 22.01 (Nowe Dwory od Brzeźnicy); część domów przy ul. Świętego Marcina 16.01.",
+  "Bachorowice (21.01, 23.01, 25.01) przypisane do ulic oznaczonych w danych adresowych jako Marcyporęba; Widokowa i Leśna 19.01 (tzw. Gorki) przypisane do Nowych Dworów."
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "id": "10169",
+ "parish": "Parafia Matki Bożej Częstochowskiej w Woli Zachariaszowskiej",
+ "source": "http://www.wola-zachariaszowska.pl/Koleda_2026_2027.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 83
+    },
+    {
+     "date": "2026-12-30",
+     "from": 84,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 189,
+     "to": 297
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "aliases": [
+    "Św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "64"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pod Lasem",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 44
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klasyczna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malownicza",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Wola Zachariaszowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rycerska",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Służebna",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braterska",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jastrzębia",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśne Wzgórze",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 35
+    },
+    {
+     "date": "2027-01-15",
+     "from": 36,
+     "to": 71
+    },
+    {
+     "date": "2027-01-16",
+     "from": 72,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Podgórze",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Panoramiczna",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Gaszowca",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowy Zaułek",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Górna Wieś",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garlica Duchowna",
+   "locality": "",
+   "city": "Garlica Duchowna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Garliczka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "date": "2027-01-21",
+     "from": 21,
+     "to": 60
+    },
+    {
+     "date": "2027-01-23",
+     "from": 61,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Garliczka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Garliczka",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Owczary",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Terminy proponowane, potwierdzane na niedzielnych Mszach św.",
+  "Garlica Duchowna: 18.01.2027 domy po prawej stronie, 19.01.2027 po lewej stronie idąc od Garlicy Murowanej - bez podziału na numery.",
+  "Wola Zachariaszowska, ul. Królewska: plan podaje nr 44 do 1 oraz „droga od Bibic” (2.01.2027); numery powyżej 44 nieprzypisane.",
+  "Ostatni termin podany jako 23.01.2026 (sobota) - przyjęto 23.01.2027."
+ ]
+}

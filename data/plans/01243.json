@@ -1,0 +1,129 @@
+{
+ "id": "01243",
+ "parish": "Parafia Wszystkich Świętych w Zakliczynie",
+ "source": "https://parafiazakliczyn.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Kolonia",
+   "locality": "",
+   "city": "Czechówka",
+   "aliases": [
+    "Czechówka - Kolonia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działy 1",
+   "locality": "",
+   "city": "Zakliczyn",
+   "aliases": [
+    "Działy"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działy 2",
+   "locality": "",
+   "city": "Zakliczyn",
+   "aliases": [
+    "Działy"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarny Las",
+   "locality": "",
+   "city": "Zakliczyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zadziele 3",
+   "locality": "",
+   "city": "Zakliczyn",
+   "aliases": [
+    "Zadziele"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rokitki",
+   "locality": "",
+   "city": "Czechówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Czechówka",
+   "aliases": [
+    "Podlas 1"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stojowice I",
+   "locality": "",
+   "city": "Stojowice",
+   "aliases": [
+    "Stojowice"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rejony opisane nazwiskami rodzin, bez numerów domów:",
+  "27.12 Czechówka - Kolonia: od państwa Sosinów do p. Chudaszków.",
+  "28.12 Zakliczyn - Działy 1: od Topoli p. Wiesława Kiszki do p. Marka Sudra; 29.12 Działy 2: od Strażnicy i p. Ciężarków do p. Górnioków.",
+  "30.12 Zakliczyn - Czarny Las: od p. Węgrzynów na Działy do Szlachetków.",
+  "31.12 Zakliczyn - Zadziele 3: od p. Konarskich do p. Nowaków (tylko część Zadziela).",
+  "2.01 Czechówka - Rokitki: od p. Wojciecha Dziury do p. Nowaków i Płachtów.",
+  "3.01 Czechówka - Podlas 1 (ul. Akacjowa): od p. Haliny Matoga do p. Sudrów.",
+  "4.01 Stojowice I: od p. Kordulów do p. Manieckich, zakończenie u p. Siatków (tylko część Stojowic).",
+  "Plan może ulec zmianie; dalsze dni w kolejnych ogłoszeniach."
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "01172",
+ "parish": "Parafia Nawiedzenia Najświętszej Maryi Panny w Skomielnej Czarnej",
+ "source": "https://www.skomielnaczarna.kapucyni.pl/index.php/e-kancelaria/item/1130-wizyta-duszpasterska-2025-2026",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-07"
+ },
+ "streets": [
+  {
+   "name": "Skomielna Czarna",
+   "locality": "",
+   "city": "Skomielna Czarna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogdanówka",
+   "locality": "",
+   "city": "Bogdanówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje role (przysiółki) na każdy dzień, bez numerów domów i bez podziału na miejscowości – obu wsiom przypisano wszystkie dni kolędy.",
+  "7.01 'Pańskie dół od nr 404'; 2.01 rola 5 – dodatkowe zgłoszenia."
+ ]
+}

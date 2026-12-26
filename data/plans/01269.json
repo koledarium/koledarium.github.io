@@ -1,0 +1,1806 @@
+{
+ "id": "01269",
+ "parish": "Parafia Dziesięciu Tysięcy Męczenników w Niepołomicach",
+ "source": "https://parafianiepolomice.pl/2026/12/05/koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Opłotki",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Waleriana Czumy",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Generała Czumy"
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Getta",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pionierów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Grobli",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bocheńska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "40",
+      "40a",
+      "40b",
+      "40c",
+      "40d",
+      "40e",
+      "40f",
+      "40g",
+      "40h",
+      "40i"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "40",
+      "40a",
+      "40b",
+      "40c",
+      "40d",
+      "40e",
+      "40f",
+      "40g",
+      "40h",
+      "40i"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Batorego"
+   ]
+  },
+  {
+   "name": "Portowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "15A",
+      "15B",
+      "15C",
+      "15D",
+      "15E",
+      "15F",
+      "15G",
+      "15H",
+      "15I",
+      "15J",
+      "15K",
+      "15L",
+      "15M",
+      "15N",
+      "17A",
+      "17B",
+      "17C",
+      "17D",
+      "17E",
+      "17F",
+      "17G",
+      "17H",
+      "17I",
+      "17J",
+      "17K",
+      "17L",
+      "17M",
+      "17N",
+      "17O",
+      "17P",
+      "17R",
+      "17S",
+      "17T",
+      "17U",
+      "17W"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poręby",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Os. Witosa"
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Ziemby",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ziemby"
+   ]
+  },
+  {
+   "name": "Stefana Roweckiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Roweckiego"
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "12A",
+      "12B",
+      "12C",
+      "12D",
+      "12E",
+      "12F",
+      "12G",
+      "32",
+      "34",
+      "36",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "12A",
+      "12B",
+      "12C",
+      "12D",
+      "12E",
+      "12F",
+      "12G"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 57,
+     "to": 79
+    },
+    {
+     "date": "2027-01-05",
+     "from": 32,
+     "to": 36,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbożowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płaszowska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Robotnicza",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księcia Witolda",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Dębowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 27,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 32,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 29,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 34,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Plutonowego Gerarda Makosza",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Makosza"
+   ]
+  },
+  {
+   "name": "Osiedle Robotnicze",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Robotnicze"
+   ]
+  },
+  {
+   "name": "Wielicka",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 1,
+     "to": 105,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzezinki",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Solskiego"
+   ]
+  },
+  {
+   "name": "Marudy",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Westerplatte",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Westerplatte"
+   ]
+  },
+  {
+   "name": "Heleny Modrzejewskiej",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Modrzejewskiej"
+   ]
+  },
+  {
+   "name": "Jamnica",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Błoto",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sitowiec",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Moczydło",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podoficerska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balonowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "6 Batalionu",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strzelecka",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga Królewska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Królewska"
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "27A",
+      "27B",
+      "27C",
+      "27D",
+      "27E",
+      "27F",
+      "27G",
+      "27H",
+      "27I",
+      "27J",
+      "27K",
+      "27L",
+      "27M",
+      "27N",
+      "37A",
+      "37B",
+      "37C",
+      "37D",
+      "37E",
+      "37F",
+      "37G",
+      "37H",
+      "37I",
+      "37J",
+      "37K",
+      "37L",
+      "37M",
+      "37N",
+      "37O",
+      "37P",
+      "37R",
+      "37S",
+      "37T",
+      "37U"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "22O",
+      "22P",
+      "22R",
+      "22S",
+      "22T",
+      "22U",
+      "22W",
+      "22Z",
+      "22Ź",
+      "22ź",
+      "24E",
+      "24F",
+      "24G",
+      "24H",
+      "24I",
+      "24J",
+      "24K",
+      "24L"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 2,
+     "to": 30,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "15",
+      "20L",
+      "20M",
+      "20N",
+      "20O",
+      "20P",
+      "20R",
+      "20S",
+      "20T",
+      "22I",
+      "22J",
+      "22K",
+      "22L",
+      "22M",
+      "22N"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 17,
+     "to": 55,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 32,
+     "to": 44,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "17R",
+      "17E",
+      "17F",
+      "17G",
+      "17H",
+      "17I",
+      "17J",
+      "17K",
+      "17L",
+      "17M",
+      "17N"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "19G",
+      "19H",
+      "19I",
+      "19J",
+      "19K",
+      "19L",
+      "19M",
+      "19N",
+      "19O",
+      "19P",
+      "19R",
+      "21C",
+      "21D",
+      "21E",
+      "21F",
+      "21G",
+      "21H",
+      "21I",
+      "21J",
+      "21K",
+      "21L"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lotnicza",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Saperów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strzelców",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spadochroniarzy",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nawigatorów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borówkowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Litewska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Korczaka"
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Daszyńskiego"
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mokra",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 55,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Przyjazna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąsiedzka",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "25",
+      "25a",
+      "25b",
+      "25c",
+      "25d",
+      "25e",
+      "25f",
+      "25g"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "25",
+      "25a",
+      "25b",
+      "25c",
+      "25d",
+      "25e",
+      "25f",
+      "25g"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Sikorskiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Oficerska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Królowej Bony",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Królowej Bony"
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czerwonych Beretów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlasie",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "72"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "72"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skarbowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skarbowa",
+   "locality": "",
+   "city": "Pasternik",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Mieczysława Malinowskiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Malinowskiego"
+   ]
+  },
+  {
+   "name": "Władysława Wimmera",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 41,
+     "to": 49
+    },
+    {
+     "date": "2027-01-22",
+     "from": 51,
+     "to": 61
+    }
+   ],
+   "aliases": [
+    "Wimmera"
+   ]
+  },
+  {
+   "name": "Komandosów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pilotów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Kusocińskiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kusocińskiego"
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kopernika"
+   ]
+  },
+  {
+   "name": "Szewska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ułanów",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Staniątecka",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Staniątecka",
+   "locality": "",
+   "city": "Kaganiec",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rotmistrza Witolda Pileckiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "from": 2,
+     "to": 10
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "16",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "22",
+      "22A",
+      "24"
+     ]
+    }
+   ],
+   "aliases": [
+    "Pileckiego"
+   ]
+  },
+  {
+   "name": "Generała Włodzimierza Potasińskiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "from": 15,
+     "to": 19,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-28",
+     "from": 12,
+     "to": 20,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "2",
+      "2A",
+      "4",
+      "4A",
+      "4B",
+      "4C"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "from": 1,
+     "to": 11,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Potasińskiego"
+   ]
+  },
+  {
+   "name": "Generała Włodzimierza Potasińskiego",
+   "locality": "",
+   "city": "Kaganiec",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "from": 15,
+     "to": 19,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-28",
+     "from": 12,
+     "to": 20,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "2",
+      "2A",
+      "4",
+      "4A",
+      "4B",
+      "4C"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "from": 1,
+     "to": 11,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Potasińskiego"
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Zwycięstwa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pl. Kazimierza Wlk."
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Niepołomice",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wielicka nieparzyste: 8.01 od ul. Komandosów, 22.01 od nr 105 do ul. Komandosów - granica nieznana, podano oba dni.",
+  "Portowa: 29.12 od Podgrabia (Pasternik II), 16.01 od Kolejowej (Pasternik I) bez 15 A-N i 17 A-W - granica nieznana, podano oba dni.",
+  "Płaszowska: 30.12 ulica, 12.01 Blok Wojskowy i Małe Bloki - numery bloków nieznane.",
+  "Wrzosowa: 13.01 do ronda, 20.01 od ronda - granica nieznana.",
+  "Grunwaldzka: bloki i szeregówki z literami według planu; pozostałe numery według zakresów 13.01 i 15.01.",
+  "Batorego (od świateł do Kolejowej), Piękna (od restauracji do kościoła), Droga Królewska (od pp. Kubas do pp. Włosak), Daszyńskiego (od Kościuszki), Cmentarna (od Wielickiej) - podano całe ulice.",
+  "Bloki Emerytów Leśnych (30.12), Jamnica, Dąbrowa, Sitowiec (4.01) - brak w danych adresowych.",
+  "Kościuszki: 13.01 parzyste od Urzędu, 14.01 nieparzyste od nr 55 do Rynku.",
+  "Potasińskiego 2, 4 (29.01) - z literami bloków przyjęto 2A, 4A-4C."
+ ]
+}

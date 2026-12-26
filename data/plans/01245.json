@@ -1,0 +1,123 @@
+{
+ "id": "01245",
+ "parish": "Parafia Świętego Michała Archanioła w Dębnie",
+ "source": "https://debno-podhalanskie.pl/news/iv-niedziela-adwentu---20-12-2026-r",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Dębno",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Dębno",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Dębno",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Dębno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Bór",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Dębno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Dębno",
+   "aliases": [
+    "Jana Pawła"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Dębno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Granice rejonów podano nazwiskami rodzin, bez numerów domów.",
+  "27.12 ul. Długa cz. I - od pp. Warmuz do p. Zofii Luberdy na ul. Szkolnej; 28.12 ul. Długa cz. II - od pp. Wnenczak do pp. Zubków na ul. Leśnej.",
+  "29.12 ul. Polna - od pp. Janos do pp. Kłapacz na ul. Słonecznej.",
+  "30.12 ul. Jana Pawła - od p. Bogumiła Rusnaka do pp. Rusnak na ul. Kościelnej.",
+  "31.12 ul. Kościelna - od plebanii do pp. Hagowskich na ul. Słonecznej.",
+  "Dalszy plan w kolejnych ogłoszeniach."
+ ]
+}

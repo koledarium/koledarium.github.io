@@ -1,0 +1,203 @@
+{
+ "id": "01236",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa w Bysinie",
+ "source": "https://parafiabysina.pl/parafia/main/ogloszenia",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-19"
+ },
+ "streets": [
+  {
+   "name": "Za Rzeką",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzebieniówka",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Strażnicą",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tartak",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Granica",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szklary",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klempówka",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Do Strażnicy",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Babia Góra",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Końcawieś 3",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Końcawieś 2",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Końcawieś 1",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bysina",
+   "locality": "",
+   "city": "Bysina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (przysiółki) bez numerów domów; dla adresów 'Bysina' podano wszystkie terminy.",
+  "Parafia zastrzega możliwość zmian w planie."
+ ]
+}

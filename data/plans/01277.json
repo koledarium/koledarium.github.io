@@ -1,0 +1,194 @@
+{
+ "id": "01277",
+ "parish": "Parafia Świętego Brata Alberta w Nowym Targu",
+ "source": "https://parafianiwa.pl/index.php/2026/12/20/ogloszenia-duszpasterskie-iv-niedziela-adwentu/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Buflak",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "Os. Buflak"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Buflak",
+   "locality": "",
+   "city": "Węgier",
+   "aliases": [
+    "Os. Buflak"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Nowe",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "Os. Nowe"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "Niwa",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starokrakowska",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klikuszówka",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Brata Alberta",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "Św. Brata Alberta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Halikowskiego",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "Halikowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ustronie Górne",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano plan tylko do 2.01; dalszy ciąg w kolejnych ogłoszeniach.",
+  "Odcinki opisane od rodziny do rodziny, bez numerów: Os. Buflak (w stronę kapliczki), Os. Nowe (28.12 i 29.12), ul. Krakowska strona lewa od dołu (28.12), ul. Miodowa od p. Gubały, Klikuszówka od p. Wcisły do p. Bąka, ul. Halikowskiego od p. Warpechy, Ustronie Górne - domy w stronę potoku.",
+  "30.12 'bloki od strony Kwiatowej' - przypisano ul. Kwiatową."
+ ]
+}

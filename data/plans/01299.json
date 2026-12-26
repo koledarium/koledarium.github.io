@@ -1,0 +1,83 @@
+{
+ "id": "01299",
+ "parish": "Parafia Świętej Teresy od Dzieciątka Jezus w Rabce-Zdroju",
+ "source": "https://parafia.brat.pl/2026/12/19/iv-niedziela-adwentu-20-grudnia-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Rabskich",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "aliases": [
+    "ul. Rabskich"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wójtowiczowa",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miśkowcówka",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Tysiąclecia",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "aliases": [
+    "al. 1000-lecia",
+    "Aleja 1000-lecia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 32,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "name": "Rola Jurcowa",
+   "locality": "",
+   "city": "Rabka-Zdrój",
+   "aliases": [
+    "Jurcowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano dotąd tylko plan na 28.12.2026; kolejne dni mają być podawane w następnych ogłoszeniach.",
+  "28.12 al. 1000-lecia 'między ul. Rabskich i Wójtowiczową' - przyjęto numery 32-38.",
+  "28.12 'od roli Jurcowej do p. Handzlów' - bez nazw ulic i numerów."
+ ]
+}

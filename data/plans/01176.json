@@ -1,0 +1,165 @@
+{
+ "id": "01176",
+ "parish": "Parafia Świętego Józefa w Kalwarii Zebrzydowskiej",
+ "source": "https://parafiakalwaria.pl/ogloszenia-parafialne/959/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Bugaj",
+   "locality": "",
+   "city": "Bugaj",
+   "aliases": [
+    "Bugaj Górny",
+    "Bugaj Dolny"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zgody",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "aliases": [
+    "ul. Zgody"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zjednoczenia",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czerna",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Jana Pawła II",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "aliases": [
+    "Aleja Jana Pawła II bloki",
+    "Aleja Jana Pawła II domy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Kalwaria Zebrzydowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bugaj: 28.12 Bugaj Górny od klasztoru do p. Porębskich; 29.12 Bugaj Dolny od p. Cimer wzdłuż drogi na Zakrzów; 30.12 Bugaj Dolny od Piłata do p. Stronów - podział numerów nieznany.",
+  "Partyzantów: 28.12 tylko od Jagiellońskiej prawa strona; Zjednoczenia: 28.12 tylko górna część - pozostałe numery zapewne w kolejnych dniach.",
+  "Dworcowa: od p. Kołodziejczyków przy ul. Krakowskiej; Czerna: od „Łojkówki” - zakres numerów nieznany.",
+  "Aleja Jana Pawła II: 4.01 bloki, 5.01 domy - numery bloków i domów nie rozdzielone.",
+  "Rynek 5.01: od ul. 3 Maja prawą stroną - pozostała część później.",
+  "W ogłoszeniu data wtorku zapisana jako 05.06.2027 - przyjęto 5.01.2027.",
+  "Plan ogłoszony tylko do 5.01.2027; dalsze dni w kolejnych ogłoszeniach."
+ ]
+}

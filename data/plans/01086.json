@@ -1,0 +1,79 @@
+{
+ "id": "01086",
+ "parish": "Parafia Świętych Apostołów Szymona i Judy Tadeusza w Białce Tatrzańskiej",
+ "source": "https://www.parafiabialkatatrzanska.pl/aktualne-ogloszenia",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Grapa",
+   "locality": "",
+   "city": "Białka Tatrzańska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Białka Tatrzańska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Pod Grapą",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Środkowa",
+   "locality": "",
+   "city": "Białka Tatrzańska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Środkowa",
+   "locality": "",
+   "city": "Białka Tarzańska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Środkowa odwiedzana 30.12.2026 i 2.01.2027 (zakończenie) – bez podziału numerów.",
+  "Opublikowano tylko terminy do 2.01.2027; dalsze w kolejnych ogłoszeniach."
+ ]
+}

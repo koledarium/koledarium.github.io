@@ -1,0 +1,103 @@
+{
+ "id": "01191",
+ "parish": "Parafia Nawiedzenia Najświętszej Maryi Panny w Paczółtowicach",
+ "source": "https://www.parafiapaczoltowice.pl/kol_da_0_.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Żary",
+   "locality": "",
+   "city": "Żary (gm. Krzeszowice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębnik",
+   "locality": "",
+   "city": "Dębnik",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębnik",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paczółtowice",
+   "locality": "",
+   "city": "Paczółtowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle przy Polach Golfowych",
+   "locality": "",
+   "city": "Paczółtowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Żary: 29.12 od strony Paczółtowic do Sołtysa, 30.12 od Sołtysa do końca - numery nieznane.",
+  "Paczółtowice (4.01–16.01) podane odcinkami od rodziny do rodziny, bez numerów domów - wsi przypisano wszystkie te dni; 18.01 Osiedle przy Polach Golfowych."
+ ]
+}

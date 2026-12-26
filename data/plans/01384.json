@@ -1,0 +1,846 @@
+{
+ "id": "01384",
+ "parish": "Parafia Świętego Klemensa w Wieliczce",
+ "source": "https://wieliczkaklemens.pl/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-07",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sienkiewicza"
+   ]
+  },
+  {
+   "name": "Czubinów",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prasołów",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Stoku",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rożnowska",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Mierżączka",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Włodzimierza Tetmajera",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Tetmajera"
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  },
+  {
+   "name": "Janińska",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarnochowska",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Korpala",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Korpala"
+   ]
+  },
+  {
+   "name": "Politechniczna",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek Górny",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Zygmunta Goliana",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Goliana"
+   ]
+  },
+  {
+   "name": "Klaśnieńska",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Limanowskiego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Limanowskiego"
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwarków",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Wierzynka",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wierzynka"
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gdowska",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepołomska",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górsko",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edwarda Dembowskiego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dembowskiego"
+   ]
+  },
+  {
+   "name": "Jana Mikołaja Daniłowicza",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Daniłowicza"
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Ordona",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ordona"
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Batorego"
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Reymonta"
+   ]
+  },
+  {
+   "name": "Bolesława Szpunara",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szpunara"
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Słowackiego"
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Matejki"
+   ]
+  },
+  {
+   "name": "Nowy Świat",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Park Adama Mickiewicza",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Park Mickiewicza"
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Kordulów",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Bronisława i Władysława Kordulów",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Braci Kordulów"
+   ]
+  },
+  {
+   "name": "Boża Wola",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Lema",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lema"
+   ]
+  },
+  {
+   "name": "Wincentego Pola",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-07",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "20"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. W. Pola",
+    "Pola"
+   ]
+  },
+  {
+   "name": "Osiedle Adama Asnyka",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "3",
+      "5",
+      "6",
+      "7"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. Asnyka"
+   ]
+  },
+  {
+   "name": "Osiedle Boża Wola",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. Boża Wola"
+   ]
+  },
+  {
+   "name": "Osiedle Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-08",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "numbers": [
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "numbers": [
+      "21",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "numbers": [
+      "22",
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "numbers": [
+      "9"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. Sienkiewicza"
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kopernika"
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Wieliczka",
+   "visits": [
+    {
+     "date": "2026-12-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje też odwiedziny bloków na os. Sienkiewicza i os. W. Pola oraz ulic Kopernika i Górniczej w dniach 7-21 grudnia 2026 (przed świętami).",
+  "\"ul. Sienkiewicza domy prywatne\" i \"ul. Dembowskiego domy prywatne\" - podano całe ulice.",
+  "\"os. W. Pola blok 20\" przypisano do ulicy Wincentego Pola nr 20."
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "01130",
+ "parish": "Parafia Matki Bożej Częstochowskiej w Dzianiszu",
+ "source": "https://parafiadzianisz.pl/ogloszenia-parafialne",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Pindele",
+   "locality": "",
+   "city": "Dzianisz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Filipki",
+   "locality": "",
+   "city": "Dzianisz",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawelce",
+   "locality": "",
+   "city": "Dzianisz",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawelce Boczna",
+   "locality": "",
+   "city": "Dzianisz",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jędrosy",
+   "locality": "",
+   "city": "Dzianisz",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śkamrawy",
+   "locality": "",
+   "city": "Dzianisz",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podzielony na rejony opisane nazwiskami rodzin i starymi numerami domów (np. 'od p. Długopolskich nr 355 do p. Smoleń nr 332'); ujęto tylko rejony nazwane przysiółkami",
+  "Pozostałe rejony: 28.12 (nr 355–332), 30.12 (od Mancoków do nr 151A i od nr 157 do nr 172A), 7.01 (nr 226–185 poniżej drogi), 8.01 (nr 324–254B), 11.01 (nr 247A–176A ponad drogą) – nie przypisano do ulic",
+  "Pindele (29.12): w planie 'od p. Pabin nr 132 do p. Długosz nr 136' – przyjęto cały przysiółek",
+  "Rejon 5.01: 'od p. Gruszka nr 134, Śkamrawy, poniżej drogi do dolnej Remizy OSP'",
+  "Filipki (31.12): 'od p. Stosel nr 277 poniżej drogi do p. Polaków nr 229'"
+ ]
+}

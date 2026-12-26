@@ -1,0 +1,369 @@
+{
+ "id": "01278",
+ "parish": "Parafia Matki Bożej Anielskiej w Nowym Targu",
+ "source": "https://parafiakowaniec.pl/ogloszenia/koleda-202627,70",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Robów",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "os. Robów"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 15,
+     "to": 32
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Oleksówki",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "os. Oleksówki",
+    "Oleksówki Górne",
+    "Oleksówki Dolne"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 16,
+     "to": 25
+    },
+    {
+     "date": "2026-12-29",
+     "from": 40,
+     "to": 44
+    },
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 14
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 26,
+     "to": 39
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "37"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Oleksówki",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "Stary Plac"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 26,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "name": "Oleksówki",
+   "locality": "",
+   "city": "Pod Górą",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 26,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Gazdy",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "os. Gazdy"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 15,
+     "to": 29
+    },
+    {
+     "date": "2027-01-04",
+     "from": 30,
+     "to": 49
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Gazdy",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zadział",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "os. Zadział"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 17,
+     "to": 33
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Kowaniec",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "Kowaniec (Górka)"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 126,
+     "to": 128
+    },
+    {
+     "date": "2026-12-31",
+     "from": 150,
+     "to": 158
+    },
+    {
+     "date": "2026-12-31",
+     "from": 168,
+     "to": 174
+    },
+    {
+     "date": "2027-01-08",
+     "from": 64,
+     "to": 102,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 134,
+     "to": 166,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 141,
+     "to": 187,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 73,
+     "to": 139,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 108,
+     "to": 132,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 176,
+     "to": 180
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "174b",
+      "160",
+      "160a",
+      "160b",
+      "160C",
+      "160d",
+      "160F"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kokoszków Boczna",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Szuflów",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "os. Szuflów"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 12,
+     "to": 28
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "name": "Szuflów",
+   "locality": "",
+   "city": "Szuflów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 12,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Marfiana Góra",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "os. Marfiana Góra"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4a",
+      "4B"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 5,
+     "to": 16
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Marfiana Góra",
+   "locality": "",
+   "city": "Osiedle Marfiana Góra",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Stanisława Mroszczaka",
+   "locality": "",
+   "city": "Nowy Targ",
+   "aliases": [
+    "Mroszczaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smrekowa",
+   "locality": "",
+   "city": "Nowy Targ",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "31.12 ul. Kowaniec (Górka): w planie 126-128, 150-158, 168-174 bez podanej strony ulicy; część numerów powtarza się w innych dniach",
+  "31.12 os. Oleksówki Dolne: także 'GOPR' (bez numeru)",
+  "02.01 os. Oleksówki 'od kapliczki' 26-39 oraz Stary Plac 32 i 33",
+  "04.01 os. Gazdy 'od P. Dzioboń do 30' - przyjęto numery od 30 wzwyż",
+  "05.01 os. Szuflów 'od Zachrówka do 12' - przyjęto numery od 12 wzwyż",
+  "07.01 os. Marfiana Góra 16-4a i 4-1 (numery 4/4a na granicy)",
+  "Ulice Gorczańska, Zielona, Lubertowicza, Zachemskiego, Kotlina, os. Rekuckiego nie występują w planie"
+ ]
+}

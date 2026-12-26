@@ -1,0 +1,1981 @@
+{
+ "id": "01207",
+ "parish": "Parafia Przemienienia Pańskiego w Makowie Podhalańskim",
+ "source": "https://parafiamakowska.pl/wizyta-duszpasterska-2026-2027-harmonogram/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Wilkówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Wilkówka"
+   ]
+  },
+  {
+   "name": "Nowakówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Nowakówka"
+   ]
+  },
+  {
+   "name": "Skupniówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Skupniówka"
+   ]
+  },
+  {
+   "name": "Carchla",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Carchla"
+   ]
+  },
+  {
+   "name": "Drwale",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Drwale"
+   ]
+  },
+  {
+   "name": "Betleje",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Betleje"
+   ]
+  },
+  {
+   "name": "Zajdy",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Zajdy"
+   ]
+  },
+  {
+   "name": "Łazy",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Łazy"
+   ]
+  },
+  {
+   "name": "Za Górą",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Za Górą"
+   ]
+  },
+  {
+   "name": "Grzechynia",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Polana",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Polana"
+   ]
+  },
+  {
+   "name": "Osiedle Działy",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Działy Makowskie"
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 103,
+     "to": 9999
+    },
+    {
+     "date": "2026-12-30",
+     "from": 103,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-02",
+     "from": 103,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-08",
+     "from": 53,
+     "to": 102
+    },
+    {
+     "date": "2027-01-08",
+     "from": 103,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-11",
+     "from": 103,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-14",
+     "from": 103,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-15",
+     "from": 103,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-18",
+     "from": 3,
+     "to": 27,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 6,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 35,
+     "to": 51,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 36,
+     "to": 78,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 103,
+     "to": 9999
+    }
+   ],
+   "aliases": [
+    "domy przy ul. Wolności"
+   ]
+  },
+  {
+   "name": "Osiedle Pykowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Pykowa"
+   ]
+  },
+  {
+   "name": "Zarąbki Grzechyńskie",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Zarąbki Grzechyńskie"
+   ]
+  },
+  {
+   "name": "Cyganówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Cyganówka"
+   ]
+  },
+  {
+   "name": "Sulkówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Sulkówka"
+   ]
+  },
+  {
+   "name": "Malikówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Malikówka"
+   ]
+  },
+  {
+   "name": "Polakówka Górna",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Polakówka Górna"
+   ]
+  },
+  {
+   "name": "Witkówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Witkówka"
+   ]
+  },
+  {
+   "name": "Tochówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Tochówka"
+   ]
+  },
+  {
+   "name": "Działy",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Działy"
+   ]
+  },
+  {
+   "name": "Białka",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanaszkowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Stanaszkowa"
+   ]
+  },
+  {
+   "name": "Zgudy",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Zgudy"
+   ]
+  },
+  {
+   "name": "Zagrodniki",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Zagrodniki"
+   ]
+  },
+  {
+   "name": "Deje",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Deje"
+   ]
+  },
+  {
+   "name": "Snozy",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Snozy"
+   ]
+  },
+  {
+   "name": "Polana",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Polana"
+   ]
+  },
+  {
+   "name": "Osiedle Za Górą",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Za Górą"
+   ]
+  },
+  {
+   "name": "Osiedle Bryndze",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Bryndze"
+   ]
+  },
+  {
+   "name": "Osiedle Koziany",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Koziany"
+   ]
+  },
+  {
+   "name": "Osiedle Makowska Góra",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Makowska Góra"
+   ]
+  },
+  {
+   "name": "Osiedle Ostrysz",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Ostrysz"
+   ]
+  },
+  {
+   "name": "Osiedle Sołki",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Sołki"
+   ]
+  },
+  {
+   "name": "Osiedle Pyrowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Pyrowa"
+   ]
+  },
+  {
+   "name": "Osiedle Rabowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Rabowa"
+   ]
+  },
+  {
+   "name": "Jurki",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Jurki"
+   ]
+  },
+  {
+   "name": "Sołki",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Sołki"
+   ]
+  },
+  {
+   "name": "Tatarówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Tatarówka"
+   ]
+  },
+  {
+   "name": "Dwór",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Dwór"
+   ]
+  },
+  {
+   "name": "Bałosówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Bałosówka"
+   ]
+  },
+  {
+   "name": "Kowalówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Kowalówka"
+   ]
+  },
+  {
+   "name": "Szczepankówka",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Wodą",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpakówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Szpakówka"
+   ]
+  },
+  {
+   "name": "Głowicówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Głowicówka"
+   ]
+  },
+  {
+   "name": "Zagrody na Kamieńcu",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Zagrody na Kamieńcu"
+   ]
+  },
+  {
+   "name": "Macakówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Macakówka"
+   ]
+  },
+  {
+   "name": "Kudziówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Kudziówka"
+   ]
+  },
+  {
+   "name": "Osiedle Draby",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Draby"
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle na Stoku",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Na Stoku"
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 64,
+     "to": 92,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 47,
+     "to": 87,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 19,
+     "to": 45,
+     "parity": "odd",
+     "except": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 38,
+     "to": 62,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 19,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 2,
+     "to": 36,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jedzinne",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Jedzinne"
+   ]
+  },
+  {
+   "name": "Dudrakowa",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Dudrakowa"
+   ]
+  },
+  {
+   "name": "Za Torami",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Za Torami"
+   ]
+  },
+  {
+   "name": "Osiedle Tysiąclecia",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "14",
+      "12",
+      "13",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "3",
+      "6",
+      "4",
+      "7",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "15"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. Tysiąclecia"
+   ]
+  },
+  {
+   "name": "Grzechyńska",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Joachima Lelewela",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lelewela"
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jasnochowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Jasnochowa"
+   ]
+  },
+  {
+   "name": "Sołtystwo",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Sołtystwo"
+   ]
+  },
+  {
+   "name": "Sałapatkowa",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Sałapatkowa"
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Orkana"
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stary Rynek",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Konopnickiej"
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Prusa"
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żeromskiego"
+   ]
+  },
+  {
+   "name": "Osiedle Pawlicowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Pawlicowa"
+   ]
+  },
+  {
+   "name": "Osiedle Pawlicówka",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Pawlicówka"
+   ]
+  },
+  {
+   "name": "Radwanówka",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Radwanówka"
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żwirki i Wigury"
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Krasickiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krasickiego"
+   ]
+  },
+  {
+   "name": "Piasta",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarnówka",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Czarnówka"
+   ]
+  },
+  {
+   "name": "Zajdówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Zajdówka"
+   ]
+  },
+  {
+   "name": "Wicherkówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Wicherkówka"
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Moniuszki"
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Kasztanowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kasztanowa"
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kopernika"
+   ]
+  },
+  {
+   "name": "Nowe Bloki",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "5",
+      "53",
+      "55"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. Nowe Bloki"
+   ]
+  },
+  {
+   "name": "Gorzałkówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Gorzałkówka"
+   ]
+  },
+  {
+   "name": "Pierogówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Pierogówka"
+   ]
+  },
+  {
+   "name": "Wątrobówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Wątrobówka"
+   ]
+  },
+  {
+   "name": "Barcikowa",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Barcikowa"
+   ]
+  },
+  {
+   "name": "Bogaczowa",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Bogaczowa"
+   ]
+  },
+  {
+   "name": "Czajowa",
+   "locality": "",
+   "city": "Białka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Czajowa"
+   ]
+  },
+  {
+   "name": "Osiedle Czajówka",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Czajowa"
+   ]
+  },
+  {
+   "name": "Osiedle Surletowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Surletowa"
+   ]
+  },
+  {
+   "name": "Zagrody Mędralowe",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Zagrody Mędralowe"
+   ]
+  },
+  {
+   "name": "Mędralówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Mędralówka"
+   ]
+  },
+  {
+   "name": "Polakówka Dolna",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Polakówka Dolna"
+   ]
+  },
+  {
+   "name": "Mikutówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Mikutówka"
+   ]
+  },
+  {
+   "name": "Osiedle Sarnowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Sarnowa"
+   ]
+  },
+  {
+   "name": "Gieraty",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kurdasy",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Jana Paderewskiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paderewskiego"
+   ]
+  },
+  {
+   "name": "Aleja Świerkowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "al. Świerkowa"
+   ]
+  },
+  {
+   "name": "Generała Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pułaskiego"
+   ]
+  },
+  {
+   "name": "Poniatowskiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jazy",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Głowackiego"
+   ]
+  },
+  {
+   "name": "Głowackiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boskówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Boskówka"
+   ]
+  },
+  {
+   "name": "Petkówka",
+   "locality": "",
+   "city": "Grzechynia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Petkówka"
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Orzeszkowej"
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Mędralowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "os. Mędralowa"
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dąbrowskiego"
+   ]
+  },
+  {
+   "name": "Generała Józefa Bema",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bema"
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sienkiewicza"
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Maków Podhalański",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Grzechynia i Białka: plan podaje osiedla (przysiółki) bez numerów domów - wsi przypisano wszystkie jej dni; osiedla podano osobno.",
+  "ul. Wolności w Makowie Dolnym ('domy przy ul. Wolności', 'obok szkoły') - bez numerów; przyjęto numery od 103 wzwyż, wszystkie dni Makowa Dolnego.",
+  "ul. Wolności 8.01 '53a-102' i 19.01 '51-35, 36-78' - częściowo się pokrywają (numery parzyste 54-78).",
+  "os. Działy Makowskie, os. Czajowa (Maków Dolny), os. Pawlicowa - dopasowane do osiedli Działy, Czajówka, Pawlicowa/Pawlicówka.",
+  "os. Tysiąclecia 14 'i domy prywatne' (20.01) - domy prywatne nieokreślone; os. Nowe Bloki i Szczepankówka - brak w danych adresowych."
+ ]
+}

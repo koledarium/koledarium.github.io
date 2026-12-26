@@ -1,0 +1,245 @@
+{
+ "id": "01149",
+ "parish": "Parafia Matki Bożej Wspomożenia Wiernych w Dobczycach",
+ "source": "https://www.parafiadobczyce.pl/ogloszenia-parafialne",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Niezdów",
+   "locality": "",
+   "city": "Niezdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Winiary",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stadnicka",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierszki",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrzynecka",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrzynka",
+   "locality": "",
+   "city": "Skrzynka",
+   "aliases": [
+    "Skrzynka Górna"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Piastowskie",
+   "locality": "",
+   "city": "Dobczyce",
+   "aliases": [
+    "os. Piastowskie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jagiellońskie",
+   "locality": "",
+   "city": "Dobczyce",
+   "aliases": [
+    "os. Jagiellońskie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marwin",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Dobczyce",
+   "aliases": [
+    "Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Dominika",
+   "locality": "",
+   "city": "Dobczyce",
+   "aliases": [
+    "Dominika"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łanowa",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra Jałowcowa",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Dobczyce",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Skrzynka Górna: 30.12 od Krzyża do p. Cieleckich, 2.01 ciąg dalszy – nie wiadomo, które numery wsi Skrzynka",
+  "Winiary i Wierszki – brak adresów w danych",
+  "Opublikowano tylko plan pierwszych dni (do 2.01.2027)"
+ ]
+}

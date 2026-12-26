@@ -1,0 +1,519 @@
+{
+ "id": "01335",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa w Sułkowicach",
+ "source": "https://parafiasulkowice.com/plan-wizyty-duszpasterskiej-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Na Węgry",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "17",
+      "149"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "145",
+      "77"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "67",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarzecze",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "185",
+      "456"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "629"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "348",
+      "258A"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "250",
+      "160"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "156",
+      "112"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "108",
+      "78"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "37",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sucha Góra",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagroda",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "24 Lipca",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "283",
+      "129"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 62
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tysiąclecia",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Granicy",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "140"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "138",
+      "56"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zagumnie",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "70A",
+      "44"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "112",
+      "69"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smereczyńskiego",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zielona",
+   "locality": "",
+   "city": "Sułkowice",
+   "aliases": [
+    "os. Zielona"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "6",
+      "7",
+      "9",
+      "11",
+      "13",
+      "14",
+      "15",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "42",
+      "42a",
+      "44",
+      "80",
+      "92",
+      "126"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ślusarska",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "138"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kapitana Stanisława Stanaszka",
+   "locality": "",
+   "city": "Sułkowice",
+   "aliases": [
+    "kpt. Stanaszka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Oblasek",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ptasznica",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "99",
+      "153"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5",
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "16A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dom Nauczyciela",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Sułkowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice Na Węgry, Partyzantów, Kowalska, Zagumnie, Wyzwolenia, 11 Listopada i Wolności są podzielone na kilka dni według rodzin (od pp. ... do pp. ...); numeracja nie jest ciągła, więc podano tylko numery domów wymienione w planie.",
+  "Partyzantów: 20.01 od pp. Skowronek (22) do końca; Zagumnie: 16.01 od pp. Skorut pozostała część w stronę kościoła; 11 Listopada: 13.01 pozostała część w stronę kościoła; Wolności: 9.01 razem z ul. kpt. Stanaszka od pp. Piątkowskich (17) - zakres domów niepewny.",
+  "Sportowa: 2.01 od początku ulicy do pp. Bochenek (62) - przyjęto nr 1-62.",
+  "Os. Zielona: 7.01 domy od drogi, 8.01 domy od lasu - podział niepewny.",
+  "Szkolna: blok nr 3 - mieszkania 1-30 w dniu 11.01, mieszkania 31 do końca 12.01; domy przy ul. Szkolnej (od pp. Szlachetka do pp. Piechota) 19.01."
+ ]
+}

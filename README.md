@@ -43,8 +43,12 @@ npm test
   reguły: cała ulica, lista numerów albo zakres (z parzystością i wyjątkami).
   Plan ma pierwszeństwo przed granicą parafii z OSM; najpierw sprawdzany
   jest plan parafii adresu, potem plany sąsiednich parafii z tej samej
-  miejscowości. Założenia przy
+  miejscowości. Wpis z polem `city` dotyczy tylko tej miejscowości (wpis
+  bez nazwy ulicy obejmuje całą miejscowość). Założenia przy
   przepisywaniu są w polu `uncertain` każdego planu.
+- `tools/fetch_pages.py` – pobiera strony parafii (wraz z podstronami
+  i plikami PDF lub obrazkami o kolędzie) do lokalnego katalogu i wycina
+  z nich fragmenty o kolędzie, żeby plany przepisywać z kopii lokalnej.
 
 Adresy na liście podpowiedzi mają postać „ulica numer, dzielnica, Kraków”,
 a poza Krakowem „ulica numer, przysiółek, wieś”. Miejscowości o tej samej

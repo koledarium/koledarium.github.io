@@ -1,0 +1,522 @@
+{
+ "id": "09939",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa w Żarnówce",
+ "source": "https://parafiazarnowka.pl/index.php/2026/12/20/plan-odwiedzin-duszpasterskich-koledy-2/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Potoki",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klimale Górne",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kutkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bochenkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Matyje Górne",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Matyje Dolne",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pankówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Woldanówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Polańskich",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Nieckuli",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pęczkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawale",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grapa",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nędzówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcyniówka Górna",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcyniówka Dolna",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piętonie",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przysłop",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Lasy",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klimale Dolne",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janiczakówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kulawówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sałapatówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziubkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrzypkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bory",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgi",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sotława",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Woźnówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hanulówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drabówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banasiówka Dolna",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piekarzówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nutówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwaśniówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piąstkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Kopra",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Jończyków",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banasie Górne",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Dyrdów",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "U Pitka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sitarzówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błażyczkowa",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głodówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczurkówka",
+   "locality": "",
+   "city": "Żarnówka",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki wsi Żarnówka bez numerów domów; przysiółków nie da się przypisać do numerów adresowych wsi.",
+  "\"Matyje Górne, Dolne\" rozpisano jako Matyje Górne i Matyje Dolne."
+ ]
+}

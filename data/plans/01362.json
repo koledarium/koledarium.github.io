@@ -1,0 +1,143 @@
+{
+ "id": "01362",
+ "parish": "Parafia Świętego Jana Kantego w Stryszowie",
+ "source": "https://parafiastryszow.pl/wp-content/uploads/2026/12/Wizyta-duszpasterska-2026-2027-A3.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-02-08"
+ },
+ "streets": [
+  {
+   "name": "Stryszów",
+   "locality": "",
+   "city": "Stryszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    },
+    {
+     "date": "2027-01-27",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    },
+    {
+     "date": "2027-02-03",
+     "whole": true
+    },
+    {
+     "date": "2027-02-04",
+     "whole": true
+    },
+    {
+     "date": "2027-02-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrówka",
+   "locality": "",
+   "city": "Dąbrówka",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 164
+    },
+    {
+     "date": "2027-01-21",
+     "from": 160,
+     "to": 999
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    },
+    {
+     "date": "2027-02-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podchełm",
+   "locality": "",
+   "city": "Stryszów",
+   "aliases": [
+    "Chełm"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i rodziny, bez numerów domów; dla Stryszowa wpisano wszystkie terminy wizyt w przysiółkach: Wielkie Pole 29.12, Bugaj 30.12, Kocioł/Rzyczki/Dział 04.01, Zadział/Pawlikówka/Rdzawki 05.01, Potoczek 07–08.01, Wajdówka 11.01 i 15.01, Ostałowa 12–13.01, Ligoczyzna I i Ogrody 14.01, od Zakrzowa do kościoła 18–19.01, Zalas i Chełm 25.01, Centrum 27–28.01, od Krzyżówki 29.01 i 03.02, Ligoczyzna II/nad Kółkiem/za Browarem 04.02, Zalipie/Parie/Kamieniec/Krajka 08.02.",
+  "Dąbrówka: 20.01 do nr 164, 21.01 od nr 160 (zakresy numerów orientacyjne), dalsze części 26.01 i 01.02.",
+  "Termin Potoczek cz. 2 w planie opisany jako „piątek – 8 styczeń 2026”; przyjęto 08.01.2027."
+ ]
+}

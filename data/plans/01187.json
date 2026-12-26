@@ -1,0 +1,561 @@
+{
+ "id": "01187",
+ "parish": "Parafia Świętego Marcina w Krzeszowicach",
+ "source": "https://marcinkrzeszowice.pl/koleda-wizyta-duszpasterska-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-28"
+ },
+ "streets": [
+  {
+   "name": "Czatkowice Dolne",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa Wieś",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Władysława Bandurskiego",
+   "locality": "",
+   "city": "Krzeszowice",
+   "aliases": [
+    "Bandurskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miękińska",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Czycza",
+   "locality": "",
+   "city": "Krzeszowice",
+   "aliases": [
+    "Czycza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyganka",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 2,
+     "to": 6,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 39,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Krzeszowice",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "5",
+      "26",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "26",
+      "28"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "T. Kościuszki",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 83
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów Polskich",
+   "locality": "",
+   "city": "Krzeszowice",
+   "aliases": [
+    "Legionów"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwoździec",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Chłopickiego",
+   "locality": "",
+   "city": "Krzeszowice",
+   "aliases": [
+    "Chłopickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gminna",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Krzeszowice",
+   "aliases": [
+    "Daszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wyki",
+   "locality": "",
+   "city": "Krzeszowice",
+   "aliases": [
+    "Wyki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "K. Wyki",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Apteczna",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "1",
+      "4",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "4",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "6",
+      "8",
+      "11",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "10",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Krzeszowice",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "10",
+      "12",
+      "15",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "21",
+      "23",
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "31",
+      "33"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Leśna (31.12, Gwoździec): w planie „od Sztolni nr-y parzyste do 6 i nieparzyste do 39” - przyjęto parzyste 2–6 i nieparzyste 1–39.",
+  "Krakowska (5.01): „od 83 do Rynku” - przyjęto numery 1–83.",
+  "Kościuszki 5.01: cała ulica bez nr 5, 26 i 28 oraz nr 66, 68, 70; nr 5 - 8.01, nr 26 i 28 - 16.01.",
+  "Grunwaldzka: 2.01 od ul. Parkowej do VI bocznej i od ul. Miękińskiej do bocznej XIV; 4.01 od plebanii wzdłuż rzeki, boczne VII–XIIIa - podział numerów nieznany.",
+  "Legionów Polskich (7.01): tylko część ulicy. Gwoździec od mostku (nr 17) - 7.01.",
+  "Bandurskiego: 29.12 oraz 11.01 (nowe osiedle) - numery osiedla nieznane.",
+  "Plan może ulec zmianie."
+ ]
+}

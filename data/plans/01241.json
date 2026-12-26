@@ -1,0 +1,102 @@
+{
+ "id": "01241",
+ "parish": "Parafia Świętego Wojciecha Biskupa Męczennika w Osieczanach",
+ "source": "https://parafiaosieczany.pl/wizyta-duszpasterska/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Domy Nad Jeziorem, Zalas, Brzyski, Ratanica",
+   "locality": "",
+   "city": "Droginia",
+   "aliases": [
+    "Nad Jeziorem",
+    "Zalas",
+    "Brzyski",
+    "Ratanica"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tulej",
+   "locality": "",
+   "city": "Droginia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Buliną",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Od Zarabia",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centrum Wschód",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banowice Wschodnie I",
+   "locality": "",
+   "city": "Droginia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centrum Zachód",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rejony kolędowe są opisane nazwiskami rodzin (od P. ... do P. ...) i mapą rejonów parafii, bez numerów domów - nie przypisano numerów.",
+  "28.12 Droginia (Nad Jeziorem, Zalas, Brzyski, Ratanica): od P. Genowefy Banaś do P. Batko.",
+  "29.12 Osieczany: Pod Buliną - od domów nad cmentarzem w stronę Buliny; Od Zarabia - od P. Dąbrowskich do P. Janus; Centrum Wschód - od P. Nosal do P. Jaśkowiec. Leśne Miasteczko - na zgłoszenie.",
+  "30.12: Banowice Wschodnie I (Droginia) - od P. Urbanik, domy po jednej stronie do remizy; Centrum Zachód (Osieczany) - od P. Łetocha, domy po jednej stronie drogi do P. Klubów.",
+  "Dalsze dni kolędy będą podawane w kolejnych ogłoszeniach."
+ ]
+}

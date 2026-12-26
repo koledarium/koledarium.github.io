@@ -1,0 +1,242 @@
+{
+ "id": "01206",
+ "parish": "Parafia Matki Bożej Częstochowskiej w Kojszówce-Wieprzcu",
+ "source": "https://kojszowkawieprzec.com.pl/4-niedziela-adwentu/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Wieprzec",
+   "locality": "",
+   "city": "Wieprzec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kojszówka",
+   "locality": "",
+   "city": "Kojszówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabconiowa",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Jabconiowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ocieczkowa",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Ocieczkowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyrobkowa",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Wyrobkowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Pod Grapą"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna Adamowa",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Górna Adamowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lizakowa",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Lizakowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna Adamowa",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Dolna Adamowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jackowa",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Jackowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kaniasty",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Kaniasty"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Chłapkiem",
+   "locality": "",
+   "city": "Wieprzec",
+   "aliases": [
+    "os. Pod Chłapkiem"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wawrzylakowa",
+   "locality": "",
+   "city": "Kojszówka",
+   "aliases": [
+    "os. Wawrzylakowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górne Syce",
+   "locality": "",
+   "city": "Kojszówka",
+   "aliases": [
+    "os. Górne Syce"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górne Zagrody",
+   "locality": "",
+   "city": "Kojszówka",
+   "aliases": [
+    "os. Górne Zagrody"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolne Zagrody",
+   "locality": "",
+   "city": "Kojszówka",
+   "aliases": [
+    "os. Dolne Zagrody"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje osiedla (przysiółki) bez numerów domów - wsi przypisano wszystkie jej dni; osiedla podano osobno.",
+  "Opublikowano tylko pierwsze dni kolędy (do 2.01); dalsze terminy w kolejnych ogłoszeniach - Kojszówka tylko częściowo."
+ ]
+}

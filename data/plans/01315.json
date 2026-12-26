@@ -1,0 +1,74 @@
+{
+ "id": "01315",
+ "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Woli Radziszowskiej",
+ "source": "https://parafiawolaradziszowska.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Kapelanka",
+   "locality": "",
+   "city": "Wola Radziszowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podchybie",
+   "locality": "",
+   "city": "Wola Radziszowska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Od Podchybia"
+   ]
+  },
+  {
+   "name": "Ostra Góra",
+   "locality": "",
+   "city": "Wola Radziszowska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chorzyny",
+   "locality": "",
+   "city": "Wola Radziszowska",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawiski",
+   "locality": "",
+   "city": "Wola Radziszowska",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "29.12 'Od Podchybia' – przysiółek bez odpowiednika w nazwach ulic, zakres domów nieznany",
+  "Plan ogłoszony tylko na 28-31.12.2026"
+ ]
+}

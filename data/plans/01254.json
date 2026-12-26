@@ -1,0 +1,361 @@
+{
+ "id": "01254",
+ "parish": "Parafia Przenajświętszej Trójcy w Łopusznej",
+ "source": "http://www.parafialopuszna.pl/koleda.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-20"
+ },
+ "streets": [
+  {
+   "name": "Zarębek Wyżni",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarębek Średni",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Średni Zarębek",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "Zarębek Średni"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarębek Niżni",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyrla",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała Góra",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podhalańska",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Gorczańska",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Tadeusza Kozaka",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "ks. Kozaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kazimierza",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Górą",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabka",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Łojasa",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "Łojasa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Przerwy-Tetmajera",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "Tetmajera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 52
+    },
+    {
+     "date": "2027-01-20",
+     "from": 52,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Profesora Józefa Tischnera",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "Ks. Tischnera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Seweryna Goszczyńskiego",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "Goszczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Łopuszna",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Łopuszna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Gorczańska: 4.01 nieparzyste, 11.01 parzyste (od góry), 19.01 odcinek od Podhalańskiej do plebanii - numery tego odcinka nieznane.",
+  "Ul. Podhalańska parzyste 12.01 - od Ostrowska.",
+  "Ul. Słoneczna: 13.01 od wyższych numerów do kapliczki, 14.01 od kapliczki w prawo - numery podziału nieznane.",
+  "Ul. Tetmajera: 15.01 od Podhalańskiej do plebanii, 18.01 od Podhalańskiej w górę do nr 52, 20.01 od nr 52 w górę - podział numerów przybliżony.",
+  "Ul. Bielska 20.01 od góry.",
+  "W planie data 18 I zapisana jako 2026 - przyjęto 18.01.2027 (poniedziałek)."
+ ]
+}

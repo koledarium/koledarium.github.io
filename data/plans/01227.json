@@ -1,0 +1,357 @@
+{
+ "id": "01227",
+ "parish": "Parafia Matki Bożej Królowej Polski w Łętowem",
+ "source": "https://letowe.saletyni.pl/plan-wizyty-duszpasterskiej/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Klimki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Snozy",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paliwody",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagronie",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgronie",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młaka",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Folwark",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Derczaki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równie",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzystki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antosze",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drewniakówka",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wójciaki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adamy",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowaki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Danaje",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cierpiele",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łącki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pajdy",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuczaje",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niedojady",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michory",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prośki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuligi",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zięby",
+   "locality": "",
+   "city": "Zięby",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trybusy",
+   "locality": "",
+   "city": "Trybusy",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węglarze",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wydry",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Palace",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bulaki",
+   "locality": "",
+   "city": "Łętowe",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki Łętowego bez numerów domów; większości przysiółków nie da się przypisać do numerów adresowych.",
+  "Opublikowano plan na 28-31.12.2026; dalsze terminy zostaną ogłoszone później."
+ ]
+}

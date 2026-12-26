@@ -1,0 +1,454 @@
+{
+ "id": "01286",
+ "parish": "Parafia Świętego Stanisława Biskupa Męczennika w Krzczonowie",
+ "source": "https://www.krzczonow.katolicki.eu/index.php/aktualnosci/639-koleda-2026-27.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Zawadka",
+   "locality": "",
+   "city": "Zawadka (gm. Tokarnia)",
+   "aliases": [
+    "Zawadka cz. 1",
+    "Zawadka cz. 2"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzczonów",
+   "locality": "",
+   "city": "Krzczonów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworzyny",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Jaworzyny"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rusnaki",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Rusnaki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyrla",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Cyrla"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśni",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Leśni"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ostoje",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Ostoje"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Proszki",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Proszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziejce",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Dziejce"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Proszkowce",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Proszkowce"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grygi",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Grygi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bryle",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Bryle"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Korzenie",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Korzenie"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pachury",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Pachury"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sabały",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Sabały"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawliki",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Pawliki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Raki",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Raki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jamrozy",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Jamrozy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pierony",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Pierony"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hanuszki",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Hanuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Zagrody"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morgi",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Morgi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gracze",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Gracze"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tajsy",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Tajsy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wróble",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Wróble"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wójtowce",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Wójtowce"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spyrki",
+   "locality": "",
+   "city": "Krzczonów",
+   "aliases": [
+    "rola Spyrki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje role (przysiółki) bez numerów domów - wsi Krzczonów przypisano wszystkie dni kolędy, a każdej roli jej dzień.",
+  "Zawadka odwiedzana w dwóch częściach (28.12 cz. I, 29.12 cz. II) - podział na domy nieznany.",
+  "Jaworzyny (28.12) przypisano do Krzczonowa - położenie roli niepewne.",
+  "W planie '3.12, czw. Dziejce' - wg ogłoszeń chodzi o 31.12."
+ ]
+}

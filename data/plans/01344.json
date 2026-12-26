@@ -1,0 +1,880 @@
+{
+ "id": "01344",
+ "parish": "Parafia Niepokalanego Serca Najświętszej Maryi Panny w Trzebini",
+ "source": "https://www.parafiatrzebinia-siersza.pl/wp-content/uploads/2026/12/Koleda-26.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-02-02"
+ },
+ "streets": [
+  {
+   "name": "Stanisława Stojałowskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "ks. Stojałowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stojałowskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podmokła",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Studzienna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płocka",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podleska",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olkuska",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Solskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edwarda Dembowskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Dembowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dembowskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szybowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Maszyna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciężkowicka",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zwycięstwa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Romockich",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łukowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Odkrywkowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "22 Stycznia 1863 roku",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "22 Stycznia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dyrekcyjna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gościnna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczakowska",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chrzanowska",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśniczówka",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trętowiec",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Króla Jana III Sobieskiego",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podwale",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Góry Luszowskie",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piła Myślachowicka",
+   "locality": "",
+   "city": "Myślachowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Gaj",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "os. Gaj"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "42"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "26",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "33",
+      "34"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "35",
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "28",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "numbers": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "numbers": [
+      "30",
+      "31",
+      "32"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Energetyków",
+   "locality": "",
+   "city": "Trzebinia",
+   "aliases": [
+    "os. Energetyków"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "33",
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "36",
+      "40",
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "31",
+      "41"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Trzebinia",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "97"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "93",
+      "95A",
+      "97A"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Robotnicza odwiedzana 28.12 (Góry Luszowskie), 9.01 i 15.01 (od p. Flądro) - podział nieznany, nie przypisano.",
+  "Ul. Jana Pawła II: 31.12 (domki koło kościoła) i 7.01 (Huta, od cmentarza) - podział nieznany, nie przypisano.",
+  "Ul. Grunwaldzka: domki koło kościoła 31.12 oraz odcinek od ul. Chrzanowskiej do LO 21.01 - bez numerów; przypisano tylko bloki 97 (23.01) oraz 93, 95A i 97A (27.01).",
+  "Piła Myślachowicka 16.01 - razem z niskimi domkami (bez wskazania ulic). Leśniczówka i Trętowiec (20.01) - brak adresów."
+ ]
+}

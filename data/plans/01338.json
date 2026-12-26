@@ -1,0 +1,500 @@
+{
+ "id": "01338",
+ "parish": "Parafia Świętego Józefa Robotnika w Młoszowej",
+ "source": "http://www.parafiamloszowa.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-26"
+ },
+ "streets": [
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 160,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 125,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 162,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 127,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Dulowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Przy Grobli",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Piła Kościelecka",
+   "aliases": [
+    "Piła Młoszowska"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Piła Kościelecka",
+   "aliases": [
+    "Piła Młoszowska"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnoliowa",
+   "locality": "",
+   "city": "Piła Kościelecka",
+   "aliases": [
+    "Piła Młoszowska"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Szembeka",
+   "locality": "",
+   "city": "Młoszowa",
+   "aliases": [
+    "Szembeka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 37,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 56,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 54,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Szembeka",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 37,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 56,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 54,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Przy Skarpie",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąsiedzka",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Górę",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ugorek",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra Bartoska",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śliska",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuźnicza",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Torze",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Do Krzyża",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawia",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krawcówka",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacery",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pierwsza",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bożniowa",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karniowicka",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzebińska",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślepa",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaułek",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Piaskach",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzecia",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "from": 27,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 36,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-26",
+     "from": 1,
+     "to": 25,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-26",
+     "from": 2,
+     "to": 34,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Młoszowa",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Krakowska: 28.12 parzyste od Trzebini do ul. Św. Józefa Robotnika (przyjęto do nr 160), 30.12 parzyste od Dulowej do pani L. Gędoś; nieparzyste 29.12 od Trzebini, 2.01 od Dulowej do pp. Szczepanek-Bednarczyk - granicę przyjęto w okolicy kościoła (nr 125/127), niepewna.",
+  "Szembeka (4.01 od lasu do torów, 5.01 od torów) i Trzecia (25.01 od lasu do torów, 26.01 od torów) - podział przy torach przyjęto wg położenia domów, niepewny.",
+  "Florkiewicza odwiedzana 7.01 (parzyste od pp. Siwek do pp. Wentrys), 8.01 (od pp. Ślusarczyk), 9.01 (nieparzyste od pani Zagórskiej do pp. Kotyza), 11.01 (od pp. Pytlik do pp. Saczka-Bałuszek) i 12.01 (od pp. Hudzik do pp. Bury) - plan nie podaje numerów domów, nie przypisano.",
+  "Piła Młoszowska (31.12) - przypisano ulice Jaśminową, Kalinową i Magnoliową."
+ ]
+}

@@ -1,0 +1,1122 @@
+{
+ "id": "01119",
+ "parish": "Parafia Świętego Mikołaja w Chrzanowie",
+ "source": "https://mikolajchrzanow.pl/aktualnosc/wizyta-duszpasterska-w-naszej-parafii/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-29"
+ },
+ "streets": [
+  {
+   "name": "Aleja Henryka",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "52a"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Sądowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "29 Listopada",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "29-listopada"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "28a",
+      "28b",
+      "28c",
+      "23"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 9999,
+     "parity": "even",
+     "except": [
+      "28a",
+      "28A",
+      "28b",
+      "28B",
+      "28c",
+      "28C"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd",
+     "except": [
+      "23",
+      "25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Henryka Jordana",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Jordana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kroczymiech",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1a",
+      "3",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "1",
+      "1a",
+      "1A",
+      "3",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Oświęcimska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 4,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-17",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kadłubek",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "24a"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "30d",
+      "30e",
+      "24b"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "22",
+      "22a"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "24a",
+      "24A",
+      "24b",
+      "24B",
+      "30d",
+      "30D",
+      "30e",
+      "30E",
+      "22",
+      "22a",
+      "22A",
+      "30",
+      "30a",
+      "30A",
+      "30b",
+      "30B",
+      "30c",
+      "30C"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "30",
+      "30a"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "30b",
+      "30c"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cypriana Kamila Norwida",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Norwida"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Orzeszkowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Melchiora Wańkowicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Wańkowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janiny Porazińskiej",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Porazińskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sienna",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Przybosia",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Przybosia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kornela Makuszyńskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Makuszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4",
+      "4a",
+      "4b"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "4c",
+      "4d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Śląska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Huta",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobczycka",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Robotnicze",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Winna",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berka Joselewicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętokrzyska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-24",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jarosława Dąbrowskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Dąbrowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Jana Paderewskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Paderewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Brzechwy",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Brzechwy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Ferdynanda Focha",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Focha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 1,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "11",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garncarska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podwale",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Bartosza Głowackiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sokoła",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Grzybowskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Grzybowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzysztofa Kamila Baczyńskiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Baczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarosława Iwaszkiewicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Iwaszkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Krasickiego",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Krasickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kopanina",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podleśna",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łowiecka",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbożowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balińska",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Teofila Lenartowicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Lenartowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Chrzanów",
+   "aliases": [
+    "Kasprowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Chrzanów",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki wielomieszkaniowe odwiedzane w dwóch dniach (Sądowa 1, Jordana 8, Oświęcimska 2) – podano oba terminy; podział wg numerów mieszkań.",
+  "Kroczymiech: 29.12 domy prywatne od lasu do leśniczówki, 30.12 bloki A–G – podano oba terminy dla całej ulicy.",
+  "Oświęcimska nieparzyste: 2.01 od lasu, 17.01 od ronda – granica nieznana, podano oba terminy.",
+  "Śląska: 8.01 nieparzyste od ronda, 11.01 parzyste od ronda, 14.01 od pl. Tysiąclecia do ronda i blok 15 – granica nieznana, podano wszystkie terminy.",
+  "Kadłubek: 13.01 domy prywatne – przypisano wszystkie numery poza wymienionymi blokami.",
+  "Wojska Polskiego 11.01: domy prywatne oraz bloki 12, 23, 25; Jordana 16.01: nr 12 i domy prywatne."
+ ]
+}

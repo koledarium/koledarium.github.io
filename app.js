@@ -100,6 +100,11 @@ field.addEventListener('keydown', (e) => {
 
 // --- result dialog ---
 
+const MAX_LISTED_DATES = 3;
+const RANGE_TEXTS = {
+  past: 'Kolęda w Twojej okolicy już się odbyła, w dniach',
+  upcoming: 'Kolęda w Twojej okolicy odbędzie się w dniach',
+};
 const DATE_TEXTS = {
   past: 'Twoja wizyta duszpasterska już odbyła się w dniu',
   today: 'Wizyta duszpasterska odbywa się dzisiaj',
@@ -107,7 +112,7 @@ const DATE_TEXTS = {
 };
 
 const MESSAGES = {
-  none: 'Brak danych dla podanego adresu',
+  none: 'Brak danych dla podanego adresu. Baza obejmuje obecnie tylko parafie Archidiecezji Krakowskiej.',
   no_website: 'Nie znaleziono strony internetowej Twojej parafii',
   no_visit_info: 'Na stronie internetowej Twojej parafii nie znaleziono danych o wizycie duszpasterskiej',
   no_plan: 'Na stronie internetowej Twojej parafii nie opublikowano jeszcze planu wizyty duszpasterskiej dla Twojego adresu',
@@ -128,7 +133,13 @@ function show(result) {
   source.replaceChildren();
   resultAddress.textContent = result.address ? label(result.address.street, result.address.nr) : '';
 
-  if (result.kind === 'dates') {
+  if (result.kind === 'dates' && result.dates.length > MAX_LISTED_DATES) {
+    const first = result.dates[0], last = result.dates.at(-1);
+    const state = last < today ? 'past' : 'upcoming';
+    const block = element('div', '', `visit ${state}`);
+    block.append(element('p', RANGE_TEXTS[state], 'text'), element('p', `${formatDate(first)} – ${formatDate(last)}`, 'date'));
+    message.append(block, element('p', `Plan parafii podaje dla tej okolicy ${result.dates.length} dni bez podziału na numery domów. Dokładny dzień znajdziesz w planie parafii.`, 'note'));
+  } else if (result.kind === 'dates') {
     for (const d of result.dates) {
       const state = dateState(d, today);
       const block = element('div', '', `visit ${state}`);

@@ -1,0 +1,1318 @@
+{
+ "id": "01228",
+ "parish": "Parafia Świętego Michała Archanioła w Mszanie Dolnej",
+ "source": "https://www.mszanasanktuarium.pl/aktualnosci/plan-koledy.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Wróble",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawlaki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sutory Górne",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baniki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuczaje",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Toboły",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąpki",
+   "locality": "",
+   "city": "Sąpki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudziki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drobole",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Knapczyki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tworki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ligasy",
+   "locality": "",
+   "city": "Ligasy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Palkije",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karkulki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sutory Dolne",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciemniaki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gobory",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bulaki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Farganusy",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myszoglądy",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siemieniówka",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podłazie",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fornale",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chorągwiccy",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niedośpiały",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stachury",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojtyczki",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziedziny",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ząski",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wsoły",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łostówka",
+   "locality": "",
+   "city": "Łostówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarny Dział",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majdówka",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śmieszki",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mrózki",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jamrozy",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wonioły",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałki",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bodziochy",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krystusy",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bieńki",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rataje",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilczaki",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aksamity",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Machaje",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janasy",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łabuzy",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słomka",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziedziny",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polaki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janie Wyżne",
+   "locality": "",
+   "city": "Janie Wyżne",
+   "aliases": [
+    "Janie"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romasy",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kraski",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majerany",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malce",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagórki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Sołtysy",
+   "aliases": [
+    "os. Sołtysy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kępy",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzystki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żyły",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węglarze Dolne",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fijasy",
+   "locality": "",
+   "city": "Fijasy",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Capki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antosze",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wcisły",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fligi",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Steczki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudziki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węglarze Górne",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sawiny",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielaki",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krupy",
+   "locality": "",
+   "city": "Mszana Górna",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spadochroniarzy",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 66,
+     "to": 999
+    },
+    {
+     "date": "2027-01-20",
+     "from": 46,
+     "to": 65
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Orzeszkowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Asnyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "9a",
+      "9A",
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "7",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "7",
+      "9a",
+      "9A",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Marka",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Marka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Orkana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pańskie",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "na Pańskim"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Stachury \"Adama\"",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Stachury"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Krasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sebastiana Flizaka",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Flizaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franka Rakoczego",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Rakoczego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smrekowa",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maksymiliana Marii Kolbego",
+   "locality": "",
+   "city": "Mszana Dolna",
+   "aliases": [
+    "Kolbego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Łostówka, Słomka i część Mszany Górnej odwiedzane wg osiedli (przysiółków) bez numerów domów - dla całej Łostówki i ul. Słomka podano wszystkie terminy osiedli.",
+  "Spadochroniarzy: 19.01 od strony Kasinki do nr 66a, 20.01 do nr 46a, 21.01 od nr 42 w stronę kościoła i domy nad stadionem - granice przybliżone.",
+  "Orkana (29-31.12), Leśna (16, 18, 22.01) i 'na Pańskim' (4, 5, 11.01) - odcinki opisane nazwiskami, podano wszystkie terminy.",
+  "Łostówka 14.01: os. Wsoły, ul. Zielona i Topolowa - przypisano ulice w Mszanie Dolnej.",
+  "Starowiejska 30.01 'domy przy ul. Starowiejskiej' - przyjęto pozostałe numery; 'Apartamenty Centrum' bez adresu."
+ ]
+}

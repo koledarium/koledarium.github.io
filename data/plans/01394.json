@@ -1,0 +1,289 @@
+{
+ "id": "01394",
+ "parish": "Parafia Świętego Krzyża w Zakopanem",
+ "source": "https://swkrzyz-zakopane.pl/index.php/2026/12/20/plan-wizyty-duszpasterskiej-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Przerwy-Tetmajera",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Tetmajera"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tytusa Chałubińskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Chałubińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 13,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-31",
+     "from": 15,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Struga",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Struga"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mariana Zająca",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Zająca"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zwierzyniecka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pocztowców",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bronisława Czecha",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Czecha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Skocznią",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Pola",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Pola"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Sabały",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Sabały"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Kraszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Tuwima"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Zamoyskiego",
+   "locality": "",
+   "city": "Zakopane",
+   "aliases": [
+    "Zamoyskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Chałubińskiego: 30.12 numery nieparzyste od 1 do bloku 13A (\"do Bristolu\"), 31.12 od 15A do końca; przydział numerów parzystych niejasny.",
+  "Zamoyskiego: 15.01 tylko numery parzyste; numery nieparzyste prawdopodobnie w późniejszym terminie.",
+  "Plan obejmuje terminy do 15.01.2027; dalsze ulice parafii nie zostały jeszcze ogłoszone."
+ ]
+}

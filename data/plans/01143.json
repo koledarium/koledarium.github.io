@@ -1,0 +1,140 @@
+{
+ "id": "01143",
+ "parish": "Parafia Świętego Brata Alberta w Mnikowie",
+ "source": "https://mnikow.diecezja.pl/koleda-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Nad Rzeką",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witolda Pruszkowskiego",
+   "locality": "",
+   "city": "Mników",
+   "aliases": [
+    "W. Pruszkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doliny Mnikowskiej",
+   "locality": "",
+   "city": "Mników",
+   "aliases": [
+    "D. Mnikowskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Blecharskich",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pańska Góra",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Józefa",
+   "locality": "",
+   "city": "Mników",
+   "aliases": [
+    "Św. Józefa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W. Pruszkowskiego: 29.12 od P. Dukały do P. Cichonia, 2.01 dalej do P. Klimkowicz – nie wiadomo, które numery",
+  "Doliny Mnikowskiej 30.12 tylko od P. Dziedzic do P. Jaśkowiec; Pańska Góra do P. Kisiel; Pogodna 2.01 od P. Tarnowskich",
+  "Opublikowano tylko plan pierwszych dni (do 2.01.2027)"
+ ]
+}

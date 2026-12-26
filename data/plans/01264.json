@@ -1,0 +1,121 @@
+{
+ "id": "01264",
+ "parish": "Parafia Znalezienia Krzyża Świętego w Łazanach",
+ "source": "https://parafialazany.pl/5754-2/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-29"
+ },
+ "streets": [
+  {
+   "name": "Łazany",
+   "locality": "",
+   "city": "Łazany",
+   "aliases": [
+    "Łazany rejon I",
+    "Łazany rejon II",
+    "Łazany rejon III"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jawczyce",
+   "locality": "",
+   "city": "Jawczyce",
+   "aliases": [
+    "Jawczyce od lasu",
+    "Jawczyce od Ukrainy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sławkowice",
+   "locality": "",
+   "city": "Sławkowice",
+   "aliases": [
+    "Sławkowice Pd.",
+    "Okrajki Sławkowskie",
+    "Sławkowice Pn."
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niżowa",
+   "locality": "",
+   "city": "Niżowa",
+   "aliases": [
+    "Niżowa od Grzybowej",
+    "Niżowa od Huciska"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zborówek",
+   "locality": "",
+   "city": "Zborówek",
+   "aliases": [
+    "Zborówek wieś",
+    "Zborówek wzdłuż drogi"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje tylko rejony bez numerów domów: Łazany rejon I (11.01), II (18.01), III (29.01); Jawczyce od lasu (5.01), od Ukrainy (20.01); Sławkowice Pd. (8.01), Okrajki Sławkowskie (15.01), Sławkowice Pn. (25.01); Niżowa od Grzybowej (21.01), od Huciska (26.01); Zborówek wieś (29.12), wzdłuż drogi (13.01).",
+  "Przysiółki bez przypisania do wsi w danych adresowych: Brzezowa (28.12), Ignacówka (30.12), Dukla (4.01), Brzegi / Lipnica / Zakręty / Zwały / Makowa (7.01), Surówki (12.01), Wola Podłazańska (14.01), Rzym (19.01), Brotki (22.01), Sosnówki (27.01)."
+ ]
+}

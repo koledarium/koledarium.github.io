@@ -1,0 +1,286 @@
+{
+ "id": "01249",
+ "parish": "Parafia Wszystkich Świętych w Kacwinie",
+ "source": "https://parafiakacwin.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Świętej Anny",
+   "locality": "",
+   "city": "Kacwin",
+   "aliases": [
+    "św. Anny"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 113,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 110,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 132,
+     "to": 270,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "116"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 271,
+     "to": 353,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 213,
+     "to": 267,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 171,
+     "to": 209,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 119,
+     "to": 169,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Świętej Anny",
+   "locality": "",
+   "city": "Niżni Koniec",
+   "aliases": [
+    "św. Anny"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 110,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Kacwin",
+   "aliases": [
+    "św. Jana Pawła II"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 87,
+     "to": 149,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 36,
+     "to": 78,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 9,
+     "to": 85,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 10,
+     "to": 18,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Huba",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowolówka",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spiska",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadwodnia",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jakubia",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majowa",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śnieżna",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Glinik",
+   "locality": "",
+   "city": "Kacwin",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parzystość numerów przy zakresach ul. św. Anny 2.01 i 5.01 oraz ul. Jana Pawła II 4.01 i 9.01 przyjęta według kierunku podanego w planie.",
+  "Ul. św. Anny parzyste 112-130 (poza nr 116) i ul. Jana Pawła II 20-34 oraz powyżej 149 - brak w opublikowanym planie.",
+  "Jeśli w danym dniu wypadnie pogrzeb, kolęda zostanie przerwana i kontynuowana po pogrzebie."
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "01386",
+ "parish": "Parafia Matki Bożej Częstochowskiej w Sierczy",
+ "source": "https://parafiasiercza.pl/wp-content/uploads/2026/12/plan_koledy_2026_2027.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Grabówki",
+   "locality": "",
+   "city": "Grabówki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siercza",
+   "locality": "",
+   "city": "Siercza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony (Brzeziny, Chalakówka, Klasno, Kolonia Sierczańska, Wolica 1-3, Przetakówka) i trasy od rodziny do rodziny, bez numerów domów; dla Sierczy podano wszystkie dni kolędy.",
+  "Grabówki: w planie trasa \"od p. Cholewa w kierunku Krzyszkowic\" 29.12; przypisano całą wieś w granicach parafii."
+ ]
+}

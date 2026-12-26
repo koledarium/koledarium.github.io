@@ -1,0 +1,1274 @@
+{
+ "id": "01364",
+ "parish": "Parafia Świętego Piotra Apostoła w Wadowicach",
+ "source": "http://swpiotrwadowice.pl/index.php/ogloszenia/832-wizyta-duszpasterska-2026-2027",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-02-02"
+ },
+ "streets": [
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "501",
+      "485",
+      "497",
+      "465",
+      "455",
+      "447",
+      "363",
+      "359",
+      "357",
+      "385",
+      "355",
+      "391",
+      "351",
+      "397",
+      "347"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "64"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "501",
+      "485",
+      "497",
+      "465",
+      "455",
+      "447",
+      "363",
+      "359",
+      "357",
+      "385",
+      "355",
+      "391",
+      "351",
+      "397",
+      "347",
+      "64"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "501",
+      "485",
+      "497",
+      "465",
+      "455",
+      "447",
+      "363",
+      "359",
+      "357",
+      "385",
+      "355",
+      "391",
+      "351",
+      "397",
+      "347",
+      "64"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "501",
+      "485",
+      "497",
+      "465",
+      "455",
+      "447",
+      "363",
+      "359",
+      "357",
+      "385",
+      "355",
+      "391",
+      "351",
+      "397",
+      "347",
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Iglasta",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszczelarzy",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karmelowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pigwowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Łysą Górą",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cynamonowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Imbirowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malownicza",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana Nepomucena",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "aliases": [
+    "Jana Nepomucena"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Znajomych",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Zawadka (gm. Wadowice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wadowicka",
+   "locality": "",
+   "city": "Gorzeń Górny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czartak",
+   "locality": "",
+   "city": "Gorzeń Górny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Gorzeń Górny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Iłowcem",
+   "locality": "",
+   "city": "Gorzeń Górny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cedrowa",
+   "locality": "",
+   "city": "Gorzeń Górny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krajobrazowa",
+   "locality": "",
+   "city": "Gorzeń Górny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnoliowa",
+   "locality": "",
+   "city": "Gorzeń Górny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Gorzeń Dolny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Gorzeń Dolny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworkowa",
+   "locality": "",
+   "city": "Gorzeń Dolny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dzwonek",
+   "locality": "",
+   "city": "Gorzeń Dolny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "46a"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Gorzeń Dolny",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Mikołaja Kopernika",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "os. Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "9",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1A"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "10a",
+      "10b",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "14",
+      "7",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "8",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "6a",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "5a",
+      "7a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Pod Skarpą",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Pod Skarpą"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "21",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "8",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "6",
+      "22",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "7",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "9",
+      "5",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "24",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "28",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "numbers": [
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Niwy",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "2c",
+      "2A"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "2B",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "1a",
+      "3",
+      "4",
+      "4a",
+      "5",
+      "5a",
+      "5b",
+      "6",
+      "7",
+      "7a",
+      "7b",
+      "9",
+      "21",
+      "26",
+      "28",
+      "29",
+      "29A",
+      "29B",
+      "31",
+      "31A",
+      "31B",
+      "33",
+      "35",
+      "36",
+      "37",
+      "38",
+      "38a",
+      "39",
+      "40",
+      "40a",
+      "41",
+      "42",
+      "43",
+      "44",
+      "44a",
+      "45",
+      "45A",
+      "45B",
+      "46",
+      "46A",
+      "47",
+      "47A",
+      "48",
+      "48A",
+      "49",
+      "50",
+      "51",
+      "55",
+      "60",
+      "61",
+      "62",
+      "64",
+      "66",
+      "68",
+      "68A",
+      "70",
+      "72",
+      "74",
+      "76",
+      "78",
+      "82",
+      "84"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "42",
+      "44",
+      "46",
+      "52",
+      "54",
+      "56",
+      "68",
+      "70",
+      "70a",
+      "72",
+      "72a",
+      "74",
+      "76",
+      "78",
+      "78A",
+      "82",
+      "90"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "58",
+      "60"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "64",
+      "66"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "62"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Doktora Józefa Putka",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Putka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Matki Bożej Fatimskiej",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Fatimska"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podmiejska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Wolności",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Wolności"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielców",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Energetyków",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Emila Zegadłowicza",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Zegadłowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "39"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Bałysa",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Bałysa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jędrzeja Wowry",
+   "locality": "",
+   "city": "Wadowice",
+   "aliases": [
+    "Wowry"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Groble",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "12 Pułku Piechoty",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gotowizna",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błonie",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Wadowice",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chobot",
+   "locality": "",
+   "city": "Ponikiew",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "ul. Górska (Zawadka): wymienione numery 501–347 wpisano na 28.12; pozostałe domy odwiedzane 28.12, 29.12 lub 30.12 (odcinki od rodziny do rodziny); nr 64 – 30.12.",
+  "ul. Pod Iłowcem odwiedzana 29.12 (część) i 30.12 – bez podziału na numery. „Osiedle Zawadka” (29.12) nie występuje w danych adresowych.",
+  "Bloki wielodniowe (os. Kopernika 1, 4, 7, 8, 9; Lwowska 38) – klatki/mieszkania w różnych dniach. Niwy i Lwowska – domy jednorodzinne: wszystkie numery poza wymienionymi blokami.",
+  "ul. Chobot w Ponikwi (04.01) – według planu parafii."
+ ]
+}

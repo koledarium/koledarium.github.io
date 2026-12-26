@@ -1,0 +1,490 @@
+{
+ "id": "01050",
+ "parish": "Parafia Ducha Świętego w Podstolicach",
+ "source": "https://parafiapodstolice.pl/aktualnosci/lecz-aniol-rzekl-nie-bojcie-sie-koleda-202627,70",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-02-01"
+ },
+ "streets": [
+  {
+   "name": "Podstolice",
+   "locality": "",
+   "city": "Podstolice",
+   "aliases": [
+    "Polanki",
+    "Lasowizna-Szwaby",
+    "Zamłynie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-02-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "Kamieniec",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 75,
+     "to": 9999
+    },
+    {
+     "date": "2027-01-05",
+     "from": 11,
+     "to": 35
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kaliska",
+   "locality": "Zakaliskie",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagaje",
+   "locality": "Podstawek",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagaje",
+   "locality": "Zakaliskie",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "Ochojno Dolne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 13
+    },
+    {
+     "date": "2027-01-02",
+     "from": 21,
+     "to": 39
+    },
+    {
+     "date": "2027-01-04",
+     "from": 40,
+     "to": 98
+    },
+    {
+     "date": "2027-01-07",
+     "from": 99,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Muzyczna",
+   "locality": "Ochojno Górne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potocka",
+   "locality": "Ochojno Górne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Brzegi",
+   "locality": "Ochojno Górne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Staropolska",
+   "locality": "Ochojno Górne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "date": "2027-01-09",
+     "from": 27,
+     "to": 57,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 26,
+     "to": 9999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "Zaprzygonie",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "Zaprzygonie",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mały Kamieniec",
+   "locality": "Ochojno Dolne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "Ochojno Dolne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cosówka",
+   "locality": "",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "Ochojno Dolne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jerzego Popiełuszki",
+   "locality": "Ochojno Dolne",
+   "city": "Ochojno",
+   "aliases": [
+    "Popiełuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bliska",
+   "locality": "Ochojno Dolne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sołecka",
+   "locality": "Ochojno Górne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podegrodzie",
+   "locality": "Dwór",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "Dwór",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiła",
+   "locality": "Ochojno Górne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "Ochojno Górne",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kresowa",
+   "locality": "Dwór",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "Dwór",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Laskowiec",
+   "locality": "Dwór",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogoni Lwów",
+   "locality": "Kamieniec",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "Zaprzygonie",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polańska",
+   "locality": "Zaprzygonie",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "Ochojno",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podhalańska",
+   "locality": "Ochojno",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrówki",
+   "locality": "",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaglonki",
+   "locality": "",
+   "city": "Ochojno",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podstolice odwiedzane w kilku terminach według przysiółków i rodzin (28.12 Polanki, 29.12 od cmentarza od nr 368, 31.12 Lasowizna-Szwaby, 16.01 i 1.02 Zamłynie, 18.01, 21.01, 22.01, 23.01, 1.02 – od rodziny do rodziny); nie da się przypisać numerów – podano wszystkie terminy.",
+  "ul. Lwowska: od nr 75 (29.12), 11–35 prawa strona (5.01), okolice nr 40 (12.01) i od nr 30 lewa strona (14.01) – granice odcinków przybliżone.",
+  "ul. Staropolska: 1–24 (30.12), lewa strona 27–57 (9.01), prawa strona od ul. Na Brzegi do Dworu (11.01) – przyjęto numery parzyste od 26.",
+  "ul. Jagiellońska: „końcówka ulicy” (7.01) przyjęta jako numery od 99."
+ ]
+}

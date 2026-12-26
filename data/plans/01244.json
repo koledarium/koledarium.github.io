@@ -1,0 +1,232 @@
+{
+ "id": "01244",
+ "parish": "Parafia Podwyższenia Krzyża Świętego w Zawadzie",
+ "source": "https://www.zawadaparafia.pl/wizyta-duszpasterska",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Dwór i Zadworze",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Folwark I",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgościniec I",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poręby II",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosy II",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wołówki I",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgościniec II",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Folwark II",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poręby I",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morgi",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wołówki II",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieś",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosy I",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kopań",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzeg",
+   "locality": "",
+   "city": "Zawada (gm. Myślenice)",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i rodziny, bez numerów domów - nie przypisano numerów w Zawadzie.",
+  "Dwór i Zadworze 28.12: do Ziębów.",
+  "Folwark I 29.12: strona prawa.",
+  "Podgościniec I 29.12: strona prawa.",
+  "Poręby II 30.12: od Gołębi do Nowaków.",
+  "Poręby II 31.12: od Nowaków do Marców.",
+  "Wrzosy II 02.01: do Kruczków.",
+  "Folwark I 07.01: strona lewa.",
+  "Podgościniec I 07.01: strona lewa.",
+  "Podgościniec II 08.01: od Drzymalskich.",
+  "Folwark II 09.01: od Motyków do domków za Węgrzynami.",
+  "Folwark II 12.01: od Chlebdów do Drypów.",
+  "Morgi 15.01: od Kusków do T. Siatka.",
+  "Morgi 16.01: od A. Suder do Wiśniowskich.",
+  "Wołówki II 19.01: od Kruków do Chlebdów.",
+  "Wołówki II 21.01: od Brasia do Mrowiec.",
+  "Wieś 22.01: i domki przy Wsi.",
+  "Podgościniec II 23.01: od Szczerboniuków.",
+  "Wrzosy I 26.01: od Szymańskich.",
+  "Dwór i Zadworze 30.01: od Cieleckich.",
+  "Os. Na Wzgórzach - wizyta na zgłoszenie w zakrystii."
+ ]
+}
