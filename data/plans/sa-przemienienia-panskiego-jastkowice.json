@@ -1,0 +1,534 @@
+{
+ "id": "sa-przemienienia-panskiego-jastkowice",
+ "parish": "Parafia pw. Przemienienia Pańskiego (Jastkowice)",
+ "source": "https://parafiajastkowice.pysznica.pl/wizyta-duszpasterska-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Kuziory",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kochany",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowiec",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radeczyna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaonie",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chłopska Wola",
+   "locality": "",
+   "city": "Chłopska Wola",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Moskale",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podleśna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brandwicka",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jerzego Fedorowskiego",
+   "locality": "",
+   "city": "Jastkowice",
+   "aliases": [
+    "Fedorowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Jastkowice",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majdan",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Jastkowice",
+   "aliases": [
+    "Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Jastkowice",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1000-lecia",
+   "locality": "",
+   "city": "Jastkowice",
+   "aliases": [
+    "1000 lecia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Jastkowice",
+   "aliases": [
+    "3-go Maja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Jastkowice",
+   "aliases": [
+    "Prusa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadgórze",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludian",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśne Tarasy",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szewska",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ruda",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "o. Jana",
+   "locality": "",
+   "city": "Jastkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części ulic ('od końca', 'od początku', 'od Pysznicy', 'od Chłopskiej Woli do szkoły', 'od Moskali', 'od lasu'); wpisano całe ulice.",
+  "Armii Krajowej: 04.01 dwie części (od Musikowia do plebanii oraz od Pysznicy do plebanii) - wpisano całą ulicę na 04.01.",
+  "Ulica 'o. Jana' (29.12) nie występuje w danych OSM.",
+  "Wałowa i Polna 02.01 przypisano do Jastkowic (takie same nazwy są w Brandwicy)."
+ ]
+}

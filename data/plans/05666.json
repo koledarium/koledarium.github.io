@@ -1,0 +1,44 @@
+{
+ "id": "05666",
+ "parish": "Parafia pw. św. Piotra i Pawła (Medyka)",
+ "source": "https://medyka.przemyska.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Medyka",
+   "locality": "",
+   "city": "Medyka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "493",
+      "494"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "491",
+      "492"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "495",
+      "496"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan częściowy: podano też kolędę w Chałupkach (28-29.12) i Kukurówce (30.12, od wiaduktu do nr 415) bez zakresów numerów – nie ujęto.",
+  "Numery 491-496 podane jako „Osiedle”."
+ ]
+}

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Build the region data: addresses (OSM) of the Archdiocese of Krakow and of the
-dioceses of Tarnow and Bielsko-Zywiec outside data/krakow.json, split into one
-file per locality.
+"""Build the region data: addresses (OSM) of the Archdiocese of Krakow, of the
+dioceses of Tarnow and Bielsko-Zywiec and of the parishes of the Podkarpackie
+voivodeship (Przemysl, Rzeszow, Sandomierz, Zamosc-Lubaczow) outside
+data/krakow.json, split into one file per locality.
 
 Output:
 - data/places.json: {cities: [[name, file]], streets: [[name, locality, city index,
@@ -18,7 +19,8 @@ Parish of an address:
   data/territory.json: [parish ids, gmina TERYT, locality, street or null, house
   number ranges]. A street rule wins over a locality rule; a street rule with
   ranges only covers the listed numbers. Several ids ("a,b") mean the parish is
-  not known for sure.
+  not known for sure. OSM boundaries of parishes missing from data/parishes.json
+  (e.g. rectorates, parishes outside the covered area) are ignored.
 
 Input: Geofabrik extracts, e.g. https://download.geofabrik.de/europe/poland/malopolskie-latest.osm.pbf
 (malopolskie, slaskie, podkarpackie)
@@ -38,7 +40,8 @@ import shapely
 import shapely.wkb
 
 DIOCESE = "Archidiecezja krakowska"
-TERRITORY_DIOCESES = {"Diecezja tarnowska", "Diecezja bielsko-żywiecka"}
+TERRITORY_DIOCESES = {"Diecezja tarnowska", "Diecezja bielsko-żywiecka", "Archidiecezja przemyska",
+                      "Diecezja rzeszowska", "Diecezja sandomierska", "Diecezja zamojsko-lubaczowska"}
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data")
 PLACE_TYPES = {"city", "town", "village", "hamlet"}
 
@@ -205,6 +208,9 @@ def main():
     # Neighbouring extracts overlap at the borders.
     r.addresses = list(dict.fromkeys((s, p, c, n, round(x, 6), round(y, 6)) for s, p, c, n, x, y in r.addresses))
     territory = Territory(os.path.join(ROOT, "territory.json"))
+    known = set(json.load(open(os.path.join(ROOT, "parishes.json")))["parishes"])
+    r.other_parishes = [(territory.osm_ids.get(pid, pid), g) for pid, g in r.other_parishes
+                        if territory.osm_ids.get(pid, pid) in known]
 
     xs = [a[4] for a in r.addresses]
     ys = [a[5] for a in r.addresses]
@@ -215,8 +221,7 @@ def main():
         parish_of[int(i)].append(r.parishes[j][0])
     other_of = defaultdict(list)
     for i, j in zip(*shapely.STRtree([g for _, g in r.other_parishes]).query(points, predicate="within")):
-        pid = r.other_parishes[j][0]
-        other_of[int(i)].append(territory.osm_ids.get(pid, pid))
+        other_of[int(i)].append(r.other_parishes[j][0])
     gmina_of = {}
     for i, j in zip(*shapely.STRtree([g for _, _, g in r.gminas]).query(points, predicate="within")):
         gmina_of[int(i)] = r.gminas[j]
@@ -277,7 +282,7 @@ def main():
     index = {
         "source": "OpenStreetMap (© OpenStreetMap contributors, ODbL)",
         "osm_date": osm_date,
-        "description": "Addresses of the Archdiocese of Krakow and the dioceses of Tarnow and Bielsko-Zywiec outside krakow.json; house numbers in places/<file>.json",
+        "description": "Addresses of the Archdiocese of Krakow, the dioceses of Tarnow and Bielsko-Zywiec and the Podkarpackie parishes outside krakow.json; house numbers in places/<file>.json",
         "cities": cities,
         "streets": streets,
     }

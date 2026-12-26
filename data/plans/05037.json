@@ -1,0 +1,283 @@
+{
+ "id": "05037",
+ "parish": "Parafia pw. Miłosierdzia Bożego (Jasło)",
+ "source": "https://milosierdziejaslo.pl/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Rafineryjna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5a"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "5D"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5C"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "11a"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "11a"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "5b",
+      "11a"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "4",
+      "4e",
+      "6",
+      "8",
+      "10",
+      "10a",
+      "12",
+      "12a",
+      "14",
+      "15",
+      "16",
+      "18",
+      "20",
+      "24"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 6,
+     "to": 38,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 40,
+     "to": 72,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 25
+    },
+    {
+     "date": "2027-01-12",
+     "from": 27,
+     "to": 47,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Przerwa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "42a",
+      "46A"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "29A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Przerwa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biecka",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letnia",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gądki",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "43",
+      "43a",
+      "45",
+      "47",
+      "49",
+      "51",
+      "51a",
+      "51B",
+      "51c",
+      "53",
+      "55",
+      "55a",
+      "57",
+      "59",
+      "59a",
+      "59b",
+      "61",
+      "65",
+      "67",
+      "69",
+      "71",
+      "71A",
+      "73",
+      "75",
+      "75a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Przerwa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Brzyście: plan podaje rodziny (od p. Źrebiec do p. Woźniak 28.12; od p. Myśliwiec do p. Flaga 2.01; od p. Byczek do p. Jachym 9.01), bez numerów domów - nie przepisano.",
+  "Rafineryjna: wizyty w blokach (numery mieszkań) - przypisano numer bloku; blok 5 odwiedzany 28-30.12 (mieszkania 1-30, 31-60, 61-90), blok 11A 11-13.01 (mieszkania 1-20, 21-40, 41-60).",
+  "Rafineryjna 14.01: domy prywatne od nr 4 - numery wybrane spośród domów (bez bloków).",
+  "Słoneczna: plan nie obejmuje numerów 2-4 ani powyżej 72 (parzyste) i powyżej 47 (nieparzyste)."
+ ]
+}

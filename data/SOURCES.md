@@ -21,7 +21,8 @@
   śląskie, podkarpackie) z 2026-12-24, przetworzone skryptem
   `tools/build_region.py`.
 - Zakres: adresy w granicach dekanatów i parafii Archidiecezji Krakowskiej
-  z OSM oraz adresy parafii diecezji tarnowskiej i bielsko-żywieckiej
+  z OSM oraz adresy parafii diecezji tarnowskiej, bielsko-żywieckiej
+  i województwa podkarpackiego
   (granice z OSM albo `territory.json`), poza adresami Krakowa (miasto
   i gmina), które są w `krakow.json`.
   Adresy z `krakow.json` (Kraków i okoliczne wsie) nie są powtarzane.
@@ -50,6 +51,27 @@
 - Przypisania wsi do najbliższej parafii są niepewne. W miastach z kilkoma
   parafiami bez granic adres dostaje kilka możliwych parafii – jeśli żadna
   nie ma go w planie, strona wymienia je wszystkie.
+- Statusy parafii sprawdzono 26.12.2026 na stronach pobranych skryptem
+  `tools/fetch_pages.py`.
+
+## Województwo podkarpackie – `territory.json`
+
+- Listy parafii: katalogi archidiecezji przemyskiej (przemyska.pl),
+  diecezji rzeszowskiej (diecezja.rzeszow.pl), sandomierskiej
+  (diecezjasandomierska.pl) i zamojsko-lubaczowskiej
+  (diecezja.zamojskolubaczowska.pl), pobrane 26.12.2026 – 750 parafii
+  rzymskokatolickich z terenu województwa: 392 przemyskie, 227 rzeszowskie,
+  98 sandomierskie i 33 zamojsko-lubaczowskie. Parafie diecezji tarnowskiej
+  z tego województwa są opisane wyżej; parafii greckokatolickich nie ujęto.
+- Strony parafii: z katalogów, z OSM, a gdy brakowało obu – znalezione
+  w wyszukiwarce. 204 parafie nie mają znanej strony.
+- Terytorium: granice parafii z OSM (około 410 parafii); poza nimi wieś
+  należy do parafii, która ma w niej siedzibę, a miejscowości przecięte
+  granicami z OSM – do parafii, do której należy większość ich adresów.
+  Pozostałe wsie przypisano do parafii wymieniającej je na swojej stronie
+  albo do najbliższej siedziby parafii; takie przypisania są niepewne.
+- W miastach z kilkoma parafiami bez granic w OSM (np. Stalowa Wola,
+  Jasło, Tarnobrzeg, Łańcut) adres dostaje kilka możliwych parafii.
 - Statusy parafii sprawdzono 26.12.2026 na stronach pobranych skryptem
   `tools/fetch_pages.py`.
 
@@ -108,7 +130,9 @@ Plany 44 parafii przepisano 25.12.2026, a plany kolejnych 155 parafii
 26.12.2026 – razem 200 planów Archidiecezji Krakowskiej (w tym Ruszcza).
 Tego samego dnia przepisano 225 planów diecezji tarnowskiej
 i bielsko-żywieckiej. Część parafii bielsko-żywieckich odwiedza domy już
-w adwencie, od końca listopada – te terminy też są w planach. Źródłem są strony parafii
+w adwencie, od końca listopada – te terminy też są w planach.
+Także 26.12.2026 przepisano 55 planów parafii z województwa
+podkarpackiego. Źródłem są strony parafii
 (tekst, PDF, obrazki), przepisane na reguły ulic i numerów. Gdy plan
 opisuje odcinki słownie („do kapliczki”, „domy prywatne”, części I/II bez
 numerów), numery przyjęto z OSM, a ulica może mieć kilka możliwych dat.

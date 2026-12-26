@@ -1,0 +1,154 @@
+{
+ "id": "05000",
+ "parish": "Parafia pw. św. Stanisława Kostki (Jasionka)",
+ "source": "http://www.parafiajasionka.pl/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Tajęcina",
+   "locality": "",
+   "city": "Tajęcina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 35
+    },
+    {
+     "date": "2026-12-29",
+     "from": 37,
+     "to": 61,
+     "except": [
+      "40",
+      "41",
+      "42",
+      "43"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "36",
+      "40",
+      "41",
+      "42",
+      "43"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 62,
+     "to": 200
+    }
+   ]
+  },
+  {
+   "name": "Jasionka",
+   "locality": "",
+   "city": "Jasionka (gm. Trzebownisko)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 31,
+     "to": 253,
+     "except": [
+      "72",
+      "73",
+      "74"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 254,
+     "to": 295
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "72",
+      "73",
+      "74",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 2,
+     "to": 30,
+     "except": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 802,
+     "to": 955
+    },
+    {
+     "date": "2027-01-11",
+     "from": 767,
+     "to": 801
+    },
+    {
+     "date": "2027-01-12",
+     "from": 749,
+     "to": 761
+    },
+    {
+     "date": "2027-01-13",
+     "from": 684,
+     "to": 746
+    },
+    {
+     "date": "2027-01-14",
+     "from": 618,
+     "to": 679
+    },
+    {
+     "date": "2027-01-15",
+     "from": 600,
+     "to": 617
+    },
+    {
+     "date": "2027-01-16",
+     "from": 447,
+     "to": 554
+    },
+    {
+     "date": "2027-01-18",
+     "from": 338,
+     "to": 387
+    },
+    {
+     "date": "2027-01-19",
+     "from": 300,
+     "to": 337
+    },
+    {
+     "date": "2027-01-20",
+     "from": 296,
+     "to": 298
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "299",
+      "299A",
+      "299B",
+      "299C"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany jest numerami domów i nazwiskami rodzin; zakresy numerów są przybliżone.",
+  "Jasionka 2.01, 4.01, 7.01 i 9.01: opis trasy niejednoznaczny, 7.01 (plac zabaw, hydrofornia, p. Maruszak) pominięto.",
+  "Tajęcina 29-30.12: podział numerów 36-62 między dni jest przybliżony.",
+  "Plan może być uzupełniany o kolejne dni po 21.01.2027."
+ ]
+}

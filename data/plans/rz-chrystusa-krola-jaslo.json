@@ -1,0 +1,629 @@
+{
+ "id": "rz-chrystusa-krola-jaslo",
+ "parish": "Parafia pw. Chrystusa Króla (Jasło)",
+ "source": "https://chrystuskrol.jaslo.pl/ogloszenia.php",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Hankówka",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawodzie",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śnieżna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Robotnicza",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Towarowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzyszczki",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bieszczadzka",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Kucharzyka",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Kucharzyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Henryka Dobrzańskiego",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Dobrzańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Sroczyńskiego",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Sroczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Albina Pietrusa",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Pietrusa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ulaszowice",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Krzyżowskiego",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Krzyżowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Mendysa",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Mendysa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górska",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polnych Kwiatów",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "24a"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 51,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 51,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 51,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 51,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 26,
+     "to": 84,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "24d",
+      "24f",
+      "24D",
+      "24F"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "41",
+      "43",
+      "45",
+      "47",
+      "49",
+      "49d",
+      "49f",
+      "49D",
+      "49F"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "49e",
+      "49E"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "49g",
+      "49G"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "49h",
+      "49H"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "33",
+      "35",
+      "37",
+      "39"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Na Kotlinę",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "3",
+      "1a",
+      "1A"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "11",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "15",
+      "2",
+      "2a",
+      "2A"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "17",
+      "4",
+      "4a",
+      "4A"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gorajowice",
+   "locality": "",
+   "city": "Gorajowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Gorajowice: 28.12 strona wschodnia od lasu, 29.12 strona zachodnia od lasu, 04.01 od Kowalów - podział na numery nie jest podany.",
+  "Hankówka: 28-30.12 kolejne odcinki (od Gliniczka, cd.); Towarowa 30.12 tylko nr 41, 02.01 obok Cargo, 05.01 cała.",
+  "Dobrzańskiego 05 i 07.01 oraz Ulaszowice 08, 11 i 12.01: kolejne odcinki bez podanych numerów.",
+  "Lwowska: strona nieparzysta od nr 51 w dniach 08-13.01 (cd.), parzysta 26-84 14.01; Dolna 16.01 od szkoły.",
+  "Brzyszczki, Jagodowa, Jodłowa itd. 'od lasu' - podano całe ulice. Plan może się nieznacznie zmienić."
+ ]
+}

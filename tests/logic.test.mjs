@@ -106,6 +106,12 @@ test('region: plan entries are bound to their village', () => {
   assert.notDeepEqual(check(region, parishes, withPlan, 'Brzezie 300, Brzezie (gm. Kłaj)').dates, ['2027-01-07']);
 });
 
+test('region: Podkarpacie addresses get dates from parish plans', () => {
+  const r = regionCheck('Przyjemna 4, Rzeszów');
+  assert.equal(r.kind, 'dates');
+  assert.deepEqual(r.dates, ['2026-12-28']);
+});
+
 test('region: an address shared by several parishes without a plan lists them all', () => {
   const r = regionCheck('Architektów 3, Bielsko-Biała');
   assert.equal(r.kind, 'several_parishes');

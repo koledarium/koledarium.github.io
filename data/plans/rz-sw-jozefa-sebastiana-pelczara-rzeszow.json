@@ -1,0 +1,398 @@
+{
+ "id": "rz-sw-jozefa-sebastiana-pelczara-rzeszow",
+ "parish": "Parafia pw. św. Józefa Sebastiana Pelczara (Rzeszów)",
+ "source": "https://pelczar.rzeszow.pl/plan-wizyty-duszpasterskiej-w-roku-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Mieszka I",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 9,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Głęboka",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 12,
+     "to": 999
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 6,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Michała Drzymały",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Drzymały"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wawelska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wandy",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Sabały",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Sabały"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Olszewskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Olszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Józefa Sułkowskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Sułkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Solskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Solskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Heleny Marusarzówny",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Marusarzówny"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 23,
+     "except": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Janusza Kusocińskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Kusocińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakusa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "9",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sobótki",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Twardowskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Twardowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "29",
+      "27",
+      "25",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "21",
+      "19",
+      "17",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "13",
+      "11",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eugeniusza Nazimka",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Nazimka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Michała Kleofasa Ogińskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Ogińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bronisława Czecha",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Czecha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 77
+    }
+   ]
+  },
+  {
+   "name": "Zenitowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witolda",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Litewska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W tekście planu część dat ma błędne lata (2024/2025); przyjęto lata 2026/2027 zgodnie z dniami tygodnia.",
+  "Mieszka I „od FRACA”, Lwowska, Witolda i Litewska („domy”) – bez numerów w planie, przyjęto numery z obszaru parafii.",
+  "Głęboka 28.12: numery od 12 do końca oraz nieparzyste; 30.12 szeregówki 2, 4 i 6.",
+  "Nazimka 07.01 – domy (wszystkie numery poza 2, które odwiedzane jest 09.01)."
+ ]
+}

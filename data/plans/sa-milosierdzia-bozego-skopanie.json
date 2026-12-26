@@ -1,0 +1,166 @@
+{
+ "id": "sa-milosierdzia-bozego-skopanie",
+ "parish": "Parafia pw. Miłosierdzia Bożego (Skopanie)",
+ "source": "http://www.parafiaskopanie.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Skopanie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 34,
+     "to": 68
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Skopanie",
+   "aliases": [
+    "Gen. Andersa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Skopanie",
+   "aliases": [
+    "Al. Gen. Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Skopanie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Skopanie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Skopanie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Skopanie",
+   "aliases": [
+    "Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnobrzeska",
+   "locality": "",
+   "city": "Skopanie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cegielniana",
+   "locality": "",
+   "city": "Skopanie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jerzego Popiełuszki",
+   "locality": "",
+   "city": "Skopanie",
+   "aliases": [
+    "Ks. Jerzego Popiełuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górka",
+   "locality": "",
+   "city": "Skopanie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wiejska: 28.12 od nr 68 do 34/25, 29.12 ciąg dalszy – podział numerów przybliżony",
+  "ul. Gen. Andersa (28.12) – brak w danych OSM",
+  "Górka w Skopaniu (nie w Suchorzowie)"
+ ]
+}

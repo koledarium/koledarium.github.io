@@ -1,0 +1,293 @@
+{
+ "id": "05089",
+ "parish": "Parafia pw. Świętej Rodziny (Rzeszów)",
+ "source": "https://www.rzeszowmsf.pl/2026/12/26/plan-wizyty-duszpasterskiej-koledy/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Karola Lewakowskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Lewakowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1a",
+      "1",
+      "3a",
+      "3b",
+      "3"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3",
+      "9"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "5",
+      "7",
+      "5a",
+      "12",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "14",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Stojałowskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Stojałowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4",
+      "8",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jerzego Pleśniarowicza",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Pleśniarowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "2a"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4",
+      "6",
+      "11",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "15",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wiktora Zbyszewskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Zbyszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "6",
+      "8",
+      "9",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "10",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Macieja Rataja",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Rataja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "4",
+      "4a",
+      "6",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Solarza",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Solarza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "3",
+      "6",
+      "8",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "11",
+      "10",
+      "13",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "15",
+      "17",
+      "19",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Kotuli",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Kotuli"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "5",
+      "7a",
+      "3a",
+      "1",
+      "1F",
+      "1G",
+      "1h"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sędziszowska",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Sędziszowska"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "2a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Krakowska"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "25a"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "31"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje bloki z podziałem na klatki (kl.) w różne dni - ten sam numer budynku ma kilka dat.",
+  "Pominięto pozycje bez numerów: szeregówki przy Pleśniarowicza, szeregówki/domki przy Stojałowskiego, szeregówki przy Rataja.",
+  "18.01 Krakowska 31 - kolęda dodatkowa."
+ ]
+}

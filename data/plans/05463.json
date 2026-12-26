@@ -1,0 +1,69 @@
+{
+ "id": "05463",
+ "parish": "Parafia pw. Wniebowzięcia NMP (Jasionka)",
+ "source": "https://parafiajasionka.blogspot.com/2026/12/porzadek-wizyty-koledowej-20262027-r.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Jasionka",
+   "locality": "",
+   "city": "Jasionka (gm. Dukla)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 30
+    },
+    {
+     "date": "2026-12-29",
+     "from": 31,
+     "to": 70
+    },
+    {
+     "date": "2026-12-30",
+     "from": 71,
+     "to": 105
+    },
+    {
+     "date": "2027-01-02",
+     "from": 106,
+     "to": 142
+    },
+    {
+     "date": "2027-01-04",
+     "from": 144,
+     "to": 167
+    },
+    {
+     "date": "2027-01-05",
+     "from": 168,
+     "to": 188
+    },
+    {
+     "date": "2027-01-07",
+     "from": 189,
+     "to": 211
+    },
+    {
+     "date": "2027-01-08",
+     "from": 212,
+     "to": 229
+    },
+    {
+     "date": "2027-01-09",
+     "from": 230,
+     "to": 999
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan wpisuje 'Przylasek' 2.01 (bez numerów w danych) - pominięto.",
+  "8.01 podano '212 – 38' (prawdopodobnie 212-229, dalej od 230) - przyjęto 212-229.",
+  "Numer 143 nie występuje w planie."
+ ]
+}

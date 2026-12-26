@@ -1,0 +1,730 @@
+{
+ "id": "sa-matki-bozej-nieustajacej-pomocy-tarnobrzeg",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Tarnobrzeg)",
+ "source": "https://parafiaserbinow.pl/wizyta-duszpasterska-2026-2027-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "J. Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "2",
+      "6",
+      "7",
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "4",
+      "5",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha Kossaka",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "W. Kossaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Kr. Jadwigi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gwarków",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zwierzyniecka",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "20",
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "14",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "29",
+      "31",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "25",
+      "27",
+      "35",
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "41",
+      "45",
+      "47",
+      "49",
+      "51",
+      "53",
+      "55",
+      "57"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "61",
+      "63",
+      "65",
+      "67",
+      "69",
+      "71",
+      "73"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "14",
+      "18",
+      "20",
+      "22",
+      "24",
+      "25",
+      "27",
+      "29",
+      "31",
+      "33",
+      "35",
+      "39",
+      "41",
+      "45",
+      "47",
+      "49",
+      "51",
+      "53",
+      "55",
+      "57",
+      "61",
+      "63",
+      "65",
+      "67",
+      "69",
+      "71",
+      "73"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "B. Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Śmiałego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "B. Śmiałego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Łokietka",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "W. Łokietka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jędrusiów",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "W. Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podleśna",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Kingi",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Św. Kingi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skarbka",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanadyjska",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sztygarów",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Eugeniusza Kwiatkowskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "E. Kwiatkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "17",
+      "19",
+      "21",
+      "23",
+      "25",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "3a",
+      "13",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "3",
+      "3a",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23",
+      "25",
+      "27"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "H. Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "59",
+      "61",
+      "63"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "59",
+      "61",
+      "63"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marii Dąbrowskiej",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "M. Dąbrowskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1b"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "20",
+      "22",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "14",
+      "16",
+      "18",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "27",
+      "29",
+      "31"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "19",
+      "21",
+      "23",
+      "25",
+      "10a"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "3",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "B. Prusa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "E. Orzeszkowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrówki",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garażowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wizyty w „domkach” przy ul. Kwiatkowskiego, Sienkiewicza, Konstytucji 3 Maja, Zwierzynieckiej, Gwarków i Królowej Jadwigi przypisano do numerów niewymienionych w planie.",
+  "Ul. Gajowa nie występuje w danych OSM."
+ ]
+}

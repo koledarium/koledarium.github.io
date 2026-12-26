@@ -1,0 +1,123 @@
+{
+ "id": "pm-matki-bozej-nieustajacej-pomocy-dobkowice",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Dobkowice)",
+ "source": "https://dobkowice.przemyska.pl/2026/12/24/plan-wizyty-duszpasterskiej-a-d-2026-27/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Dobkowice",
+   "locality": "",
+   "city": "Dobkowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 38
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "192"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 39,
+     "to": 73
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "202",
+      "183",
+      "181"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 74,
+     "to": 77
+    },
+    {
+     "date": "2026-12-30",
+     "from": 105,
+     "to": 114
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "77a",
+      "84",
+      "83",
+      "82",
+      "79",
+      "81",
+      "80",
+      "90",
+      "85",
+      "196",
+      "196a",
+      "197",
+      "197a",
+      "205",
+      "207",
+      "200",
+      "189",
+      "100",
+      "102a",
+      "195",
+      "102",
+      "98",
+      "103",
+      "103a",
+      "203"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 115,
+     "to": 128
+    },
+    {
+     "date": "2027-01-04",
+     "from": 131,
+     "to": 143
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "184a",
+      "96",
+      "201",
+      "95",
+      "93",
+      "92",
+      "91",
+      "87",
+      "78"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 144,
+     "to": 196,
+     "except": [
+      "183",
+      "181",
+      "189",
+      "195",
+      "196"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany wg numerów domów; przy 5.01 (144–196) pominięto numery przypisane do innych dni.",
+  "Parafia zastrzega możliwość zmian planu; korekty ogłaszane w niedzielę poprzedzającą wizytę."
+ ]
+}

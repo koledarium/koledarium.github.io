@@ -1,0 +1,42 @@
+{
+ "id": "sa-nmp-krolowej-polski-wrzawy",
+ "parish": "Parafia pw. NMP Królowej Polski (Wrzawy)",
+ "source": "http://www.parafiawrzawy.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Czekaj",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Kawęczyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kawęczyn: 29.12 do Państwa Karbowniczek, 30.12 od Państwa Pacholec - podział wg rodzin, wpisano całą wieś w obu dniach.",
+  "Pominięte (brak w danych lub niejednoznaczna nazwa): Zadole 31.12; Pasternik 2.01 i 5.01; Sadowie 7.01; Kąty Sadowskie 8-9.01; Goczałkowice 12.01; Łapiszów 13.01; Dąbrowa 14.01; Podedwór 15.01; Kąty Łapiszowskie 16.01."
+ ]
+}

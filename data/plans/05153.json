@@ -1,0 +1,48 @@
+{
+ "id": "05153",
+ "parish": "Parafia pw. św. Wawrzyńca i Matki Bożej Niepokalanej (Trzciana)",
+ "source": "https://parafia-trzciana.com.pl/index.php/ogloszenia/1512-2026-12-21-iv-niedziela-adwentu",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Trzciana",
+   "locality": "",
+   "city": "Trzciana (gm. Świlcza)",
+   "aliases": [
+    "Trzciana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 160
+    },
+    {
+     "date": "2026-12-29",
+     "from": 343,
+     "to": 483
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa",
+   "locality": "",
+   "city": "Dąbrowa (gm. Świlcza)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolęda wspólnotowa w kościele (godz. 19.00): 28.12 numery 1–160, 29.12 numery 343–483.",
+  "Kolęda tradycyjna podana opisowo (Kolonia Zachodnia, Kolonia Wschodnia, Podlas, domy przy kościele itd.) – bez numerów, nie wpisano; domy z Dąbrowy 28.12 wpisano jako cała wieś.",
+  "7–10.01.2027 wizyty tylko po telefonicznym umówieniu."
+ ]
+}

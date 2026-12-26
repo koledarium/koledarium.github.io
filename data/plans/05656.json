@@ -1,0 +1,430 @@
+{
+ "id": "05656",
+ "parish": "Parafia pw. św. Stanisława (Przemyśl)",
+ "source": "https://lipowica.sdb.org.pl/2026/12/05/rozklad-koledy-w-styczniu-2027-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Generała Józefa Wysockiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "gen. Józefa Wysockiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "24",
+      "24P",
+      "24B",
+      "24C",
+      "24CA",
+      "24CB",
+      "24D",
+      "24E",
+      "24F",
+      "24G",
+      "24H",
+      "24I",
+      "24J",
+      "24K",
+      "24L",
+      "24N",
+      "26",
+      "26A",
+      "26B",
+      "30",
+      "34",
+      "34A",
+      "36",
+      "36a",
+      "38",
+      "40",
+      "42",
+      "42a",
+      "44"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "46A",
+      "46B",
+      "46C",
+      "48",
+      "48a",
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2",
+      "2b",
+      "4",
+      "6",
+      "8",
+      "10",
+      "10a",
+      "12",
+      "14",
+      "14a",
+      "16",
+      "20",
+      "20a",
+      "20b",
+      "20C",
+      "20D",
+      "20E"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "22",
+      "22A",
+      "22B",
+      "22C",
+      "22D",
+      "22E",
+      "22F",
+      "3",
+      "5",
+      "9",
+      "13",
+      "15",
+      "17;17A",
+      "19",
+      "21",
+      "23",
+      "23a",
+      "23b"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 101,
+     "to": 115,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 69,
+     "to": 97,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "63",
+      "63A",
+      "63B",
+      "63C",
+      "63D",
+      "65",
+      "67",
+      "67A",
+      "67B",
+      "67c",
+      "67D"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 37,
+     "to": 59,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Zofii Chrzanowskiej",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 6,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "32",
+      "34",
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 3,
+     "to": 29,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 22,
+     "to": 52,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Sobińskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sanatoryjna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Obronna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 3,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "name": "Kuńkowce",
+   "locality": "",
+   "city": "Kuńkowce",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 186,
+     "to": 200
+    }
+   ]
+  },
+  {
+   "name": "Łętownia",
+   "locality": "",
+   "city": "Łętownia (gm. Przemyśl)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Bielskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szańce",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "whole": true,
+     "except": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ojca Augustyna Kordeckiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "o. Augustyna Kordeckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "name": "Władysława Łokietka",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "króla Władysława Łokietka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 6
+    },
+    {
+     "date": "2027-01-20",
+     "from": 8,
+     "to": 60
+    }
+   ]
+  },
+  {
+   "name": "Lipowicka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 18,
+     "to": 48,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 27,
+     "to": 61,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Michała Wołodyjowskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Michała Wołodyjowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 25,
+     "to": 67,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 46,
+     "to": 62,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 6,
+     "to": 26,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 3,
+     "to": 11,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Wita Stwosza",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawicka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje zakresy numerów (m.in. przy Wysockiego 24 i 24P - numery mieszkań); w zakresach numery z literami przyjęto wg numeru głównego.",
+  "Marcina Bielskiego „od ul. Łętowskiej” - przyjęto całą ulicę.",
+  "Wysockiego 97-69 i 101-115 - przyjęto numery nieparzyste.",
+  "Parafianie nieobecni w terminie mogą zgłosić się do 25.01 na dodatkowy termin (28.01)."
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "05654",
+ "parish": "Parafia pw. św. Benedykta, Cyryla i Metodego (Przemyśl)",
+ "source": "https://kazanow.przemyska.pl/wizyta-duszpasterska-koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Żwirki i Wigury"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 56,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 57,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Romana Żulińskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Żulińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Czwartaków",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 3,
+     "to": 61,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 67,
+     "to": 111
+    },
+    {
+     "date": "2026-12-29",
+     "from": 129,
+     "to": 135,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "80",
+      "82",
+      "82a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Daleka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Kordiana",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Paderewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "10a",
+      "12a",
+      "14a",
+      "14b",
+      "14c"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "16",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "18",
+      "20a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kazanowska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Gościnna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Hoża",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 51
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Prądzyńskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Prądzyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 62
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Pułaskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 65
+    }
+   ]
+  },
+  {
+   "name": "Józefa Dwernickiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Dwernickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 4,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Chłopickiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Chłopickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "name": "Ostrołęcka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 3,
+     "to": 83,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 2,
+     "to": 80,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Sobińskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Sobińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3",
+      "5",
+      "7a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Orkana",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Orkana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Opalińskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Opalińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "13",
+      "14",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "9",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "3",
+      "3a",
+      "3b",
+      "4",
+      "5",
+      "6",
+      "7",
+      "7A",
+      "7B"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "11",
+      "19a",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Mieczysława Boruty-Spiechowicza",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Boruty-Spiechowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jarosława Iwaszkiewicza",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Iwaszkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "name": "Józefa Sułkowskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Sułkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Przerwy-Tetmajera",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Tetmajera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 3,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Studencka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Waleriana Kramarza",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Kramarza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Mokra",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 43
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery mieszkań (np. Opalińskiego 19, 1-50); przepisano same numery budynków.",
+  "Kordiana: dom nr 7 w dniu 29.12, pozostałe domy (1-8, 10) w dniu 30.12.",
+  "3 Maja 80, 82, 82a – numery niewystępujące w danych OSM."
+ ]
+}

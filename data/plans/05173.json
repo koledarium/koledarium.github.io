@@ -1,0 +1,65 @@
+{
+ "id": "05173",
+ "parish": "Parafia pw. Wniebowzięcia NMP (Nienaszów)",
+ "source": "http://www.parafianienaszow.pl/parafia/ogloszenia-duszpasterskie.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Grabanina",
+   "locality": "",
+   "city": "Grabanina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadki",
+   "locality": "",
+   "city": "Sadki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nienaszów",
+   "locality": "",
+   "city": "Nienaszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poraj",
+   "locality": "",
+   "city": "Poraj",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wstępny plan z ogłoszeń z 13.12.2026 (zastrzeżenie: plany mogą się zmienić).",
+  "Sadki: Góra 28.12, Dół 29.12 - podział na części nieznany, podano obie daty dla całej wsi.",
+  "Nienaszów: tylko część od ul. Krakowskiej i Kolonia (30.12); Sośniny (29.12) i część Debrzy (28.12) bez dopasowania do danych."
+ ]
+}

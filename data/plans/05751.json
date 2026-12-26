@@ -1,0 +1,356 @@
+{
+ "id": "05751",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Sanok)",
+ "source": "http://www.nspj-sanok.pl/ogŁoszenia-duszpasterskie-s-2.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Stróżowska",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "5",
+      "20",
+      "20a",
+      "20b"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "22",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "28",
+      "28a",
+      "30",
+      "32",
+      "34"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "36",
+      "38",
+      "40"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łany",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porcelanowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ceramiczna",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karpacka",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sudecka",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sowia",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilcza",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rysia",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stróże Wielkie",
+   "locality": "",
+   "city": "Stróże Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolna",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4",
+      "5",
+      "8",
+      "10",
+      "23",
+      "40",
+      "40a",
+      "40b",
+      "42",
+      "44"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "46",
+      "48"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lipińskiego",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 131,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 126,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "118",
+      "120",
+      "122",
+      "124"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Murarska",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagórska",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrzei",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Macieja Kluski",
+   "locality": "",
+   "city": "Sanok",
+   "aliases": [
+    "Kluski"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W tym roku kolęda obejmuje tylko połowę parafian.",
+  "Stróżowska: „domy prywatne” (30.12) i „bloki” (4.01) bez numerów - ujęto tylko numery podane w planie.",
+  "Lipińskiego: bloki i „domy prywatne” bez dat poza wskazanymi zakresami numerów."
+ ]
+}

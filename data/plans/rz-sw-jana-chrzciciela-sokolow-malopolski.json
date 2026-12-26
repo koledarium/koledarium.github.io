@@ -1,0 +1,49 @@
+{
+ "id": "rz-sw-jana-chrzciciela-sokolow-malopolski",
+ "parish": "Parafia pw. św. Jana Chrzciciela (Sokołów Małopolski)",
+ "source": "http://www.parafia-sokolow.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Piaski",
+   "locality": "",
+   "city": "Sokołów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Sokołów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pileckich",
+   "locality": "",
+   "city": "Sokołów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko początek kolędy: 29.12 osiedla Piaski i Słoneczne, 30.12 bloki nr 1 i 2 oraz domy przy ul. Pileckich (bez wskazania ulicy bloków).",
+  "Dalsze terminy nie zostały jeszcze podane."
+ ]
+}

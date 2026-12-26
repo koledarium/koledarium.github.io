@@ -1,0 +1,65 @@
+{
+ "id": "sa-sw-wojciech-bim-gawluszowice",
+ "parish": "Parafia pw. Św. Wojciech BiM (Gawłuszowice)",
+ "source": "https://parafiagawluszowice.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Brzyście",
+   "locality": "",
+   "city": "Brzyście (gm. Gawłuszowice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rożniaty",
+   "locality": "",
+   "city": "Rożniaty",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gawłuszowice",
+   "locality": "",
+   "city": "Gawłuszowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ostrówek",
+   "locality": "",
+   "city": "Ostrówek (gm. Gawłuszowice)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Gawłuszowice: 30.12 część wsi, 02.01 część 'za Wisłoką'; wpisano całą wieś na oba terminy.",
+  "Ostrówek (Kąty): w ogłoszeniu data 31.12.2025 - przyjęto czwartek 31.12.2026.",
+  "Plan obejmuje na razie Brzyście, Rożniaty, Gawłuszowice i Ostrówek; Kliszów, Krzemienica, Wola Zdakowska bez terminów."
+ ]
+}

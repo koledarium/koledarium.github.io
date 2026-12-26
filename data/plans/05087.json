@@ -1,0 +1,275 @@
+{
+ "id": "05087",
+ "parish": "Parafia pw. Matki Bożej Różańcowej (Rzeszów)",
+ "source": "https://rozancowarzeszow.pl/2026/12/19/koleda-20262027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Zwierzyniecka",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowicza",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łabędzia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskółcza",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sokola",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jastrzębia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sowia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Skubisza",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Skubisza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orla",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ptasia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Broniewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "14",
+      "2",
+      "4",
+      "6",
+      "10",
+      "12",
+      "18",
+      "22"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "26",
+      "28A"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "28A",
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "32",
+      "28",
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ofiar Katynia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "12",
+      "3",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "19",
+      "21",
+      "9"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki przy Broniewskiego i Ofiar Katynia są kolędowane w kilku terminach (według numerów mieszkań); przy numerze budynku wpisano wszystkie dni.",
+  "Przy Ofiar Katynia 21 oraz 9 w planie podano tylko numer „33” i „13” (prawdopodobnie numery mieszkań); wpisano cały budynek 15.01.",
+  "Data „30.01.2026” w planie odczytana jako 30.12.2026; „9 01.01.2027” jako 9.01.2027."
+ ]
+}

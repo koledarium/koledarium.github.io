@@ -1,0 +1,42 @@
+{
+ "id": "05001",
+ "parish": "Parafia pw. św. Łukasza Ewangelisty (Mrowla)",
+ "source": "https://parafia-mrowla.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Lipie (gm. Głogów Małopolski)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mrowla",
+   "locality": "",
+   "city": "Mrowla",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje trasy nazwiskami rodzin: Lipie 28-29.12 (od strony Mrowli), Mrowla 30.12 - przypisano całe miejscowości.",
+  "Otoka 31.12 (od godz. 10.00) - brak w danych adresowych parafii."
+ ]
+}

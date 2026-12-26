@@ -1,0 +1,502 @@
+{
+ "id": "05098",
+ "parish": "Parafia pw. św. Rocha (Rzeszów)",
+ "source": "https://roch.rzeszow.pl/2026/12/18/wizyta-duszpasterska-28-12-2026-16-01-2027-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Świętego Rocha",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Św. Rocha"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 242,
+     "to": 250,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 150,
+     "to": 240,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 148,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Stefanii Michlewskiej",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Michlewskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zofii Wallis",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Wallis"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Anny i Zygmunta Chłapowskich",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Chłapowskich"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefy Jaklińskiej",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Jaklińskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Listopadowych",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Powstańców Listopadowych"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 20,
+     "except": [
+      "2d"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 21,
+     "to": 35
+    },
+    {
+     "date": "2027-01-02",
+     "from": 37,
+     "to": 47
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Zająca",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Zająca"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Jana Skrzyneckiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Skrzyneckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Styczniowych",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Powstańców Styczniowych"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 30,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 12,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 39,
+     "to": 47,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 18,
+     "to": 42,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 49,
+     "to": 59,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Sowińskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Sowińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Bema",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Bema"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Ignacego Skorupki",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Skorupki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Romana Malinowskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Malinowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Karpa",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Karpa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 70,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 70,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Wielkopolskich",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Powstańców Wielkopolskich"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 26,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Henryka Wieniawskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Wieniawskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 19,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 2,
+     "to": 22,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 24,
+     "to": 54,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 21,
+     "to": 51,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Heleny i Tomasza Szajerów",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Szajerów"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa i Romana Niemaszków",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Niemaszków"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jakuba Jasińskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Jasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 48,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 48,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Paderewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 33,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 94,
+     "to": 122,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 53,
+     "to": 65,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 124,
+     "to": 128,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "41a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Witolda",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Witolda"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kombatantów",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Kombatantów"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 35,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 35,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Księdza Daniela Sulikowskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Sulikowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 3,
+     "to": 21
+    },
+    {
+     "date": "2027-01-14",
+     "from": 27,
+     "to": 37
+    },
+    {
+     "date": "2027-01-14",
+     "from": 20,
+     "to": 26
+    },
+    {
+     "date": "2027-01-14",
+     "from": 32,
+     "to": 68
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "12",
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Śląskich",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Powstańców Śląskich"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Przy niektórych ulicach plan podaje księży równolegle (numery parzyste/nieparzyste lub odcinki) - daty łączone, bez godzin.",
+  "Powstańców Listopadowych: 'szeregówki 16, 20, 22' (2.01) pominięto; Sulikowskiego 14.01 - zakresy łączone zgodnie z opisem.",
+  "Rodziny zgłoszone (13-16.01) - wizyty telefonicznie umawiane, nieprzepisane."
+ ]
+}

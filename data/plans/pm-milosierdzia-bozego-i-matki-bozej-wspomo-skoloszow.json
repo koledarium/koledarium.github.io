@@ -1,0 +1,104 @@
+{
+ "id": "pm-milosierdzia-bozego-i-matki-bozej-wspomo-skoloszow",
+ "parish": "Parafia pw. Miłosierdzia Bożego i Matki Bożej Wspomożenia Wiernych (Skołoszów)",
+ "source": "https://skoloszow.przemyska.pl/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Skołoszów",
+   "aliases": [
+    "Jadwigi"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hugona Kołłątaja",
+   "locality": "",
+   "city": "Skołoszów",
+   "aliases": [
+    "Kołłątaja"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Skołoszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Skołoszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 30
+    },
+    {
+     "date": "2026-12-30",
+     "from": 31,
+     "to": 55
+    },
+    {
+     "date": "2027-01-02",
+     "from": 56,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Przemyska",
+   "locality": "",
+   "city": "Skołoszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1A",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Skołoszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 30
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany wg nazwisk rodzin; numery domów przy Dworskiej, Przemyskiej i Jana Pawła II ustalono orientacyjnie.",
+  "Wizyta tylko w rejonach I i II; ul. Korczaka i Kolejowa (28-29.12) nie występują w danych.",
+  "Królowej Jadwigi i Kołłątaja 28.12 - tylko część ulicy (kilka rodzin), wpisano całe ulice."
+ ]
+}

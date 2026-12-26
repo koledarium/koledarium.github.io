@@ -1,0 +1,452 @@
+{
+ "id": "05649",
+ "parish": "Parafia pw. Świętej Trójcy (Przemyśl)",
+ "source": "https://trojca.przemyska.pl/wp-content/uploads/2026/12/KOLEDA-2026-2027.pdf",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "22 Stycznia",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "ul. 22 Stycznia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "15",
+      "17"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "Z. Krasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "26",
+      "30"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "8",
+      "10",
+      "14",
+      "18",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Racławicka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klasztorna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "ul. 3 Maja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "40",
+      "42",
+      "46",
+      "50",
+      "56",
+      "60",
+      "62",
+      "64"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "38b"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "16a",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "5a",
+      "6",
+      "7",
+      "7a",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "R. Traugutta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Barska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "9a",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Plac Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "pl. Konstytucji 3 Maja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2",
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Długosza",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "J. Długosza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Piotra Skargi",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "P. Skargi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Kraszewskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "J. Kraszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leona Wyczółkowskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "L. Wyczółkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "St. Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "6a",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Augusta",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "17",
+      "19",
+      "21",
+      "23",
+      "25",
+      "27",
+      "29",
+      "31",
+      "37",
+      "39",
+      "43"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adama Naruszewicza",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "A. Naruszewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "3",
+      "4",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Elżbiety Drużbackiej",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "E. Drużbackiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "16",
+      "20",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Macieja Sarbiewskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "aliases": [
+    "M. K. Sarbiewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "1a",
+      "2",
+      "3",
+      "3a",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9",
+      "11"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery mieszkań (np. 15/1-60); przepisano same numery budynków.",
+  "Budynek 22 Stycznia 3: mieszkania 61-90 w dniu 29.12, mieszkania 1-60 w dniu 30.12.",
+  "Kolęda w sobotę 2.01 – w PDF błędnie podano rok 2026, przyjęto 2027.",
+  "3 Maja 2(4) przepisano jako numery 2 i 4."
+ ]
+}

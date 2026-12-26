@@ -1,0 +1,186 @@
+{
+ "id": "05085",
+ "parish": "Parafia pw. Chrystusa Króla (Rzeszów)",
+ "source": "https://chrystuskrol.rzeszow.pl/koleda",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "2a",
+      "2b"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7a",
+      "8a",
+      "9",
+      "11",
+      "13",
+      "15",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "6",
+      "6/59"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "6b"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3a",
+      "4",
+      "4b",
+      "5",
+      "5a",
+      "6",
+      "7",
+      "7a",
+      "7b",
+      "8",
+      "9",
+      "9a",
+      "10",
+      "11",
+      "11a",
+      "11b",
+      "11C",
+      "11c",
+      "12",
+      "12a",
+      "12b",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Chełmońskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Chełmońskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kossaków",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Sportowa: 'domki' 2.01 - przyjęto numery spoza wymienionych bloków (bloki nr 2, 2A, 2B, 4, 6, 6B, 8, 10, 12, 17, 21).",
+  "Krakowska: 'domki' oraz 3A, 5A, 7A w dniu 2.01 - wpisano wszystkie numery poza blokiem nr 1.",
+  "Legionów: bloki 16, 18, 20 i domki tego samego dnia 9.01 - wpisano całą ulicę."
+ ]
+}

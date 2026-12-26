@@ -1,0 +1,481 @@
+{
+ "id": "sa-wniebowziecia-nmp-tarnobrzeg",
+ "parish": "Parafia pw. Wniebowzięcia NMP (Tarnobrzeg)",
+ "source": "https://tarnobrzeg.dominikanie.pl/2026/12/16/wizyta-duszpasterska-harmonogram-wizyt/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Hieronima Dekutowskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Dekutowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "16",
+      "22",
+      "24",
+      "26",
+      "26A"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "7A"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "11",
+      "15",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "21",
+      "22",
+      "23",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "14",
+      "18",
+      "18A",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "4",
+      "6",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "24",
+      "31",
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Jachowicza",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Jachowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4C",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sokola",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Bartosza Głowackiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "23",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Moniuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "16",
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "7",
+      "9",
+      "11",
+      "15",
+      "17",
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nadole",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sandomierska",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Jasińskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Jasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrajna",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dominikańska",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doktor Olgi Lilien",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Lilien"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Zalewie",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kardynała Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Porucznika Jana Tracza",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "aliases": [
+    "Tracza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Tarnobrzeg",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Gwiazdka przy nazwie ulicy oznacza wizytę w domach jednorodzinnych przy tej ulicy; przy ulicach z numerami i gwiazdką tego samego dnia wpisano całą ulicę.",
+  "Piłsudskiego, Kościuszki, Jachowicza, Sokola, Głowackiego, Sienkiewicza: bloki (podane numery) odwiedzane 5.01, a domy jednorodzinne w dniu z gwiazdką (9.01); wpisano całą ulicę w dniu z gwiazdką.",
+  "Wyspiańskiego 13.01: oprócz numerów 21–24 także domy jednorodzinne przy ulicy (gwiazdka)."
+ ]
+}

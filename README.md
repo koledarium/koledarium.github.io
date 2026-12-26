@@ -2,8 +2,8 @@
 
 Prosta strona: wpisujesz adres (z podpowiedziami z listy) i widzisz, kiedy
 dotrze do Ciebie wizyta duszpasterska (kolęda). Strona obejmuje adresy
-Archidiecezji Krakowskiej oraz diecezji tarnowskiej i bielsko-żywieckiej
-(1123 parafie). Plany kolędy są przepisane dla 425 parafii; dla pozostałych
+Archidiecezji Krakowskiej, diecezji tarnowskiej i bielsko-żywieckiej
+oraz województwa podkarpackiego (1873 parafie). Plany kolędy są przepisane dla 480 parafii; dla pozostałych
 strona mówi, czy parafia ma stronę WWW i czy opublikowała plan na sezon
 2026/2027. Gdy adres może należeć do kilku parafii, a żadna nie ma go
 w planie, strona wymienia te parafie z odnośnikami do ich stron.
@@ -44,8 +44,8 @@ npm test
   `places.json` to lekki indeks ulic wczytywany na starcie (z liczbą
   adresów); numery domów każdej miejscowości są w osobnym pliku, który
   strona doczytuje dopiero wtedy, gdy wpisany adres go potrzebuje.
-- `data/territory.json` – terytoria parafii diecezji tarnowskiej
-  i bielsko-żywieckiej, które nie mają granic w OSM: miejscowości i ulice
+- `data/territory.json` – terytoria parafii diecezji tarnowskiej,
+  bielsko-żywieckiej i parafii województwa podkarpackiego, które nie mają granic w OSM: miejscowości i ulice
   (z zakresami numerów) przypisane do parafii. Czyta go tylko
   `tools/build_region.py`.
 - `data/parishes.json` – parafie: strona WWW, podstrona z kolędą, status

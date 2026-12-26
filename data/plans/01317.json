@@ -74,7 +74,7 @@
   {
    "name": "Zarąbki Dolne",
    "locality": "",
-   "city": "Tarnawa Górna",
+   "city": "Tarnawa Górna (gm. Zembrzyce)",
    "visits": [
     {
      "date": "2026-12-10",
@@ -85,7 +85,7 @@
   {
    "name": "Tarnawa Górna",
    "locality": "",
-   "city": "Tarnawa Górna",
+   "city": "Tarnawa Górna (gm. Zembrzyce)",
    "visits": [
     {
      "date": "2026-12-10",
@@ -104,7 +104,7 @@
   {
    "name": "Krzeszów",
    "locality": "",
-   "city": "Krzeszów",
+   "city": "Krzeszów (gm. Stryszawa)",
    "visits": [
     {
      "date": "2026-12-15",
@@ -123,7 +123,7 @@
   {
    "name": "Pod Pagórkiem",
    "locality": "",
-   "city": "Krzeszów",
+   "city": "Krzeszów (gm. Stryszawa)",
    "visits": [
     {
      "date": "2026-12-15",
@@ -134,7 +134,7 @@
   {
    "name": "Kadelówka",
    "locality": "",
-   "city": "Krzeszów",
+   "city": "Krzeszów (gm. Stryszawa)",
    "visits": [
     {
      "date": "2026-12-17",
@@ -145,7 +145,7 @@
   {
    "name": "Drewienki",
    "locality": "",
-   "city": "Krzeszów",
+   "city": "Krzeszów (gm. Stryszawa)",
    "visits": [
     {
      "date": "2026-12-17",
@@ -156,7 +156,7 @@
   {
    "name": "Sikorowiec",
    "locality": "",
-   "city": "Krzeszów",
+   "city": "Krzeszów (gm. Stryszawa)",
    "visits": [
     {
      "date": "2026-12-17",
@@ -190,7 +190,7 @@
   {
    "name": "Górki Krzeszowskie",
    "locality": "",
-   "city": "Krzeszów",
+   "city": "Krzeszów (gm. Stryszawa)",
    "visits": [
     {
      "date": "2026-12-30",

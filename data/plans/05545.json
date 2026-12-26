@@ -1,0 +1,476 @@
+{
+ "id": "05545",
+ "parish": "Parafia pw. Nawiedzenia NMP (Krosno)",
+ "source": "https://krosno.franciszkanie.pl/plan-wizyty-duszpasterskiej/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Żwirki i Wigury"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "1a",
+      "1b",
+      "1c",
+      "1A",
+      "1B",
+      "1C"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1d",
+      "1D",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4b",
+      "4d",
+      "4B",
+      "4D"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5",
+      "5a",
+      "5b",
+      "5A",
+      "5B",
+      "7",
+      "7a",
+      "7A",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podkarpacka",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Składowa",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "5A",
+      "5a",
+      "5B",
+      "5b",
+      "5c",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Emilii Plater",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "E. Plater"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pochyła",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Balkonowa",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jędrzeja Krukierka",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Krukierka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olejarska",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tkacka",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Feliksa Czajkowskiego",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Czajkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Piotra Skargi",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "ks. P. Skargi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Skargi",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "ks. P. Skargi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Szpetnara",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Szpetnara"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Szpetnara",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Szpetnara"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grodzka",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 3,
+     "to": 78,
+     "except": [
+      "41B",
+      "68",
+      "70",
+      "72"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "41B",
+      "41b",
+      "41 A",
+      "68",
+      "70",
+      "72"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teodora Walslebena",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Walslebena"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapitana Stanisława Betleja",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Betleja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Betleja",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Betleja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Szczepanika",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Szczepanika"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Konstytucji 3 Maja",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ordynacka",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Kazimierza Wlk."
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modesta Humieckiego",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Humieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Grodzka: 13.01 domki jednorodzinne od nr 3 do 78 oraz nr 10, 24 i 66; 14.01 nr 41B, 68, 70, 72 - podział przyjęty orientacyjnie.",
+  "18.01 (Szczepanika ... Rynek) to także kolęda uzupełniająca na zgłoszenie do 17.01."
+ ]
+}

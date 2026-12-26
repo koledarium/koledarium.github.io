@@ -1,0 +1,486 @@
+{
+ "id": "05745",
+ "parish": "Parafia pw. Chrystusa Króla (Sanok)",
+ "source": "https://chrystuskrol.przemyska.pl/program-wizyty-duszpasterskiej-2026-27-w-parafii-chrystusa-krola-w-sanoku/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "21"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "17",
+      "17a"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 200,
+     "except": [
+      "17",
+      "17a",
+      "18",
+      "21"
+     ]
+    }
+   ],
+   "aliases": [
+    "Traugutta"
+   ]
+  },
+  {
+   "name": "Białogórska",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Langiewicza",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mariana Langiewicza",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "3"
+     ]
+    }
+   ],
+   "aliases": [
+    "Langiewicza"
+   ]
+  },
+  {
+   "name": "Goslara",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jabłoni",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Biała Góra",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała góra",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Międzybrodzka",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 200,
+     "except": [
+      "25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Edwarda Dembowskiego",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+     ]
+    }
+   ],
+   "aliases": [
+    "Dembowskiego"
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 200,
+     "except": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krasińskiego"
+   ]
+  },
+  {
+   "name": "Władysława Szafera",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szafera"
+   ]
+  },
+  {
+   "name": "Romana Padlewskiego",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Padlewskiego"
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młynarska",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maków",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śliwowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Sierakowskiego",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "16",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "9"
+     ]
+    }
+   ],
+   "aliases": [
+    "Sierakowskiego"
+   ]
+  },
+  {
+   "name": "Chabrów",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 200,
+     "except": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ruciana",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bluszczowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Traugutta i Kwiatowa: bloki podane z numerem, domy prywatne (lewa/prawa strona) bez numerów - przypisano pozostałe numery.",
+  "Jana Pawła II, Sierakowskiego, Dembowskiego, Sadowa: domy prywatne - numery uzupełniono z pozostałych numerów.",
+  "Jabłoni 8: bloki w dniach 4 i 5.01 (klatki 1-2 i 3-4).",
+  "Osoby zgłoszone 16.01 (Sadowa 4) i kolęda dodatkowa w zakrystii/kancelarii."
+ ]
+}

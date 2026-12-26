@@ -1,0 +1,600 @@
+{
+ "id": "sa-podwyzszenia-krzyza-swietego-nowa-deba",
+ "parish": "Parafia pw. Podwyższenia Krzyża Świętego (Nowa Dęba)",
+ "source": "https://www.ppsk.sandomierz.opoka.org.pl/ogloszenia.htm",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Rzeszowska",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "5",
+      "7",
+      "9",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+     ]
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Aleja Zwycięstwa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "3",
+      "4",
+      "6",
+      "7",
+      "8",
+      "11",
+      "15",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "35"
+     ]
+    }
+   ],
+   "aliases": [
+    "Krasickiego"
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żeromskiego"
+   ]
+  },
+  {
+   "name": "Podleśna",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smugowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "18",
+      "20",
+      "22",
+      "24"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "22B"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1",
+      "1/1",
+      "1/2",
+      "2/1",
+      "2/2",
+      "3",
+      "3/1",
+      "3/2",
+      "4/1",
+      "4/2",
+      "5",
+      "5/1",
+      "5/2",
+      "6/1",
+      "6/2",
+      "7",
+      "7/1",
+      "7/2",
+      "8/1",
+      "8/2",
+      "9/1",
+      "9/2",
+      "10/1",
+      "10/2",
+      "11/1",
+      "11/2",
+      "12/1",
+      "12/2",
+      "13/1",
+      "13/2",
+      "14/1",
+      "14/2",
+      "15/1",
+      "15/2",
+      "16/2",
+      "17/1",
+      "17/2",
+      "18/1",
+      "18/2",
+      "19/1",
+      "19/2",
+      "20/1",
+      "20/2",
+      "21/1",
+      "24",
+      "25/1",
+      "25/2",
+      "26",
+      "28",
+      "40",
+      "61"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "22A"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "22C"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Majdańska",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bieszczadzka",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solinka",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Solinki"
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Sikorskiego",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Bystrzycka",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garncarska",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hubala",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cegielniana",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kanałowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drozdowska",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszczelarska",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sucharskiego",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sucharskiego"
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Broniewskiego"
+   ]
+  },
+  {
+   "name": "Pszenna",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miedziana",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spiżowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Wieżą",
+   "locality": "",
+   "city": "Nowa Dęba",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "13.01.2027 - odwiedziny tylko na zgłoszenie (bez ulic).",
+  "Numery bloków zapisane jako numery domów; ul. Krasickiego 22 i Miła nie występują w danych map.",
+  "Leśna 8.01: wszystkie numery oprócz bloków 22A, 22B i 22C."
+ ]
+}

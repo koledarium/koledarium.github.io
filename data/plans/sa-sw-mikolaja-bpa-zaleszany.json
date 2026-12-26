@@ -1,0 +1,172 @@
+{
+ "id": "sa-sw-mikolaja-bpa-zaleszany",
+ "parish": "Parafia pw. Św. Mikołaja Bpa (Zaleszany)",
+ "source": "http://www.zaleszany.parafia.info.pl",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Skowierzyn",
+   "locality": "",
+   "city": "Skowierzyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 37,
+     "to": 188
+    },
+    {
+     "date": "2026-12-30",
+     "from": 212,
+     "to": 218
+    },
+    {
+     "date": "2027-01-02",
+     "from": 217,
+     "to": 236
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 43,
+     "to": 116
+    }
+   ]
+  },
+  {
+   "name": "Skowierska",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łępińska",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berdechowska",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wólka",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolska",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cegielniana",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan kolędy podany w ogłoszeniach opisowo (wg numerów domów, część miejscowości: Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś bez ulic w danych) - przepisano tylko jednoznaczne zakresy.",
+  "Skowierzyn 31.12 (od ul. Akacjowej 266 i od nr 1 do Centrum) oraz 30.12 (58-38) pominięto jako niejednoznaczne.",
+  "Ul. Kościuszki 2.01: zakres 43-116 przyjęty z opisu 'od nr 97 i 114 do Topolowej, do nr 43'."
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "05748",
+ "parish": "Parafia pw. Wniebowzięcia NMP (Trepcza)",
+ "source": "https://trepcza.przemyska.pl/ogloszenia/iv-niedziela-adwentu-rok-b-20-12-2026/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Sanocka",
+   "locality": "",
+   "city": "Trepcza",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają tylko ul. Sanocką, od strony Międzybrodzia, 28–30.12 – podział numerów na dni nieznany; dalszy plan nieopublikowany"
+ ]
+}

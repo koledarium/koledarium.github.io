@@ -1,0 +1,44 @@
+{
+ "id": "05564",
+ "parish": "Parafia pw. św. Maksymiliana Kolbego (Głowienka)",
+ "source": "https://glowienka.franciszkanie.pl/aktualnosci/ogloszenia/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Ojca Anzelma Kubita",
+   "locality": "",
+   "city": "Głowienka",
+   "aliases": [
+    "o. A. Kubita"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Głowienka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko początek kolędy (28-29.12); szczegółowy program wywieszony przy wejściu do kościoła."
+ ]
+}

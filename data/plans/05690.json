@@ -1,0 +1,42 @@
+{
+ "id": "05690",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Wierzbna)",
+ "source": "https://wierzbna.przemyska.pl/ogloszenia/27-grudnia-2026-roku-niedziela-swietej-rodziny/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Wierzbna",
+   "locality": "",
+   "city": "Wierzbna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ożańsk",
+   "locality": "",
+   "city": "Ożańsk",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wierzbna: 28.12 Wandówka i Wierzbna po stronie szkoły; 29.12 Parcelacja, Wierzbna po stronie kościoła i Droga Ożańska - podział na numery nie jest podany.",
+  "Kolęda w formie Mszy św. z błogosławieństwem o 18.00 (Ożańsk 31.12 o 16.30)."
+ ]
+}

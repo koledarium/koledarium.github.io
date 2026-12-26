@@ -1,0 +1,51 @@
+{
+ "id": "05563",
+ "parish": "Parafia pw. św. Piotra i Jana z Dukli (Krosno)",
+ "source": "https://piotrajana.pl/2026/12/ogloszenia-20-grudnia-2026-r/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Grodzka",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "49A",
+      "63",
+      "65"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "49A",
+      "67"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "60"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Grodzka 49A: 29.12 numery mieszkań 1-15, 30.12 od 16 do końca (numery mieszkań, nie domów).",
+  "Plan częściowy - tylko bloki; dalsze terminy nie opublikowane."
+ ]
+}

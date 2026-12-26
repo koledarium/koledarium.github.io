@@ -1,0 +1,639 @@
+{
+ "id": "05576",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Bóbrka)",
+ "source": "https://bobrka.przemyska.pl/2026/12/05/wizyta-duszpasterska-koleda-2026-2027/",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Podkarpacka",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "110",
+      "111",
+      "113",
+      "115",
+      "101",
+      "103",
+      "104",
+      "91",
+      "102",
+      "89",
+      "98",
+      "79",
+      "94",
+      "92",
+      "90",
+      "88",
+      "86",
+      "71/1",
+      "71/2",
+      "69/2",
+      "69/1",
+      "67",
+      "76",
+      "74",
+      "70",
+      "68",
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łukasiewicza",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "36",
+      "31",
+      "29A",
+      "29",
+      "29C",
+      "29B",
+      "44",
+      "41",
+      "42A",
+      "42G",
+      "45D",
+      "27"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3",
+      "6",
+      "12",
+      "14",
+      "16",
+      "15",
+      "19",
+      "21",
+      "24",
+      "22",
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "40",
+      "42",
+      "19",
+      "23",
+      "17",
+      "15",
+      "36",
+      "24",
+      "10",
+      "14",
+      "18",
+      "20",
+      "8",
+      "9",
+      "6",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dziurzyńskiego",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "21",
+      "32",
+      "15",
+      "26",
+      "24",
+      "12",
+      "14",
+      "8",
+      "6",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "31",
+      "38",
+      "25",
+      "36",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "46",
+      "48",
+      "43",
+      "58"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Naftowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "15",
+      "19",
+      "23",
+      "25",
+      "27",
+      "43",
+      "45",
+      "47",
+      "49",
+      "53",
+      "58",
+      "56",
+      "52",
+      "50",
+      "46",
+      "44",
+      "42",
+      "37",
+      "39",
+      "31",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "28",
+      "24",
+      "26",
+      "16",
+      "10",
+      "12",
+      "8",
+      "4",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "7",
+      "5",
+      "11",
+      "13",
+      "6",
+      "8",
+      "4",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "5",
+      "12",
+      "8",
+      "6",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "45",
+      "34",
+      "37",
+      "35",
+      "26",
+      "22",
+      "29",
+      "27",
+      "25",
+      "14",
+      "15",
+      "7",
+      "8",
+      "4",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5",
+      "6",
+      "4",
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "6",
+      "16",
+      "7",
+      "24",
+      "28",
+      "19",
+      "30",
+      "29",
+      "34",
+      "31",
+      "25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "11",
+      "7",
+      "3",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "18",
+      "28",
+      "6",
+      "24",
+      "2",
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kurka",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "8",
+      "10",
+      "15",
+      "11",
+      "9",
+      "7",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kopalniana",
+   "locality": "",
+   "city": "Bóbrka (gm. Solina)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "23",
+      "19",
+      "17",
+      "11",
+      "20",
+      "18",
+      "3",
+      "12",
+      "10",
+      "1",
+      "6",
+      "4",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pileckiego",
+   "locality": "",
+   "city": "Niżna Łąka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 44
+    },
+    {
+     "date": "2027-01-08",
+     "from": 45,
+     "to": 88
+    }
+   ]
+  },
+  {
+   "name": "Murowaniec",
+   "locality": "",
+   "city": "Niżna Łąka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "48",
+      "44",
+      "36",
+      "28",
+      "24",
+      "9",
+      "16",
+      "6",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łukasiewicza",
+   "locality": "",
+   "city": "Niżna Łąka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "24",
+      "38",
+      "41",
+      "33",
+      "31",
+      "29",
+      "25",
+      "20",
+      "17",
+      "18",
+      "16",
+      "13",
+      "9",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana z Dukli",
+   "locality": "",
+   "city": "Niżna Łąka",
+   "aliases": [
+    "Św. Jana z Dukli"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3",
+      "7",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "O.H. Longawy",
+   "locality": "",
+   "city": "Niżna Łąka",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "4",
+      "2",
+      "10",
+      "12",
+      "5",
+      "14",
+      "9",
+      "20",
+      "19",
+      "30",
+      "38",
+      "40",
+      "42",
+      "46",
+      "25",
+      "33",
+      "52",
+      "39",
+      "58",
+      "43",
+      "62",
+      "45",
+      "68"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "53",
+      "57",
+      "74",
+      "78",
+      "63",
+      "67",
+      "82",
+      "84",
+      "90",
+      "79",
+      "85",
+      "100",
+      "87",
+      "91",
+      "102",
+      "89",
+      "104",
+      "101",
+      "106",
+      "109",
+      "111",
+      "113"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Niżna Łąka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "5",
+      "7",
+      "25",
+      "31"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice z planu nie występują w danych OSM dla tej parafii; numery przepisane z planu.",
+  "Przypisanie ulic Pileckiego, Murowaniec, Św. Jana z Dukli, O.H. Longawy oraz Łukasiewicza i Sportowa z dat 9 i 11 stycznia do Niżnej Łąki wynika z układu planu (nagłówek NIŻNA ŁĄKA od 7.01)."
+ ]
+}

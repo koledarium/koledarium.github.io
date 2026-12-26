@@ -1,0 +1,275 @@
+{
+ "id": "09921",
+ "parish": "Parafia pw. św. Jadwigi Królowej (Rzeszów)",
+ "source": "https://kosciol-akademicki.rzeszow.pl/aktualnosci/wizyta-duszpasterska-2026-2027-190.html",
+ "retrieved": "2026-12-26",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Aleja Tadeusza Rejtana",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "14a",
+      "14b"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1b",
+      "1i",
+      "1h"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1a",
+      "1d",
+      "1e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monte Cassino",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "6",
+      "8",
+      "10",
+      "10a",
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Orląt Lwowskich",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Kustronia",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "6",
+      "9",
+      "9a"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warzywna",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cegielniana",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "14",
+      "22",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "16a",
+      "16b",
+      "16c",
+      "16d",
+      "16e",
+      "18c/1",
+      "18c/2",
+      "18c/3",
+      "18c/4",
+      "18d",
+      "18e",
+      "10",
+      "28a",
+      "30/1",
+      "30/2",
+      "30/3",
+      "32",
+      "34",
+      "36",
+      "38"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Kmicica",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagłoby",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Żołnierzy Września",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja profesora Adama Krzyżanowskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleja Niepodległości",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podwisłocze",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "27",
+      "29",
+      "31",
+      "33",
+      "35"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleja majora Wacława Kopisto",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "8a",
+      "8b",
+      "8c",
+      "11"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podwisłocze 27-35 i al. Kopisto 8a-c, 11 (12.01) - tylko na zaproszenie.",
+  "Cegielniana: 7.01 odwiedziny domków (numery nieujęte w wykazie z 8.01), 8.01 wskazane numery.",
+  "7.01 domki przy al. Rejtana (bez numerów) - nie przepisano."
+ ]
+}
