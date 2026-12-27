@@ -1,0 +1,86 @@
+{
+ "id": "193",
+ "parish": "Parafia pw. Świętego Andrzeja Apostoła",
+ "source": "https://www.parafialukowica.pl/2026/12/27/harmonogram-wizyty-duszpasterskiej/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Roztoka",
+   "locality": "",
+   "city": "Roztoka (gm. Łukowica)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owieczka",
+   "locality": "",
+   "city": "Owieczka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łukowica",
+   "locality": "",
+   "city": "Łukowica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świdnik",
+   "locality": "",
+   "city": "Świdnik (gm. Łukowica)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany według rejonów wsi (bez ulic i numerów) - przy każdej miejscowości podano wszystkie terminy jej rejonów",
+  "Roztoka: 28.12 Kącina, Pępówka, Podpępówka, Podrokicie; 29.12 Środkowa; 3.01 domy koło szkoły",
+  "Skiełek i Podskiełek (29.12) - brak w danych adresowych",
+  "Łukowica: 31.12 Podole, 2.01 Wolica, 4.01 Zawada; Świdnik: 31.12 i 2.01 (różne odcinki); Owieczka: 30.12 Tyrkiel, Różki, Równia, 3.01 Podlaski"
+ ]
+}

@@ -1,0 +1,1125 @@
+{
+ "id": "bz-swietego-wojciecha-jelesnia",
+ "parish": "Parafia Świętego Wojciecha (Jeleśnia)",
+ "source": "http://www.jelesnia.parafia.info.pl/?p=main&what=31",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Suska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wróblowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żywiecka",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szymury",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myśliwska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Sopotnią",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tartaczna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Białoniowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Regionalna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juhasów",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jalu Kurka",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pyrgiesów",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowików",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołodziejska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turystyczna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plebańska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Omłotowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powodziowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzyżowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyrodowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narcyzowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pindlowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszeniczna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Martoszowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Figowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porzeczkowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Składowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plażowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Babiogórska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Kiczorą",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Pagórkiem",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Krzyżówką",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miziowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klimczakowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mokra",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ptasia",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janoszkowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Suchoniowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strażacka",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janikowa Grapa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kiełbasów",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Limbowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żarnowcowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Strumykiem",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślepa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drzewna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łobozowa",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Buławów",
+   "locality": "",
+   "city": "Jeleśnia",
+   "aliases": [
+    "Buławowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 39
+    },
+    {
+     "date": "2027-01-07",
+     "from": 43,
+     "to": 119
+    }
+   ]
+  },
+  {
+   "name": "Jana Kazimierza",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 96,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 153,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 98,
+     "to": 164,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 157,
+     "to": 191,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 168,
+     "to": 254,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 193,
+     "to": 253,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "J. Kazimierza"
+   ]
+  },
+  {
+   "name": "Orawska",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 123,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 36,
+     "to": 122,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Jeleśnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mutne",
+   "locality": "",
+   "city": "Mutne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 100,
+     "to": 179
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 99
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulica Jana Kazimierza: podział na strony parzyste i nieparzyste wywnioskowany z zakresów numerów w planie.",
+  "Mutne: opis części I (od góry do nr 73) i II (od nr 99 do nr 1) niejednoznaczny; numery 1-99 przypisano do części II (29.12), a 100-179 do części I (28.12)."
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "rz-swietej-rodziny-ropczyce",
+ "parish": "Parafia pw. Świętej Rodziny (Ropczyce)",
+ "source": "http://swrodzinaczekaj.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Robotnicza",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzezówka",
+   "locality": "",
+   "city": "Brzezówka (gm. Ropczyce)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warzywna",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Ropczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Trzeci dzień w ogłoszeniu opatrzony datą 30.12.2025 - przyjęto 30.12.2026 (środa).",
+  "Ulica Ogrodowa 30.12 odwiedzana od końca - możliwe, że tylko część ulicy.",
+  "Pominięto „Sieciówkę” (28.12) - brak jednoznacznej ulicy."
+ ]
+}

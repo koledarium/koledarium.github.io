@@ -2,10 +2,10 @@
  "id": "sa-sw-wojciech-bim-gawluszowice",
  "parish": "Parafia pw. Św. Wojciech BiM (Gawłuszowice)",
  "source": "https://parafiagawluszowice.pl/ogloszenia-parafialne/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-02"
+  "to": "2027-01-13"
  },
  "streets": [
   {
@@ -55,11 +55,70 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Krzemienica",
+   "locality": "",
+   "city": "Krzemienica (gm. Gawłuszowice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wola Zdakowska",
+   "locality": "",
+   "city": "Wola Zdakowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kliszów",
+   "locality": "",
+   "city": "Kliszów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Gawłuszowice: 30.12 część wsi, 02.01 część 'za Wisłoką'; wpisano całą wieś na oba terminy.",
   "Ostrówek (Kąty): w ogłoszeniu data 31.12.2025 - przyjęto czwartek 31.12.2026.",
-  "Plan obejmuje na razie Brzyście, Rożniaty, Gawłuszowice i Ostrówek; Kliszów, Krzemienica, Wola Zdakowska bez terminów."
+  "Kliszów: 09.01 (Kolonia Kliszów) oraz 11–13.01 – wpisano całą wieś na każdy termin.",
+  "Wola Zdakowska: 07–09.01 – wpisano całą wieś na każdy termin; 09.01 'od Rożniat' bez dokładnego określenia.",
+  "Krzemienica 04–05.01 (razem z Górkami) – wpisano całą wieś."
  ]
 }

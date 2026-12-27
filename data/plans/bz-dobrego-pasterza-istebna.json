@@ -1,0 +1,586 @@
+{
+ "id": "bz-dobrego-pasterza-istebna",
+ "parish": "Parafia Dobrego Pasterza (Istebna)",
+ "source": "https://dobrypasterz-istebna.pl/odwiedziny-duszpasterskie2021202/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-11-14",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Wilcze",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andziołówka Dolna",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Placówka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bagno",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Las",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bystre",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michałki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Haratyki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andziołówka Górna",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poloki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Groniem",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kurzyszowski",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasnowice (od rodziny Majorek do rodziny Łacek)",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikszówka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centrum (Gliniane przed i za potokiem)",
+   "locality": "",
+   "city": "Istebna",
+   "aliases": [
+    "Gliniane"
+   ],
+   "visits": [
+    {
+     "date": "2026-11-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tokarzonka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szarce",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-11-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kohuty",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Domy przy oczyszczalni (do rodziny Gwizdoń)",
+   "locality": "",
+   "city": "Istebna",
+   "aliases": [
+    "Zagroń"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kulonki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centrum (przy Urzędzie Gminy, za Strażnicą)",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Burowie",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kucisko",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kawule",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kępka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojtki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gazury",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kiepki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dzielec",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podoliny",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potoczki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikowa Łąka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bźniokowa",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuboszula",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polanka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kubale",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowioczonka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andziołówka (lewa strona)",
+   "locality": "",
+   "city": "Istebna",
+   "aliases": [
+    "Andziołówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasnowice (od rodziny Zawada do rodziny Matysiak)",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowina",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fifejdy",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kawulonka",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączyna",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac na Groniu",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskid (od rodziny Heczko do rodziny Kazimierczak)",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyrszczek",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wywóz",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojtosze",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Suszki",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szymcze",
+   "locality": "",
+   "city": "Istebna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części Istebnej (przysiółki), a nie ulice; w danych jest jedynie część z nich. W jednym dniu odbywają się dwie równoległe trasy, godz. 8.30 lub 13.00.",
+  "Zapisy z opisem „od góry”, „od rodziny … do rodziny …” oraz „lewa strona” wpisano jako całe przysiółki."
+ ]
+}

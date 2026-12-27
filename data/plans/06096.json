@@ -1,0 +1,126 @@
+{
+ "id": "06096",
+ "parish": "Parafia pw. Świętego Józefa Oblubieńca Najświętszej Maryi Panny",
+ "source": "https://parafiakaty.diecezjatarnow.pl/aktualnosci/porzadek-wizyty-duszpasterskiej-2026-27/5",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-17"
+ },
+ "streets": [
+  {
+   "name": "Kąty",
+   "locality": "",
+   "city": "Kąty (gm. Iwkowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Połom Mały",
+   "locality": "",
+   "city": "Połom Mały",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porąbka Iwkowska",
+   "locality": "",
+   "city": "Porąbka Iwkowska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drużków Pusty",
+   "locality": "",
+   "city": "Drużków Pusty",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podzielony na rejony wsi bez ulic i numerów - przy każdej miejscowości podano wszystkie terminy jej rejonów",
+  "Kąty: Góry, Grabie, Wieś, okolice kościoła, Ptaszkowa, wzdłuż rzeki i Łęki, Zatoki, Pasterniki, Za Jedle, Drużków-Kąty; ostatni termin 9.01 (godz. 15.00) dla rejonu Kąty Drużków Kąty",
+  "Połom Mały: 30.12 razem z Łękami i Wytrzyszczką",
+  "Drużków Pusty: 16.01 dotyczy rejonu Drużków - Kąty Za Jedle"
+ ]
+}

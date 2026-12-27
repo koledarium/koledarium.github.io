@@ -1,0 +1,42 @@
+{
+ "id": "pm-sw-mikolaja-rudolowice",
+ "parish": "Parafia pw. św. Mikołaja (Rudołowice)",
+ "source": "https://rudolowice.przemyska.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Bystrowice",
+   "locality": "",
+   "city": "Bystrowice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Roźwienica",
+   "locality": "",
+   "city": "Roźwienica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bystrowice – plan opisuje trasy nazwiskami (od strony Więckowic i Młyna, Parcelacja); wpisano całą wieś w obu dniach.",
+  "Roźwienica 30.12 – kolęda zaczyna się od strony Woli Roźwienickiej, wpisano całą wieś; dalsze dni będą podane w kolejnych ogłoszeniach."
+ ]
+}

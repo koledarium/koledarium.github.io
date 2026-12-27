@@ -1,0 +1,495 @@
+{
+ "id": "70",
+ "parish": "Parafia pw. Miłosierdzia Bożego (Dębica)",
+ "source": "https://debicamilosierdzia.parafialnastrona.pl/koleda",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Wielopolska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 218,
+     "to": 236,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 188,
+     "to": 216,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 148,
+     "to": 186,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 189,
+     "to": 211,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-03",
+     "from": 179,
+     "to": 187,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 146,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 155,
+     "to": 175,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 143,
+     "to": 153,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 141,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Rzeszowska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górzysta",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Promienna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tysiąclecia",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Wyrobka",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edmunda Bojanowskiego",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów Polskich",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Walerii Szalay-Groele",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żołędziowa",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Robotnicza",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilhelma Macha",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkotnia",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rondo",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Tetmajera",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Króla Władysława Jagiełły",
+   "locality": "",
+   "city": "Dębica",
+   "aliases": [
+    "Jagiełły"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Króla Zygmunta Starego",
+   "locality": "",
+   "city": "Dębica",
+   "aliases": [
+    "Zygmunta Starego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Króla Bolesława Chrobrego",
+   "locality": "",
+   "city": "Dębica",
+   "aliases": [
+    "Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królewska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budzisz",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Nagawczyna",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gawrzyłowska",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 82,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 2,
+     "to": 80,
+     "parity": "even"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolęda tylko w domach jednorodzinnych; mieszkańcy bloków i apartamentowców będą mieli Msze św. z błogosławieństwem w czasie ferii (terminy później).",
+  "Wielopolska: numery parzyste i nieparzyste podane odcinkami od lasu/obwodnicy; zakresy przyjęto według numeracji.",
+  "Budzisz i Nagawczyna za obwodnicą - 02.01 (od lasu, strony i numery od obwodnicy); dla Budzisza przyjęto terminy 13-14.01 (parzyste/nieparzyste), część za obwodnicą może mieć termin 02.01.",
+  "Gawrzyłowska: 10.01 numery nieparzyste i od 81b obie strony, 11.01 numery parzyste - podział numerów przybliżony."
+ ]
+}

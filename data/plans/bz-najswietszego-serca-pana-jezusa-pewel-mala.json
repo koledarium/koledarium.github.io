@@ -1,0 +1,404 @@
+{
+ "id": "bz-najswietszego-serca-pana-jezusa-pewel-mala",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa (Pewel Mała)",
+ "source": "http://www.parafiapewel-mala.cba.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Pod Grapą",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 6,
+     "to": 124
+    }
+   ]
+  },
+  {
+   "name": "Księdza Bogdana Kolinka",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kolinka"
+   ]
+  },
+  {
+   "name": "Żywiecka",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 190,
+     "to": 999
+    },
+    {
+     "date": "2026-12-30",
+     "from": 100,
+     "to": 189
+    },
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 36,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 37,
+     "to": 99
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 35,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Kiełbasów",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stolarska",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górali Żywieckich",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szewska",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Handlowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiązowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 26
+    },
+    {
+     "date": "2027-01-08",
+     "from": 51,
+     "to": 123,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 125,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 27,
+     "to": 50
+    },
+    {
+     "date": "2027-01-11",
+     "from": 116,
+     "to": 152,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leszczynowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Iglasta",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadrzeczna",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półkole",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Objazdowa",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Rychwałdek",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 42,
+     "to": 139
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "name": "Za Wodą",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Pewel Mała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turkusowa",
+   "locality": "",
+   "city": "Rychwałdek",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Rychwałdek",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Lasem",
+   "locality": "",
+   "city": "Rychwałdek",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Rychwałdek",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Rychwałdek",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje trasy od domu do domu (nazwiska gospodarzy); zakresy numerów przy ulicach Żywieckiej i Jana Pawła II są przybliżone.",
+  "Wtorek 29.12: domy przy ul. Żywieckiej (bez numerów) i lewa strona Żywieckiej do Olszynowej – nie przypisano numerów.",
+  "Parafia podaje także kolędę uzupełniającą 14.01 o godz. 9.00 (zgłoszenia w zakrystii)."
+ ]
+}

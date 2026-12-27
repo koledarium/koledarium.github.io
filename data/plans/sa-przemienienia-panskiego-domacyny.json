@@ -1,0 +1,58 @@
+{
+ "id": "sa-przemienienia-panskiego-domacyny",
+ "parish": "Parafia pw. Przemienienia Pańskiego (Domacyny)",
+ "source": "https://www.domacyny.opw.pl/index.php/ogloszenia-parafialne",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Przykop",
+   "locality": "",
+   "city": "Przykop",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaduszniki",
+   "locality": "",
+   "city": "Zaduszniki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Domacyny",
+   "locality": "",
+   "city": "Domacyny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "27.12 odwiedziny w Przykopie Dwór (od D. Paź i J. Sowy), 28.12 w pozostałej części Przykopu - podział wg nazwisk, nie wg numerów.",
+  "29.12 Zaduszniki, następnie Majdanek; 30.12 Domacyny i Wojków (podział wg nazwisk), 31.12 Domacyny Chwałki.",
+  "30.12 Dymitrów Morgi (od M. Uzara) - pominięto, brak wskazania, czy chodzi o Dymitrów Duży czy Mały."
+ ]
+}

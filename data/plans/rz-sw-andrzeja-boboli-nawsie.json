@@ -1,0 +1,48 @@
+{
+ "id": "rz-sw-andrzeja-boboli-nawsie",
+ "parish": "Parafia pw. św. Andrzeja Boboli (Nawsie)",
+ "source": "http://parafianawsie.eu",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Nawsie",
+   "locality": "",
+   "city": "Nawsie (gm. Wielopole Skrzyńskie)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 488,
+     "to": 519
+    },
+    {
+     "date": "2026-12-29",
+     "from": 134,
+     "to": 135
+    },
+    {
+     "date": "2026-12-30",
+     "from": 197,
+     "to": 212
+    },
+    {
+     "date": "2026-12-31",
+     "from": 523,
+     "to": 535
+    },
+    {
+     "date": "2027-01-02",
+     "from": 217,
+     "to": 252
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Trasy podano od numeru do numeru domu w częściach wsi: Budzisz (488–519, przez Bucze, 28.12), Zabirów (od nr 135 do nr 134, 29.12), Folwark (197–212, 30.12), Rzeki (523–535a, 31.12), Radaj (217–252, 2.01); zakresy numerów mogą obejmować więcej domów niż wskazują końce trasy.",
+  "1.01 nie ma wizyty duszpasterskiej."
+ ]
+}

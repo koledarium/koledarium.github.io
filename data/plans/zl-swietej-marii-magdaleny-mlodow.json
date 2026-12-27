@@ -1,0 +1,130 @@
+{
+ "id": "zl-swietej-marii-magdaleny-mlodow",
+ "parish": "Parafia pw. Świętej Marii Magdaleny (Młodów)",
+ "source": "http://www.parafiamlodow.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Młodów (gm. Lubaczów)",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 79
+    },
+    {
+     "date": "2026-12-29",
+     "from": 80,
+     "to": 200
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Karolówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Karolówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Karolówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Karolówka",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Młodów (gm. Lubaczów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Młodów (gm. Lubaczów)",
+   "aliases": [
+    "Św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 51
+    },
+    {
+     "date": "2027-01-05",
+     "from": 52,
+     "to": 200
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Młodów (gm. Lubaczów)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 24,
+     "to": 200
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 23
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Karolówka: 30.12 'od ul. Nowej w kierunku cmentarza', 11.01 'od ul. Wspólnej do końca' - podział ulic przybliżony.",
+  "Ul. Leśna: 8.01 'od ul. Warszawskiej do ul. Sportowej nr 15', 12.01 'od ul. Miłosza do numeru 23' - podział numerów przybliżony.",
+  "Ul. Kościuszki: podział na numery do 79 i resztę przybliżony.",
+  "31.12 (Dom Nauczyciela i sąsiedzi kościoła) oraz 9.01 (Zakącie - Osiedle) - nie przypisano do ulic."
+ ]
+}

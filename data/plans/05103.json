@@ -1,0 +1,58 @@
+{
+ "id": "05103",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Niechobrz)",
+ "source": "https://parafia.niechobrz.pl/ogloszenia-parafialne/wizyta-duszpasterska-koleda-2026-2027/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Niechobrz",
+   "aliases": [
+    "Zimna Woda"
+   ],
+   "locality": "",
+   "city": "Zimna Woda (gm. Boguchwała)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niechobrz",
+   "aliases": [
+    "Kąty"
+   ],
+   "locality": "",
+   "city": "Kąty (gm. Boguchwała)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niechobrz",
+   "aliases": [
+    "Granice"
+   ],
+   "locality": "",
+   "city": "Granice (gm. Boguchwała)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony wg nazwisk gospodarzy, bez numerów domów; Niechobrz (główna wieś) pominięto, daty 28.12–09.01 bez przypisania numerów.",
+  "Kąty: wizyty także 08.01; Granice: wizyty 09.01 – podział na domy nieznany."
+ ]
+}

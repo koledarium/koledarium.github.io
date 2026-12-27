@@ -1,0 +1,572 @@
+{
+ "id": "bz-narodzenia-najswietszej-maryi-panny-inwald",
+ "parish": "Parafia Narodzenia Najświętszej Maryi Panny (Inwałd)",
+ "source": "https://www.parafia-inwald.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siewna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "30",
+      "34"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 81,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "81A"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 85,
+     "to": 141,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2C",
+      "2D",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 14,
+     "to": 26,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 163,
+     "to": 245,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 252,
+     "to": 274,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 36,
+     "to": 100,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 154,
+     "to": 202,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 104,
+     "to": 140,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-26",
+     "from": 145,
+     "to": 159,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-30",
+     "from": 204,
+     "to": 250,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Korcza",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 24,
+     "to": 41
+    },
+    {
+     "date": "2027-01-23",
+     "from": 93,
+     "to": 121
+    },
+    {
+     "date": "2027-01-25",
+     "from": 53,
+     "to": 91
+    },
+    {
+     "date": "2027-01-27",
+     "from": 50,
+     "to": 70
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zielone",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romerów",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wadowicka",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 66,
+     "to": 138,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "150"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 83,
+     "to": 85,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 99,
+     "to": 107,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "111",
+      "117",
+      "121"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 123,
+     "to": 191,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 6,
+     "to": 54,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 57,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 59,
+     "to": 77,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 193,
+     "to": 201,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 148,
+     "to": 190,
+     "parity": "even",
+     "except": [
+      "150"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kuwik",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 2,
+     "to": 18,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 5,
+     "to": 33,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Gościnna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "name": "Pod Ostrym Wierchem",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Parkowe",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 42
+    }
+   ]
+  },
+  {
+   "name": "Rozwojowa",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagórnicka",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 57
+    }
+   ]
+  },
+  {
+   "name": "Skośna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakątek",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pańska",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Górki",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Wapiennik",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "from": 1,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "from": 18,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Cegielnia",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zarębki",
+   "locality": "",
+   "city": "Inwałd",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Wiejska 30.01 (od 204 do 250) bez podanej parzystości – przyjęto numery parzyste.",
+  "Ul. Wadowicka 8.01 (od 99 do 107) i 18.01 (od 59 do 77) bez podanej parzystości – przyjęto numery nieparzyste.",
+  "Os. Korcza: zakresy 25.01 (53–91) i 27.01 (70a–50) nakładają się.",
+  "Os. Zielone, ul. Pod Ostrym Wierchem – brak w danych adresowych."
+ ]
+}

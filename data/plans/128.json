@@ -2,34 +2,57 @@
  "id": "128",
  "parish": "Parafia pw. Imienia Najświętszej Maryi Panny",
  "source": "https://parafia-chomranice.pl/ogloszenia-parafialne/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-28"
+  "to": "2027-01-03"
  },
  "streets": [
   {
    "name": "Kłodne",
    "locality": "",
    "city": "Kłodne",
-   "aliases": [
-    "Nad Mostem",
-    "Wygonki",
-    "Rola",
-    "Klenie",
-    "Ceklówka",
-    "Łysa Górka"
-   ],
    "visits": [
     {
      "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krasne Potockie",
+   "locality": "",
+   "city": "Krasne Potockie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
      "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "28.12 Kłodne w trzech rejonach (Nad Mostem – pod szkołą; Wygonki – Rola; Klenie – Ceklówka – Łysa Górka), według rodzin – przyjęto całą wieś.",
-  "Opublikowano plan tylko na 28.12 – kolejność dalszych dni podawana na bieżąco."
+  "Kłodne: plan podany według rejonów i rodzin (28.12–31.12 oraz Babia Góra 3.01 od 17:30); przyjęto całą wieś w każdym z dni, więc dla konkretnego domu obowiązuje tylko jeden z nich.",
+  "Krasne Potockie: 31.12 (Dwór II) oraz 2.01 (Dwór i Środek, Stara Wieś, Zagórze) – według rodzin, przyjęto całą wieś w obu dniach."
  ]
 }

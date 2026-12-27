@@ -1,11 +1,11 @@
 {
  "id": "238",
  "parish": "Parafia pw. Matki Bożej Niepokalanej",
- "source": "https://niepokalana.com.pl/koleda-2026-27-cz-i/",
- "retrieved": "2026-12-26",
+ "source": "https://niepokalana.com.pl/koleda-cz-ii/",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-30"
+  "to": "2027-01-03"
  },
  "streets": [
   {
@@ -78,6 +78,12 @@
     {
      "date": "2026-12-29",
      "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "29"
+     ]
     }
    ]
   },
@@ -103,6 +109,13 @@
     {
      "date": "2026-12-29",
      "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "4"
+     ]
     }
    ]
   },
@@ -177,6 +190,77 @@
       "3",
       "4"
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true,
+     "except": [
+      "3",
+      "4",
+      "4a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rokitniańczyków",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "Romana Stramki",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Stramki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Freislera",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Freislera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "5",
+      "7",
+      "8"
+     ]
     }
    ]
   }
@@ -184,6 +268,8 @@
  "uncertain": [
   "Ulice z dopiskiem „domy pr.” (domy prywatne): Szymanowskiego, Nawojowska, Spokojna, Malczewskiego, Siemieradzkiego, Kwiatkowskiego, Traugutta – przyjęto całe ulice, bez rozróżnienia bloków.",
   "Bloki odwiedzane według numerów mieszkań, np. Reguły 7 m. 36–55 i 1–35, Reguły 3 m. 1–72, Kosińskiego 2 m. 1–30 – podano numery bloków.",
-  "Plan cz. I (28–30.12) – dalszy plan zapowiedziany na 27.12."
+  "Plan cz. I (28–30.12) i cz. II (2–3.01); dalszy plan zapowiedziany na 1.01.2027.",
+  "Gorzkowska 2.01: bloki nr 1 i 2 oraz domy prywatne – przyjęto całą ulicę poza blokami 3 i 4 (odwiedzanymi 30.12).",
+  "Msze kolędowe 27.12 (Nawojowska, Rejtana, Królowej Jadwigi, Konopnickiej) i 1.01 (Klasztorna, os. Kilińskiego) nie są wizytami w domach – pominięto."
  ]
 }

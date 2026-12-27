@@ -1,0 +1,160 @@
+{
+ "id": "269",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Paszyn)",
+ "source": "https://www.parafiapaszyn.jp.net.pl/bieżące-wiadomości/ogłoszenia-parafialne/887-kolęda-2026-2027.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Miczołkówka Dolna",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogródek",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oleksówka",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikówka",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śradówka",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porębówka",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podedwór",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pułanki",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolniki",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góry",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górówka",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miczołkówka",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasternik",
+   "locality": "",
+   "city": "Paszyn",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi Paszyn (przysiółki) bez numerów domów; całe przysiółki oznaczono jako odwiedzone w danym dniu.",
+  "Podział części: Ogródek od Ruchałów, Pułanki od Kruczka do Głoda, Wolniki strona lewa od Porębskich do Pękalów, Miczołkówka strona lewa od góry oraz domy „Pod Lipą”.",
+  "Ciąg dalszy planu po 3.01 nie został jeszcze podany."
+ ]
+}

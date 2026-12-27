@@ -1,0 +1,628 @@
+{
+ "id": "sa-sw-jozefa-nisko",
+ "parish": "Parafia pw. Św. Józefa (Nisko)",
+ "source": "https://swjozef.cal24.pl/index.php/component/content/article/plan-wizyty-duszpasterskiej-2026-2027r?catid=8",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Kilińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podsanie",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawia",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Bema",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Bema"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zasanie",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Asnyka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prymasa Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiktora Legutki",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Legutki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Wolności",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszyna",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "8 Marca",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "8Marca"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Eugeniusza Kwiatkowskiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Kwiatkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Marii Gisgesa",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Gisgesa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polskiego Czerwonego Krzyża",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "PCK"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatów Polnych",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeszowska",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true,
+     "except": [
+      "2",
+      "2A",
+      "2B",
+      "4",
+      "4A",
+      "4B",
+      "4C"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "2A",
+      "2B"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4",
+      "4A",
+      "4B",
+      "4C"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Torowa",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Jana Paderewskiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Paderewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Daszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sandomierska",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Fredry"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Nisko",
+   "aliases": [
+    "Krasickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tysiąclecia",
+   "locality": "",
+   "city": "Nisko",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true,
+     "except": [
+      "8a",
+      "8b",
+      "8c",
+      "8d",
+      "8e"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "8a"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "8a",
+      "8b"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "8c",
+      "8d"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "8e"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Tysiąclecia 8A: klatki 1-4 w dniu 11.01, klatki 5-8 w dniu 12.01 (bez podziału na numery w danych).",
+  "11 Listopada, Plac Wolności: plan podaje 'domy jednorodzinne' bez numerów; Plac Wolności 1 wpisano z datą 30.12.",
+  "Ulica Kwiatów Polnych poza danymi OSM."
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "id": "ki-grobu-bozego-miechow",
+ "parish": "Parafia pw. Grobu Bożego (Miechów)",
+ "source": "https://www.bazylikamiechow.pl/wizyta-duszpasterska-koleda-29-12-04-01/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Strzeżów Pierwszy",
+   "locality": "",
+   "city": "Strzeżów Pierwszy",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strzeżów Drugi",
+   "locality": "",
+   "city": "Strzeżów Drugi",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Strzeżów Zapustka"
+   ]
+  },
+  {
+   "name": "Biskupice",
+   "locality": "",
+   "city": "Biskupice (gm. Miechów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siedliska",
+   "locality": "",
+   "city": "Siedliska (gm. Miechów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczepanowice",
+   "locality": "",
+   "city": "Szczepanowice (gm. Miechów)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Falniów",
+   "locality": "",
+   "city": "Falniów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Walki Zbrojnej",
+   "locality": "",
+   "city": "Miechów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Komorów",
+   "locality": "",
+   "city": "Komorów (gm. Miechów)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witowice",
+   "locality": "",
+   "city": "Witowice",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poradów",
+   "locality": "",
+   "city": "Poradów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagorzyce",
+   "locality": "",
+   "city": "Zagorzyce (gm. Miechów)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalina-Rędziny",
+   "locality": "",
+   "city": "Kalina-Rędziny",
+   "aliases": [
+    "Kalina Rędziny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalina Mała",
+   "locality": "",
+   "city": "Kalina Mała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalina-Lisiniec",
+   "locality": "",
+   "city": "Kalina-Lisiniec",
+   "aliases": [
+    "Kalina Lisiniec"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowska Wola",
+   "locality": "",
+   "city": "Bukowska Wola",
+   "aliases": [
+    "Bukowska Wola Parcela"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podmiejska Wola",
+   "locality": "",
+   "city": "Podmiejska Wola",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Miechów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Miechów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Falniów-Wysiołek",
+   "locality": "",
+   "city": "Falniów-Wysiołek",
+   "aliases": [
+    "Falniów Wysiołek"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michała Drzymały",
+   "locality": "",
+   "city": "Miechów",
+   "aliases": [
+    "Drzymały"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje miejscowości i ulice bez numerów domów – wpisano całe miejscowości i ulice.",
+  "Strzeżów Zapustka (4.01) przypisano do Strzeżowa Drugiego – przynależność nie jest pewna.",
+  "Kalina Mała i Parcela (2.01): wpisano tylko Kalinę Małą; Parcela bez osobnej pozycji.",
+  "Wizyty od 29.12 do 4.01; dalszy plan nie został jeszcze podany."
+ ]
+}

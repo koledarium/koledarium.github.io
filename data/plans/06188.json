@@ -1,0 +1,52 @@
+{
+ "id": "06188",
+ "parish": "Parafia pw. Świętego Feliksa Papieża i Męczennika",
+ "source": "https://parafianiedzieliska.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Niedzieliska",
+   "locality": "",
+   "city": "Niedzieliska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 75,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 78,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-03",
+     "from": 77,
+     "to": 101,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Wisowatki",
+   "locality": "",
+   "city": "Niedzieliska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Niedzieliska: plan opisuje strony drogi (prawa/lewa od Szczurowej) – przyjęto numery nieparzyste po prawej, parzyste po lewej; 2.01 „od Czachor” bez numeru początkowego.",
+  "Wisowatki 29.12 – „od Pani Świątek”, przyjęto cały przysiółek."
+ ]
+}

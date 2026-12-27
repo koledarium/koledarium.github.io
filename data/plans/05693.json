@@ -1,0 +1,287 @@
+{
+ "id": "05693",
+ "parish": "Parafia pw. św. Wawrzyńca",
+ "source": "https://radymno.przemyska.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Tadeusza Rejtana",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Rejtana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Zachariasiewicza",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Zachariasiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brunona Gruszki",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Gruszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gabriela Narutowicza",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Narutowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamknięta",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarzecze",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Batorego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hugona Kołłątaja",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Kołłątaja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piekarska",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Kilińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Szopena",
+   "locality": "",
+   "city": "Radymno",
+   "aliases": [
+    "Szopena"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true,
+     "except": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Radymno",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice Rejtana, Rynek, Sienkiewicza, Szopena i Lwowska dzielone na dwie grupy tego samego dnia – przyjęto całe ulice.",
+  "Lwowska: 13.01 pozostałe numery, 14.01 nr 14.",
+  "Ul. Sportowa (13.01) – brak w danych OSM."
+ ]
+}

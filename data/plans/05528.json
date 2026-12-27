@@ -1,0 +1,384 @@
+{
+ "id": "05528",
+ "parish": "Parafia pw. św. Walentego i Narodzenia NMP (Wiązownica)",
+ "source": "https://wiazownica.przemyska.pl/wp-content/uploads/2026/12/Plan-wizyty-duszpasterskiej-2026-2027-1.pdf",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Jana"
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołkowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piwodzka",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radawska",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 60
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 19
+    },
+    {
+     "date": "2027-01-04",
+     "from": 22,
+     "to": 59
+    },
+    {
+     "date": "2027-01-05",
+     "from": 60,
+     "to": 77
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "99",
+      "103"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zagrodowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarosławska",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 32,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 34,
+     "to": 34,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 36,
+     "to": 76,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 69,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 78,
+     "to": 120,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 71,
+     "to": 135,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 122,
+     "to": 180,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 137,
+     "to": 189,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Nad Sanem",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warszawska",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 18
+    },
+    {
+     "date": "2027-01-12",
+     "from": 19,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "from": 28,
+     "to": 102,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 128,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nielepkowice",
+   "locality": "",
+   "city": "Nielepkowice",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 40,
+     "to": 66
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "96"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 10,
+     "to": 39
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "99",
+      "102",
+      "102A",
+      "103"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 9
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "93",
+      "100",
+      "100A",
+      "101A",
+      "101B",
+      "111B",
+      "112",
+      "113",
+      "113A",
+      "115",
+      "117",
+      "118",
+      "118A",
+      "120",
+      "120A",
+      "121",
+      "123",
+      "124",
+      "174/2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bednarów",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za dworem",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Wiązownica",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje wizyty od 28.12.2026 do 16.01.2027; 1, 3, 6, 10 i 17.01 bez planowanej kolędy (możliwa kolęda indywidualna).",
+  "Ulica Jarosławska: podział numerów nieparzystych między 7.01 a 8.01 oraz zakres parzystych 5.01 (od ul. Orzechowej) są przybliżone – plan podaje tylko nazwiska i początek/koniec trasy.",
+  "Ulica Warszawska 11.01 („od nr 2 do Policji”) – zakres numerów przybliżony; numery 104–126 parzyste nie są wymienione.",
+  "W Nielepkowicach część domów opisano tylko opisowo (np. „koło kapliczki”, „koło kościoła”) – numery dobrano w przybliżeniu."
+ ]
+}

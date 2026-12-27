@@ -55,14 +55,14 @@ test('a parish plan takes precedence over the OSM boundary', () => {
 });
 
 test('an address in a parish with a plan, but outside the published days', () => {
-  assert.equal(dates('Rzepakowa 16, Branice, Kraków'), 'no_plan');
+  assert.deepEqual(dates('Rzepakowa 16, Branice, Kraków'), ['2027-01-04']);
   assert.equal(dates('Edwarda Szymańskiego 3C, Branice'), 'no_plan');
   assert.equal(result('Rzepakowa 16, Branice').parish.source, 'http://www.ruszcza.parafia.info.pl/?p=main&what=129');
 });
 
 test('statuses of parishes without a plan and addresses outside the data', () => {
   assert.equal(dates('Adama Bochenka 6, Piaski Wielkie, Kraków'), 'no_website');
-  assert.equal(dates('Adolfa Aleksandrowicza 2, Wróblowice, Kraków'), 'no_visit_info');
+  assert.equal(dates('Adolfa Aleksandrowicza 2, Wróblowice, Kraków'), 'no_plan'); // visit window announced, no address plan
   assert.equal(dates('Adama Chmiela 1, Łobzów, Kraków'), 'no_plan');
   assert.equal(dates('Adama Prażmowskiego 3, Olszyny, Kraków'), 'no_visit_info'); // kolęda Masses, visits on invitation
   assert.equal(dates('Papierni Prądnickich 48B'), 'no_plan'); // the Gotyk plan does not list this street yet

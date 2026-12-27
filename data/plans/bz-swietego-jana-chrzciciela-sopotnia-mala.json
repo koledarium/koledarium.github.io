@@ -1,0 +1,38 @@
+{
+ "id": "bz-swietego-jana-chrzciciela-sopotnia-mala",
+ "parish": "Parafia Świętego Jana Chrzciciela (Sopotnia Mała)",
+ "source": "https://parafia.sopotniamala.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Sopotnia Mała",
+   "locality": "",
+   "city": "Sopotnia Mała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dzieli wieś na odcinki wg nazwisk rodzin: 29.12 Lnisko, Skitówki; 30.12 od rodz. Krzyżowskich do Kamińskich (nr 21); 2.01 od Łokaja (Za wodą) do Paciorka; 5.01 od nr 111 (przy delikatesach) do kościoła i szkoły. Brak numerów domów – sprawdź odcinek w planie parafii."
+ ]
+}

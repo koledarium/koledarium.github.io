@@ -1,0 +1,491 @@
+{
+ "id": "05655",
+ "parish": "Parafia pw. Matki Bożej Królowej Polski (Przemyśl)",
+ "source": "https://kmiecie.przemyska.pl/2026/12/26/plan-wizyty-koledowej-2026-2027/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Księdza Ignacego Skorupki",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Skorupki"
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 62,
+     "to": 88
+    },
+    {
+     "date": "2026-12-30",
+     "from": 92,
+     "to": 110
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "131",
+      "131a",
+      "139",
+      "139a",
+      "117",
+      "97",
+      "97a"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "97b",
+      "99"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Płowiecka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Bielskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bielskiego"
+   ]
+  },
+  {
+   "name": "Raszyńska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legnicka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Mieczysława Słabego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Słabego"
+   ]
+  },
+  {
+   "name": "Henryka Kadyi",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kadyi"
+   ]
+  },
+  {
+   "name": "Jana Zachariasiewicza",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zachariasiewicza"
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Daszyńskiego"
+   ]
+  },
+  {
+   "name": "Węgierska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 30
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "32",
+      "34",
+      "36",
+      "46",
+      "48",
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "52a",
+      "52b",
+      "52c",
+      "52d",
+      "52e",
+      "52f",
+      "52g",
+      "52h",
+      "52i",
+      "52j",
+      "52k",
+      "52l",
+      "52m",
+      "52n",
+      "52o",
+      "52p",
+      "52r",
+      "52s",
+      "52t",
+      "52u",
+      "52w",
+      "52ł"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "54",
+      "54a",
+      "54b",
+      "54c",
+      "56",
+      "56A",
+      "64",
+      "66a",
+      "66b",
+      "66d",
+      "66e",
+      "66f"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 78,
+     "to": 134
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 51,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Węgierska"
+   ]
+  },
+  {
+   "name": "Krzywiecka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Kmicica",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kmicica"
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bełwińska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Onufrego Zagłoby",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zagłoby"
+   ]
+  },
+  {
+   "name": "Michała Wołodyjowskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wołodyjowskiego"
+   ]
+  },
+  {
+   "name": "Jana Skrzetuskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Skrzetuskiego"
+   ]
+  },
+  {
+   "name": "Dynowska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ostrowska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dubiecka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browarna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Wieniawskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "4",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5",
+      "5a",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "9",
+      "16",
+      "18",
+      "20",
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "28"
+     ]
+    }
+   ],
+   "aliases": [
+    "Wieniawskiego"
+   ]
+  },
+  {
+   "name": "Wybrzeże Ojca Świętego Jana Pawła II",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "36"
+     ]
+    }
+   ],
+   "aliases": [
+    "Wyb. Ojca św."
+   ]
+  }
+ ],
+ "uncertain": [
+  "Węgierska Nowe Osiedle: domy zapisano jako 52a–52w; bloki (4.01) nie mają podanych numerów i pominięto je.",
+  "Wieniawskiego „domy” (7.01): numery 1, 4, 12, 14 dobrano przybliżone.",
+  "Węgierska 2–30 (2.01) zapisano jako zakres bez parzystości.",
+  "Wyb. Ojca Św. 36: rozpisane klatki 1–6 obejmują 11.01 cały blok."
+ ]
+}

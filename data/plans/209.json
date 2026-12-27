@@ -1,0 +1,572 @@
+{
+ "id": "209",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Mielec)",
+ "source": "https://mbnpmielec.diecezjatarnow.pl/aktualnosci/plan-koledy-w-dniach-28-12-2026-3-01-2027/123",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Krańcowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczysławy Ćwiklińskiej",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Ćwiklińskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Korczaka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Torowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 19
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "21",
+      "28"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bronisława Czecha",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Czecha"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Gałczyńskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Gałczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Prusa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Jaracza",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Jaracza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Kasprzaka",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Kasprzaka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Feliksa Nowowiejskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Nowowiejskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witolda Gombrowicza",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Gombrowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kornela Makuszyńskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Makuszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Augustyna Kordeckiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Kordeckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Okrzei",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Okrzei"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Pułaskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyjazna",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dereniowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Naruszewicza",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Naruszewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Kasprowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Broniewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Starzyńskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Starzyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zwycięstwa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cypriana Norwida",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Norwida"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ksawerego Dunikowskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Dunikowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Twardowskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Twardowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jakuba Jasińskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Jasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Brożka",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Brożka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Krasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Karłowicza",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Karłowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Pola",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Pola"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Leśmiana",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Leśmiana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zapis \"Żeromskiego 21, 28\" odczytano jako numery 21 i 28."
+ ]
+}

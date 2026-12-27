@@ -1,0 +1,37 @@
+{
+ "id": "05102",
+ "parish": "Parafia pw. Podwyższenia Krzyża Świętego (Mogielnica)",
+ "source": "https://mogielnicaparafia.pl/ogloszenia-parafia-mogielnica-podkarpacie-diecezja-rzeszowska-rzeszow/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Mogielnica",
+   "locality": "",
+   "city": "Mogielnica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 7,
+     "to": 49
+    },
+    {
+     "date": "2026-12-30",
+     "from": 54,
+     "to": 66
+    },
+    {
+     "date": "2027-01-02",
+     "from": 67,
+     "to": 87
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolęda po prawej (kościelnej) stronie parafii, od strony Boguchwały. Dla 2.01 ogłoszenie podaje numery 66–87; numery 66 i 66A przypisano do 30.12, a 2.01 przyjęto od 67."
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "362",
+ "parish": "Parafia pw. Świętej Marii Magdaleny (Szczucin)",
+ "source": "http://parafiaszczucin.pl/2026/12/26/wizyta-duszpasterska-rozpiska-na-najblizszy-tydzien/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Świdrówka",
+   "locality": "",
+   "city": "Świdrówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowica",
+   "locality": "",
+   "city": "Dąbrowica (gm. Szczucin)",
+   "aliases": [
+    "Dąbrowica Annów",
+    "Dąbrowica Środek"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radwan",
+   "locality": "",
+   "city": "Radwan",
+   "aliases": [
+    "Skrzynka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lubasz",
+   "locality": "",
+   "city": "Lubasz",
+   "aliases": [
+    "Lubasz Rędzina"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Szczucin",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Września",
+   "locality": "",
+   "city": "Szczucin",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Szczucin",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zajezierze",
+   "locality": "",
+   "city": "Szczucin",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Szczucin",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęka Żabiecka",
+   "locality": "",
+   "city": "Łęka Żabiecka",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje tylko fragmenty wsi (np. od p. do p.), bez numerów domów – wsie Świdrówka, Dąbrowica i Radwan wpisano w całości przy każdej dacie; dokładna część wsi w danym dniu nie jest znana.",
+  "Lubasz – tylko część Rędzina; Skrzynka wpisana pod Radwan.",
+  "Wolności (od p. Mendysów do Stawu) – wpisano całą ulicę.",
+  "31.12 i 01.01 – brak kolędy."
+ ]
+}

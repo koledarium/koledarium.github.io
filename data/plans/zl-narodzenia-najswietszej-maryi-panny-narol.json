@@ -1,0 +1,107 @@
+{
+ "id": "zl-narodzenia-najswietszej-maryi-panny-narol",
+ "parish": "Parafia pw. Narodzenia Najświętszej Maryi Panny (Narol)",
+ "source": "https://parafianarol.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Krupiecka",
+   "locality": "",
+   "city": "Narol",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Narol",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "parity": "even",
+     "from": 2,
+     "to": 60
+    },
+    {
+     "date": "2026-12-30",
+     "parity": "odd",
+     "from": 1,
+     "to": 59
+    }
+   ],
+   "aliases": [
+    "Sobieskiego"
+   ]
+  },
+  {
+   "name": "Podlesina",
+   "locality": "",
+   "city": "Podlesina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Słoneczne",
+   "locality": "",
+   "city": "Narol",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Narol",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jana III Sobieskiego",
+   "locality": "",
+   "city": "Narol",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "osiedle Sobieskiego (bloki)"
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Narol",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Krupiecka 28.12: od rodziny Banaków w kierunku ul. Sobieskiego – przyjęto całą ulicę",
+  "Sobieskiego: wtorek numeracja parzysta, środa nieparzysta (od państwa Zielińskich); sobota – bloki na osiedlu Sobieskiego"
+ ]
+}

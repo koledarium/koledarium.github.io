@@ -1,0 +1,38 @@
+{
+ "id": "05435",
+ "parish": "Parafia pw. Matki Bożej Szkaplerznej (Kąkolówka)",
+ "source": "https://kakolowka.przemyska.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kąkolówka",
+   "locality": "",
+   "city": "Kąkolówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 225,
+     "to": 999
+    },
+    {
+     "date": "2026-12-30",
+     "from": 25,
+     "to": 224
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 224
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podano opisowo: 29.12 Wola od góry (bez numerów), 30.12 wzdłuż drogi na Wolę od nr 25 (Cielęcy Kąt) do mostu, 2.01 Nowiny w kierunku Nawsia do nr 224 - zakresy numerów przybliżone.",
+  "Dalsze terminy zostaną ogłoszone później."
+ ]
+}

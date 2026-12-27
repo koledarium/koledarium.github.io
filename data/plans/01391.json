@@ -1,0 +1,63 @@
+{
+ "id": "01391",
+ "parish": "Parafia Świętego Jana Apostoła i Ewangelisty w Zakopanem",
+ "source": "https://parafiaharenda.pl/ogloszenia",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Zwijacze",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spyrkówka",
+   "locality": "",
+   "city": "Rafaczówki",
+   "aliases": [
+    "Rafaczówki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Guty",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Króle",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Króle: plan podaje tylko 'od Piłata' (początek wizyty), reszta przysiółka wpisana z tą samą datą.",
+  "Wizyty w Rafaczówkach wpisano przy jedynej pozycji tej wsi w danych."
+ ]
+}

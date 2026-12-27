@@ -1,0 +1,142 @@
+{
+ "id": "01100",
+ "parish": "Parafia Najświętszej Maryi Panny Królowej w Murzasichlu",
+ "source": "https://www.parafiamurzasichle.pl/index.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Budzowa",
+   "locality": "",
+   "city": "Murzasichle",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 19
+    },
+    {
+     "date": "2026-12-30",
+     "from": 43,
+     "to": 49
+    },
+    {
+     "date": "2027-01-02",
+     "from": 20,
+     "to": 42
+    }
+   ]
+  },
+  {
+   "name": "Sądelska",
+   "locality": "",
+   "city": "Murzasichle",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 119,
+     "to": 132
+    },
+    {
+     "date": "2027-01-05",
+     "from": 111,
+     "to": 118
+    },
+    {
+     "date": "2027-01-08",
+     "from": 96,
+     "to": 109
+    },
+    {
+     "date": "2027-01-11",
+     "from": 86,
+     "to": 94
+    },
+    {
+     "date": "2027-01-12",
+     "from": 68,
+     "to": 85
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 2,
+     "to": 11
+    },
+    {
+     "date": "2027-01-15",
+     "from": 45,
+     "to": 66
+    },
+    {
+     "date": "2027-01-16",
+     "from": 27,
+     "to": 44
+    },
+    {
+     "date": "2027-01-18",
+     "from": 12,
+     "to": 26
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "1a",
+      "1b",
+      "1c",
+      "1e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wielhorskiego",
+   "locality": "",
+   "city": "Murzasichle",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Stary Bór",
+   "locality": "",
+   "city": "Murzasichle",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Gutowa",
+   "locality": "",
+   "city": "Murzasichle",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Budzowa 29.12: plan podaje 'Borcok i 19a - 1' - przyjęto numery 1-19.",
+  "Zakresy numerów z literami (np. 19a, 118d) przyjęto jako numery podstawowe.",
+  "Gutowa: przy dacie 23.01.2027 w ogłoszeniu jest skrót 'wt.', a 23.01 to sobota - przyjęto datę 23.01."
+ ]
+}

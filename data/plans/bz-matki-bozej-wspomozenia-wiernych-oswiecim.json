@@ -1,0 +1,1215 @@
+{
+ "id": "bz-matki-bozej-wspomozenia-wiernych-oswiecim",
+ "parish": "Parafia Matki Bożej Wspomożenia Wiernych (Oświęcim)",
+ "source": "https://sanktuarium-oswiecim.pl/wp-content/uploads/2026/12/Grafik-koledy-2027-fin.pdf",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Grojecka",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 58,
+     "to": 80
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 34
+    },
+    {
+     "date": "2027-01-16",
+     "from": 36,
+     "to": 57
+    }
+   ]
+  },
+  {
+   "name": "Ceglana",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "22a",
+      "22b",
+      "22c",
+      "22d",
+      "22e",
+      "22f",
+      "38a",
+      "38b",
+      "38c",
+      "40a",
+      "40b",
+      "40c",
+      "42a",
+      "42b",
+      "42c"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 115,
+     "to": 127
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "15",
+      "17",
+      "24",
+      "26",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Zatorska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Borowiec",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Chełmońskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kossaka",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kossak"
+   ]
+  },
+  {
+   "name": "Malczewskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Malczewski"
+   ]
+  },
+  {
+   "name": "Sienkiewicza",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Słoneczny",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mały Rynek",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klasztorna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek Główny",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana Bosko",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Jana Bosko"
+   ]
+  },
+  {
+   "name": "Księdza Augustyna Knycza",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błękitna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Młynówką",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 2,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Pionierów",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "20c",
+      "20d",
+      "20e",
+      "46",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "54",
+      "56",
+      "58",
+      "60",
+      "48",
+      "50",
+      "52",
+      "62",
+      "64",
+      "66",
+      "68",
+      "70",
+      "72",
+      "26",
+      "28",
+      "30",
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 79,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "8",
+      "10",
+      "16a",
+      "16b",
+      "16c",
+      "16d",
+      "20a",
+      "20b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zagrodowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23",
+      "25",
+      "27",
+      "29",
+      "31",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31e",
+      "31f",
+      "31g",
+      "31h",
+      "31i",
+      "31j"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 2,
+     "to": 46,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 33,
+     "to": 82
+    }
+   ]
+  },
+  {
+   "name": "Jezioro",
+   "locality": "",
+   "city": "Zaborze (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "25",
+      "27",
+      "29",
+      "31"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wójtowiec",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rowerowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Jagiełły",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 49,
+     "to": 73,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 82,
+     "to": 108,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 40,
+     "to": 80,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 110,
+     "to": 124,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 75,
+     "to": 97,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 5,
+     "to": 47,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "128",
+      "132",
+      "134"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "from": 6,
+     "to": 28,
+     "parity": "even"
+    }
+   ],
+   "aliases": [
+    "Jagiełły"
+   ]
+  },
+  {
+   "name": "Pod Górką",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogródkowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witaminka",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podstawie",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "name": "Świętej Barbary",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Św. Barbary"
+   ]
+  },
+  {
+   "name": "Zerwisko",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnolii",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Azaliowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębiny",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzenki",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "3",
+      "3a",
+      "3b",
+      "3c",
+      "3d",
+      "3e",
+      "3f",
+      "3g",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Paździory",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 47
+    }
+   ]
+  },
+  {
+   "name": "Kościelecka",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 16
+    },
+    {
+     "date": "2027-01-18",
+     "from": 13,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cisowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Letnia",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Olszyną",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "name": "Krzemieńczyk",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Grojec (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "105",
+      "111",
+      "111a",
+      "113",
+      "119",
+      "125"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 144,
+     "to": 185
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Porębskiego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Batorego",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaborska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 148,
+     "to": 168
+    },
+    {
+     "date": "2027-01-18",
+     "from": 43,
+     "to": 55
+    },
+    {
+     "date": "2027-01-21",
+     "from": 4,
+     "to": 50,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 56,
+     "to": 100,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 102,
+     "to": 142,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 27,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Wodna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porębska",
+   "locality": "",
+   "city": "Zaborze (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolista",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 1,
+     "to": 102
+    }
+   ]
+  },
+  {
+   "name": "Mikołajska",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąwóz",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowe Stawy",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przeczna",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węgielnik",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adolfin",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Dębem",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedzieleń",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zajazdowa",
+   "locality": "",
+   "city": "Oświęcim",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Jezioro 9.01 (domki jednorodzinne od początku i od końca) przyjęto jako całą ulicę; 15.01 tylko bloki ogrodowe nr 25-31.",
+  "Ul. Zagrodowa 16.01: domki jednorodzinne nr 2-46 (parzyste) oraz 33-82; bloki nr 5-31 odwiedzane 8.01.",
+  "Ul. Sadowa 12.01: domki jednorodzinne nr 1-79 nieparzyste oraz nr 2, 4, 6.",
+  "Rajsko (ul. Za Sołą) 9.01 i ul. Porębska (Zaborze) 19.01 - nie wszystkie ulice mają dane adresowe.",
+  "Dla części ulic (Kossaka, Sienkiewicza, Pionierów itd.) pełne nazwy przyjęto z grafiku."
+ ]
+}

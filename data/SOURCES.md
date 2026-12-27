@@ -160,6 +160,13 @@ numerów), numery przyjęto z OSM, a ulica może mieć kilka możliwych dat.
 Każde takie założenie jest w polu `uncertain` danego pliku. Część parafii
 opublikowała dopiero pierwszy tydzień kolędy.
 
+27.12.2026 skrypt `tools/check_updates.py` sprawdził strony wszystkich
+parafii. Na tej podstawie dopisano 120 nowych planów i uzupełniono 47
+istniejących o kolejne dni kolędy. Terminy Mszy i spotkań kolędowych
+w kościele nie są wpisywane jako wizyty w domach. Gdy strona parafii
+przestała wspominać kolędę (ogłoszenia zmieniają się co tydzień),
+zostaje wcześniejszy status.
+
 Poza Krakowem wiele parafii planuje kolędę według przysiółków, części wsi
 albo kolejnych rodzin, bez numerów domów. Nazwy przysiółków zwykle nie
 występują w adresach OSM, dlatego wieś dostaje wszystkie dni kolędy w tej

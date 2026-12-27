@@ -1,0 +1,434 @@
+{
+ "id": "05685",
+ "parish": "Parafia pw. Chrystusa Króla (Przeworsk)",
+ "source": "https://chrystus-krol.przeworsk.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Przeworsk",
+   "aliases": [
+    "Krasickiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "17",
+      "19",
+      "21",
+      "23",
+      "42",
+      "44",
+      "46",
+      "50",
+      "52",
+      "54"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "17",
+      "19",
+      "21",
+      "23"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "42",
+      "44",
+      "46"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "50",
+      "52",
+      "54"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Błonie Rzeźnicze",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Otwarta",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orląt Lwowskich",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antoniego Misiągiewicza",
+   "locality": "",
+   "city": "Przeworsk",
+   "aliases": [
+    "Misiągiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "odd",
+     "except": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "22a",
+      "24",
+      "26",
+      "26a",
+      "84",
+      "86",
+      "88"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "even",
+     "except": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "22a",
+      "24",
+      "26",
+      "26a",
+      "84",
+      "86",
+      "88"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "18",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "22",
+      "22a",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "26",
+      "26a",
+      "84"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "86",
+      "88"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Przeworsk",
+   "aliases": [
+    "Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rozbórz",
+   "locality": "",
+   "city": "Rozbórz",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dynowska",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Józefa Benbenka",
+   "locality": "",
+   "city": "Przeworsk",
+   "aliases": [
+    "Osiedle Benbenka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszenna",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Rozborzem",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwietna",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Staropocztowa",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okopowa",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głęboka",
+   "locality": "",
+   "city": "Przeworsk",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pułkownika Tadeusza Rolskiego",
+   "locality": "",
+   "city": "Przeworsk",
+   "aliases": [
+    "Rolskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki (np. Krasickiego blok 17, Misiągiewicza blok 16) przyjęto jako numery domów.",
+  "Krasickiego domy - przyjęto wszystkie numery poza blokami z planu.",
+  "Rozbórz: plan dzieli wieś na prawą i lewą stronę od miasta - przyjęto całą wieś 9.01.",
+  "Dworcowa podana jako nr 2-12 i 8-22 - przyjęto całą ulicę."
+ ]
+}

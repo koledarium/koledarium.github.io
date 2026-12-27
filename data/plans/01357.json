@@ -2,10 +2,10 @@
  "id": "01357",
  "parish": "Parafia Świętego Izydora w Jaroszowicach",
  "source": "https://www.parafiajaroszowice.pl/kategoria/ogloszenia/parafialne/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-30"
+  "to": "2027-01-05"
  },
  "streets": [
   {
@@ -35,6 +35,14 @@
      "date": "2026-12-29",
      "from": 70,
      "to": 176
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
     }
    ]
   },
@@ -63,11 +71,34 @@
      "to": 999
     }
    ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Jaroszowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Jaroszowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
-  "Opublikowano tylko plan na 28–30.12.",
   "Zającówka (28.12) nie występuje w danych adresowych.",
-  "30.12: „Rodziny pod Kopcem (od nr 49)” – przyjęto ul. Pod Kopcem od nr 49."
+  "30.12: „Rodziny pod Kopcem (od nr 49)” – przyjęto ul. Pod Kopcem od nr 49; następnie „część ul. Słonecznej” – przypisano całą ulicę.",
+  "02.01: ul. Cyprysowa od sklepu Lewiatan do hotelu Młyn – przyjęto całą ulicę.",
+  "4-5.01: ul. Zakopiańska od Biedronki w stronę hotelu Młyn (obie strony) – dokładny podział na dni i numery nieznany, przyjęto całą ulicę w obu dniach."
  ]
 }

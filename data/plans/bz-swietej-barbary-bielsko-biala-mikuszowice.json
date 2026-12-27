@@ -1,0 +1,705 @@
+{
+ "id": "bz-swietej-barbary-bielsko-biala-mikuszowice",
+ "parish": "Parafia Świętej Barbary (Bielsko-Biała)",
+ "source": "https://mikuszowice.duszpasterstwa.bielsko.pl/artykuly/koleda-2026-2027",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sielanka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sielanki"
+   ]
+  },
+  {
+   "name": "Bajki",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosmiczna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narciarska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żywiecka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 296,
+     "to": 402,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 291,
+     "to": 361,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 177,
+     "to": 285,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 224,
+     "to": 274,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Jana Christiana Andersena",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Andersena"
+   ]
+  },
+  {
+   "name": "Zajęcza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stalowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "33",
+      "35",
+      "37",
+      "39",
+      "41"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 58,
+     "to": 83
+    },
+    {
+     "date": "2027-01-12",
+     "from": 2,
+     "to": 29
+    },
+    {
+     "date": "2027-01-16",
+     "from": 31,
+     "to": 57
+    }
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paproci",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sokolska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaglana",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jałowcowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tkacka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Kusia",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Kusia"
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "date": "2027-01-14",
+     "from": 21,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 34
+    },
+    {
+     "date": "2027-01-05",
+     "from": 36,
+     "to": 134
+    }
+   ]
+  },
+  {
+   "name": "Słowików",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strumienna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "from": 1,
+     "to": 10
+    },
+    {
+     "date": "2027-01-07",
+     "from": 11,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "from": 1,
+     "to": 34
+    },
+    {
+     "date": "2027-01-07",
+     "from": 43,
+     "to": 88
+    }
+   ]
+  },
+  {
+   "name": "Warzywna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skwerowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hebanowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nasypowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Glebowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nizinna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasterska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasieczna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turniowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stolarska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Monterska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciesielska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śnieżna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chmielna",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyprysowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 66,
+     "to": 70
+    },
+    {
+     "date": "2027-01-11",
+     "from": 10,
+     "to": 25
+    },
+    {
+     "date": "2027-01-12",
+     "from": 26,
+     "to": 64
+    }
+   ]
+  },
+  {
+   "name": "Okopowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morelowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grochowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mokra",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podhalańska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krowoderska",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przędzalnicza",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wczasowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mahoniowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gruszowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lechicka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mazowiecka",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grodowa",
+   "locality": "",
+   "city": "Bielsko-Biała",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Żywiecka: zakresy numerów rozdzielono na parzyste/nieparzyste, bo plan podaje zachodzące na siebie przedziały.",
+  "Rolna „83-58” odczytano jako 58–83.",
+  "Narciarska „od końca”, Podhalańska „od końca”: zapisano jako cała ulica.",
+  "Prosta i Strumienna: podział numerów między dwa dni przybliżony („od autostrady”, „od końca”).",
+  "Cyprysowa: podział na „od początku do Okopowej”, „od Okopowej do końca” i „nowe domy” przybliżony."
+ ]
+}

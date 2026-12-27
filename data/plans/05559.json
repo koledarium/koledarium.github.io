@@ -1,0 +1,29 @@
+{
+ "id": "05559",
+ "parish": "Parafia pw. Podwyższenia Krzyża Świętego (Krosno)",
+ "source": "https://krosno.kapucyni.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Krosno",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W ogłoszeniu data podana jako „01 – sobota”; przyjęto sobotę 2.01.2027. Plan na kolejne dni jest w piśmie parafialnym."
+ ]
+}

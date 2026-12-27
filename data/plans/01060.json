@@ -1,0 +1,188 @@
+{
+ "id": "01060",
+ "parish": "Parafia Miłosierdzia Bożego",
+ "source": "http://www.parafianprokocim.parafia.info.pl/?p=main&what=74",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Konrada Wallenroda",
+   "locality": "Prokocim",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "53"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "55"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "57"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "59"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "51C"
+     ]
+    }
+   ],
+   "aliases": [
+    "Wallenroda"
+   ]
+  },
+  {
+   "name": "Księdza Piotra Ściegiennego",
+   "locality": "Prokocim",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "89",
+      "93"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "70"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "55"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "55",
+      "57"
+     ]
+    }
+   ],
+   "aliases": [
+    "Ściegiennego"
+   ]
+  },
+  {
+   "name": "Erazma Jerzmanowskiego",
+   "locality": "Prokocim",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "8"
+     ]
+    }
+   ],
+   "aliases": [
+    "Jerzmanowskiego"
+   ]
+  },
+  {
+   "name": "Jana Kurczaba",
+   "locality": "Prokocim",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "1",
+      "2",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "11",
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "7",
+      "9",
+      "17"
+     ]
+    }
+   ],
+   "aliases": [
+    "Kurczaba"
+   ]
+  },
+  {
+   "name": "Leonida Teligi",
+   "locality": "Prokocim",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "3"
+     ]
+    }
+   ],
+   "aliases": [
+    "Teligi"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje wizyty w poszczególnych budynkach (numer domu/bloku) i klatkach schodowych; klatki (kl.) pominięto, więc dla ul. Ściegiennego 55 i 57 podano całe numery (55 – 2.01 kl. I–III i 4.01 kl. IV; 57 – 4.01 kl. I).",
+  "Ul. Ściegiennego 89 i 93 (28.12) oraz 70 (30.12) – tylko wskazane klatki. Pozostałe budynki parafii nie są w tym tygodniu wymienione."
+ ]
+}

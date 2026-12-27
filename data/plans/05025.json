@@ -1,0 +1,74 @@
+{
+ "id": "05025",
+ "parish": "Parafia pw. NSPJ i Niep. Serca NMP (Jasło)",
+ "source": "https://parafia2serc.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Żółków",
+   "locality": "",
+   "city": "Żółków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Żółków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Jasło",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana z Dukli",
+   "locality": "",
+   "city": "Jasło",
+   "aliases": [
+    "Św. Jana z Dukli"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Żółków: 28-29.12 podział na strony drogi i części wsi (Podlas, Wądoły), dokończenie 30.12 – cała wieś przypisana do 28.12.",
+  "ul. Św. Jana z Dukli: 30.12 i 02.01 (strona prawa i lewa) – cała ulica przypisana do 30.12."
+ ]
+}

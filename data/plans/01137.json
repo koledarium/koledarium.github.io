@@ -2,10 +2,10 @@
  "id": "01137",
  "parish": "Parafia Przenajświętszej Trójcy w Czernichowie",
  "source": "https://www.parafiaczernichow.pl/?view=category&id=8",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-02"
+  "to": "2027-01-09"
  },
  "streets": [
   {
@@ -106,12 +106,63 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Czernichówek",
+   "locality": "",
+   "city": "Czernichów (gm. Czernichów)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Zagacie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Kłokoczyn",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Wołowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
-  "28.12: 'Podgórki z Zakamyczem od P. Jastrzębskich przy ul. Wadowickiej – do ronda do P. Stawowiak' – nie wiadomo, które numery ul. Wadowickiej; przyjęto całe Podgórki i Zakamycze",
-  "29.12: 'od P. Wasilewskich – Podlesie do P. Jurkowskich' – brak ulicy Podlesie w danych",
+  "28.12: 'Podgórki z Zakamyczem od P. Jastrzębskich przy ul. Wadowickiej – do ronda do P. Stawowiak (bez ul. Willowej i Dębowej)' – nie wiadomo, które numery ul. Wadowickiej; przyjęto całe Podgórki i Zakamycze",
+  "29.12: 'od P. Wasilewskich – Podlesie do P. Jurkowskich' – przyjęto całe Podlesie",
   "30.12: 'Czernichów Ratanice' – przyjęto ulice Ratanice i Ratanice Nowe",
-  "Opublikowano tylko plan pierwszych dni (do 2.01.2027)"
+  "04.01: 'Czernichówek – Górka od P. Małgorzaty Lis' – tylko część miejscowości, brak numerów",
+  "05.01: Zagacie od przystanku w stronę remizy do P. Hajto – tylko część wsi; przyjęto całą wieś",
+  "07.01 i 08.01: Kłokoczyn od Machaczek do P. Mika oraz dokończenie – przyjęto całą wieś w terminie 07.01 (08.01 dokończenie)",
+  "09.01: Wołowice od Pichonówki w stronę Czernichowa – tylko część wsi; przyjęto całą wieś"
  ]
 }

@@ -1,0 +1,94 @@
+{
+ "id": "01101",
+ "parish": "Parafia Świętej Marii Magdaleny w Poroninie",
+ "source": "https://www.parafiaporonin.pl/ogloszenia",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Poronin",
+   "aliases": [
+    "Kasprowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Anieli Gut-Stapińskiej",
+   "locality": "",
+   "city": "Poronin",
+   "aliases": [
+    "Gut-Stapińskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kośne Hamry",
+   "locality": "",
+   "city": "Poronin",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Poronin",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Suche",
+   "locality": "",
+   "city": "Suche",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Suche odwiedzane odcinkami wg nazwisk (28, 29, 30.12 i 2.01) - podano wszystkie daty dla całej miejscowości.",
+  "Ul. Kasprowicza: 28.12 od Harendy do Kassowskich, 29.12 do końca - podano całą ulicę w obu dniach.",
+  "Ul. Tatrzańska: tylko od Mostowych do Styrczula."
+ ]
+}

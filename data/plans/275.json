@@ -1,0 +1,241 @@
+{
+ "id": "275",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Kosarzyska)",
+ "source": "http://www.parafia-kosarzyska.piwniczna.com/a1786-program-koledy-2026-27-.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-19"
+ },
+ "streets": [
+  {
+   "name": "Cichoniówka",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tromowa",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niewinna",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magóry",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaczerczyk",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Obidza",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zwór",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamakowisko",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Błankowa",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podbukowiec",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trześniowy Groń",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polana",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sucha Dolina",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żeniowska",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Werbówki",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosarzyska",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rewałówka",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świniarki",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lyskowa",
+   "locality": "",
+   "city": "Piwniczna-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kosarzyska podzielone są na odcinki wg nazwisk (12, 14, 15, 16, 17.01) - podano wszystkie daty dla całej miejscowości.",
+  "Plan zawiera też „Leśniczówkę” (19.01) i gospodarstwa wg nazwisk bez ulic - pominięto."
+ ]
+}

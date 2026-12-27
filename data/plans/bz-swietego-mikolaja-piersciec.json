@@ -2,10 +2,10 @@
  "id": "bz-swietego-mikolaja-piersciec",
  "parish": "Parafia Świętego Mikołaja – Pierściec",
  "source": "https://sanktuariummikolaja.pl/aktualnosci/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-27",
-  "to": "2027-01-16"
+  "to": "2027-01-17"
  },
  "streets": [
   {
@@ -1162,6 +1162,6 @@
   "Kiczyce Łomy 2.01 (Długa, Winogradzka) i Kiczyce Podlesie 4.01 (Pod Dębiną, Kormoranów, Partyzantów) - trasy opisane nazwiskami; przyjęto całe ulice. Długa wpisana w Kiczycach i Pierśćcu.",
   "Ulice z planu \"Kiczyce\" 27.12 (Pogodna, Przemysłowa, Zaułek, Gromadzka) i Źródlana z \"Kowale Stawy\" 29.12 przypisano do miejscowości, w której leżą w danych.",
   "Prezydencka 3.01 i Myśliwska 10.01 wymienione kilka razy (z numerami i bez) - wpisano całe ulice; Landecka 14.01 wymieniona bez numerów obok nr 107 - wpisano tylko 107.",
-  "17.01.2027 kolęda dodatkowa - bez adresów."
+  "17.01.2027 kolęda dodatkowa - bez podanych adresów (kolęda dodatkowa)."
  ]
 }

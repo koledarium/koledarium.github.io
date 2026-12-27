@@ -2,10 +2,10 @@
  "id": "01319",
  "parish": "Parafia Świętych Apostołów Piotra i Pawła w Lachowicach",
  "source": "http://www.parafia-lachowice.pl/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-29"
+  "to": "2027-01-04"
  },
  "streets": [
   {
@@ -87,11 +87,78 @@
    "aliases": [
     "Karczówka do Państwa Pytlowskich"
    ]
+  },
+  {
+   "name": "Gustofy",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawodzie",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pierchałówka",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzystki",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sobańskie",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banasie",
+   "locality": "",
+   "city": "Lachowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Plan podany przysiółkami, bez numerów domów (Lachowice mają tylko numerację w obrębie wsi)",
   "Karczówka (29.12) tylko do Państwa Pytlowskich – dalsza część później",
-  "Ogłoszono tylko 28-29.12.2026, dalsze terminy w kolejnych ogłoszeniach"
+  "Krzystki - w górę po obu stronach; Banasie - w dół ponad tor kolejowy; przyjęto całe przysiółki.",
+  "Ogłoszono terminy do 04.01.2027, dalsze w kolejnych ogłoszeniach"
  ]
 }

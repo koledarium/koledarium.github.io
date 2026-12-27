@@ -1,0 +1,453 @@
+{
+ "id": "132",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Koszyce Małe)",
+ "source": "http://www.koszycemale.diecezja.tarnow.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Wolska",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Zakątna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "62"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 17,
+     "to": 27,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 5,
+     "to": 9,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 2,
+     "to": 34,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 43,
+     "to": 54
+    },
+    {
+     "date": "2027-01-08",
+     "from": 5,
+     "to": 31,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "name": "Prostopadła",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 4,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 30,
+     "to": 66,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 21,
+     "to": 67,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pracy",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 6,
+     "to": 44
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 6,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "Oświatowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 20,
+     "to": 999
+    },
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 18,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 3,
+     "to": 23,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 4,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 48,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-09",
+     "from": 43,
+     "to": 99,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 4,
+     "to": 46,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 41,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 5,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Promienna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 6,
+     "to": 37
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 6,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnowska",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 85,
+     "to": 162
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Koszyce Małe",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje zakresy wg nazwisk rodzin i numerów domów; zakresy numerów (m.in. Wolska, Spacerowa, Wesoła, Źródlana) są przybliżone, strony parzyste/nieparzyste wywnioskowano z numerów.",
+  "Ulice Wspólna, Szkolna, Tarnowska i Świerkowa nie występują w danych OSM."
+ ]
+}

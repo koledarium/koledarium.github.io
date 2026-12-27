@@ -1,0 +1,315 @@
+{
+ "id": "01310",
+ "parish": "Parafia Świętego Wawrzyńca w Radziszowie",
+ "source": "https://parafiaradziszow.pl/ogloszenia-parafialne-swieto-swietego-szczepana-26-grudnia-2026/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Brzegi",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 39,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Wąwozowa",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Jurczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Jurczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Jurczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lesisko",
+   "locality": "",
+   "city": "Jurczyce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Jurczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "20",
+      "22",
+      "23A",
+      "24",
+      "25",
+      "26",
+      "27",
+      "30",
+      "30A",
+      "34",
+      "36",
+      "38",
+      "40",
+      "40A",
+      "41",
+      "42",
+      "42A",
+      "44B",
+      "47",
+      "47A",
+      "48C",
+      "50",
+      "51A",
+      "52",
+      "54",
+      "55",
+      "56",
+      "57A",
+      "59",
+      "61"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa Boczna",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 5,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "5A",
+      "5B",
+      "7",
+      "8",
+      "10",
+      "26",
+      "28",
+      "28A",
+      "30",
+      "38"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wytrzyszczek",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sądecka",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "6A",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zawodzie",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 100,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Górki",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zimnowiec",
+   "locality": "",
+   "city": "Radziszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje tylko nazwy dzielnic (Brzegi I, Jurczyce I i IV, Rozparka, Wytrzyszczek, Rynek I, Zawodzie V); ulice przypisano według mapy podziału parafii na dzielnice.",
+  "Rozparka: w ogłoszeniu z 20.12 był termin 29.12, w nowszym z 26.12 jest 28.12 – przyjęto 28.12.",
+  "Ulica Hallera (Jurczyce I i IV) oraz ul. Wspólna (Rynek I) nie zostały przypisane – podział według odcinków."
+ ]
+}

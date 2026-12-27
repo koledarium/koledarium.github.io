@@ -1,0 +1,286 @@
+{
+ "id": "05716",
+ "parish": "Parafia pw. św. Wawrzyńca (Rymanów)",
+ "source": "https://rymanow.przemyska.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Doktora Bieleckiego",
+   "locality": "",
+   "city": "Rymanów",
+   "aliases": [
+    "Bieleckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pustki",
+   "locality": "",
+   "city": "Rymanów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Rymanów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "date": "2026-12-31",
+     "from": 21,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Rymanów",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów II Wojny Światowej",
+   "locality": "",
+   "city": "Rymanów",
+   "aliases": [
+    "Bohaterów II wojny światowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów II Wojny Światowej",
+   "locality": "",
+   "city": "Młyn",
+   "aliases": [
+    "Bohaterów II wojny światowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalwaria",
+   "locality": "",
+   "city": "Rymanów",
+   "aliases": [
+    "Kalwaria Górka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Taborem",
+   "locality": "",
+   "city": "Ladzin",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeszowska",
+   "locality": "",
+   "city": "Ladzin",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 111
+    },
+    {
+     "date": "2026-12-30",
+     "from": 113,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Zadwór",
+   "locality": "",
+   "city": "Ladzin",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Aleja Zadwór",
+   "locality": "",
+   "city": "Ladzin",
+   "aliases": [
+    "Zadwór"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Rymanów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Belgrad",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zmysłówka",
+   "locality": "",
+   "city": "Zmysłówka (gm. Rymanów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazy",
+   "locality": "",
+   "city": "Łazy (gm. Rymanów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa Wieś",
+   "locality": "",
+   "city": "Rymanów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 22
+    },
+    {
+     "date": "2026-12-30",
+     "from": 24,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Władysława Mitkowskiego",
+   "locality": "",
+   "city": "Rymanów",
+   "aliases": [
+    "Mitkowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 59
+    },
+    {
+     "date": "2026-12-31",
+     "from": 60,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Rymanów",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gospodarska",
+   "locality": "",
+   "city": "Rymanów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Rymanów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają dni tygodnia (wtorek, środa, czwartek, sobota) bez dat - daty wyliczono: 29.12, 30.12, 31.12 i 2.01.",
+  "Ulice dzielone między dni (Rzeszowska, Nowa Wieś, Mitkowskiego, Zielona) - podział numerów przybliżony.",
+  "Kolejowa 'od strony Ladzina, tylko lewa strona od rzeki' - przyjęto całą ulicę.",
+  "Plan obejmuje tylko pierwszy tydzień; dalsze dni zostaną ogłoszone później."
+ ]
+}

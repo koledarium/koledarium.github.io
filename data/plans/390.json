@@ -1,0 +1,778 @@
+{
+ "id": "390",
+ "parish": "Parafia pw. Trójcy Przenajświętszej (Tarnów)",
+ "source": "https://terlikowka.diecezjatarnow.pl/wizyta-duszpasterska-2026-27",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Tuchowska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "96",
+      "76"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 82,
+     "to": 86,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 11,
+     "to": 17,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 48,
+     "to": 70,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Leliwitów",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dojazd",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ostrogskich",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "6K",
+      "6",
+      "3A",
+      "3",
+      "4",
+      "2B"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 20,
+     "to": 36,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "16",
+      "16A"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 17,
+     "to": 41,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Karola Halskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Halskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "6",
+      "9",
+      "5",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marii Kotulskiej",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Kotulskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "3",
+      "6",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 3,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Obozowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edwarda Jantona",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Jantona"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "5",
+      "7",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zuchów",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 3,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "name": "Czesława Miłosza",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Miłosza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 7,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "name": "Julii Hartwig",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Hartwig"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modelarska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 10,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Lotnicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "41B",
+      "43C"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 6,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Pilotów",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 7,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 19,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 25,
+     "to": 51,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 55,
+     "to": 61,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 63,
+     "to": 99,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 101,
+     "to": 129,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "129B",
+      "129C",
+      "129D",
+      "131",
+      "133",
+      "108A",
+      "108B",
+      "116A",
+      "108",
+      "106"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "100A",
+      "100",
+      "96",
+      "94",
+      "94B",
+      "92B",
+      "92A",
+      "92",
+      "90"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 58,
+     "to": 88,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "120"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "from": 32,
+     "to": 54,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "24A",
+      "24",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "20",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Leńka",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Leńka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 3,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Pabla Picasso",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Picassa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "name": "Esperantystów",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "25",
+      "8",
+      "10",
+      "10A",
+      "12",
+      "12A",
+      "14",
+      "16",
+      "18",
+      "22",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "26A",
+      "28",
+      "28B",
+      "28A",
+      "30",
+      "32B",
+      "32A",
+      "36A",
+      "36",
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "12B",
+      "10B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zamknięta",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 1,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Aleja Tarnowskich",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Al. Tarnowskich"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "22",
+      "20",
+      "41",
+      "39"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "27",
+      "8",
+      "17",
+      "15",
+      "15A",
+      "11A",
+      "11",
+      "5",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "50"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "from": 67,
+     "to": 67
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "71"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Księdza Wojciecha Kani",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Ks. Kani"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 3,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Tuwima"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "from": 4,
+     "to": 32,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 3,
+     "to": 33,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 1,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 1,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Zgody",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 22,
+     "to": 40,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 21,
+     "to": 53,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 55,
+     "to": 93,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 95,
+     "to": 105,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 60,
+     "to": 112,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 42,
+     "to": 58,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-26",
+     "from": 4,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Nad Strusinką",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "14/2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zdzisława Simchego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Simchego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 4,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Szczęsnego Zaremby",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Zaremby"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 4,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Przyjemna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Świętego Marcina",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Św. Marcina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 3,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 4,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Podzamcze",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-24",
+     "from": 3,
+     "to": 8
+    },
+    {
+     "date": "2027-01-25",
+     "from": 19,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Zamenhofa",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Zamenhofa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "from": 1,
+     "to": 9,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-27",
+     "from": 11,
+     "to": 37,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-28",
+     "from": 41,
+     "to": 57,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-28",
+     "from": 50,
+     "to": 68,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-29",
+     "from": 24,
+     "to": 44,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-30",
+     "from": 6,
+     "to": 22,
+     "parity": "even"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Dojazd: w planie „Dojazd 6 cała” – wpisano całą ulicę.",
+  "Numery z literami w zakresach (np. Aleja Tarnowskich 67–67Z, Szczęśliwa 4A–15) wpisano jako zakresy liczbowe.",
+  "Ulice „Basen” (11.01) bez odpowiednika w danych, pominięto; „Nad Strusinką 14/2” wpisano jako numer 14/2.",
+  "Urocza od nr 3 oraz Modelarska od nr 10 i Simchego od nr 4 – do końca ulicy."
+ ]
+}

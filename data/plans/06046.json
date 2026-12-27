@@ -1,0 +1,61 @@
+{
+ "id": "06046",
+ "parish": "Parafia pw. Matki Bożej Bolesnej (Gierczyce)",
+ "source": "https://parafiagierczyce.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Dąbrowica",
+   "locality": "",
+   "city": "Dąbrowica (gm. Bochnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 40,
+     "to": 77
+    },
+    {
+     "date": "2026-12-29",
+     "from": 21,
+     "to": 108
+    },
+    {
+     "date": "2026-12-30",
+     "from": 7,
+     "to": 95
+    }
+   ]
+  },
+  {
+   "name": "Gierczyce",
+   "locality": "",
+   "city": "Gierczyce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 40,
+     "to": 77
+    },
+    {
+     "date": "2027-01-02",
+     "from": 170,
+     "to": 253
+    },
+    {
+     "date": "2027-01-03",
+     "from": 105,
+     "to": 200
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje zakresy numerów domów dla kilku miejscowości naraz (Dąbrowica, Łapczyca, Gierczyce, Grabina), więc zakresy z różnych dni na siebie zachodzą.",
+  "2.01 podano Gierczyce i Nieszkowice (Czyżyczka) nr 170-253, 3.01 Gierczyce (Czyżyczka) nr 105-200.",
+  "Mieszkańcy Nieszkowic Małych zaproszeni na 4.01 o godz. 18.00 na Mszę św. kolędową w kościele – nie wpisano jako wizyty."
+ ]
+}

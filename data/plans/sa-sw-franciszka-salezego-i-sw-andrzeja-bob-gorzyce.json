@@ -1,0 +1,773 @@
+{
+ "id": "sa-sw-franciszka-salezego-i-sw-andrzeja-bob-gorzyce",
+ "parish": "Parafia pw. Św. Franciszka Salezego i Św. Andrzeja Boboli (Gorzyce)",
+ "source": "http://www.parafia-gorzyce.pl/2026/12/19/wizyta-duszpasterska-koleda-2026-2027/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Motycze Poduchowne",
+   "locality": "",
+   "city": "Motycze Poduchowne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zalesie Gorzyckie",
+   "locality": "",
+   "city": "Zalesie Gorzyckie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Erazma Mieszczańskiego",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pl. Mieszczańskiego"
+   ]
+  },
+  {
+   "name": "Plac Handlowy",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Pl. Handlowy"
+   ]
+  },
+  {
+   "name": "Metalowców",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żwirki i Wigury"
+   ]
+  },
+  {
+   "name": "Pączek Gorzycki",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzawska",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góra Plebańska",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Górka Plebańska"
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "10",
+      "12",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Piłsudskiego"
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Adama Osetka",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ks. A. Osetka"
+   ]
+  },
+  {
+   "name": "Podwale",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szwedzka",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Onufrego Zagłoby",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zagłoby"
+   ]
+  },
+  {
+   "name": "Andrzeja Kmicica",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kmicica"
+   ]
+  },
+  {
+   "name": "Pańska",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 99,
+     "except": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Porucznika Józefa Sarny",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Por. Sarny"
+   ]
+  },
+  {
+   "name": "Porucznika Sarny",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Por. Sarny"
+   ]
+  },
+  {
+   "name": "Sandomierska",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Odlewników",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fantazja",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edukacji Narodowej",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Działkowców",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "from": 1,
+     "to": 99,
+     "except": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krasickiego"
+   ]
+  },
+  {
+   "name": "Moniuszki",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chopina"
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sienkiewicza"
+   ]
+  },
+  {
+   "name": "Marii Dąbrowskiej",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Dąbrowskiej"
+   ]
+  },
+  {
+   "name": "Cypriana Kamila Norwida",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Norwida"
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Bolesława Leśmiana",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Leśmiana"
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Tuwima"
+   ]
+  },
+  {
+   "name": "Przybyłów",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Konopnickiej"
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Prusa"
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plenerowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Reja"
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Słowackiego"
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Gorzyce (gm. Gorzyce)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery budynków (np. 3 Maja 5, Zakole 6); wpisano tylko wymienione numery. Wzmianki 'domy' (Żwirki i Wigury, Słoneczna, 11 Listopada, Działkowców) odniesiono do pozostałych numerów ulicy.",
+  "Metalowców 6 i 3 Maja 4, 6, 8, 18 nie występują w planie.",
+  "16.01.2027 (godz. 15.30) - kolęda: zgłoszenia dodatkowe, bez ulic."
+ ]
+}

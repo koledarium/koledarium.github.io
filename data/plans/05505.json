@@ -1,0 +1,55 @@
+{
+ "id": "05505",
+ "parish": "Parafia pw. Niepokalanego Serca NMP (Pawłosiów)",
+ "source": "https://pawlosiow.przemyska.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Widna Góra",
+   "locality": "",
+   "city": "Widna Góra",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawłosiów",
+   "locality": "",
+   "city": "Pawłosiów",
+   "aliases": [
+    "ulica górna"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 9,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "name": "Wiązowa",
+   "locality": "",
+   "city": "Pawłosiów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Widna Góra (29.12): od strony Kidałowic, numery parzyste i nieparzyste na przemian po obu stronach drogi – oznaczono całą wieś.",
+  "Pawłosiów 2.01: „ścieżki”, ul. Wiązowa 4 oraz ulica górna od nr 9a do 33a – wpisano przybliżone numery."
+ ]
+}

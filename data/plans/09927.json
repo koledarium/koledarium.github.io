@@ -1,0 +1,209 @@
+{
+ "id": "09927",
+ "parish": "Parafia św. Marii Magdaleny",
+ "source": "http://parafiawitkowice.krakow.pl/?cat=4",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Kuźnicy Kołłątajowskiej",
+   "locality": "Górka Narodowa",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Natansona",
+   "locality": "Górka Narodowa",
+   "city": "Kraków",
+   "aliases": [
+    "Natansona"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "2A",
+      "2B",
+      "2C",
+      "2D",
+      "2E",
+      "2F",
+      "2G",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "17",
+      "18",
+      "19",
+      "21",
+      "21A",
+      "21B",
+      "21E",
+      "22",
+      "23",
+      "24",
+      "26",
+      "27",
+      "30",
+      "30a",
+      "30b",
+      "31A",
+      "34"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wądół",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dożynkowa",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 40
+    },
+    {
+     "date": "2027-01-02",
+     "from": 41,
+     "to": 53
+    }
+   ]
+  },
+  {
+   "name": "Łukasza Górnickiego",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "aliases": [
+    "Górnickiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turowiec",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drożnicka",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "aliases": [
+    "Dróżnicka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bibicka",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa Górka",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "2A",
+      "2B",
+      "2C",
+      "3",
+      "4A",
+      "4B",
+      "4C",
+      "5",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Suche Łąki",
+   "locality": "Witkowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Dożynkowa 41–53 – plan dodaje „bez 35 i 37”, numery te leżą poza podanym zakresem."
+ ]
+}

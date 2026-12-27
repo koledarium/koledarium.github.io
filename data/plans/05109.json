@@ -1,0 +1,53 @@
+{
+ "id": "05109",
+ "parish": "Parafia Wszystkich Świętych (Zabierzów)",
+ "source": "http://www.zabierzow.parafia.info.pl/?p=main&what=27",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-30",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Nosówka",
+   "locality": "",
+   "city": "Nosówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "206A",
+      "206B",
+      "206c",
+      "206d",
+      "206e",
+      "207",
+      "207a",
+      "207b",
+      "208",
+      "208a",
+      "208b",
+      "208C",
+      "208d",
+      "208e",
+      "209",
+      "210",
+      "210A",
+      "211",
+      "211A"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 223,
+     "to": 264
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia z 27.12 podają kolędę w Nosówce 28.12 (Górki w stronę krzyża, prawa strona) i 29.12 (od Błędowej Zgłobieńskiej, lewa strona) wyłącznie z nazwiskami mieszkańców, bez numerów domów – nie przypisano.",
+  "30.12 (środa): Nosówka, Przymiarki od Zakładu Kamieniarskiego od nr 206a do 211a oraz za rzeką od nr 223 do 264 (z wyjątkiem domu Jabczanika).",
+  "Połowa mieszkańców jest odwiedzana w domach, pozostali zapraszani do kościoła."
+ ]
+}

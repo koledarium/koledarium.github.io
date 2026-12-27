@@ -1,11 +1,11 @@
 {
  "id": "229",
  "parish": "Parafia pw. Nawiedzenia Najświętszej Maryi Panny",
- "source": "https://parafianawojowa.com.pl/index.php/koleda/wizyta-duszpasterska-2026-2027-cz-i",
- "retrieved": "2026-12-26",
+ "source": "https://parafianawojowa.com.pl/index.php/koleda",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-03"
+  "to": "2027-01-16"
  },
  "streets": [
   {
@@ -141,6 +141,10 @@
     {
      "date": "2026-12-30",
      "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
     }
    ]
   },
@@ -182,6 +186,22 @@
      "date": "2027-01-02",
      "from": 145,
      "to": 233
+    },
+    {
+     "date": "2027-01-07",
+     "from": 19,
+     "to": 182
+    },
+    {
+     "date": "2027-01-07",
+     "from": 190,
+     "to": 279
+    },
+    {
+     "date": "2027-01-08",
+     "from": 22,
+     "to": 58,
+     "parity": "even"
     }
    ]
   },
@@ -206,6 +226,16 @@
      "date": "2027-01-03",
      "from": 100,
      "to": 102
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 46
+    },
+    {
+     "date": "2027-01-04",
+     "from": 68,
+     "to": 159
     }
    ]
   },
@@ -251,12 +281,645 @@
      "to": 24
     }
    ]
+  },
+  {
+   "name": "Nad Kamienicą",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "name": "Sikornik",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 17,
+     "to": 81
+    }
+   ]
+  },
+  {
+   "name": "Kamionki",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 50,
+     "to": 61
+    },
+    {
+     "date": "2027-01-05",
+     "from": 103,
+     "to": 186
+    },
+    {
+     "date": "2027-01-06",
+     "from": 99,
+     "to": 334
+    }
+   ]
+  },
+  {
+   "name": "Leśne Wzgórze",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 50,
+     "to": 61
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 50,
+     "to": 61
+    },
+    {
+     "date": "2027-01-05",
+     "from": 103,
+     "to": 186
+    },
+    {
+     "date": "2027-01-06",
+     "from": 99,
+     "to": 334
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 50,
+     "to": 61
+    },
+    {
+     "date": "2027-01-05",
+     "from": 103,
+     "to": 186
+    },
+    {
+     "date": "2027-01-06",
+     "from": 99,
+     "to": 334
+    }
+   ]
+  },
+  {
+   "name": "Pułanki",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 50,
+     "to": 61
+    }
+   ]
+  },
+  {
+   "name": "Siwoniówka",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 50,
+     "to": 61
+    }
+   ]
+  },
+  {
+   "name": "Zawodzie",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 50,
+     "to": 61
+    },
+    {
+     "date": "2027-01-05",
+     "from": 239,
+     "to": 288
+    },
+    {
+     "date": "2027-01-05",
+     "from": 103,
+     "to": 186
+    },
+    {
+     "date": "2027-01-06",
+     "from": 99,
+     "to": 334
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 87
+    },
+    {
+     "date": "2027-01-05",
+     "from": 91,
+     "to": 157
+    },
+    {
+     "date": "2027-01-10",
+     "from": 159,
+     "to": 179
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 11,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 28,
+     "to": 36
+    },
+    {
+     "date": "2027-01-12",
+     "from": 2,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 6,
+     "to": 59
+    }
+   ]
+  },
+  {
+   "name": "Frycowa",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 239,
+     "to": 288
+    },
+    {
+     "date": "2027-01-06",
+     "from": 99,
+     "to": 334
+    }
+   ]
+  },
+  {
+   "name": "Krynicka",
+   "locality": "",
+   "city": "Frycowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 103,
+     "to": 186
+    },
+    {
+     "date": "2027-01-06",
+     "from": 99,
+     "to": 334
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 2,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krańcowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krynicka",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 18,
+     "to": 98
+    },
+    {
+     "date": "2027-01-09",
+     "from": 203,
+     "to": 277
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 26
+    },
+    {
+     "date": "2027-01-11",
+     "from": 40,
+     "to": 48
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 10,
+     "to": 23
+    },
+    {
+     "date": "2027-01-09",
+     "from": 39,
+     "to": 54
+    }
+   ]
+  },
+  {
+   "name": "Łącznik",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "122",
+      "124",
+      "128",
+      "136",
+      "142",
+      "154",
+      "156",
+      "160",
+      "164",
+      "166",
+      "178",
+      "182",
+      "64",
+      "66",
+      "76",
+      "80",
+      "84",
+      "88",
+      "92",
+      "96",
+      "98",
+      "102",
+      "104",
+      "106",
+      "108",
+      "110",
+      "112",
+      "116"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "from": 184,
+     "to": 246
+    },
+    {
+     "date": "2027-01-10",
+     "from": 99,
+     "to": 183,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "2",
+      "58"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 8,
+     "to": 44
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 57,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Górki Zawadzkie",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 115,
+     "to": 127
+    },
+    {
+     "date": "2027-01-11",
+     "from": 145,
+     "to": 177
+    }
+   ]
+  },
+  {
+   "name": "Starosądecka",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 55,
+     "to": 95,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 15,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 2,
+     "to": 78,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 6,
+     "to": 56
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Kruczka",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 48,
+     "to": 114
+    },
+    {
+     "date": "2027-01-12",
+     "from": 15,
+     "to": 34
+    },
+    {
+     "date": "2027-01-13",
+     "from": 2,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "6",
+      "15",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tartaczna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 6,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowosądecka",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 5,
+     "to": 271,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 10,
+     "to": 66,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 84,
+     "to": 232,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Nawojowa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Wsie: rejony opisane numerami domów „od … do …” wzdłuż trasy (nie zakresy) – podano wszystkie terminy danej wsi jako całość.",
   "Bącza-Kunina: 28.12 lewa strona Bączy, 29.12 Potok, 31.12 prawa strona, 2.01 Kunina (za szkołą, pod szkołą, od góry do drogi). Czaczów: 28.12 i 29.12 od dołu, 30.12 od góry do kaplicy, 31.12 do Czaczów 45, 2.01 od kaplicy w dół.",
   "Frycowa: 28.12 Rybień, 29.12 Pułanki i do Frycowa 36, 30.12 Margań i Zawodzie. Złotne 29.12 tylko od nr 37 do nr 35; Popardowa 30.12 do nr 97.",
-  "31.12 „Pałyga” – nie ustalono miejscowości; Podkamienne 12 – blok przy ZSP. Plan cz. I (do 3.01) – dalsze terminy w kolejnej części."
+  "31.12 „Pałyga” – nie ustalono miejscowości; Podkamienne 12 – blok przy ZSP.",
+  "Frycowa (Osiedle, Kamionki): plan podaje numery domów całej wsi – zakresy przypisano do ulic Frycowej, których numery w nie wpadają.",
+  "Zakresy numerów zapisane „od – do” w kolejności malejącej przyjęto jako przedziały; Zamkowa 99–Szkolna 179 (10.01) i „od Wspólnej 3 do Zamkowej 57” (13.01) przybliżono; Popardowa 16.01 (Wyżna i Niżna) przyjęto jako całą wieś."
  ]
 }

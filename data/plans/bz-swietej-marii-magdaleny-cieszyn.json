@@ -2,10 +2,10 @@
  "id": "bz-swietej-marii-magdaleny-cieszyn",
  "parish": "Parafia Świętej Marii Magdaleny – Cieszyn",
  "source": "https://parafiamagdaleny.pl/parafia/aktualnosci/1348-plan-koledy-2026-2027",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-27",
-  "to": "2027-01-23"
+  "to": "2027-01-30"
  },
  "streets": [
   {
@@ -1499,7 +1499,7 @@
   "Puńcowska 'do nr 69 i 27' zapisano jako nr 27-69; '142-70' jako nr 70-142.",
   "Sikorskiego 'od 11 (domy)' zapisano jako nr 11 i wyżej.",
   "Ulice Ks. Tomanka, RN Księstwa Cieszyńskiego, Myśliwska, 3 Maja, Wojska Polskiego, Kluckiego, Legionu Śl., Łąkowa, Rzeźnicza, Boczna, Południowa brak w danych adresowych parafii/miasta - wpisano wg planu.",
-  "30.01.2027 - kolęda dodatkowa bez wskazania ulic (pominięto).",
+  "30.01.2027 - kolęda dodatkowa (sobota, godz. 10:00) bez wskazania ulic - pominięto.",
   "Paderewskiego (23.01) i Miła (11.01) wg granic OSM należą do parafii NMP w Bobrku - wpisano całe ulice wg planu."
  ]
 }

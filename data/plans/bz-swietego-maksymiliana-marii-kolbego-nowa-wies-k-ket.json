@@ -1,0 +1,784 @@
+{
+ "id": "bz-swietego-maksymiliana-marii-kolbego-nowa-wies-k-ket",
+ "parish": "Parafia Świętego Maksymiliana Kolbego (Nowa Wieś k. Kęt)",
+ "source": "http://parafianowawies.info/plan-koledy-2026-2027,1110",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Świętego Jana Kantego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Kantego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 72
+    }
+   ]
+  },
+  {
+   "name": "Stefana Batorego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Batorego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 6,
+     "to": 29
+    },
+    {
+     "date": "2026-12-28",
+     "from": 33,
+     "to": 60
+    }
+   ]
+  },
+  {
+   "name": "Władysława Jagiełły",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Jagiełły"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "name": "Księdza Piotra Skargi",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Skargi"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 19,
+     "to": 43
+    },
+    {
+     "date": "2026-12-29",
+     "from": 3,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Jana Długosza",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Długosza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Paderewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 4,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "name": "Jana Kiepury",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Kiepury"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Prusa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Chrobrego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "name": "Pocztowa",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliana Ursyna Niemcewicza",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Niemcewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "Hugona Kołłątaja",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Kołłątaja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 62
+    }
+   ]
+  },
+  {
+   "name": "Świętej Królowej Jadwigi",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Jadwigi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 19,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 4,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Wyspiańskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "name": "Henryka Wieniawskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Wieniawskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "name": "Generała Jana Henryka Dąbrowskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Dąbrowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Konarskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Konarskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Władysława Stanisława Reymonta",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Rokicie",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "name": "Juliana Tuwima",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Tuwima"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 4,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Fredry"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Jędrzeja Śniadeckiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Śniadeckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 2,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Reja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 2,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "name": "Oświęcimska",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 83,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 2,
+     "to": 110,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Świętego Maksymiliana Marii Kolbe",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Kolbe"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 6,
+     "to": 84,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 3,
+     "to": 71,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Moniuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 2,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Bielańska",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "name": "Malecka",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 3,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "Generała Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 38,
+     "to": 62
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 2,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Staszica",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Staszica"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 4,
+     "to": 55
+    }
+   ]
+  },
+  {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Czarnieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "aliases": [
+    "Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 4,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Nowa Wieś (gm. Kęty)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulica Floriana: 16.01 \"od boiska do OSP\" i 18.01 \"od OSP do nr 1\" - podział na numery nieznany, przy obu terminach wpisano całą ulicę.",
+  "Zakresy numerów przyjęto jako wszystkie numery w przedziale, o ile plan nie podaje parzystych/nieparzystych.",
+  "Plan opisuje kolędę po prawej stronie i po lewej stronie (dwóch księży) w tych samych dniach."
+ ]
+}

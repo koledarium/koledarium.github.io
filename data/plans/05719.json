@@ -1,0 +1,69 @@
+{
+ "id": "05719",
+ "parish": "Parafia pw. św. Michała Archanioła (Klimkówka)",
+ "source": "https://parafiaklimkowka.pl/index-php-2026-12-26-koleda-w-klimkowce-2026-2027",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Klimkówka (gm. Rymanów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Klimkówka (gm. Rymanów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Klimkówka (gm. Rymanów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Klimkówka (gm. Rymanów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zdrojowa – w każdym dniu odwiedzana jest tylko część ulicy (opisana nazwiskami), wpisano całą ulicę przy każdej dacie.",
+  "Ogrodowa i Słoneczna – część ulicy (od–do nazwisk), wpisano całość.",
+  "Rejony 4–6 mają kolędę w kościele (3, 10 i 17 stycznia) – nie wpisano."
+ ]
+}

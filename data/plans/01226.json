@@ -1,0 +1,580 @@
+{
+ "id": "01226",
+ "parish": "Parafia Świętego Józefa Oblubieńca Najświętszej Maryi Panny w Lubomierzu",
+ "source": "https://lubomierz.franciszkanie.pl/aktualnosci/ogloszenia/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-12"
+ },
+ "streets": [
+  {
+   "name": "Guzary",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kozyry",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrzatki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przysłop I",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paszk",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrody",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przysłop II",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Os. Cyrkowe",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "aliases": [
+    "Cyrkowe"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazy",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cołtyż",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogielowo",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cholewy",
+   "locality": "",
+   "city": "Cholewy",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podcholewy",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mroszczaki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dziedziny",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyny",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pajdziki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Surmy",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudy",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Frankówka",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczypty",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przysłopek",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złydachy",
+   "locality": "",
+   "city": "Złydachy",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mizery",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sobczaki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chachatki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wajdy",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tyrawa",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bożki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołbony",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowaki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siarki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogiele Górne",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kubosy",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mądrówka",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bory",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baniki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dawczaki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pyrze",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogiele Dolne",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czaple",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złotniki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Snóżki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Butory",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marczaki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cyrki",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Lubomierz (gm. Mszana Dolna)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany według osiedli (os.) Lubomierza; większość osiedli nie ma odrębnych ulic w danych adresowych, więc wpisano je po nazwie osiedla.",
+  "Plan może ulec zmianie; ostatni dzień (12.01) obejmuje także uzupełnienia."
+ ]
+}

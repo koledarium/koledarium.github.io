@@ -2,10 +2,10 @@
  "id": "01317",
  "parish": "Parafia Matki Bożej Nieustającej Pomocy w Krzeszowie",
  "source": "https://www.parafiakrzeszow.pl/aktualnosci/ogloszenia-duszpasterskie.html",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-01",
-  "to": "2026-12-30"
+  "to": "2027-01-11"
  },
  "streets": [
   {
@@ -113,6 +113,29 @@
     {
      "date": "2026-12-30",
      "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 30
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "243a",
+      "241a",
+      "238b"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 31,
+     "to": 56
+    },
+    {
+     "date": "2027-01-11",
+     "from": 56,
+     "to": 83
     }
    ],
    "aliases": [
@@ -184,7 +207,25 @@
      "date": "2026-12-29",
      "from": 167,
      "to": 196
+    },
+    {
+     "date": "2027-01-05",
+     "from": 188,
+     "to": 221
+    },
+    {
+     "date": "2027-01-07",
+     "from": 144,
+     "to": 166
+    },
+    {
+     "date": "2027-01-09",
+     "from": 120,
+     "to": 143
     }
+   ],
+   "aliases": [
+    "Rzyczki"
    ]
   },
   {
@@ -200,9 +241,10 @@
   }
  ],
  "uncertain": [
-  "Plan podawany w ogłoszeniach na kolejne dni; ogłoszono terminy do 30.12.2026, dalsze będą w kolejnych ogłoszeniach",
-  "Przysiółki (Rola, Snokówka, Centrum, Wieczorki, Zarąbki Dolne, Kadelówka, Drewienki, Sikorowiec, Górki Kukowskie, Górki Krzeszowskie) bez numerów domów; przypisanie Kadelówki, Drewienek i Sikorowca do Krzeszowa niepewne",
-  "Targoszów (1.12 i 3.12), Tarnawa Górna (10.12 i 15.12) i Krzeszów (15.12 i 30.12) odwiedzane w częściach – podziału numerów nie podano, oba terminy dla całej wsi",
-  "Kuków 167-196 (wzdłuż drogi na Żywiec) – 29.12"
+  "Plan podawany w ogłoszeniach; ogłoszono terminy do 11.01.2027, dalsze będą w kolejnych ogłoszeniach",
+  "Targoszów, Tarnawa Górna i Krzeszów (15.12 i 30.12) odwiedzane w częściach – podziału numerów nie podano, terminy dla całej wsi",
+  "Kuków 5.01: Rzyczki i numery od 221 do 188a oraz droga przy rzece do 200 – przyjęto zakres 188–221",
+  "Krzeszów 4.01: numery 1–30 oraz 243a, 241a, 238b; 11.01: 56a–83a",
+  "Przysiółki (Rola, Snokówka, Centrum, Wieczorki, Zarąbki Dolne, Kadelówka, Drewienki, Sikorowiec, Górki Kukowskie, Górki Krzeszowskie) bez numerów domów; przypisanie Kadelówki, Drewienek i Sikorowca do Krzeszowa niepewne"
  ]
 }

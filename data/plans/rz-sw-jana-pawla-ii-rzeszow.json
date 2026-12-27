@@ -1,0 +1,302 @@
+{
+ "id": "rz-sw-jana-pawla-ii-rzeszow",
+ "parish": "Parafia pw. św. Jana Pawła II (Rzeszów)",
+ "source": "https://parafiajp2.rzeszow.pl/aktualnosci/wizyta-duszpasterska-grudzien-2026-styczen-2027/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-25"
+ },
+ "streets": [
+  {
+   "name": "Krasne",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1112"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1114",
+      "1115"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1113",
+      "1116",
+      "1110",
+      "1110a",
+      "1110c",
+      "1110d",
+      "1111"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "1117"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Świętej Kingi",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "28"
+     ]
+    }
+   ],
+   "aliases": [
+    "św. Kingi"
+   ]
+  },
+  {
+   "name": "Jana Olbrachta",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 128,
+     "to": 140,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 77,
+     "to": 89,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 142,
+     "to": 152,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-14",
+     "from": 91,
+     "to": 101,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "from": 113,
+     "to": 123,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "125",
+      "125a",
+      "125b",
+      "125c"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "from": 178,
+     "to": 218,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 154,
+     "to": 176,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 127,
+     "to": 141,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "125d",
+      "125e"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 54,
+     "to": 62,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "64",
+      "64/5b"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 105,
+     "to": 111,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 66,
+     "to": 74,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "64a"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "from": 73,
+     "to": 75,
+     "parity": "odd",
+     "except": [
+      "73",
+      "73a",
+      "73b",
+      "73c",
+      "73d"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "from": 76,
+     "to": 92,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-21",
+     "from": 69,
+     "to": 71,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "73",
+      "73a",
+      "73b",
+      "73c",
+      "73d"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "from": 94,
+     "to": 126,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 45,
+     "to": 65,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Olbrachta"
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 120,
+     "to": 142
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki (Krasne 1112–1117, św. Kingi) przypisano według numeru budynku, także gdy klatki są odwiedzane w różne dni.",
+  "Krasne – domki: w planie wymieniono 1110, 1110a, 1110c, 1110d, 1111 i kolejne („…”).",
+  "ul. Lwowska 16.01: „od 120b-142…” – zakres przyjęty orientacyjnie (nr 120–142).",
+  "Ul. Olbrachta: zakresy z literami (np. 64a, 73e–75k, 125d–141a) odwzorowano w przybliżeniu."
+ ]
+}

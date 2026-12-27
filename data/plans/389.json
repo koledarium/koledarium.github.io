@@ -1,0 +1,1104 @@
+{
+ "id": "389",
+ "parish": "Parafia pw. Świętej Rodziny (Tarnów)",
+ "source": "https://misjonarzetarnow.pl/plan-odwiedzin-duszpasterskich-2026-2027/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-24"
+ },
+ "streets": [
+  {
+   "name": "Obywatelska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kresowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siewna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Mościckiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Mościckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 111,
+     "to": 247,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 134,
+     "to": 264,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 24,
+     "to": 132,
+     "parity": "even",
+     "except": [
+      "32",
+      "48",
+      "86",
+      "88",
+      "90",
+      "94",
+      "96"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "from": 23,
+     "to": 89,
+     "parity": "odd",
+     "except": [
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "32",
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "21",
+      "46A",
+      "48",
+      "86",
+      "88"
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "numbers": [
+      "90",
+      "94",
+      "96"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Równa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chłopska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hodowlana",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gruntowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Furmańska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Giełdowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sucha",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Braci Żmudów",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poranna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Ryszarda Kuklińskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Kuklińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gliniańska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tokarska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślusarska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strusińska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warsztatowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Skorupki",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Ks. Skorupki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budowlana",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Monopolowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakładowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kąpielowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 32,
+     "to": 182,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 47,
+     "to": 191,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Plac Dworcowy",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Kraszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Maziarskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Maziarskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Do Huty",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pustaki",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Kassali",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Kassali"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Reja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Prusa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Katarzyny",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Św. Katarzyny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Metalowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Warszawy",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "3",
+      "4",
+      "6",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 5,
+     "to": 39,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-08",
+     "from": 14,
+     "to": 32,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Kornela Ujejskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Ujejskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sokoła",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkotnik",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "29 Listopada",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przecznica Strusińska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Plac Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "6",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "2",
+      "6",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Krasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "from": 4,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Fredry"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Joachima Lelewela",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Lelewela"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobra",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ojca Józefa Marii Bocheńskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Bocheńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marka Hłaski",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Hłaski"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Bursy",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Bursy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Moniuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chyszowska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "29",
+      "42"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "4",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Woodrowa Wilsona",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Wilsona"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ułańska",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Pułaskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "34",
+      "38A",
+      "40",
+      "40A",
+      "50A"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "34",
+      "38A",
+      "40",
+      "40A",
+      "50A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Szujskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Szujskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "3",
+      "8",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "5A"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Przy ulicach z blokami i zabudową indywidualną numery domów jednorodzinnych przyjęto jako pozostałe numery poza wymienionymi blokami.",
+  "Data 09.01 w ogłoszeniu podana jako 2026 – przyjęto 2027."
+ ]
+}

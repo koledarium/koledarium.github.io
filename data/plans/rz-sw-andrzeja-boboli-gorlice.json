@@ -1,0 +1,28 @@
+{
+ "id": "rz-sw-andrzeja-boboli-gorlice",
+ "parish": "Parafia pw. św. Andrzeja Boboli (Gorlice)",
+ "source": "http://www.bobolagorlice.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podano tylko 4.01.2027: ul. Słoneczna, blok nr 1 (mieszkania 1-75). Dalszy porządek kolędy zostanie ogłoszony później."
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "id": "rz-trojcy-przenajswietszej-glogow-malopolski",
+ "parish": "Parafia pw. Trójcy Przenajświętszej (Głogów Małopolski)",
+ "source": "https://sanktuariumglogowmlp.pl/wizyta-duszpasterska-tzw-koleda/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Diamentowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobra",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sielankowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Perłowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ametystowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Agatowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rubinowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Platynowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koralowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Srebrna",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miedziana",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Zabajka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bursztynowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaspisowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malachitowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topazowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brylantowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Turkusowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Truskawkowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krokusowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śliwkowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołkowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Daliowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawilcowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bławatkowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liliowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wola Cicha",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Szlachciance",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaski",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "aliases": [
+    "Piaski Głogowskie"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Granitowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Towarowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konwaliowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Storczykowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Stawem",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młynarska",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fabryczna",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kardynała Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "aliases": [
+    "kard. Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabnik",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeszowska",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Sikorskiego",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spytka Ligęzy",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piekarska",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Leopolda Okulickiego",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "aliases": [
+    "Okulickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Stanisława Maczka",
+   "locality": "",
+   "city": "Głogów Małopolski",
+   "aliases": [
+    "Maczka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje błędnie datę 30.01.2026 – przyjęto środę 30.12.2026.",
+  "Wizyta tylko po zachodniej stronie miasta; podział ulic na strony (Diamentowa, Rzeszowska, Sikorskiego, Rynek, Okulickiego, Fabryczna) pominięto – przyjęto całe ulice.",
+  "Ulica Srebrna wymieniona przy 28.12 i 29.12; Fabryczna przy 07.01 i 08.01.",
+  "Dodatkowe zgłoszenia: 13.01."
+ ]
+}

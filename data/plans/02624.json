@@ -1,0 +1,43 @@
+{
+ "id": "02624",
+ "parish": "Parafia Narodzenia Najświętszej Maryi Panny (Krzeszów)",
+ "source": "https://www.krzeszow.org/ogloszenia-parafialne/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Podolszynka Ordynacka",
+   "locality": "",
+   "city": "Podolszynka Ordynacka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamionka-Kolonia",
+   "locality": "",
+   "city": "Kamionka-Kolonia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje tylko pierwszy tydzień kolędy (29.12–02.01).",
+  "Kamionka-Kolonia: 30.12 (początek od p. Świta) i 02.01 (od p. Węglarz i p. Król) – podział numerów nieznany, wpisano całą wieś w obu terminach.",
+  "31.12: Podgóra – brak tej miejscowości w danych, nie wpisano."
+ ]
+}

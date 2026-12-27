@@ -1,0 +1,184 @@
+{
+ "id": "01168",
+ "parish": "Parafia Przenajświętszej Trójcy w Jordanowie",
+ "source": "https://jordanowskiesanktuarium.diecezja.krakow.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Rapaczówka",
+   "locality": "",
+   "city": "Jordanów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Skawą",
+   "locality": "",
+   "city": "Jordanów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hajdówka",
+   "locality": "",
+   "city": "Jordanów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Jordanów",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 60
+    },
+    {
+     "date": "2026-12-30",
+     "from": 61,
+     "to": 120
+    },
+    {
+     "date": "2026-12-31",
+     "from": 121,
+     "to": 194
+    }
+   ]
+  },
+  {
+   "name": "Zagrody",
+   "locality": "",
+   "city": "Jordanów",
+   "aliases": [
+    "Zagrody Malejowskie"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Jordanów",
+   "aliases": [
+    "Przemysłowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 210
+    },
+    {
+     "date": "2027-01-04",
+     "from": 211,
+     "to": 253
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Jordanów",
+   "aliases": [
+    "Kopernika"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Jordanów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowikowa",
+   "locality": "",
+   "city": "Jordanów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Maczka",
+   "locality": "",
+   "city": "Jordanów",
+   "aliases": [
+    "Gen. Maczka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Jordanów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Jordanów",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany jest wg nazwisk mieszkańców (od pana X do pana Y) - zakresy numerów w obrębie ulic są orientacyjne (Mickiewicza, Przemysłowa).",
+  "Ulice Mickiewicza, 3 Maja, Kopernika, Maczka, Piłsudskiego i Przemysłowa odwiedzane są tylko na odcinkach - przypisano całe ulice lub przybliżone zakresy.",
+  "Pominięto bez numerów: Naprawa Górna (28.12, 29.12, 30.12), Naprawa Dolna (31.12), Rola Dyrdałowa (29.12), Toporzysko (30.12), Międzywody (30.12)."
+ ]
+}

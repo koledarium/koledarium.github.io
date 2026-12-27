@@ -1,0 +1,269 @@
+{
+ "id": "01291",
+ "parish": "Parafia Matki Bożej Królowej Polski w Tenczynie",
+ "source": "https://tenczyn.kapucyni.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Pustki",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Granica",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pustelnikowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bieńkowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołodziejowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Susiowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Uchaczowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gilowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karpęczowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karpierzowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michalakowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilczakowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Golcowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polakowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczerbułowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stojebowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mońkowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzysiowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciaśkowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kunowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołatkowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rapaczowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krętoniowa",
+   "locality": "",
+   "city": "Tenczyn",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają tylko role (przysiółki) Tenczyna na dni tygodnia; pełna rozpiska jest w Echu Tenczyna. Rapaczowa 2.01 w dwóch częściach (wyżna od nr 41, niżna od nr 36), Szczerbułowa 30.12 w dwóch częściach (od p. Rapacza i od nr 118) - przepisano jako całe role.",
+  "Wizyty od godz. 9.00."
+ ]
+}

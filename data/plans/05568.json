@@ -1,0 +1,31 @@
+{
+ "id": "05568",
+ "parish": "Parafia pw. Chrystusa Króla i NMP Królowej (Łubno Opace)",
+ "source": "https://lubnoopace.przemyska.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Łubno-Opace",
+   "locality": "",
+   "city": "Łubno-Opace",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "We wtorek 29.12 Podlas i Tłoki oraz kilka domów od Piotrówki (od p. Kobak); w środę 30.12 dalszy ciąg Łubna-Opace (od p. Wilk, ok. 25 domów) - przypisano całą miejscowość, część Piotrówki pominięto.",
+  "Plan obejmuje Łubno-Opace i Łubno Szlacheckie bez podziału na dni; nie wiadomo, do której miejscowości należą Podlas i Tłoki."
+ ]
+}

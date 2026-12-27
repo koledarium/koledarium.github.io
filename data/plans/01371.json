@@ -2,42 +2,1137 @@
  "id": "01371",
  "parish": "Parafia św. Grzegorza Wielkiego w Krakowie-Ruszczy",
  "source": "http://www.ruszcza.parafia.info.pl/?p=main&what=129",
- "retrieved": "2026-12-25",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-31"
+  "to": "2027-01-09"
  },
- "streets":[
-{"name":"Rzepakowa","locality":"Branice","visits":[{"date":"2026-12-28","from":1,"to":29,"parity":"odd"},{"date":"2026-12-28","from":2,"to":14,"parity":"even"}]},
-{"name":"Tokarzewskiego","locality":"Branice","aliases":["Karaszewicza-Tokarzewskiego","Generała Michała Karaszewicza-Tokarzewskiego"],"visits":[{"date":"2026-12-28","from":1,"to":29,"parity":"odd"},{"date":"2026-12-28","from":2,"to":36,"parity":"even"},{"date":"2026-12-29","from":31,"to":37,"parity":"odd"},{"date":"2026-12-29","from":38,"to":44,"parity":"even"}]},
-{"name":"Krakowska","locality":"Dojazdów","visits":[{"date":"2026-12-28","from":1,"to":88},{"date":"2026-12-28","from":90,"to":100,"parity":"even"},{"date":"2026-12-29","numbers":["124"]},{"date":"2026-12-30","from":89,"to":101,"parity":"odd"},{"date":"2026-12-30","from":98,"to":100,"parity":"even"}]},
-{"name":"Lawendowa","locality":"Sulechów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Kwiatowa","locality":"Sulechów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Willowa","locality":"Sulechów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Chabrowa","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Żonkilowa","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Zielona","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Krótka","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Na Błonia","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Piastowska","locality":"Dojazdów","visits":[{"date":"2026-12-28","whole":true}]},
-{"name":"Dolna","locality":"Dojazdów","visits":[{"date":"2026-12-28","numbers":["6"]}]},
-{"name":"Pysońce","locality":"Przylasek Rusiecki","visits":[{"date":"2026-12-29","whole":true}]},
-{"name":"Ubeliny","locality":"Przylasek Rusiecki","visits":[{"date":"2026-12-29","whole":true}]},
-{"name":"Tatarakowa","locality":"Przylasek Rusiecki","visits":[{"date":"2026-12-29","whole":true}]},
-{"name":"Dworska","locality":"Dojazdów","visits":[{"date":"2026-12-29","whole":true}]},
-{"name":"Lipowa","locality":"Dojazdów","visits":[{"date":"2026-12-29","whole":true}]},
-{"name":"Stadionowa","locality":"Dojazdów","visits":[{"date":"2026-12-29","whole":true}]},
-{"name":"Igołomska","locality":"Kombinat","visits":[{"date":"2026-12-30","from":30,"to":31}]},
-{"name":"Szymańskiego","locality":"Branice","aliases":["Wacława Szymańskiego"],"visits":[{"date":"2026-12-30","from":1,"to":36,"except":["3B","3C"]},{"date":"2026-12-30","from":72,"to":79}]},
-{"name":"Sasanek","locality":"Branice","visits":[{"date":"2026-12-30","whole":true}]},
-{"name":"Deszczowa","locality":"Branice","visits":[{"date":"2026-12-30","whole":true}]},
-{"name":"Plastusia","locality":"Branice","visits":[{"date":"2026-12-30","numbers":["1G"]},{"date":"2026-12-30","from":3,"to":999}]},
-{"name":"Galicyjska","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
-{"name":"Prywatna","locality":"Sulechów","visits":[{"date":"2026-12-30","whole":true}]},
-{"name":"Bankowa","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
-{"name":"Leśna","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
-{"name":"Wierzbowa","locality":"Dojazdów","visits":[{"date":"2026-12-30","whole":true}]},
-{"name":"Węgrzynowicka","locality":"Węgrzynowice","visits":[{"date":"2026-12-31","from":1,"to":16}]},
-{"name":"Spławy","locality":"Węgrzynowice","visits":[{"date":"2026-12-31","whole":true}]}
+ "streets": [
+  {
+   "name": "Rzepakowa",
+   "locality": "Branice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 29,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 14,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 31,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 16,
+     "to": 999,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Generała Michała Karaszewicza-Tokarzewskiego",
+   "locality": "Branice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 29,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 36,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 31,
+     "to": 37,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 38,
+     "to": 44,
+     "parity": "even"
+    }
+   ],
+   "aliases": [
+    "Tokarzewskiego",
+    "Karaszewicza-Tokarzewskiego"
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 88
+    },
+    {
+     "date": "2026-12-28",
+     "from": 90,
+     "to": 100,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "124"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 89,
+     "to": 101,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 98,
+     "to": 100,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "107"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "Sulechów",
+   "city": "Sulechów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "Sulechów",
+   "city": "Sulechów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "Sulechów",
+   "city": "Sulechów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żonkilowa",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Błonia",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pysońce",
+   "locality": "Przylasek Rusiecki",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ubeliny",
+   "locality": "Przylasek Rusiecki",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tatarakowa",
+   "locality": "Przylasek Rusiecki",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stadionowa",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Igołomska",
+   "locality": "Kombinat",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 30,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "name": "Edwarda Szymańskiego",
+   "locality": "Branice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 36,
+     "except": [
+      "3B",
+      "3C"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 72,
+     "to": 79
+    }
+   ],
+   "aliases": [
+    "Szymańskiego"
+   ]
+  },
+  {
+   "name": "Sasanek",
+   "locality": "Branice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Deszczowa",
+   "locality": "Branice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plastusia",
+   "locality": "Branice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1G"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 3,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Galicyjska",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prywatna",
+   "locality": "Sulechów",
+   "city": "Sulechów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prywatna",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bankowa",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbowa",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węgrzynowicka",
+   "locality": "Węgrzynowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Spławy",
+   "locality": "Węgrzynowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ciekowiec",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaporębie",
+   "locality": "Przylasek Rusiecki",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 10,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "Branicka",
+   "locality": "Pleszów",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płanki",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Ogrodem",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Magnoliowa",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rędzina",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarasowa",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śliczna",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Drożyska",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kąkolowa",
+   "locality": "Pleszów",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 2,
+     "to": 38,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 11,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Glinik",
+   "locality": "",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Łąkach",
+   "locality": "",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "Górnik",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "Górnik",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szmaragdowa",
+   "locality": "Górnik",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przy Łąkach",
+   "locality": "Górnik",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wzorki",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strumyk",
+   "locality": "Dojazdów",
+   "city": "Dojazdów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przylasek",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartnicza",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczęśliwa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "Krzysztoforzyce",
+   "city": "Krzysztoforzyce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kłosowa",
+   "locality": "Pleszów",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łubinowa",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Truskawkowa",
+   "locality": "Pleszów",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Glinik",
+   "locality": "Wadów",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 147,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Księdza Kazimierza Figlewicza",
+   "locality": "Łuczanowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Pankiewicza",
+   "locality": "Łuczanowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Irzykowskiego",
+   "locality": "Łuczanowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siejówka",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Morgi",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaglana",
+   "locality": "Wolica",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Stanisława Bystronia",
+   "locality": "Łuczanowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Mycielskiego",
+   "locality": "Łuczanowice",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powojowa",
+   "locality": "Pleszów",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rzepakowa 4.01 (od torów do końca): numeracja przyjęta jako dalsza część ulicy po odcinku z 28.12.",
+  "Branicka 2.01 (od szkoły do kanału) oraz Pankiewicza 8.01 (od przedszkola): przyjęto całą ulicę.",
+  "Glinik 8.01 od nr 147 do skrzyżowania z Bystronia: przyjęto numery od 147."
  ]
 }

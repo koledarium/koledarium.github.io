@@ -1,0 +1,82 @@
+{
+ "id": "rz-sw-doroty-harklowa",
+ "parish": "Parafia pw. św. Doroty (Harklowa)",
+ "source": "https://parafiaharklowa.pl/aktualne-ogloszenia/ogloszenia-parafialne-sw-szczepana-b-26-12-2026/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Grudna Kępska",
+   "locality": "",
+   "city": "Grudna Kępska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 28,
+     "to": 72
+    },
+    {
+     "date": "2026-12-28",
+     "from": 161,
+     "to": 173
+    },
+    {
+     "date": "2026-12-29",
+     "from": 17,
+     "to": 27
+    },
+    {
+     "date": "2026-12-29",
+     "from": 73,
+     "to": 115
+    },
+    {
+     "date": "2026-12-29",
+     "from": 128,
+     "to": 160
+    },
+    {
+     "date": "2026-12-30",
+     "from": 116,
+     "to": 127
+    }
+   ]
+  },
+  {
+   "name": "Podskale",
+   "locality": "",
+   "city": "Podskale",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głęboka",
+   "locality": "",
+   "city": "Głęboka (gm. Biecz)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 4
+    },
+    {
+     "date": "2026-12-30",
+     "from": 19,
+     "to": 999
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia z 26.12 podają tylko wizyty w dniach 28–30.12; dalsza część kolędy nie jest jeszcze opublikowana.",
+  "Grudna Kępska: parafia opisuje trasę stronami drogi (lewa/prawa) i kierunkami, bez parzystości – zakresy numerów są przybliżone i mogą się nakładać.",
+  "Głęboka 30.12: od nr 19, tylko lewa strona, wraz z trasą w kierunku Wójtowej i Harklowej (do nr 455) – zakres Harklowej i Wójtowej pominięto."
+ ]
+}

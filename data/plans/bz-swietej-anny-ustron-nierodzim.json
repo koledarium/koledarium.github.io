@@ -1,0 +1,662 @@
+{
+ "id": "bz-swietej-anny-ustron-nierodzim",
+ "parish": "Parafia Świętej Anny (Ustroń)",
+ "source": "https://www.nierodzim.wiara.org.pl/aktualnosci/koleda/2026-2027.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-26"
+ },
+ "streets": [
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Kreta",
+   "locality": "",
+   "city": "Ustroń",
+   "aliases": [
+    "Kreta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarny Las",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Alabastrowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzech Braci",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 16,
+     "to": 26
+    },
+    {
+     "date": "2027-01-16",
+     "from": 4,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagajnik",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Ojca Pio",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "aliases": [
+    "Św. O. Pio"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fiołkowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rubinowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żyzna",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara Droga",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bładnicka",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bładnicka",
+   "locality": "",
+   "city": "Międzyświeć",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rumiankowa",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harbutowicka",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harbutowicka",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarnia Łąka",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ukośna",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lazurowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Artystów",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Towarowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślników",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bładnicka",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potokowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Skoczów",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zabytkowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skoczowska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gospodarska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chałupnicza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śląska",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bajkowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słomkowa",
+   "locality": "",
+   "city": "Harbutowice (gm. Skoczów)",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Katowicka",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobra",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nierodzimska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "99"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Chmiela",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzy Dęby",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Unijna",
+   "locality": "",
+   "city": "Bładnice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "85"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Godziszów",
+   "locality": "",
+   "city": "Godziszów",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bładnice Górne",
+   "locality": "",
+   "city": "Bładnice Górne",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan orientacyjny - obowiązuje po ogłoszeniu w kościele.",
+  "Wiele ulic podano z opisem odcinka (np. Bładnicka od remizy do p. Hazuki, od nr 77; Graniczna od Skoczowskiej; Szeroka bez bloków i bloki) - przyjęto całe ulice.",
+  "Szeroka: 9.01 domy, 15.01 bloki - bez rozdziału numerów.",
+  "Chabrowa: nr 26-16 (2.01) i 4-7 (16.01); Stara Droga: od nr 40 (7.01), reszta 16.01.",
+  "Trzy Dęby: 25.01 i od p. Śleziak 26.01; 26.01 także Godziszów i Bładnice Górne w całości."
+ ]
+}

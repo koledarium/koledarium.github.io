@@ -1,0 +1,27 @@
+{
+ "id": "05668",
+ "parish": "Parafia pw. św. Jana (Przemyśl)",
+ "source": "https://przekopana.przemyska.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Ofiar Katynia",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki nr 4 (28.12), 4A (29.12) i 4B (30.12) – w ogłoszeniu nie podano ulicy, nie przypisano ich do żadnej ulicy.",
+  "Ofiar Katynia 02.01 – 'domki', przyjęto całą ulicę."
+ ]
+}

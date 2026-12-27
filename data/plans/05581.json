@@ -2,9 +2,9 @@
  "id": "05581",
  "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Myczków)",
  "source": "https://myczkow.przemyska.pl/ogloszenia/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
-  "from": "2027-01-02",
+  "from": "2026-12-28",
   "to": "2027-01-05"
  },
  "streets": [
@@ -73,11 +73,47 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Myczków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potokowa",
+   "locality": "",
+   "city": "Myczków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Odrą",
+   "locality": "",
+   "city": "Myczków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Plan podaje głównie orientacyjne miejsca (od pana Józefa Wacławskiego, Złota Górka, Górny Koniec, za potokiem, za Odrą, od Polańczyka główną drogą do kapliczki), bez ulic i numerów - przepisano tylko ulice wymienione z nazwy.",
   "2.01: Rapiszka od Anny Krupińskiej, ul. Źródlana, ul. Złota, ul. Dworska i okolice muzeum (przyjęto ul. Muzealną).",
-  "5.01: Równia od Szewczyków (przyjęto ul. Równą)."
+  "5.01: Równia od Szewczyków (przyjęto ul. Równą).",
+  "28.12: od pana Józefa Wacławskiego oraz Złota Górka - brak ulic, nie przepisano.",
+  "29.12: Górny Koniec i za potokiem (przyjęto ul. Górną i Potokową); 30.12: Górny Koniec i za Odrą (przyjęto ul. Za Odrą, ul. Górna również możliwa).",
+  "4.01: od Polańczyka główną drogą do kapliczki - bez ulic, nie przepisano."
  ]
 }

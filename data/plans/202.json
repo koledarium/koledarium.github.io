@@ -2,7 +2,7 @@
  "id": "202",
  "parish": "Parafia pw. Świętego Stanisława Biskupa i Męczennika",
  "source": "https://zdrochec.diecezjatarnow.pl/aktualnosci/program-odwiedzin-koledowych/26",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-11"
@@ -15,10 +15,6 @@
    "visits": [
     {
      "date": "2026-12-29",
-     "whole": true
-    },
-    {
-     "date": "2027-01-02",
      "whole": true
     },
     {

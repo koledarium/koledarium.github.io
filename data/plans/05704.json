@@ -1,0 +1,103 @@
+{
+ "id": "05704",
+ "parish": "Parafia pw. Narodzenia NMP (Wietlin)",
+ "source": "https://wietlin.przemyska.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Wysocko",
+   "locality": "",
+   "city": "Wysocko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 35
+    },
+    {
+     "date": "2026-12-29",
+     "from": 36,
+     "to": 69
+    },
+    {
+     "date": "2026-12-30",
+     "from": 70,
+     "to": 98
+    },
+    {
+     "date": "2027-01-02",
+     "from": 99,
+     "to": 107
+    }
+   ]
+  },
+  {
+   "name": "Wietlin",
+   "locality": "",
+   "city": "Wietlin",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 28,
+     "to": 49
+    },
+    {
+     "date": "2027-01-08",
+     "from": 50,
+     "to": 66
+    },
+    {
+     "date": "2027-01-11",
+     "from": 67,
+     "to": 85
+    },
+    {
+     "date": "2027-01-12",
+     "from": 86,
+     "to": 101
+    },
+    {
+     "date": "2027-01-13",
+     "from": 102,
+     "to": 122
+    },
+    {
+     "date": "2027-01-14",
+     "from": 123,
+     "to": 142
+    },
+    {
+     "date": "2027-01-15",
+     "from": 143,
+     "to": 162
+    },
+    {
+     "date": "2027-01-16",
+     "from": 163,
+     "to": 178
+    }
+   ]
+  },
+  {
+   "name": "Wietlin Pierwszy",
+   "locality": "",
+   "city": "Wietlin Pierwszy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 40
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wietlin 04.01 (od nr 1 do p. Zuchowskich, strona lewa) i 05.01 (od p. Nazar do p. Wańko, strona prawa) – brak numerów, pominięto.",
+  "Wysocko 02.01: nry 99–107 i Osiedle (osiedle bez numerów).",
+  "Wietlin 09.01: wizyta w Wietlinie Pierwszym od nr 1 do 40."
+ ]
+}

@@ -1,0 +1,920 @@
+{
+ "id": "bz-swietego-bartlomieja-apostola-lipowa",
+ "parish": "Parafia Świętego Bartłomieja (Lipowa)",
+ "source": "https://www.parafialipowa.pl?akcja=aktualnosci",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Brzeziny",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "5",
+      "7",
+      "11",
+      "13",
+      "19",
+      "25",
+      "27",
+      "29",
+      "31",
+      "141",
+      "135",
+      "117",
+      "115",
+      "109",
+      "95",
+      "91",
+      "83",
+      "87",
+      "71",
+      "69",
+      "67a",
+      "63",
+      "59",
+      "57",
+      "55",
+      "49",
+      "35",
+      "37",
+      "39"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "8",
+      "6",
+      "16",
+      "20",
+      "22",
+      "32",
+      "42",
+      "82",
+      "80",
+      "78",
+      "52",
+      "50"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "116",
+      "108",
+      "96",
+      "92",
+      "90"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agrestowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "12",
+      "14",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "12",
+      "10",
+      "4",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Liryczna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wspaniała",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "12",
+      "6",
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "6",
+      "11",
+      "15",
+      "17",
+      "10",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ładna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Łagodna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "6",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Przyjemna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Miła",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "4",
+      "5",
+      "7",
+      "8",
+      "9",
+      "10",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Uczuciowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "8",
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marzeń",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Przyjazna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1A",
+      "7",
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Promienna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "7",
+      "13",
+      "21",
+      "25",
+      "29",
+      "10",
+      "38",
+      "43A",
+      "47",
+      "70"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Romantyczna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "39",
+      "1",
+      "5",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rodzinna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "20",
+      "9",
+      "1/1",
+      "3",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "5",
+      "3",
+      "2",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dobra",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "14",
+      "12",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "36",
+      "9/1",
+      "20",
+      "18",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Optymistyczna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Braterska",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kapryśna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "9",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brzegi",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "2",
+      "4",
+      "11",
+      "15",
+      "39",
+      "33",
+      "28",
+      "24",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kryształowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "45",
+      "43",
+      "37",
+      "31"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nastrojowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cichy Zakątek",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "11",
+      "21",
+      "37",
+      "47",
+      "16",
+      "18C",
+      "22",
+      "26",
+      "71",
+      "75",
+      "111",
+      "137",
+      "145",
+      "187",
+      "171",
+      "167",
+      "161",
+      "159",
+      "157",
+      "54",
+      "151"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cytrynowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gruszkowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jarmużowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jabłkowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "10",
+      "12",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Granatu",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dzikiej Róży",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Migdałowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pomarańczowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pistacjowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1A",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jaski",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "50",
+      "29",
+      "23",
+      "19",
+      "17",
+      "4",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "4",
+      "6",
+      "2",
+      "3",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Doliny Zimnika",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Truskawkowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "2",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kaparowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Limonkowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Paprykowa",
+   "locality": "",
+   "city": "Lipowa (gm. Lipowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje konkretne numery domów w kolejności obchodu; numery pominięte w ogłoszeniu mogą być odwiedzone tego samego dnia w danym rejonie.",
+  "Ulice wymienione w nagłówku dnia bez numerów (Wspaniała, Wesoła, Pomarańczowa, Doliny Zimnika, Paprykowa) wpisano jako całe.",
+  "Dla ul. Słonecznej podano wiele numerów 2 stycznia; przy części pozycji w ogłoszeniu brak numerów."
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "id": "05792",
+ "parish": "Parafia pw. Niepokalanego Poczęcia NMP (Żurawica)",
+ "source": "https://zurawica.przemyska.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Dworcowa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Reymonta"
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 27
+    },
+    {
+     "date": "2026-12-28",
+     "from": 29,
+     "to": 121
+    }
+   ]
+  },
+  {
+   "name": "Lisia Góra",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Piłsudskiego"
+   ]
+  },
+  {
+   "name": "Generała Kazimierza Sosnkowskiego",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sosnkowskiego"
+   ]
+  },
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Andersa"
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bernarda Wapowskiego",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wapowskiego"
+   ]
+  },
+  {
+   "name": "Bolesława Prusa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Prusa"
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żeromskiego"
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Matejki"
+   ]
+  },
+  {
+   "name": "Piotra Michałowskiego",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Michałowskiego"
+   ]
+  },
+  {
+   "name": "Bankowa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chopina"
+   ]
+  },
+  {
+   "name": "Świętego Józefa",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "św. Józefa"
+   ]
+  },
+  {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Żurawica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czarnieckiego"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolejowa: nr 1-27 oraz 29-121 (zapis w ogłoszeniach: 121-29).",
+  "Lisia Góra: cała miejscowość/osiedle."
+ ]
+}

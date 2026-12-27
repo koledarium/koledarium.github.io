@@ -1,42 +1,20 @@
 {
  "id": "01107",
  "parish": "Parafia Najświętszej Maryi Panny Królowej w Będkowicach",
- "source": "https://parafiabedkowice.pl/2026/12/20/ogloszenia-parafialne20-12-27-12-2026-r/",
- "retrieved": "2026-12-26",
+ "source": "https://parafiabedkowice.pl/2026/12/26/plan-koledy-2026-2027/",
+ "retrieved": "2026-12-27",
  "range": {
-  "from": "2026-12-28",
-  "to": "2026-12-30"
+  "from": "2026-12-27",
+  "to": "2027-01-17"
  },
  "streets": [
   {
-   "name": "Browar",
+   "name": "Kawiory",
    "locality": "",
-   "city": "Będkowice",
+   "city": "Bębło",
    "visits": [
     {
-     "date": "2026-12-28",
-     "whole": true
-    }
-   ]
-  },
-  {
-   "name": "Brzozowa",
-   "locality": "",
-   "city": "Będkowice",
-   "visits": [
-    {
-     "date": "2026-12-28",
-     "whole": true
-    }
-   ]
-  },
-  {
-   "name": "Wiosenna",
-   "locality": "",
-   "city": "Będkowice",
-   "visits": [
-    {
-     "date": "2026-12-28",
+     "date": "2026-12-27",
      "whole": true
     }
    ]
@@ -47,7 +25,107 @@
    "city": "Będkowice",
    "visits": [
     {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wichrowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Browar",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
      "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Sokolicą",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
      "whole": true
     }
    ]
@@ -58,7 +136,11 @@
    "city": "Będkowice",
    "visits": [
     {
-     "date": "2026-12-30",
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
      "whole": true
     }
    ]
@@ -69,7 +151,7 @@
    "city": "Będkowice",
    "visits": [
     {
-     "date": "2026-12-30",
+     "date": "2027-01-07",
      "whole": true
     }
    ]
@@ -80,7 +162,7 @@
    "city": "Będkowice",
    "visits": [
     {
-     "date": "2026-12-30",
+     "date": "2027-01-07",
      "whole": true
     }
    ]
@@ -91,16 +173,83 @@
    "city": "Będkowice",
    "visits": [
     {
-     "date": "2026-12-30",
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Rynek",
+   "locality": "",
+   "city": "Będkowice",
+   "aliases": [
+    "Rynek"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okupniki",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Doliną",
+   "locality": "",
+   "city": "Będkowice",
+   "visits": [
+    {
+     "date": "2027-01-17",
      "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Opublikowano dotąd tylko plan na 28–30.12.2026; pełny plan kolędy ma być ogłoszony w święta.",
-  "Browar (28.12): tylko początek ulicy od cmentarza – zakres numerów nieznany, oznaczono całą ulicę.",
-  "Kawiory (29.12): tylko środkowa część ulicy (od rodziny Leśniak do rodziny Litewka) – numery nieznane, oznaczono całą ulicę.",
-  "Długa (30.12): tylko początek ulicy – numery nieznane, oznaczono całą ulicę."
+  "Plan z 26.12 zastępuje wcześniejszy (28–30.12).",
+  "Kawiory są dzielone na trzy części (27.12, 30.12, 17.01), a Browar na dwie (29.12, 15.01) i Długa na dwie (7.01, 10.01) – zakresy numerów nieznane, oznaczono całą ulicę."
  ]
 }

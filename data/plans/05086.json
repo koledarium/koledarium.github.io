@@ -1,0 +1,457 @@
+{
+ "id": "05086",
+ "parish": "Parafia pw. św. Judy Tadeusza",
+ "source": "https://judatadeusz.rzeszow.pl/?p=13015",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ul. Wiśniowa"
+   ]
+  },
+  {
+   "name": "Stefana Jaracza",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jaracza"
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Srebrna",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miedziana",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Winna",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wita Stwosza",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Generała Mariana Langiewicza",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Langiewicza"
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  },
+  {
+   "name": "Henryka Hanasiewicza",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "11",
+      "17",
+      "18",
+      "18a",
+      "20",
+      "20b"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "20a"
+     ]
+    }
+   ],
+   "aliases": [
+    "Hanasiewicza"
+   ]
+  },
+  {
+   "name": "Krajobrazowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "10",
+      "10a",
+      "10b",
+      "10c",
+      "10d",
+      "19",
+      "6",
+      "8",
+      "9",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24a",
+      "24b"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Panoramiczna",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jacka Malczewskiego",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "8",
+      "6",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "6",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "2"
+     ]
+    }
+   ],
+   "aliases": [
+    "Malczewskiego"
+   ]
+  },
+  {
+   "name": "Plenerowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3",
+      "5",
+      "9",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 10,
+     "to": 36
+    }
+   ]
+  },
+  {
+   "name": "Aleja Wincentego Witosa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "17",
+      "17b"
+     ]
+    }
+   ],
+   "aliases": [
+    "Witosa"
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "3",
+      "3a",
+      "2",
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "6",
+      "8",
+      "4",
+      "4a"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plenerowa 10-36 (domy) - zakres numerów bez określenia parzystości",
+  "Langiewicza i Wyspiańskiego 2.01: tylko domy (nie bloki)",
+  "Hanasiewicza 18a: 4.01 (od dołu i od góry)",
+  "Malczewskiego: bloki wg klatek (10: kl. 1-3 12.01, kl. 4 13.01; 8: kl. 1-2 i kl. 3-4 13.01; 6: kl. 4 13.01, kl. 1-3 14.01; 4: 14.01; 2: kl. 1-2 15.01)",
+  "16.01 - zaproszenia do kościoła (bez wizyt w domach); kolędą objęta około połowa parafii"
+ ]
+}

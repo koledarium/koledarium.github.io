@@ -1,0 +1,153 @@
+{
+ "id": "01247",
+ "parish": "Parafia Świętego Stanisława Biskupa Męczennika we Frydmanie",
+ "source": "https://frydman.com.pl/parafia/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Nad Stawem",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Tysiąclecia",
+   "locality": "",
+   "city": "Frydman",
+   "aliases": [
+    "plac 1000-lecia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Frydman",
+   "aliases": [
+    "Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 27
+    },
+    {
+     "date": "2027-01-02",
+     "from": 28,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztelańska",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienne Pole",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Równia",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zastodolna",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Frydman",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Frydman",
+   "aliases": [
+    "Jana Pawła"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Sobieskiego: 28.12 odcinek od poczty do plebanii (przyjęto numery 1–27), 2.01 od nr 28 do końca.",
+  "Ul. Kościelna, Dworska, Nad Stawem, Równia: plan podaje początek od konkretnej rodziny; wpisano całe ulice.",
+  "W Falsztynie brak kolędy w opublikowanym planie."
+ ]
+}

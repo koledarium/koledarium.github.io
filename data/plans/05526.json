@@ -1,0 +1,47 @@
+{
+ "id": "05526",
+ "parish": "Parafia pw. św. Michała Archanioła (Surochów)",
+ "source": "https://surochow.weebly.com/uploads/4/5/6/6/4566619/plan_wizyty_dusz._w_roku_2026_sobiecin.docx",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Sobiecin",
+   "locality": "",
+   "city": "Sobiecin",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zgoda",
+   "locality": "",
+   "city": "Zgoda",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisowy (od domu pana X do domu pana Y), bez numerów domów: Sobiecin odwiedzany 28, 29 i 30.12 (kolejne odcinki wsi), Zgoda 02.01.",
+  "Dla Sobiecina podano wszystkie trzy dni dla całej wsi, bo nie da się przypisać numerów do dni.",
+  "Terminy dla Surochowa, Koniaczowa i Makowiska nie zostały jeszcze opublikowane."
+ ]
+}

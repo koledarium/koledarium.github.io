@@ -1,0 +1,265 @@
+{
+ "id": "05982",
+ "parish": "Parafia pw. Świętego Pawła Apostoła (Bochnia)",
+ "source": "https://pawelbochnia.diecezjatarnow.pl/aktualnosci/wizyta-duszpasterska-i-tydzien/124",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Spiska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Skoczylasa",
+   "locality": "",
+   "city": "Bochnia",
+   "aliases": [
+    "Skoczylasa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hoszarda",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Goslara",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wybickiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dembowskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Włodzimierza Podgórca",
+   "locality": "",
+   "city": "Bochnia",
+   "aliases": [
+    "Podgórca"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dołuszycka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czerwieniec",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lucjana Rydla",
+   "locality": "",
+   "city": "Bochnia",
+   "aliases": [
+    "Rydla"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowy Świat",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działkowa",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Brodzińskiego",
+   "locality": "",
+   "city": "Bochnia",
+   "aliases": [
+    "Brodzińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Pawła Apostoła",
+   "locality": "",
+   "city": "Bochnia",
+   "aliases": [
+    "św. Pawła"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gipsowa",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów Polskich",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębnik",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Strzelecka",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolanowska",
+   "locality": "",
+   "city": "Bochnia",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice Spiska, Skoczylasa, Hoszarda, Goslara, Wybickiego i Dembowskiego: 27.12 (Hoszarda, Goslara, Wybickiego i Dembowskiego nie występują w danych map).",
+  "Ul. Legionów Polskich: wizyta 31.12 w klasach 1–8 wg podziału na księży (opisane od góry).",
+  "Ul. Dąbrowskiego: tylko numery nieparzyste (od końca)."
+ ]
+}

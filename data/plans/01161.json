@@ -1,0 +1,55 @@
+{
+ "id": "01161",
+ "parish": "Parafia Świętego Jana Chrzciciela w Orawce",
+ "source": "https://parafiaorawka.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Orawka",
+   "locality": "",
+   "city": "Orawka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 76,
+     "to": 102
+    },
+    {
+     "date": "2026-12-30",
+     "from": 50,
+     "to": 59
+    },
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 15
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "15A"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 161,
+     "to": 166
+    },
+    {
+     "date": "2027-01-11",
+     "from": 182,
+     "to": 209
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje trasy przysiółkami i nazwiskami; uwzględniono tylko fragmenty z podanymi numerami domów: 29.12 od nr 76A do 102 (domy przy szkole, Czyszczoniówka, Płócienkówka), 30.12 Pod Grapą nr 50B-59, 2.01 Studzionki Dziedzice do nr 15A, 8.01 Karłówka nr 161A-166, 11.01 Kuligówka nr 182A-209A.",
+  "Pominięto trasy bez numerów domów: 28.12 Góra, Podkościół (29.12), Marchewki (30.12), 4.01 Studzionki Szklarze, 5.01 Zapotok, 7.01 Utratówka i Obarówka, 9.01 Brząkałówka.",
+  "Numeracja domów w przysiółkach częściowo się pokrywa, więc przypisanie dat do numerów jest orientacyjne."
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "01062",
+ "parish": "Parafia Nawiedzenia Najświętszej Maryi Panny",
+ "source": "https://www.parafia-nawiedzenia.info/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Kosocicka",
+   "locality": "Rżąka",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 10,
+     "to": 38,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 15,
+     "to": 85,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 40,
+     "to": 60,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 64,
+     "to": 102,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Słona Woda",
+   "locality": "Piaski Wielkie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Snozy",
+   "locality": "Piaski Wielkie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Rydygiera",
+   "locality": "Rżąka",
+   "city": "Kraków",
+   "aliases": [
+    "Rydygiera"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Kosocicka podana jako zakresy numerów (10-38, 85b-15, 60-40, 102-64) bez wskazania stron ulicy - przyjęto podział na numery parzyste i nieparzyste.",
+  "Ul. Rydygiera: bloki 14 (1-48) i 11 (1-50) - przyjęto całą ulicę."
+ ]
+}

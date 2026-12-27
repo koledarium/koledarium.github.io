@@ -1,0 +1,89 @@
+{
+ "id": "06048",
+ "parish": "Parafia pw. Świętego Marcina Biskupa (Gnojnik)",
+ "source": "https://www.parafia-gnojnik.pl/aktualnosci/2759-program-wizyty-duszpasterskiej-1.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Bania",
+   "locality": "",
+   "city": "Gnojnik",
+   "aliases": [
+    "Okolice Bani"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niziny",
+   "locality": "",
+   "city": "Gnojnik",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potoczki",
+   "locality": "",
+   "city": "Gnojnik",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Puste",
+   "locality": "",
+   "city": "Gnojnik",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wisowa",
+   "locality": "",
+   "city": "Gnojnik",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Droga do Nowego Sącza",
+   "locality": "",
+   "city": "Gnojnik",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (przysiółki) i odcinki wg nazwisk, bez numerów domów; nazwy nie występują w danych adresowych.",
+  "Puste cz. 1, Wisowa cz. 2 i domy przy drodze do Nowego Sącza (strona lewa, cz. 1) to tylko części tych obszarów."
+ ]
+}

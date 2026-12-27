@@ -1,0 +1,142 @@
+{
+ "id": "01085",
+ "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Zagórzu",
+ "source": "https://parafiazagorze.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Czerwona Górka",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 199,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Piłsudskiego"
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kawalerii",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Działy",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowcowa",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majowa",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Posada",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Piłsudskiego 28.12: nieparzyste do 199 (po powrocie z Czerwonej Górki); 29.12: od skrzyżowania z ul. Zacisze do rodziny Dudziak – numerów nie podano",
+  "Posada 2.01: do dawnej leśniczówki – zakres numerów nie podano, przyjęto całą ulicę"
+ ]
+}

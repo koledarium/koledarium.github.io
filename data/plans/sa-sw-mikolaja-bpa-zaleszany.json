@@ -2,10 +2,10 @@
  "id": "sa-sw-mikolaja-bpa-zaleszany",
  "parish": "Parafia pw. Św. Mikołaja Bpa (Zaleszany)",
  "source": "http://www.zaleszany.parafia.info.pl",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-29",
-  "to": "2027-01-02"
+  "to": "2027-01-16"
  },
  "streets": [
   {
@@ -39,6 +39,11 @@
      "date": "2027-01-02",
      "from": 43,
      "to": 116
+    },
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 42
     }
    ]
   },
@@ -158,8 +163,474 @@
    "city": "Zaleszany",
    "visits": [
     {
-     "date": "2027-01-02",
+     "date": "2027-01-04",
      "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łączki",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Floriańska",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karczmiska",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Torowa",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porucznika Józefa Mączki",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Por. Mączki"
+   ]
+  },
+  {
+   "name": "Dolna",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sandomierska",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Mickiewicza"
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Zaleszany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 34,
+     "to": 200
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 2,
+     "to": 28
+    },
+    {
+     "date": "2027-01-09",
+     "from": 29,
+     "to": 200
+    }
+   ]
+  },
+  {
+   "name": "Rogatki",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 29,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Zajeziorze",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 58,
+     "to": 70
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "29",
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "from": 2,
+     "to": 25
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "56"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podleśna",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zatorze",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 18,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 33,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krupowska",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "from": 22,
+     "to": 99
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaski",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Saska",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonia",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaciszna",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Kępie Zaleszańskie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 25,
+     "to": 99
     }
    ]
   }
@@ -167,6 +638,10 @@
  "uncertain": [
   "Plan kolędy podany w ogłoszeniach opisowo (wg numerów domów, część miejscowości: Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś bez ulic w danych) - przepisano tylko jednoznaczne zakresy.",
   "Skowierzyn 31.12 (od ul. Akacjowej 266 i od nr 1 do Centrum) oraz 30.12 (58-38) pominięto jako niejednoznaczne.",
-  "Ul. Kościuszki 2.01: zakres 43-116 przyjęty z opisu 'od nr 97 i 114 do Topolowej, do nr 43'."
+  "Ul. Kościuszki 2.01: zakres 43-116 przyjęty z opisu 'od nr 97 i 114 do Topolowej, do nr 43'.",
+  "Pominięto miejscowości bez danych o ulicach (Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś, Motycze Szlacheckie, ul. Powstańców Styczniowych) oraz ul. Jana Pawła II w Kępiach Zaleszańskich (podział na odcinki bez numerów).",
+  "Ul. Kościuszki 4.01 (od Spółdzielczej do Floriańskiej i od Łączek do Floriańskiej) bez numerów - nie przepisano; 5.01 przyjęto nr 1-42.",
+  "Ul. Centralna (Kępie) 9.01: strona stadionu i Domu Ludowego do nr 36 - przyjęto nr 29 i wyżej; ul. Dąbrowa 15.01 'od strony Saskiej' pominięto.",
+  "Kępie Zaleszańskie 16.01 (Kolonia, Polna, Słoneczna, Brzozowa, Zaciszna) także na zgłoszenie w zakrystii."
  ]
 }

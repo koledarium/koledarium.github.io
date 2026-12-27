@@ -1,0 +1,180 @@
+{
+ "id": "05101",
+ "parish": "Parafia pw. św. Stanisława Biskupa Męczennika (Boguchwała)",
+ "source": "http://parafiaboguchwala.pl/index.php/strona-glowna/aktualnosci/1624-plan-wizyty-duszpas",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kopernika",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Suszyckich",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gajowa",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Korczyna (gm. Boguchwała)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 14,
+     "to": 57
+    }
+   ]
+  },
+  {
+   "name": "Techniczna",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 5,
+     "to": 59
+    }
+   ]
+  },
+  {
+   "name": "Techniczna",
+   "locality": "",
+   "city": "Zagrody (gm. Boguchwała)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "24G",
+      "24h"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Boguchwała",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 6,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Zagrody (gm. Boguchwała)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "6F"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Kopernika 28.12 podana w trzech odcinkach z księżmi - przyjęto całą ulicę.",
+  "Ul. Suszyckich, Łąkowa i Gajowa 29.12 opisane odcinkami (np. od Lutoryża) - przyjęto całe ulice.",
+  "Partyzantów 30.12 podana w kilku odcinkach od różnych stron - przyjęto całą ulicę.",
+  "Ul. Techniczna 2.01: numery 5-59 (w tym część w Niechobrzu); ul. Słowackiego 2.01 od 17O do 6."
+ ]
+}

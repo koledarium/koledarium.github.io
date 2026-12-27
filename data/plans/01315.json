@@ -2,10 +2,10 @@
  "id": "01315",
  "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Woli Radziszowskiej",
  "source": "https://parafiawolaradziszowska.pl/ogloszenia-parafialne/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-31"
+  "to": "2027-01-04"
  },
  "streets": [
   {
@@ -25,7 +25,7 @@
    "city": "Wola Radziszowska",
    "visits": [
     {
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "whole": true
     }
    ],
@@ -65,10 +65,40 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Lipki",
+   "locality": "",
+   "city": "Wola Radziszowska",
+   "aliases": [
+    "Od Liszki do mostu"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rokicie",
+   "locality": "",
+   "city": "Wola Radziszowska",
+   "aliases": [
+    "Rokicie I"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
-  "29.12 'Od Podchybia' – przysiółek bez odpowiednika w nazwach ulic, zakres domów nieznany",
-  "Plan ogłoszony tylko na 28-31.12.2026"
+  "30.12 'Od Podchybia' – przysiółek bez odpowiednika w nazwach ulic, zakres domów nieznany (wcześniej podany termin 29.12)",
+  "30.12 Ostra Góra – z wcześniejszego planu, w ostatnich ogłoszeniach nie powtórzone",
+  "02.01 'Od Liszki do mostu' – przypisano do ul. Lipki, zakres nieznany",
+  "04.01 'Rokicie I' – tylko część ul. Rokicie, zakres domów nieznany"
  ]
 }

@@ -1,0 +1,38 @@
+{
+ "id": "01287",
+ "parish": "Parafia Świętego Wojciecha w Krzeczowie",
+ "source": "https://parafiakrzeczow.pl/ogloszenia-parafialne/ogloszenia-duszpasterskie-20-12-2026-r-iv-niedziela-adwentu/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Krzeczów",
+   "locality": "",
+   "city": "Krzeczów (gm. Lubień)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi, bez numerów domów: 28.12 Zagrody Niżne, Młyny, Zarębki Niżne; 29.12 Rola Kośmidrowa, Zarębki Wyżne, Rola Słowiakowa; 30.12 Rola Tomczykowa, Zagrody Wyżne, Rola Balizakowa; 2.01 Rola Burmistrzowa, Rola Syskowa, Rola Czubinowa oraz rodzina p. Marcina Wciślaka. Dla wsi podano wszystkie daty."
+ ]
+}

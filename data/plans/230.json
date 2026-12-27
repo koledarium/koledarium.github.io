@@ -2,10 +2,10 @@
  "id": "230",
  "parish": "Parafia pw. Siedmiu Boleści Najświętszej Maryi Panny",
  "source": "https://parafianieczajna.pl/ogloszenia/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-30"
+  "to": "2027-01-09"
  },
  "streets": [
   {
@@ -19,6 +19,14 @@
     },
     {
      "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
      "whole": true
     }
    ]
@@ -35,13 +43,33 @@
     {
      "date": "2026-12-30",
      "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nieczajna",
+   "locality": "",
+   "city": "Nieczajna",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
   "Nieczajna Dolna: 28.12 od rodziny Frąców do rodziny Kupców, 29.12 dalszy ciąg w kierunku kościoła - bez numerów, podano oba dni.",
-  "30.12: od cmentarza w kierunku Radgoszczy (obie strony drogi od kościoła) łącznie z Kaczówką - przypisano do Nieczajnej Górnej; części wsi nieokreślone numerami.",
-  "Porządek tylko na 28-30.12.2026; dalszy zostanie ogłoszony później."
+  "30.12: od cmentarza w kierunku Radgoszczy (obie strony drogi od kościoła) łącznie z Kaczówką - przypisano do Nieczajnej Górnej.",
+  "4.01: osiedle przy kościele (z wyjątkiem dwóch rodzin) - przypisano do Nieczajnej; 5.01 i 7.01 (strona Dąbrowy Tarnowskiej) - Nieczajna Dolna; 8.01 i 9.01 (strona Luszowic) - Nieczajna Górna. Opisy odcinków podano nazwiskami, bez numerów domów.",
+  "Dalsze terminy mogą zostać ogłoszone później."
  ]
 }

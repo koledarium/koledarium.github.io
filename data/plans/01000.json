@@ -1,0 +1,464 @@
+{
+ "id": "01000",
+ "parish": "Parafia św. Stanisława Biskupa Męczennika",
+ "source": "https://www.parafia.dabiekrakow.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-29"
+ },
+ "streets": [
+  {
+   "name": "Bajeczna",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "11",
+      "9",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2",
+      "2B"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "4a",
+      "6",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleja Pokoju",
+   "locality": "Grzegórzki",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "41",
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "43"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dąbska",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "20C",
+      "21",
+      "20A"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "21A",
+      "21B",
+      "21C"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "22A",
+      "22B"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "24",
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "11A",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "20B"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Lema",
+   "locality": "Czyżyny",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "24",
+      "26",
+      "28",
+      "32"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dąbska",
+   "locality": "Czyżyny",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "18K",
+      "18L",
+      "18M",
+      "18N"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "18H",
+      "18I"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "18D",
+      "18E",
+      "18F",
+      "18G"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "18",
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "4",
+      "6",
+      "8",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "35A",
+      "39A"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "2a",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Na Szaniec",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "17",
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ofiar Dąbia",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zwycięstwa",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świtezianki",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "2",
+      "3",
+      "5",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Jachowicza",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półkole",
+   "locality": "Dąbie",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Niepołomska",
+   "locality": "Łęg",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sierpowa",
+   "locality": "Łęg",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zajęcza",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beszcz",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wpisy „domy” (Dąbska domy 7.01, Półkole domy 28.01, Na Szaniec domy 23.01, Widok – domy prywatne i Kamienice 16.01) bez numerów – pominięto.",
+  "Dąbska „18 MN” odczytano jako 18M i 18N.",
+  "Zwycięstwa i Jachowicza 29.01 – „domy”, przyjęto całe ulice.",
+  "Zajęcza i Beszcz (23.01) – ulice spoza danych, bez numerów."
+ ]
+}

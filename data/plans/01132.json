@@ -1,0 +1,72 @@
+{
+ "id": "01132",
+ "parish": "Parafia Świętego Jana Chrzciciela w Nowym Bystrym",
+ "source": "http://www.nowebystre.parafia.info.pl/?p=main&what=2",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Słodyczki",
+   "locality": "",
+   "city": "Nowe Bystre",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dudkówka",
+   "locality": "",
+   "city": "Nowe Bystre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kule",
+   "locality": "",
+   "city": "Nowe Bystre",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ratułów",
+   "locality": "",
+   "city": "Ratułów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowe Bystre",
+   "locality": "",
+   "city": "Nowe Bystre",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają tylko pierwszy tydzień kolędy (28–31.12), opisany nazwiskami rodzin.",
+  "Słodyczki: do p. Kapel; Dudkówka i Kule: od p. Pitoń do p. Chrobak; Ratułów: od początku do p. Skubisz – przyjęto całe miejscowości.",
+  "Nowe Bystre 31.12 – tylko tzw. „nowa droga”; przyjęto całą wieś."
+ ]
+}

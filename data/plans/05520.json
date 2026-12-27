@@ -1,0 +1,269 @@
+{
+ "id": "05520",
+ "parish": "Parafia pw. św. Józefa (Munina)",
+ "source": "https://www.parafiamunina.pl/2026/12/26/wizyta-duszpasterska-8/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2027-01-07",
+  "to": "2027-01-22"
+ },
+ "streets": [
+  {
+   "name": "Świętej Królowej Jadwigi",
+   "locality": "",
+   "city": "Munina",
+   "aliases": [
+    "Jadwigi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przyjazna",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 90,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-13",
+     "from": 1,
+     "to": 90,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 1,
+     "to": 41,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-16",
+     "from": 43,
+     "to": 75,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-18",
+     "from": 77,
+     "to": 129,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-19",
+     "from": 2,
+     "to": 48,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 50,
+     "to": 106,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Morawska",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Styczniowych",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbożowa",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "5",
+      "9a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Munina",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice 3 Maja i Zbożowa (21.01) - \"domy z aglomeracji jarosławskiej\"; wpisano całe ulice, a Zbożową 22.01 tylko bloki nr 5 i 9a.",
+  "Kolęda od poniedziałku do piątku od 15.00, w soboty od 10.00."
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sa-sw-antoniego-z-padwy-padew-narodowa",
+ "parish": "Parafia pw. Św. Antoniego z Padwy (Padew Narodowa)",
+ "source": "http://www.sanktuariumpadew.pl/index.php/ogloszenia",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Wojków",
+   "locality": "",
+   "city": "Wojków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Od 02.01.2027 druga część parafii ma spotkania kolędowe w sanktuarium (godz. 18.00), a nie wizyty w domach – tych dat nie wpisano.",
+  "Kębłów – plan podaje tylko fragment (od Kołc nr 86 do Pieróg 93), wpisano całą wieś.",
+  "Wojków 28–29.12 – podano fragmenty wsi, wpisano całą wieś; plan na 30.12 (Łuk) pominięty."
+ ]
+}

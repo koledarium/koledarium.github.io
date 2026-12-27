@@ -1,0 +1,348 @@
+{
+ "id": "06311",
+ "parish": "Parafia pw. Świętej Marii Magdaleny i Świętego Stanisława Biskupa (Szczepanów)",
+ "source": "https://bazylikaszczepanow.pl/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Świętego Stanisława",
+   "locality": "",
+   "city": "Szczepanów",
+   "aliases": [
+    "św. Stanisława"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 11,
+     "to": 23,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-27",
+     "from": 20,
+     "to": 24,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-31",
+     "from": 25,
+     "to": 35
+    },
+    {
+     "date": "2026-12-31",
+     "from": 2,
+     "to": 18,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Rynek Szczepanowski",
+   "locality": "",
+   "city": "Szczepanów",
+   "aliases": [
+    "Rynek"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 1,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "name": "Księdza Szczepana Kosseckiego",
+   "locality": "",
+   "city": "Szczepanów",
+   "aliases": [
+    "Kosseckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 2,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Lubomirskiego",
+   "locality": "",
+   "city": "Szczepanów",
+   "aliases": [
+    "Lubomirskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 15,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "name": "Gibałówka",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 91
+    }
+   ]
+  },
+  {
+   "name": "Na Stoku",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Januszowska",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 10,
+     "to": 81
+    }
+   ]
+  },
+  {
+   "name": "Jana Kantego",
+   "locality": "",
+   "city": "Mokrzyska",
+   "aliases": [
+    "Kantego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 3,
+     "to": 64
+    }
+   ]
+  },
+  {
+   "name": "Parafialna",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 98,
+     "to": 148,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 97,
+     "to": 143,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 8,
+     "to": 76
+    },
+    {
+     "date": "2027-01-02",
+     "from": 82,
+     "to": 95
+    }
+   ]
+  },
+  {
+   "name": "Wiślana",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 69
+    },
+    {
+     "date": "2027-01-03",
+     "from": 70,
+     "to": 317,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-03",
+     "from": 70,
+     "to": 236,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 238,
+     "to": 318,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 319,
+     "to": 400
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Szczepanów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrodzka",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasternik",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wielgoszówka",
+   "locality": "",
+   "city": "Mokrzyska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębińska",
+   "locality": "",
+   "city": "Wokowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orlik",
+   "locality": "",
+   "city": "Wokowice",
+   "aliases": [
+    "Osiedle Orlik"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Wokowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 70
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Sadowe",
+   "locality": "",
+   "city": "Wokowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Wokowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Nowe",
+   "locality": "",
+   "city": "Wokowice",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 14
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje zakresy domów przez nazwiska rodzin; numery wybrano najlepiej jak się dało, a strony ulic (parzyste/nieparzyste) są przybliżone.",
+  "Wiślana (3–4.01): podział na strony drogi przyjęty orientacyjnie (zachodnia – nieparzyste, wschodnia – parzyste).",
+  "Parafialna: zakresy 29.12 i 30.12 dotyczą stron drogi, 2.01 obie strony.",
+  "Ul. Kościelna (2.01) i Zagrodzka od nr 11 (3.01) nie występują w danych lub mają inne numery."
+ ]
+}

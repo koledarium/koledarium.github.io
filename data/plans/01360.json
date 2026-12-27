@@ -1,0 +1,56 @@
+{
+ "id": "01360",
+ "parish": "Parafia Świętego Wojciecha w Mucharzu",
+ "source": "https://parafiamucharz.pl/artykul/wizyta-duszpasterska-20262027",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Słoneczne",
+   "locality": "",
+   "city": "Mucharz",
+   "aliases": [
+    "os. Słoneczne"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mucharz",
+   "locality": "",
+   "city": "Mucharz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dzieli Mucharz na rejony wg nazwisk rodzin (28.12: Górka, Rzędziówka, Prejsówka; 29.12: rejon Urzędu Gminy i Lipy; 30.12: okolice kapliczki, w kierunku Borowiny; 31.12: Borowina Mucharska; 2.01: Nowe Osiedle i Gracówka). Dokładnych numerów domów brak, dlatego wieś wpisano ze wszystkimi datami – sprawdź rejon w planie parafii."
+ ]
+}

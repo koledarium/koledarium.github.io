@@ -1,0 +1,53 @@
+{
+ "id": "01084",
+ "parish": "Parafia Świętego Wawrzyńca w Regulicach",
+ "source": "https://www.parafiaregulice.pl/ogloszenia,10.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Nieporaz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grzmiączka",
+   "locality": "",
+   "city": "Regulice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oblaszki",
+   "locality": "",
+   "city": "Nieporaz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Nieporaz: 29.12 część górna (od Państwa Knapik, ul. Piwniczna 6 do Pana Tyraka), 30.12 część dolna (od Państwa Kulczyków przy lesie do sołtysa); podział na ulice nieznany.",
+  "Grzmiączka 2.01 od godz. 9.00 (od Państwa Kapcia do Państwa Stolarzewicz), Oblaszki od godz. 11.00."
+ ]
+}

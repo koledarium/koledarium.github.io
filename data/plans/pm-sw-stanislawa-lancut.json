@@ -1,0 +1,315 @@
+{
+ "id": "pm-sw-stanislawa-lancut",
+ "parish": "Parafia pw. św. Stanisława (Łańcut)",
+ "source": "https://lancut.przemyska.pl/2026/12/27/plan-wizyty-duszpasterskiej-2/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Józefa Ignacego Kraszewskiego",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Kraszewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 235,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-28",
+     "from": 6,
+     "to": 276,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 278,
+     "to": 440,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Podwale",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeźnicza",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Danielewicza",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Danielewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kowalska",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Jana III Sobieskiego",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Pl. Sobieskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ottona z Pilczy",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Elżbiety",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "name": "Jana Cetnarskiego",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Cetnarskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "29 Listopada",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Farna",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Rejtana",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Rejtana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dominikańska",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dolniańska",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łysa Góra",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Łańcut",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Generała Stanisława Maczka",
+   "locality": "",
+   "city": "Łańcut",
+   "aliases": [
+    "Os. Maczka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "14",
+      "15",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 20,
+     "except": [
+      "14",
+      "15",
+      "16"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Os. Cetnarskiego 30, 32, 34 oraz domy prywatne przy Cetnarskiego zapisano jako cała ulica 30.12.",
+  "2.01 Osiedle Maczka – kontynuacja (pozostałe bloki poza 14, 15, 16).",
+  "Rzeźnicza: bloki 3 i 10 oraz domy prywatne zapisano jako cała ulica."
+ ]
+}

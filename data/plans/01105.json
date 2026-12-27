@@ -1,0 +1,37 @@
+{
+ "id": "01105",
+ "parish": "Parafia Świętej Anny w Zębie",
+ "source": "http://zab.parafia.info.pl/?p=main&what=2",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Sierockie",
+   "locality": "",
+   "city": "Sierockie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stos",
+   "locality": "",
+   "city": "Ząb",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko 28.12 (Sierockie) i 29.12 (Stos) od godz. 8.30; kolejne terminy nie są jeszcze podane. Stos to część Zębu."
+ ]
+}

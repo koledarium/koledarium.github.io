@@ -1,0 +1,60 @@
+{
+ "id": "pm-niepokalanego-serca-nmp-dubiecko",
+ "parish": "Parafia pw. Niepokalanego Serca NMP (Dubiecko)",
+ "source": "https://dubiecko.przemyska.pl/ogloszenia/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Nienadowa",
+   "locality": "",
+   "city": "Nienadowa (gm. Dubiecko)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 460,
+     "to": 484
+    },
+    {
+     "date": "2026-12-29",
+     "from": 501,
+     "to": 642
+    },
+    {
+     "date": "2026-12-30",
+     "from": 485,
+     "to": 489
+    },
+    {
+     "date": "2026-12-30",
+     "from": 521,
+     "to": 640
+    },
+    {
+     "date": "2027-01-02",
+     "from": 502,
+     "to": 520
+    }
+   ]
+  },
+  {
+   "name": "Przemyska",
+   "locality": "",
+   "city": "Dubiecko",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 50
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają numery Nienadowej jako odcinki trasy (od Orlenu, w kierunku Biedronki, do GOK-u); przyjęto przedziały numerów.",
+  "Dubiecko, ul. Przemyska 2.01: „po prawej stronie do nru 50” – przyjęto numery 1–50 bez rozróżnienia stron."
+ ]
+}

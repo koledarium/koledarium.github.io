@@ -1,0 +1,109 @@
+{
+ "id": "272",
+ "parish": "Parafia pw. Świętego Jana Chrzciciela (Pilzno)",
+ "source": "https://www.parafia-pilzno.pl",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Pilzno",
+   "aliases": [
+    "3-go Maja"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Pilzno",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ducha",
+   "locality": "",
+   "city": "Pilzno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Jana Paderewskiego",
+   "locality": "",
+   "city": "Pilzno",
+   "aliases": [
+    "Paderewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta Mazepy",
+   "locality": "",
+   "city": "Pilzno",
+   "aliases": [
+    "Mazepy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Pilzno",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Pilzno",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulica 3 Maja jest podzielona wg nazwisk (29.12 od Łęk do nr 95; 2.01 od Poczty do piekarni) - podano całą ulicę w obu dniach.",
+  "Kozia Wola (30.12) pominięta - brak w danych adresowych parafii."
+ ]
+}

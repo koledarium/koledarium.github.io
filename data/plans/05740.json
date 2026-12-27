@@ -1,0 +1,37 @@
+{
+ "id": "05740",
+ "parish": "Parafia pw. Rozesłania Apostołów (Mrzygłód)",
+ "source": "http://www.mrzyglod.wiara.org.pl/ogloszenia.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Mrzygłód",
+   "locality": "",
+   "city": "Mrzygłód",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tyrawa Solna",
+   "locality": "",
+   "city": "Tyrawa Solna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Mrzygłód i Tyrawa Solna odwiedzane w częściach (29.12, 30.12, 02.01: Hłomcza–Rynek, Wygon, Podlas, Rynek; Babina, Podczerniawa, domy za rzeką) – cała miejscowość przypisana do 29.12, podział nieznany."
+ ]
+}

@@ -1,0 +1,1561 @@
+{
+ "id": "so-sw-andrzeja-apostola-olkusz",
+ "parish": "Parafia pw. św. Andrzeja Apostoła (Olkusz)",
+ "source": "https://www.bazylika.pl/aktualnosci.html",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Witeradów",
+   "locality": "",
+   "city": "Witeradów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 154,
+     "to": 194
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Żurada",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Żurada",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Żurada",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Żurada",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierzbie",
+   "locality": "",
+   "city": "Żurada",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Żurada",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechówka",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ojcowska",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Dąbrowskiej",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olkuska",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górzysta",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa Góra",
+   "locality": "",
+   "city": "Sieniczno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagaje",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olewin",
+   "locality": "",
+   "city": "Olewin",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rabsztyn",
+   "locality": "",
+   "city": "Rabsztyn",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśliczka",
+   "locality": "",
+   "city": "Wiśliczka",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Floriańska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bóżnicza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1",
+      "1a",
+      "3a"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "3",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mazaniec",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mazaniec Boczna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamyk",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza Góra",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Śląskich",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza Góra",
+   "locality": "",
+   "city": "Żurada",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgrabie",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kantego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "1",
+      "9B",
+      "9C"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "7",
+      "7A",
+      "7B",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluczewska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętokrzyska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Skarpie",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kruszcowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hutnicza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Metalowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwarecka",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "6",
+      "12",
+      "2",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "32",
+      "32a",
+      "32b",
+      "32c"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rzemieślnicza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Storczykowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Westerplatte",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Okrzei",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarny Las",
+   "locality": "",
+   "city": "Czarny Las",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogucin Duży",
+   "locality": "",
+   "city": "Bogucin Duży",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bogucin Mały",
+   "locality": "",
+   "city": "Bogucin Mały",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sławkowska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "5",
+      "7d"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "7",
+      "7f"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Parcówka",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Kopernika",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adolfa Dygasińskiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Budowlanych",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolorowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stary Olkusz",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwarków",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "17",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "21",
+      "22",
+      "13",
+      "14",
+      "9",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "19",
+      "20",
+      "11",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "5",
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Króla Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "19",
+      "61"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "53",
+      "55",
+      "71"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olewińska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kopalniana",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gęsia",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Jana Henryka Dąbrowskiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antoniego Kocjana",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Antoniego Minkiewicza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wapienna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szybikowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skarbnika",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ołowiana",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarnogórska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żuradzka",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "20 Straconych",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klonowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Składowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Waleriana Łukasińskiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Francesco Nullo",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "3a"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "5",
+      "5a"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "21",
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "11",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "12",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skwer",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witeradowska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jesionowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Astrów",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 1,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "name": "Rabsztyńska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sikorka",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parcze",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cegielniana",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Staszica",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Augustiańska",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "15",
+      "24"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krakowskie Przedmieście",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "12a",
+      "12b",
+      "14a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Bylicy",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "3",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "4",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "29 Listopada",
+   "locality": "",
+   "city": "Olkusz",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "3",
+      "3B"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki podane jako „bl.” zapisano jako numery domów; domy prywatne przy ulicach z wizytą tylko w blokach (np. Mickiewicza, Jana Kantego, Skalska, Kościuszki, Sławkowska, Szpitalna, Kazimierza Wielkiego, Nullo, Krakowskie Przedmieście, 29 Listopada) pominięto lub dodano tylko wskazane numery.",
+  "Pominięto wizyty bez zakresu numerów: Głowackiego (od strony 20 Straconych), Kwiatowa, Zielona, Górnicza (domy prywatne), Skłodowskiej, Polna 14.01, Zimnodół.",
+  "Plan może ulec zmianie w sytuacjach losowych."
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "01251",
+ "parish": "Parafia Świętego Marcina w Krempachach",
+ "source": "https://krempachy.pl/2026/12/26/plan-koledy/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 18
+    },
+    {
+     "date": "2026-12-30",
+     "from": 19,
+     "to": 45
+    },
+    {
+     "date": "2027-01-02",
+     "from": 46,
+     "to": 70
+    },
+    {
+     "date": "2027-01-04",
+     "from": 71,
+     "to": 91
+    },
+    {
+     "date": "2027-01-05",
+     "from": 92,
+     "to": 130
+    },
+    {
+     "date": "2027-01-07",
+     "from": 131,
+     "to": 224
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 40
+    },
+    {
+     "date": "2026-12-29",
+     "from": 41,
+     "to": 165
+    }
+   ]
+  },
+  {
+   "name": "Na Łazy",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spiska",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadmłynówka",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Równi",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Krempachy",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje fragmenty ulicy Długa i Kamieniec nazwiskami mieszkańców ('od cmentarza', 'do państwa Sarnów' itp.) - podział na numery jest szacunkowy, w kolejności numerów od początku ulicy.",
+  "Polna 'od piekarni do góry', Tatrzańska 'od sklepu w górę', Słoneczna 'od ul. Spiskiej' wpisano jako całe ulice.",
+  "Na Bory, Białka Tatrzańska nie występują w planie."
+ ]
+}

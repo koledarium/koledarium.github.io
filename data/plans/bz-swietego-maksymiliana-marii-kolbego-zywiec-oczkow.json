@@ -1,0 +1,113 @@
+{
+ "id": "bz-swietego-maksymiliana-marii-kolbego-zywiec-oczkow",
+ "parish": "Parafia Świętego Maksymiliana Kolbego (Żywiec-Oczków)",
+ "source": "https://zywiecoczkow.parafialnastrona.pl/wydarzenia-i-galerie/12642",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-10"
+ },
+ "streets": [
+  {
+   "name": "Stokrotkowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narcyzowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oczkowska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bzowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bławatkowa",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Jeziorem",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje trasy nazwiskami gospodarzy i miejscami (np. Góra Oczkowa, Gronicek, Cygonie, Strażnica) – te dni (28.12, 4.01, 7.01, 9.01) pominięto, bo brak ulic.",
+  "Oczkowska: odwiedziny 30.12, 3.01 i 5.01 w różnych częściach ulicy – przyjęto całą ulicę przy każdej dacie.",
+  "Wizyta 29.12 „od ul. Stokrotkowej do ul. Słonecznikowej” – przyjęto obie ulice w całości."
+ ]
+}

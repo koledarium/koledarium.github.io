@@ -1,0 +1,746 @@
+{
+ "id": "01203",
+ "parish": "Parafia Świętego Stanisława Biskupa Męczennika w Żarkach",
+ "source": "https://swstanislaw-zarki.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-27",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Teofila Lenartowicza",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Lenartowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jędrzeja Śniadeckiego",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Śniadeckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trylogii",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiszy",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adolfa Dygasińskiego",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Dygasińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gospodarcza",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rybacka",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kresowa",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kadetów",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lucjana Rydla",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Rydla"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podleśna",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piastów",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oleńki",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Kilińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Swojska",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Andrzeja Struga",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Struga"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Fałata",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Fałata"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Przasnyka",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Przasnyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Patriotów",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakusa",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Mroza",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Ks. Jana Mroza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Reymonta",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Reymonta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kącik",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynka",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zuchów",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana III",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cypriana Kamila Norwida",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Norwida"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gawędziarzy",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ikara",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobosza",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Klubowa",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Ściegiennego",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Ks. P. Ściegiennego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górników",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sąsiedzka",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Roty",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kmicica",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poległych",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Agawy",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Obwodowa",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cześnika",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Twardowskiego",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Twardowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czujna",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boruty",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojciecha",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Św. Wojciecha"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chechlana",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lubomira",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Daleka",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Karłowicza",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Karłowicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hugona Kołłątaja",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Kołłątaja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Asnyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Okulickiego",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Okulickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ukośna",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Astronautów",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 56,
+     "to": 128,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 31,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 54,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-05",
+     "from": 33,
+     "to": 107,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Kaliska",
+   "locality": "",
+   "city": "Żarki",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 140,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Żarki",
+   "aliases": [
+    "Daszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 61
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice z pierwszej listy (od 28.12 do 12.01) podane jako ulice, których mieszkańców ksiądz zaprasza na wieczorną Mszę świętą w danym dniu - przyjęto jako terminy kolędy.",
+  "Kościuszki: nr nieparzyste 'od Kopalni' i parzyste 'od Młyna' - przyjęto całe ulice wg parzystości.",
+  "Astronautów: zakresy numerów wg ogłoszenia; Kaliska od nr 140 do końca.",
+  "Reymonta 8.01 - przyjęto ul. Władysława Reymonta."
+ ]
+}
