@@ -289,9 +289,23 @@ def save_file(url, body, ctype, folder, info):
     return info
 
 
+COUNTER_WORDS = re.compile(r"wyświetle|odsłon|odwiedzających|odwiedzin|licznik|online|gości|statystyk", re.I)
+
+
+def is_counter(line):
+    """Visit counters change on every download and must not count as a change."""
+    if re.fullmatch(r"\s*[\d\s.,]{5,}\s*", line):
+        return True
+    if len(line) > 80 or not COUNTER_WORDS.search(line):
+        return False
+    numbers = [int(re.sub(r"[\s.,]", "", n)) for n in re.findall(r"\d[\d\s.,]*\d|\d", line)]
+    return any(n > 2100 or n < 1900 for n in numbers)
+
+
 def hash_and_hints(folder, text, ex):
-    # Only the kolęda lines count, with whitespace normalised.
-    digest = hashlib.sha256(" ".join(ex.split()).encode()).hexdigest()[:16]
+    # Only the kolęda lines count, with whitespace normalised and visit counters skipped.
+    stable = "\n".join(line for line in ex.split("\n") if not is_counter(line))
+    digest = hashlib.sha256(" ".join(stable.split()).encode()).hexdigest()[:16]
     return {"hash": digest, "chars": len(text), "excerpt_chars": len(ex),
             "visit_mentions": len(KEYWORDS.findall(text)), "season_2026_27": bool(SEASON.search(text))}
 
