@@ -1,0 +1,89 @@
+{
+ "id": "73",
+ "parish": "Parafia pw. Świętego Stanisława Biskupa i Męczennika (Pustynia)",
+ "source": "https://www.parafiapustynia.pl/aktualnosci/wizyta-duszpasterska1/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kozłów",
+   "locality": "",
+   "city": "Kozłów (gm. Dębica)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kędzierz",
+   "locality": "",
+   "city": "Kędzierz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pustynia",
+   "locality": "",
+   "city": "Pustynia (gm. Dębica)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "150G"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Świętosława",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 210,
+     "to": 260
+    }
+   ]
+  },
+  {
+   "name": "Metalowców",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Mościckiego",
+   "locality": "",
+   "city": "Dębica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje trasy od-do według nazwisk rodzin; w Kozłowie trasy trzech kapłanów nakładają się, więc wieś wpisano w całości na oba dni.",
+  "Kędzierz 30.12: numery 91-146C oraz 112 - wieś wpisano w całości; Pustynia 30.12: od nr 150G (dokładny zakres nieznany)."
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "05152",
+ "parish": "Parafia pw. Wniebowzięcia NMP (Świlcza)",
+ "source": "http://www.swilcza.parafia.info.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kamyszyn",
+   "locality": "",
+   "city": "Świlcza",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zapłocie",
+   "locality": "",
+   "city": "Świlcza",
+   "aliases": [
+    "Zapłocia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają daty 29.01 i 30.01 – przyjęto 29.12 i 30.12 (wtorek i środa, zgodnie z treścią ogłoszeń).",
+  "Kamyszyn: 29.12 od strony zachodniej, a następnie droga w kierunku Świlczy; 30.12 od kaplicy w kierunku oczyszczalni – cała miejscowość przypisana do obu dni.",
+  "Zapłocie 02.01: od Dworzyska (pierwszy ksiądz) i od drogi krajowej (drugi ksiądz); kolęda w Świlczy rozpoczyna się w sobotę 02.01. Plan może ulec zmianie."
+ ]
+}

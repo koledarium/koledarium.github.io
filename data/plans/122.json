@@ -1,0 +1,31 @@
+{
+ "id": "122",
+ "parish": "Parafia pw. Narodzenia Najświętszej Maryi Panny (Królowa Górna)",
+ "source": "http://www.krolowagorna.pl/index.php/informacje-duszpasterskie/1971-niedziela-w-oktawie",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Królowa Górna",
+   "locality": "",
+   "city": "Królowa Górna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają odcinki według nazwisk gospodarzy (łącznie ok. 59 domów w dniach 29–30.12), bez numerów domów – wpisano całą miejscowość.",
+  "Dalszy ciąg kolędy nie został jeszcze ogłoszony."
+ ]
+}

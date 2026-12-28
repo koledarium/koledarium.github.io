@@ -1,0 +1,129 @@
+{
+ "id": "sa-matki-bozej-bolesnej-przedzel",
+ "parish": "Parafia pw. Matki Bożej Bolesnej (Przędzel)",
+ "source": "http://www.parafia-przedzel.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Błonie",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Przędzel",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kochanowskiego"
+   ]
+  },
+  {
+   "name": "Dul",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Małki",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczysława Karasia",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Karasia"
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Przędzel",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulica Słowackiego: podział 29.12 (od początku do Szkolnej) i 30.12 (od Szkolnej do końca) przybliżony wg numerów.",
+  "Ulica Dul nie występuje w danych mapy. Program obejmuje tylko Przędzel; Nowa Wieś nie jest wymieniona.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

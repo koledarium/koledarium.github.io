@@ -1,0 +1,425 @@
+{
+ "id": "06323",
+ "parish": "Parafia pw. Świętego Krzyża i Świętego Filipa Neri (Tarnów)",
+ "source": "https://filipini.eu/wp-content/uploads/2026/12/Plan-koledy-2027.pdf",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Asnyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kazimierza Brodzińskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Brodzińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "15",
+      "17",
+      "19",
+      "21",
+      "18",
+      "20",
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "3a",
+      "5",
+      "5a",
+      "7",
+      "16",
+      "18",
+      "22",
+      "24",
+      "26",
+      "28"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "3",
+      "17",
+      "21",
+      "23",
+      "25",
+      "12",
+      "14",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "18",
+      "20",
+      "22",
+      "27",
+      "27a",
+      "29",
+      "31",
+      "35",
+      "37",
+      "39",
+      "41",
+      "43",
+      "45",
+      "47",
+      "49"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nowy Świat",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "25",
+      "27",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "31",
+      "33",
+      "37",
+      "24",
+      "26",
+      "28",
+      "30",
+      "34",
+      "36",
+      "40",
+      "42",
+      "44",
+      "45",
+      "47",
+      "50",
+      "39"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Witolda Rogoyskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Rogoyskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "3",
+      "4",
+      "7",
+      "9",
+      "13",
+      "15",
+      "6",
+      "8",
+      "12",
+      "10",
+      "17",
+      "19",
+      "21",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "25a",
+      "27",
+      "29",
+      "31",
+      "18",
+      "20",
+      "22",
+      "24",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4",
+      "6",
+      "8",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polskiego Czerwonego Krzyża",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "PCK"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "4",
+      "6",
+      "7",
+      "11",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Rejtana",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Rejtana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "4",
+      "6",
+      "8",
+      "12",
+      "14",
+      "16",
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleja Solidarności",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Solidarności"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "17",
+      "23",
+      "27",
+      "29"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Artura Grottgera",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Grottgera"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "3",
+      "4",
+      "6",
+      "10",
+      "13",
+      "16",
+      "18",
+      "20",
+      "22",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "17",
+      "21",
+      "23",
+      "27",
+      "29",
+      "31",
+      "33",
+      "35",
+      "25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Tarnów",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "7",
+      "4",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje 2-9 stycznia; w nawiasach (m. ...) podano numery mieszkań, ujęto je jako cały numer domu."
+ ]
+}

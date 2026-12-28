@@ -1,0 +1,437 @@
+{
+ "id": "01108",
+ "parish": "Parafia Świętego Mikołaja w Białym Kościele",
+ "source": "https://bialy-kosciol.pl/produkt/plan-wizyty-duszpasterskiej/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zielone Wzgórze",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ujazdowska",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "date": "2026-12-31",
+     "from": 58,
+     "to": 121
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 130
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Prądnik Korzkiewski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olkuska",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bliźniaków",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szafranowa",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Teklomirska",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prądnicka",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 53,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szlachecka",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stroma",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 104
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podegrodzie",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Wielka Wieś (gm. Wielka Wieś)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 42,
+     "to": 100
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Murownia",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 29,
+     "to": 242
+    },
+    {
+     "date": "2027-01-05",
+     "from": 9,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Wąwozowa",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gaik",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluczwody",
+   "locality": "",
+   "city": "Wierzchowie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 1,
+     "to": 20
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje początek i koniec trasy (np. „Słoneczna od nr 130 do 1”); numery wpisano jako zakresy.",
+  "Spokojna: trasa zaczyna się od nr 105, wpisano całą ulicę.",
+  "Osiedle Murownia: numery 9–28 przypisano do 5.01 na podstawie trasy kończącej się przy nr 9; część nr 127 (Bębło) nie należy do tej parafii.",
+  "Krakowska (Wielka Wieś): lewa strona od nr 100 do 42 – wpisano zakres 42–100.",
+  "Domy w Szycach (ul. Krakowska 2) i domy należące do parafii w Wielkiej Wsi i Prądniku Korzkiewskim przy ul. Wesołej wpisano jako całe ulice."
+ ]
+}

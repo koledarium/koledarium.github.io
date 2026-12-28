@@ -1,0 +1,48 @@
+{
+ "id": "pm-sw-mikolaja-kraczkowa",
+ "parish": "Parafia pw. św. Mikołaja (Kraczkowa)",
+ "source": "https://kraczkowa.przemyska.pl/wizyta-duszpasterska.php",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kraczkowa",
+   "locality": "",
+   "city": "Kraczkowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 835,
+     "to": 1319
+    },
+    {
+     "date": "2026-12-30",
+     "from": 392,
+     "to": 432
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1193,
+     "to": 1246
+    },
+    {
+     "date": "2027-01-02",
+     "from": 314,
+     "to": 387
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1148,
+     "to": 1192
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje rejony (Działy Zachodnie i Wschodnie, Zagumnia Północne) zakresami numerów; zakresy częściowo się nakładają (np. 29.12 Działy Zachodnie 835–1319 i Wschodnie 1189–1258, 30.12 Wschodnie 1193–1246), więc dla części domów możliwa jest inna data.",
+  "30.12 Zagumnia Północne: strona zachodnia, numery 392a–432."
+ ]
+}

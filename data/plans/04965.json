@@ -1,0 +1,74 @@
+{
+ "id": "04965",
+ "parish": "Parafia pw. św. Bartłomieja Apostoła (Wójtowa)",
+ "source": "https://parafiawojtowa.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-13"
+ },
+ "streets": [
+  {
+   "name": "Wójtowa",
+   "locality": "",
+   "city": "Wójtowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Program podaje zakresy według nazwisk i numerów domów (np. 272B–296 w poniedziałek 28.12), bez ciągłych przedziałów numerów; wieś Wójtowa wpisana jako cała w każdym dniu wizyty. Warto sprawdzić w programie parafii, który dzień dotyczy danego numeru domu."
+ ]
+}

@@ -1,11 +1,11 @@
 {
  "id": "101",
  "parish": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej",
- "source": "https://kaclowa.parafia.info.pl/",
- "retrieved": "2026-12-26",
+ "source": "https://kaclowa.parafia.info.pl/?p=main&what=608",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-27",
-  "to": "2026-12-31"
+  "to": "2027-01-03"
  },
  "streets": [
   {
@@ -18,7 +18,11 @@
     "Za Górą",
     "Gurbówka",
     "Cierniakówka",
-    "Durlakówka"
+    "Durlakówka",
+    "Madynianka",
+    "Kuligówka",
+    "Tomaszkówka",
+    "Święsówka"
    ],
    "visits": [
     {
@@ -40,13 +44,21 @@
     {
      "date": "2026-12-31",
      "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
   "Kąclowa bez nazw ulic; plan według przysiółków i rodzin – nie da się przypisać numerów, podano wszystkie terminy.",
-  "27.12 Gryblówka (od p. Brody do p. Główczyka); 28.12 Podchełmie od nr 472; 29.12 Podchełmie od Wawrzki; 30.12 Za Górą, Gurbówka (domy koło ks. Biskupa); 31.12 Cierniakówka, Durlakówka.",
-  "Ogłoszono plan do 31.12; dalsze terminy w kolejnych ogłoszeniach."
+  "27.12 Gryblówka (od p. Brody do p. Główczyka); 28.12 Podchełmie od nr 472; 29.12 Podchełmie od Wawrzki; 30.12 Za Górą, Gurbówka (domy koło ks. Biskupa); 31.12 Cierniakówka, Durlakówka.; 02.01 Madynianka (od p. Romanek do p. Koszyka), Kuligówka; 03.01 Tomaszkówka (od p. Głuc do p. Grucy), Święsówka.",
+  "Ogłoszono plan do 03.01.2027; dalsze terminy w kolejnych ogłoszeniach."
  ]
 }

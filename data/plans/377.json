@@ -1,0 +1,130 @@
+{
+ "id": "377",
+ "parish": "Parafia pw. Chrystusa Dobrego Pasterza (Tarnów)",
+ "source": "https://dp.tarnow.pl/wizyta-duszpasterska/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Westerplatte",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "14a"
+     ]
+    }
+   ],
+   "aliases": [
+    "ul. Westerplatte"
+   ]
+  },
+  {
+   "name": "Bitwy pod Monte Cassino",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "11"
+     ]
+    }
+   ],
+   "aliases": [
+    "Monte Cassino"
+   ]
+  },
+  {
+   "name": "Promienna",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "28"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Legionów Henryka Dąbrowskiego",
+   "locality": "",
+   "city": "Tarnów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "3"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. Legionów"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Strona podaje na razie terminy na najbliższy tydzień; daty dotyczą całych budynków (klatki w ciągu dnia)."
+ ]
+}

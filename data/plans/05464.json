@@ -1,0 +1,38 @@
+{
+ "id": "05464",
+ "parish": "Parafia pw. Narodzenia NMP (Kobylany)",
+ "source": "https://kobylany.przemyska.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kobylany",
+   "locality": "",
+   "city": "Kobylany (gm. Chorkówka)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki według nazwisk (28.12 od Chorkówki do drogi na cmentarz i w stronę wygonu; 29.12 od p. Zajdel do p. Boreczek; 30.12 od p. Deptuch do p. Wierdaka; 2.01 od p. Rogali w stronę Wolicy); miejscowość nie jest podana, przyjęto Kobylany - cała wieś przypisana do czterech dat."
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "rz-ss-apostolow-piotra-i-pawla-zagorzyce",
+ "parish": "Parafia pw. śś. Apostołów Piotra i Pawła (Zagorzyce)",
+ "source": "http://www.parafiazagorzyce.cba.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Zagorzyce",
+   "locality": "",
+   "city": "Zagorzyce (gm. Sędziszów Małopolski)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 629,
+     "to": 644
+    },
+    {
+     "date": "2026-12-28",
+     "from": 692,
+     "to": 703
+    },
+    {
+     "date": "2026-12-28",
+     "from": 647,
+     "to": 677
+    },
+    {
+     "date": "2026-12-29",
+     "from": 278,
+     "to": 297
+    },
+    {
+     "date": "2026-12-29",
+     "from": 716,
+     "to": 722
+    },
+    {
+     "date": "2026-12-29",
+     "from": 729,
+     "to": 740
+    },
+    {
+     "date": "2026-12-30",
+     "from": 330,
+     "to": 355
+    },
+    {
+     "date": "2026-12-30",
+     "from": 356,
+     "to": 370
+    },
+    {
+     "date": "2026-12-31",
+     "from": 234,
+     "to": 235
+    },
+    {
+     "date": "2026-12-31",
+     "from": 239,
+     "to": 255
+    },
+    {
+     "date": "2027-01-02",
+     "from": 378,
+     "to": 404
+    },
+    {
+     "date": "2027-01-02",
+     "from": 211,
+     "to": 223
+    },
+    {
+     "date": "2027-01-04",
+     "from": 319,
+     "to": 331
+    },
+    {
+     "date": "2027-01-04",
+     "from": 308,
+     "to": 317
+    },
+    {
+     "date": "2027-01-05",
+     "from": 147,
+     "to": 174
+    },
+    {
+     "date": "2027-01-05",
+     "from": 177,
+     "to": 186
+    },
+    {
+     "date": "2027-01-07",
+     "from": 186,
+     "to": 204
+    },
+    {
+     "date": "2027-01-07",
+     "from": 205,
+     "to": 346
+    },
+    {
+     "date": "2027-01-08",
+     "from": 253,
+     "to": 263
+    },
+    {
+     "date": "2027-01-08",
+     "from": 247,
+     "to": 256
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje zakresy numerów w częściach wsi (Pola Zagorzkie, Rzeki, Budzisz, Sobótki, Przymiarki, Zagorzyce Wschód/Zachód/Malskówka); wpisano je jako zakresy numerów wsi.",
+  "Niektóre zakresy w planie nakładają się (np. 7.01 Zachód nr 205–346); wpisano je tak, jak podano."
+ ]
+}

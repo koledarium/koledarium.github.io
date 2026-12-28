@@ -2,10 +2,10 @@
  "id": "05666",
  "parish": "Parafia pw. św. Piotra i Pawła (Medyka)",
  "source": "https://medyka.przemyska.pl/ogloszenia/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-16"
+  "to": "2027-01-15"
  },
  "streets": [
   {
@@ -73,8 +73,8 @@
     },
     {
      "date": "2027-01-11",
-     "from": 121,
-     "to": 141
+     "from": 183,
+     "to": 213
     },
     {
      "date": "2027-01-11",
@@ -83,8 +83,8 @@
     },
     {
      "date": "2027-01-12",
-     "from": 183,
-     "to": 213
+     "from": 245,
+     "to": 275
     },
     {
      "date": "2027-01-12",
@@ -93,8 +93,8 @@
     },
     {
      "date": "2027-01-13",
-     "from": 245,
-     "to": 275
+     "from": 276,
+     "to": 296
     },
     {
      "date": "2027-01-13",
@@ -103,8 +103,8 @@
     },
     {
      "date": "2027-01-14",
-     "from": 276,
-     "to": 296
+     "from": 321,
+     "to": 346
     },
     {
      "date": "2027-01-14",
@@ -113,25 +113,25 @@
     },
     {
      "date": "2027-01-15",
-     "from": 321,
-     "to": 346
-    },
-    {
-     "date": "2027-01-15",
      "from": 347,
      "to": 372
     },
     {
-     "date": "2027-01-16",
+     "date": "2027-01-15",
      "from": 373,
      "to": 399
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "399a"
+     ]
     }
    ]
   }
  ],
  "uncertain": [
   "Podano też kolędę w Chałupkach (28-29.12) i Kukurówce (30.12 i 2.01) oraz 4.01 (domy za stadionem, domy od Biblioteki) bez zakresów numerów – nie ujęto.",
-  "Numery 485, 486, 491-496 podane jako „Osiedle”.",
-  "Numery 121-141 podano zarówno na 9.01, jak i na 11.01 – możliwa pomyłka w ogłoszeniu."
+  "Numery 485, 486, 491-496 podane jako „Osiedle”."
  ]
 }

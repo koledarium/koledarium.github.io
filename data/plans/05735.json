@@ -1,0 +1,42 @@
+{
+ "id": "05735",
+ "parish": "Parafia pw. św. Wojciecha (Tarnawa Górna)",
+ "source": "http://www.parafia-tarnawa.pl/news/view/951",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Tarnawa Dolna",
+   "locality": "",
+   "city": "Tarnawa Dolna (gm. Zagórz)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 109,
+     "to": 220
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Suszków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 105,
+     "to": 207,
+     "parity": "odd"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Tarnawa Dolna 2.01: od przejazdu kolejowego, strona prawa nr 122–110 i z powrotem strona lewa nr 109–220 – zakres przybliżony.",
+  "Suszków 2.01: nr 105–207 po jednej stronie – przyjęto numery nieparzyste.",
+  "Dalszy ciąg kolędy zostanie ogłoszony."
+ ]
+}

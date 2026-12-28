@@ -1,0 +1,37 @@
+{
+ "id": "pm-sw-antoniego-z-padwy-sietesz",
+ "parish": "Parafia pw. św. Antoniego z Padwy (Sietesz)",
+ "source": "https://sietesz.przemyska.pl/index.php/ogloszenia-parafialne",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Lipnik",
+   "locality": "",
+   "city": "Lipnik (gm. Kańczuga)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chodakówka",
+   "locality": "",
+   "city": "Chodakówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Sietesz: 30.12 (Górna Sietesz po obu stronach drogi do kaplicy i po prawej stronie od kaplicy do krzyżówki), 31.12 (bez podanej części wsi) i 2.01 (po prawej stronie drogi od Siedleczki do krzyżówki) podane opisowo, bez numerów domów - nie ujęto w planie."
+ ]
+}

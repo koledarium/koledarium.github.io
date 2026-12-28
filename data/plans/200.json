@@ -1,0 +1,89 @@
+{
+ "id": "200",
+ "parish": "Parafia pw. Niepokalanego Serca Najświętszej Maryi Panny (Marcinkowice)",
+ "source": "https://marcinkowiceparafia.pl/wizyta-duszpasterska/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Klęczany",
+   "locality": "",
+   "city": "Klęczany (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rdziostów",
+   "locality": "",
+   "city": "Rdziostów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcinkowice",
+   "locality": "",
+   "city": "Marcinkowice (gm. Chełmiec)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (Rola, Półrolek, Pierzmiączka, Przyczka – Klęczany; Granica, Łężek, Dżykowa, Potoczkówka, Brzeziny, Jurczakówka, Działy, Zagórze – przyjęto jako części Marcinkowic) i punkty odniesienia (nazwiska rodzin), bez numerów domów; całą wieś przypisano do wszystkich podanych dni.",
+  "Rdziostów – plan podaje tylko Centrum (4.01)."
+ ]
+}

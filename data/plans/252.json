@@ -1,11 +1,11 @@
 {
  "id": "252",
- "parish": "Parafia pw. Znalezienia Krzyża Świętego",
+ "parish": "Parafia pw. Znalezienia Krzyża Świętego (Ochotnica Dolna)",
  "source": "https://parafia.ochotnica.pl/pl/475/0/ogloszenia-parafialne.html",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-27",
-  "to": "2026-12-28"
+  "to": "2027-01-18"
  },
  "streets": [
   {
@@ -47,12 +47,580 @@
     {
      "date": "2026-12-28",
      "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrodne",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Skrodne",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kapłony",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Twarogi",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pitki",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołodzieje",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarębówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zarębówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Soskówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Soskówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bąki",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hologówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Ligasy",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Bełk",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Bibiarze",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zachry",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Sikorówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kudowe",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dutkówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarchały",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Tarchały",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szymany",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Szymany",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polisiówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Polisiówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rola",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Rola",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lubańskie",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Lubańskie",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwaleńce",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rusnaki",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Rusnaki",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok Janczurowski",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Potok Janczurowski",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kamieniec",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janczury",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brysiówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gardonie",
+   "locality": "",
+   "city": "Gardonie",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Gardonie",
+   "locality": "",
+   "city": "Gardonie",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuce",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Równie",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dłubacze",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barbarówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sojkówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sojkówka",
+   "locality": "",
+   "city": "Sojkówka",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Sojkówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centrum",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Centrum",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leskówka",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nogawki",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Nogawki",
+   "locality": "",
+   "city": "Ochotnica Dolna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Ogłoszono tylko pierwsze dwa dni kolędy (27–28.12); dalsze terminy w kolejnych ogłoszeniach.",
-  "28.12 Gorcowe: Liptaki, Górniki, Urbaniaki, Myśliwce (od góry) – nie wiadomo, czy to całe Gorcowe."
+  "Plan wstępny (\"może jeszcze ulec zmianie\"), podany w obrazku z dniami i nazwami osiedli.",
+  "Gorcowe: 28.12 Liptaki, Górniki, Urbaniaki, Myśliwce, 29.12 od zapory w dół - oba dni oznaczono dla całego Gorcowego.",
+  "Skrodne, Dłubacze i inne osiedla dzielone na \"od góry\"/\"od dołu\" przypisano w całości do podanych dat (Dłubacze 14.01 obie części).",
+  "Osiedla bez wierszy w danych (np. Homówka, Gołdyny, Folwark, Piszczki, Jagiełły, Rówień, Cyrhla, Szlagówka, Golce, Błachuty, Wierchmłynne, Kotelniki, Chrobaki, Krzyśki, Soski, Brzeźnie, Barnasie) pominięto.",
+  "Dni 30.12 (część), 7.01 (część) bez podanej miejscowości (XXX)."
  ]
 }

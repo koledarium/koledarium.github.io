@@ -1,0 +1,63 @@
+{
+ "id": "01099",
+ "parish": "Parafia Przemienienia Pańskiego w Maruszynie",
+ "source": "http://www.maruszyna.parafia.info.pl/index.php?p=showart&id=60&ak=1&what=79",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Ludźmierska",
+   "locality": "",
+   "city": "Maruszyna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Maruszyna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kosy",
+   "locality": "",
+   "city": "Maruszyna",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Żor",
+   "locality": "",
+   "city": "Maruszyna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Ludźmierska: 28.12 od Sądelskich do ul. Wspólnej, 29.12 dalej do kościoła – numery nie podano, wpisano całą ulicę na oba dni."
+ ]
+}

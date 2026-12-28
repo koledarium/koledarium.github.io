@@ -1,0 +1,153 @@
+{
+ "id": "435",
+ "parish": "Parafia pw. Opatrzności Bożej (Jodłówka-Wałki)",
+ "source": "http://parafia.jodlowka-walki.pl/index.php?option=com_content&view=article&id=1347:koleda-od-28-12-2026-do-5-01-2027&catid=9&Itemid=115",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Jodłówka-Wałki",
+   "locality": "",
+   "city": "Jodłówka-Wałki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "21A",
+      "21B",
+      "21C",
+      "21D",
+      "21E",
+      "21G",
+      "21H",
+      "21I",
+      "21K",
+      "21L",
+      "21M",
+      "21P"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 58,
+     "to": 73
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "102",
+      "103",
+      "108D",
+      "113A",
+      "113",
+      "112",
+      "110",
+      "110A",
+      "112B",
+      "111",
+      "111B",
+      "111A",
+      "112A",
+      "109B",
+      "109C",
+      "109D"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "112C",
+      "112E",
+      "109",
+      "108B",
+      "108C",
+      "108A",
+      "115",
+      "115A",
+      "114",
+      "107C",
+      "107A",
+      "107B",
+      "107",
+      "107D",
+      "119C",
+      "119E",
+      "119A",
+      "119B",
+      "120E",
+      "120A",
+      "120"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "118A",
+      "123",
+      "124B",
+      "126",
+      "126A",
+      "145A",
+      "147",
+      "145B",
+      "144",
+      "144A",
+      "146",
+      "145"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "148",
+      "147C",
+      "147B",
+      "147A",
+      "147M",
+      "147P",
+      "147R",
+      "147S",
+      "146B",
+      "147T",
+      "106C",
+      "17C",
+      "106B",
+      "148C",
+      "148A"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "47",
+      "49",
+      "49A",
+      "43A",
+      "43",
+      "43B",
+      "43C",
+      "45",
+      "46A",
+      "48A",
+      "42",
+      "42A",
+      "41B",
+      "41",
+      "41C",
+      "41A",
+      "40",
+      "40B"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Osiedle 28.12 „od 21M do 21A” – przyjęto numery 21A–21P; Górówka 29.12 – numery 58–73B.",
+  "4.01 „nowe domy” bez numerów – pominięto (podano numery z planu, w tym 17C jak w źródle).",
+  "Kolejność kolędy: Osiedle, Górówka, Jodłówka, Załącze, Fiołkówka, Szpic, Centrum; opublikowano tylko terminy do 5.01."
+ ]
+}

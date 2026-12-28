@@ -1,0 +1,57 @@
+{
+ "id": "pm-sw-andrzeja-jawornik-polski",
+ "parish": "Parafia pw. św. Andrzeja (Jawornik Polski)",
+ "source": "https://jawornikpolski.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Widaczów",
+   "locality": "",
+   "city": "Widaczów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hadle Szklarskie",
+   "locality": "",
+   "city": "Hadle Szklarskie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przeworska",
+   "locality": "",
+   "city": "Jawornik Polski",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Przeworskiej"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Widaczów: 28.12 Wołcze, przekaźnik i w stronę torów; 29.12 przy drodze – przyjęto całą wieś.",
+  "Ul. Przeworska (30.12, ciąg dalszy) – miejscowość nieokreślona, przyjęto Jawornik Polski.",
+  "Termin 2.01 zostanie ogłoszony 1 stycznia."
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "05547",
+ "parish": "Parafia pw. św. Wojciecha i Matki Bożej Częstochowskiej (Krosno)",
+ "source": "https://krosnowojciech.przemyska.pl/site/assets/files/1032/koleda.467x0-is.png",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Prządki",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagórze",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wisze",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Seweryna Bieszczada",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bieszczada"
+   ]
+  },
+  {
+   "name": "Kopalniana",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Stapińskiego",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Stapińskiego"
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Bergmana",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Bergmana"
+   ]
+  },
+  {
+   "name": "Andrzeja Lenika",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Lennika"
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Krosno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wisze 28.12 od ul. Korczyńskiej; Bieszczada 30.12 od ul. Zagórze; Zielona 30.12 od ul. Granicznej - przyjęto całe ulice.",
+  "Na plakacie: Zagórze i Bieszczada w kolejnych dniach (c.d.), kolęda trwa od 9:00 do 20:00."
+ ]
+}

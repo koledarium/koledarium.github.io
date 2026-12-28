@@ -1,0 +1,214 @@
+{
+ "id": "bz-sw-brata-alberta-ustron-zawodzie",
+ "parish": "Parafia Świętego Brata Alberta (Ustroń)",
+ "source": "https://zawodzie.diecezjabielsko.pl/2026/12/27/k-o-l-e-d-a-2026-27/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 62
+    },
+    {
+     "date": "2026-12-29",
+     "from": 67,
+     "to": 97
+    },
+    {
+     "date": "2026-12-30",
+     "from": 101,
+     "to": 159
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadrzeczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solidarności",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpitalna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lecznicza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gościradowiec",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Uzdrowiskowa",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Uboczna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radosna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Belwederska",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Okólna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Liściasta",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sanatoryjna",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuźnicza",
+   "locality": "",
+   "city": "Ustroń",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Źródlana: zakresy numerów podane w planie malejąco (62A–8, 97–67, 136–101 i 138B–159); numery 63–66 i 98–100 nie są wymienione.",
+  "17.01.2027 – kolęda dodatkowa na zgłoszenie w zakrystii."
+ ]
+}

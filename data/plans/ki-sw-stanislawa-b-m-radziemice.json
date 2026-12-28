@@ -2,7 +2,7 @@
  "id": "ki-sw-stanislawa-b-m-radziemice",
  "parish": "Parafia pw. Św. Stanisława b. m. (Radziemice)",
  "source": "https://stanislaw-radziemice.pl/koleda-2026-2027/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-29",
   "to": "2027-01-16"
@@ -15,6 +15,14 @@
    "visits": [
     {
      "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
      "whole": true
     }
    ]
@@ -38,14 +46,70 @@
     {
      "date": "2027-01-14",
      "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemęczany",
+   "locality": "",
+   "city": "Przemęczany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pieczonogi",
+   "locality": "",
+   "city": "Pieczonogi",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ibramowice",
+   "locality": "",
+   "city": "Ibramowice",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Radziemice odwiedzane 29-31.12 w częściach według nazwisk (m.in. bloki, Lecznica); przypisano pierwszy dzień.",
-  "Błogocice 14-16.01 w częściach według nazwisk; przypisano pierwszy dzień.",
-  "Plan jest grafiką; obejmuje też Przemęczany (4.01), Nową Wieś, Pieczonogi i Ibramowice, których nie ma w danych tej parafii.",
-  "Wola Gruszowska od godz. 10.30."
+  "Radziemice, Pieczonogi, Ibramowice i Błogocice odwiedzane w częściach według nazwisk (plan nie podaje ulic); każdy dzień oznaczono dla całej miejscowości.",
+  "Wola Gruszowska od godz. 10.30.",
+  "Nowa Wieś (5.01) - plan nie wskazuje, która to miejscowość; pominięto."
  ]
 }

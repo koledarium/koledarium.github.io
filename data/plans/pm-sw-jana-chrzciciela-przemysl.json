@@ -2,7 +2,7 @@
  "id": "pm-sw-jana-chrzciciela-przemysl",
  "parish": "Parafia pw. św. Jana Chrzciciela (Przemyśl)",
  "source": "https://archikatedra.przemyska.pl/2026/12/27/wizyta-duszpasterska-koleda-2026-2027/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-29",
   "to": "2027-01-15"
@@ -537,6 +537,56 @@
       "3"
      ]
     }
+   ]
+  },
+  {
+   "name": "Grochowska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kupały",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majora Henryka Hubala",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Hubala"
+   ]
+  },
+  {
+   "name": "Witolda Regera",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Regera"
    ]
   }
  ],

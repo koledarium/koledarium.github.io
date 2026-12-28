@@ -1,0 +1,374 @@
+{
+ "id": "01272",
+ "parish": "Parafia Świętego Stanisława w Szarowie",
+ "source": "https://www.parafiasd.pl/ogloszenia/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2027-01-07",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojniłowicza",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzeska",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Centralna",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wołowa",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepołomicka",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlas",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Flasińskiego",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podoły",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirowa",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zadębie",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świercza",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dom nauczyciela",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skotnicza",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gęsiarnia",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bocheńska",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Szarów",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlas",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachodnia",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Dąbrowa (gm. Kłaj)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje ulice z zakresem od-do według nazwisk; ulice dzielone na kilka dni (Piaskowa, Partyzantów, Brzeska, Flasińskiego) zaznaczono w całości w każdym z dni.",
+  "Większość ulic nie występuje w danych adresowych.",
+  "Podlas 9.01 w Szarowie, 18.01 w Dąbrowie."
+ ]
+}

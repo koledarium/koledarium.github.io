@@ -1,0 +1,47 @@
+{
+ "id": "374",
+ "parish": "Parafia pw. Świętego Maksymiliana Marii Kolbego (Świebodzin)",
+ "source": "https://www.parafia.swiebodzin.org.pl/ogloszenia",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Świebodzin",
+   "locality": "",
+   "city": "Świebodzin (gm. Pleśna)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Radlna",
+   "locality": "",
+   "city": "Radlna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części miejscowości według nazwisk rodzin (domy nad przystankiem PKP, droga na Rzuchową, Świebodzin poniżej drogi w stronę Radlnej); przypisano całą miejscowość.",
+  "2.01 odwiedzane są Pierwsza i Druga Kolonia - nie przypisano do miejscowości.",
+  "29.12 Radlna (od p. Sobarniów do przedszkola) oraz osiedle nad przedszkolem."
+ ]
+}

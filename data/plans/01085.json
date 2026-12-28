@@ -2,10 +2,10 @@
  "id": "01085",
  "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Zagórzu",
  "source": "https://parafiazagorze.pl/koleda-2026-2027/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-02"
+  "to": "2027-01-09"
  },
  "streets": [
   {
@@ -29,6 +29,28 @@
      "from": 1,
      "to": 199,
      "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 5,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "from": 2,
+     "to": 32,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 9,
+     "to": 99
+    },
+    {
+     "date": "2027-01-09",
+     "from": 34,
+     "to": 144
     }
    ],
    "aliases": [
@@ -98,6 +120,12 @@
     {
      "date": "2027-01-02",
      "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "159"
+     ]
     }
    ]
   },
@@ -133,10 +161,102 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Strzelecka",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żabia",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Panieńska",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żelatowa",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieczysta",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ryszarda Moskały",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Moskały"
+   ]
+  },
+  {
+   "name": "Wiklinowa",
+   "locality": "",
+   "city": "Zagórze (gm. Babice)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Piłsudskiego 28.12: nieparzyste do 199 (po powrocie z Czerwonej Górki); 29.12: od skrzyżowania z ul. Zacisze do rodziny Dudziak – numerów nie podano",
-  "Posada 2.01: do dawnej leśniczówki – zakres numerów nie podano, przyjęto całą ulicę"
+  "Posada 2.01: do dawnej leśniczówki – zakres numerów nie podano, przyjęto całą ulicę",
+  "Piłsudskiego 4.01, 7.01 i 9.01: podane zakresy numerów (1-5, 2-32, 9-99, 34-144); Strzelecka także w Chrzanowie."
  ]
 }

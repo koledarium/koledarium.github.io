@@ -1,0 +1,87 @@
+{
+ "id": "01389",
+ "parish": "Parafia Miłosierdzia Bożego w Zakopanem",
+ "source": "http://chramcowki.pl/ogloszenia.html",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Furmanowa",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamieniec",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "10d",
+      "10e",
+      "10f",
+      "10g",
+      "10h",
+      "10i"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ciągłówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spyrkówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chramcówki",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Furmanowa: 29.12 część górna (od kaplicy w stronę Gubałówki), 30.12 część dolna – wpisano całą ulicę w obu terminach.",
+  "Kamieniec: bloki od 10 I, 10 E – 10 D, przyjęto numery 10d–10i.",
+  "Ciągłówka: 2.01 „od góry” – wpisano całą ulicę.",
+  "Chramcówki: nieparzyste od Dworca do ul. Do Samków – wpisano wszystkie nieparzyste.",
+  "Bloki koło „SEWIK-u” (35 F i 37 C) 4.01 od 17.00 – brak ulicy w planie, nie przypisano."
+ ]
+}

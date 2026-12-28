@@ -1,0 +1,70 @@
+{
+ "id": "so-sw-marii-magdaleny-golaczewy",
+ "parish": "Parafia pw. św. Marii Magdaleny (Gołaczewy)",
+ "source": "https://parafia.golaczewy.pl/plan-wizyty-duszpasterskiej/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Chrząstowice",
+   "locality": "",
+   "city": "Chrząstowice (gm. Wolbrom)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Zarzecze (gm. Wolbrom)",
+   "aliases": [
+    "Jana Pawła"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wrzosowa",
+   "locality": "",
+   "city": "Zarzecze (gm. Wolbrom)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Zarzecze (gm. Wolbrom)",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Chrząstowice: 29.12 i 30.12 – wizyta w dwóch częściach wsi (od Balcerówki i od Zarzecza w kierunku szkoły), podział nie jest podany; wpisano całą wieś na oba dni.",
+  "Zarzecze 31.12: ul. Jana Pawła od początku i ul. Wrzosowa od końca – wpisano całe ulice."
+ ]
+}

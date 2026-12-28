@@ -1,0 +1,264 @@
+{
+ "id": "05754",
+ "parish": "Parafia pw. Wniebowstąpienia Pańskiego (Sanok)",
+ "source": "https://olchowce.przemyska.pl/aktualnosci/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Liszna",
+   "locality": "",
+   "city": "Liszna (gm. Sanok)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarnowieckiej",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Tarnowiecka"
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemyska",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 69,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "100",
+      "101"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "from": 2,
+     "to": 98,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porucznika Mariana Zaremby",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Zaremby"
+   ]
+  },
+  {
+   "name": "Polanki",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sanowa",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Spanily",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Spanilly"
+   ]
+  },
+  {
+   "name": "Piaskowa",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łany",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Bykowce",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dotyczy Lisznej i ulic w Bykowcach; 15.01 – domy zgłoszone z Lisznej i Bykowiec (pominięto).",
+  "Przemyska: parzyste „po prawej stronie” – przyjęto wszystkie parzyste."
+ ]
+}

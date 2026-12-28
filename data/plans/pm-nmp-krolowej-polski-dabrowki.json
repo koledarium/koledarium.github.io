@@ -1,0 +1,71 @@
+{
+ "id": "pm-nmp-krolowej-polski-dabrowki",
+ "parish": "Parafia pw. NMP Królowej Polski (Dąbrówki)",
+ "source": "https://dabrowki.przemyska.pl/ogloszenia/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Zarzecze",
+   "locality": "",
+   "city": "Dąbrówki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarna",
+   "locality": "",
+   "city": "Dąbrówki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "od Czarnej w kierunku ul. Grilowej"
+   ]
+  },
+  {
+   "name": "Grilowa",
+   "locality": "",
+   "city": "Dąbrówki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlas",
+   "locality": "",
+   "city": "Dąbrówki",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parafia podaje trasę (kierunki) bez numerów domów; przyjęto całe ulice/części wsi w dniach, w których są wymienione.",
+  "31.12 trasa wraca od Podlasu w kierunku Ośrodka Kultury; 2.01 ulica główna w kierunku Ośrodka Kultury, bloki i dworki w stronę Gajówki - bez konkretnych nazw."
+ ]
+}

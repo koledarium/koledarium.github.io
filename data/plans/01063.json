@@ -1,0 +1,469 @@
+{
+ "id": "01063",
+ "parish": "Parafia św. Brata Alberta Chmielowskiego",
+ "source": "https://www.ebrat.eu/index.php/aktualnosci-i-ogloszenia/aktualnosci-2/1181-koleda-2026-27.html",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-30"
+ },
+ "streets": [
+  {
+   "name": "Osiedle Albertyńskie",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "18",
+      "37",
+      "38"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "19",
+      "22",
+      "29",
+      "34"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "24"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Dywizjonu 303",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "7",
+      "8",
+      "18",
+      "30",
+      "47"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "21"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "9",
+      "10",
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "25",
+      "37",
+      "40"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "11",
+      "43",
+      "46"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "14",
+      "17",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "27",
+      "44"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "14",
+      "26",
+      "42"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "14",
+      "41"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "6",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "51"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "45"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Skarżyńskiego",
+   "locality": "Czyżyny",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Orlińskiego",
+   "locality": "Czyżyny",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "4",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marii Dąbrowskiej",
+   "locality": "Czyżyny",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "15b"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "15a",
+      "15c"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "15d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Avia",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "1",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Akademickie",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kościuszkowskie",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "9",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "9",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle 2 Pułku Lotniczego",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "2",
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "3",
+      "9",
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "1E",
+      "8",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "13",
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "numbers": [
+      "26"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery bloków; dla bloków z podziałem na klatki (kl.) lub mieszkania (m.) ten sam numer bloku występuje przy kilku terminach.",
+  "Oryginalne daty z oczywistymi literówkami poprawiono: os. Albertyńskie 18 (29.12.2026), os. Dywizjonu 303 nr 11 (9.01.2027), os. 2 Pułku Lotniczego nr 16 (23.01.2027)."
+ ]
+}

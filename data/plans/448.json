@@ -2,7 +2,7 @@
  "id": "448",
  "parish": "Zawada – Narodzenia Najświętszej Maryi Panny",
  "source": "https://sanktuarium.zawada.diecezja.tarnow.pl/wizyta-duszpasterska-koleda-2026-2027/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-12"
@@ -50,10 +50,33 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Stobierna",
+   "locality": "",
+   "city": "Stobierna (gm. Dębica)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Plan podaje odcinki nazwiskami mieszkańców, bez numerów domów - podano wszystkie terminy dla Zawady: 3.01 Zawada Dolna; 4-12.01 Zawada (5.01 bloki 1, 2, 3; 9.01 od Lubziny - Karczma; 11.01 Dom Nauczyciela).",
-  "Stobierna (28.12-2.01) - brak tej miejscowości w danych adresowych."
+  "Stobierna (28.12–2.01) - plan podaje odcinki nazwiskami mieszkańców, wpisano całą miejscowość; brak jej w danych adresowych parafii."
  ]
 }

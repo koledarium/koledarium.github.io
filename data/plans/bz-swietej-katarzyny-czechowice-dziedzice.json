@@ -2,10 +2,10 @@
  "id": "bz-swietej-katarzyny-czechowice-dziedzice",
  "parish": "Parafia Świętej Katarzyny – Czechowice-Dziedzice",
  "source": "https://swkatarzyna.org/pl/koleda-2026-27",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-21"
+  "to": "2027-01-22"
  },
  "streets": [
   {
@@ -630,6 +630,7 @@
  "uncertain": [
   "Plan opisuje odcinki ulic nazwiskami mieszkańców i kierunkami; numery przypisano według położenia budynków (Kopernika, Chłopska, Mazańcowicka, Bukowa, Cicha, Łukasiewicza, Płaska, Legionów) - możliwe rozbieżności.",
   "Mazańcowicka - nowe budynki jednorodzinne (13.01) i nowe bloki przy ul. Brzeziny (22.01) bez numerów.",
-  "Zamkowa 'od ul. Partyzantów' - przyjęto całą ulicę w granicach parafii."
+  "Zamkowa 'od ul. Partyzantów' - przyjęto całą ulicę w granicach parafii.",
+  "22.01 – nowe bloki przy ul. Brzeziny (bez numerów budynków, nieprzypisane do ulicy)."
  ]
 }

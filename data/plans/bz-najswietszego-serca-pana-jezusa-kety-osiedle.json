@@ -1,0 +1,430 @@
+{
+ "id": "bz-najswietszego-serca-pana-jezusa-kety-osiedle",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa (Kęty Osiedle)",
+ "source": "https://nspjkety.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "Osiedle generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "7",
+      "2",
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "3",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle nad Sołą",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "8",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "27",
+      "11",
+      "12",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "7",
+      "5",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "9",
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "23",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle 700-lecia",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "7",
+      "14",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "17",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1a",
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Kardynała Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "11"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "10",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "8"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirki i Wigury",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "48",
+      "48a",
+      "48b",
+      "48c",
+      "48d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Zachodnie",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionów",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kleparz",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Boczna Kleparz",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Kęty",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery budynków na osiedlach; 29.12 „3 Maja (od torów)” i 2.01 „3 Maja (od obwodnicy)” wpisano jako całą ulicę.",
+  "29.12 Żwirki i Wigury „od torów” oraz 30.12 Legionów „od torów” wpisano jako całe ulice.",
+  "Kolęda na os. Wyszyńskiego 14 jest 14.01 od 15.00 (zmiana z ogłoszeń)."
+ ]
+}

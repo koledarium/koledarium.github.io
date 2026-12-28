@@ -1,11 +1,11 @@
 {
  "id": "01342",
  "parish": "Parafia Świętych Apostołów Piotra i Pawła w Trzebini",
- "source": "https://www.parafia.trzebinia.pl/aktualnosci/wizyta-duszpasterska-2026-27-czesc-1/",
- "retrieved": "2026-12-26",
+ "source": "https://www.parafia.trzebinia.pl/aktualnosci/wizyta-duszpasterska-2026-27-czesc-2/",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-30"
+  "to": "2027-01-05"
  },
  "streets": [
   {
@@ -206,10 +206,211 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "Korczaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żwirki i Wigury",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Długosza",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "Długosza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Stanisława",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "św. Stanisława"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "Szymanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "Krasickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cypriana Kamila Norwida",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "Norwida"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Targowa",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młoszowska",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzebińska",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "aliases": [
+    "Kilińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szewska",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wolności",
+   "locality": "",
+   "city": "Trzebinia (gm. Trzebinia)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Odwiedziny tylko u osób, które złożyły pisemne zaproszenie do 13.12.2026.",
-  "Opublikowano tylko część 1 planu (28-30.12); kolejne rejony i terminy mają być podane 27.12.2026."
+  "Ulice Krakowska, Słowackiego i św. Stanisława podane „od końca” – przyjęto całe ulice.",
+  "Kolejne rejony i terminy mają być podane 3.01.2027."
  ]
 }

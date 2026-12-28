@@ -1,0 +1,54 @@
+{
+ "id": "368",
+ "parish": "Parafia pw. Ścięcia Świętego Jana Chrzciciela (Góra Świętego Jana)",
+ "source": "https://goraswjana.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Zegartowice",
+   "locality": "",
+   "city": "Zegartowice",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mstów",
+   "locality": "",
+   "city": "Mstów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bojańczyce",
+   "locality": "",
+   "city": "Bojańczyce",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zegartowice: cz. II 27.12, cz. I 29.12 – podział wg rodzin, wpisano całą wieś na oba dni.",
+  "Mstów 30.12 tylko od p. Szlechuber do p. Matykiewiczów – wpisano całą wieś.",
+  "Zabrzegi (28.12), Moczury (31.12, razem z Bojańczycami), Pawłówki (02.01), Kwasowice (03.01) – brak w danych adresowych, pominięte."
+ ]
+}

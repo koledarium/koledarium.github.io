@@ -1,0 +1,338 @@
+{
+ "id": "01346",
+ "parish": "Parafia Narodzenia Świętego Jana Chrzciciela w Chocznii",
+ "source": "https://chocznia.pl/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-20"
+ },
+ "streets": [
+  {
+   "name": "Zawale",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Ramendowskie",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Ramendowskie",
+   "locality": "",
+   "city": "Ramendowskie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Góralska",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Ramendowskie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Komanie",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Komanie",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Malatowskie",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Patria",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Biała Droga",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "281"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 3,
+     "to": 65
+    },
+    {
+     "date": "2027-01-04",
+     "from": 96,
+     "to": 148
+    },
+    {
+     "date": "2027-01-05",
+     "from": 153,
+     "to": 230
+    },
+    {
+     "date": "2027-01-07",
+     "from": 249,
+     "to": 279
+    },
+    {
+     "date": "2027-01-08",
+     "from": 150,
+     "to": 215
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Pod Bliźniakami",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle doktora Józefa Putka",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zarąbki",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "name": "Drapówka",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Chocznia Górna",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Kaczyna",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Baranciak",
+   "locality": "",
+   "city": "Chocznia",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Baranciak",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje trasy od-do według nazwisk rodzin, bez numerów domów - ulice i osiedla wpisano w całości, jeśli nie podano numerów.",
+  "Ulica Główna i Kościuszki są odwiedzane w kilku dniach różnymi kapłanami; przypisanie odcinków do dni jest przybliżone.",
+  "Jedna pozycja (od Państwa Dyrcz do Domu Nauczyciela, styczeń 2027) nie ma podanego dnia - pominięto.",
+  "Ul. Kościuszki 11.01: od nr 229 w górę; 13.01: od nr 300 do stacji kolejowej (przybliżenie).",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

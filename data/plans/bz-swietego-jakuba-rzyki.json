@@ -1,11 +1,11 @@
 {
  "id": "bz-swietego-jakuba-rzyki",
  "parish": "Parafia Świętego Jakuba – Rzyki",
- "source": "http://parafiarzyki.pl/aktualnosci/plan-koledy-2026-2027/",
- "retrieved": "2026-12-26",
+ "source": "http://parafiarzyki.pl/aktualnosci/plan-koledy-od-11-01-2027-16-01-2027/",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-09"
+  "to": "2027-01-16"
  },
  "streets": [
   {
@@ -90,6 +90,10 @@
     {
      "date": "2026-12-30",
      "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
     }
    ]
   },
@@ -150,6 +154,14 @@
     {
      "date": "2027-01-09",
      "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
     }
    ]
   },
@@ -160,6 +172,10 @@
    "visits": [
     {
      "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
      "whole": true
     }
    ]
@@ -172,6 +188,10 @@
     {
      "date": "2027-01-05",
      "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
     }
    ]
   },
@@ -182,6 +202,10 @@
    "visits": [
     {
      "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
      "whole": true
     }
    ]
@@ -194,13 +218,76 @@
     {
      "date": "2027-01-08",
      "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hajosty",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśniczówka",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urbanki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kluka",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kierczaki",
+   "locality": "",
+   "city": "Rzyki",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
   "Plan podaje rodziny (od ... do ...), nie numery domów; przysiółki odwiedzane w kilku dniach mają wszystkie te daty.",
-  "W planie daty 29.12.25 i 30.12.2025 - przyjęto 29 i 30.12.2026 (zgodnie z dniami tygodnia).",
+  "W pierwszym planie daty 29.12.25 i 30.12.2025 - przyjęto 29 i 30.12.2026 (zgodnie z dniami tygodnia).",
   "Jagódki obejmują też os. Jagódki."
  ]
 }

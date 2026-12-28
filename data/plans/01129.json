@@ -1,0 +1,35 @@
+{
+ "id": "01129",
+ "parish": "Parafia Matki Bożej Częstochowskiej w Czerwiennem",
+ "source": "http://bachledowka.com/2026/12/wizyta-duszpasterska-koleda-2026/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Czerwienne",
+   "locality": "",
+   "city": "Czerwienne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (Skubisy, Zaryckie, Brzuchacze, Nędze, Budz, Centrum itd.) z numerami domów od-do, które się nakładają - wieś wpisano w całości na każdy z trzech dni.",
+  "31.12 (9:00-12:00) to dzień zapasowy dla osób, które nie mogły przyjąć kapłana w wyznaczonym terminie."
+ ]
+}

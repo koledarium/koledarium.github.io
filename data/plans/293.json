@@ -1,0 +1,53 @@
+{
+ "id": "293",
+ "parish": "Parafia pw. Matki Bożej Wniebowziętej (Przeczyca)",
+ "source": "https://przeczyca.org/2026/12/26/program-koledy/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Przeczyca",
+   "locality": "",
+   "city": "Przeczyca",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Dęborzyn",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Przeczyca jest odwiedzana w częściach (domy przy kościele, Zalesie, Podlesie, Pułanki, domy od Jodłowej) bez numerów domów; podano wszystkie terminy dla całej wsi. Dęborzyn odwiedzany 30.12 (od Bielów do krzyżówki na Lubczę, Buczyna i domy nad Wisłoką) i 2.01 (od Borówki, od Jodłowej)."
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "id": "05679",
+ "parish": "Parafia pw. św. Józefa Sebastiana Pelczara (Przemyśl)",
+ "source": "https://pelczar.przemyska.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Żołnierzy 2 Korpusu Polskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "13",
+      "15",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "9",
+      "9A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Andersa"
+   ]
+  },
+  {
+   "name": "Monte Cassino",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "3",
+      "6",
+      "7",
+      "10",
+      "11",
+      "13",
+      "14",
+      "14A",
+      "14B",
+      "14C",
+      "14D",
+      "14E",
+      "14F",
+      "14G",
+      "14H",
+      "14J",
+      "15",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "32",
+      "34",
+      "40",
+      "46"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "16",
+      "16A"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "16A",
+      "16B"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "16B",
+      "16a",
+      "16b",
+      "16C",
+      "19A"
+     ]
+    }
+   ],
+   "aliases": [
+    "os. Monte Cassino"
+   ]
+  },
+  {
+   "name": "Podpułkownika Kazimierza Gurbiela",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gurbiela"
+   ]
+  },
+  {
+   "name": "Kardynała Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyszyńskiego"
+   ]
+  },
+  {
+   "name": "Eugeniusza Romera",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Romera"
+   ]
+  },
+  {
+   "name": "Przemyska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "3 Maja",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "3-go Maja"
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Sobieskiego"
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mieczysława Orłowicza",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Orłowicza"
+   ]
+  },
+  {
+   "name": "Astronautów",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Emilii Plater",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "E. Plater"
+   ]
+  },
+  {
+   "name": "Gliniana",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Żółkiewskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Żółkiewskiego"
+   ]
+  },
+  {
+   "name": "Szwoleżerska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Idzikowskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Idzikowskiego"
+   ]
+  },
+  {
+   "name": "Grenada",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grenady"
+   ]
+  },
+  {
+   "name": "Bolesława Chrobrego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chrobrego"
+   ]
+  },
+  {
+   "name": "Zygmuntowska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Wyspiańskiego",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wyspiańskiego"
+   ]
+  },
+  {
+   "name": "Zakopiańska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bloki na os. Monte Cassino 16, 16A, 16B oraz 19A podane z podziałem na klatki – przypisano je do dat wg numeru budynku.",
+  "Przy ul. Andersa i Monte Cassino 5.01: domy prywatne oraz blok 20."
+ ]
+}

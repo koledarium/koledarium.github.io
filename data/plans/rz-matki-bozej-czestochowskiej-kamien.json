@@ -1,0 +1,110 @@
+{
+ "id": "rz-matki-bozej-czestochowskiej-kamien",
+ "parish": "Parafia pw. Matki Bożej Częstochowskiej (Kamień)",
+ "source": "https://parafiakamienpodlesie.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Podlesie",
+   "locality": "",
+   "city": "Kamień (gm. Kamień)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 34,
+     "to": 112,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 43,
+     "to": 85,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 164,
+     "to": 188
+    },
+    {
+     "date": "2027-01-02",
+     "from": 194,
+     "to": 250,
+     "except": [
+      "219",
+      "221",
+      "223",
+      "227"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "from": 254,
+     "to": 308
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "219",
+      "221",
+      "223",
+      "227"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Kamień (gm. Kamień)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 10,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Grzybowa",
+   "locality": "",
+   "city": "Kamień (gm. Kamień)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Kamień (gm. Kamień)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Kamień (gm. Kamień)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podlesie 28.12 (nr 34-112D) i 29.12 (nr 43-85) zapisano jako numery parzyste i nieparzyste, bo zakresy się nakładają.",
+  "Fragmenty Podlesia między nr 85 a 164 nie mają podanego terminu."
+ ]
+}

@@ -1,11 +1,11 @@
 {
  "id": "143",
- "parish": "Parafia pw. Świętego Antoniego Padewskiego",
- "source": "https://antoni-krynica.opw.pl/aktualnosci/2026/12/24/porzadek-koledy-w-dniach-26-28-12-2026r/",
- "retrieved": "2026-12-26",
+ "parish": "Parafia pw. Świętego Antoniego Padewskiego (Krynica-Zdrój)",
+ "source": "https://antoni-krynica.opw.pl/aktualnosci/2026/12/26/porzadek-koledy-27-12-2026-3-01-2027/",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-26",
-  "to": "2026-12-28"
+  "to": "2027-01-03"
  },
  "streets": [
   {
@@ -28,6 +28,19 @@
      "date": "2026-12-27",
      "numbers": [
       "51"
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "numbers": [
+      "35"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "49",
+      "37"
      ]
     }
    ]
@@ -77,14 +90,106 @@
     {
      "date": "2026-12-28",
      "from": 4,
-     "to": 36,
+     "to": 38,
      "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 41,
+     "to": 57,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 59,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 42,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "Reja"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Halna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "name": "Doktora Henryka Ebersa",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "aliases": [
+    "Ebersa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Krynica-Zdrój",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "27.12 ul. Kościuszki: „As i domy” – nie wiadomo, które numery; podano całą ulicę.",
-  "Opublikowano plan tylko na 26–28.12; dalsze terminy w kolejnych ogłoszeniach."
+  "27.12 ul. Kościuszki i św. Włodzimierza: „As i domy” – nie wiadomo, które numery; podano całe ulice.",
+  "Źródlana 2.01 (od Ogrodów do wiaduktu, „Lubicz”, „Nasze Zdrowie”) – brak numerów, pominięto; Polna 2.01 „od góry” – wpisano całą ulicę.",
+  "Ulica Ebersa i „Polonia” (1.01) – wpisano ulicę."
  ]
 }

@@ -1,0 +1,77 @@
+{
+ "id": "pm-sw-mikolaja-pruchnik",
+ "parish": "Parafia pw. św. Mikołaja (Pruchnik)",
+ "source": "https://pruchnik.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Hawłowice",
+   "locality": "",
+   "city": "Hawłowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Pruchnik",
+   "aliases": [
+    "Ulica Widokowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Pruchnik",
+   "aliases": [
+    "Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Objazdowa",
+   "locality": "",
+   "city": "Pruchnik",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miodowa",
+   "locality": "",
+   "city": "Pruchnik",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ul. Miodowa tylko część od ul. Floriana – wpisana cała ulica.",
+  "Skotnik (30.12) i dalszy porządek (od Nowego Roku) – brak danych."
+ ]
+}

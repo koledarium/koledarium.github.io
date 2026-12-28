@@ -1,0 +1,206 @@
+{
+ "id": "bz-swietego-jozefa-zabrzeg",
+ "parish": "Parafia Świętego Józefa (Zabrzeg)",
+ "source": "https://www.parafiazabrzeg.pl/duszpasterstwo/ogloszenia-duszpasterskie",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Wojciecha Korfantego",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Korfantego"
+   ]
+  },
+  {
+   "name": "Ludwika Waryńskiego",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Waryńskiego"
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oblaska",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Władysława Broniewskiego",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maciejowicka",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "parity": "odd",
+     "from": 1,
+     "to": 999
+    }
+   ],
+   "aliases": [
+    "Sikorskiego"
+   ]
+  },
+  {
+   "name": "Czereśniowa",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Iłownicka",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Objazdowa",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makowa",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sienna",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stadionowa",
+   "locality": "",
+   "city": "Zabrzeg",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "from": 2,
+     "to": 18
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Waryńskiego: 27.12 strona północna, 28.12 strona południowa – wpisano cały odcinek pod 28.12.",
+  "Korfantego: od granicy z Ligotą.",
+  "Stadionowa 3.01: numery od 18 do 2 (wpisano 2–18).",
+  "Al. św. Elżbiety, Wiśniowa i Zakole – brak w danych OSM."
+ ]
+}

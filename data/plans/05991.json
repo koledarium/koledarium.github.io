@@ -1,0 +1,80 @@
+{
+ "id": "05991",
+ "parish": "Parafia pw. Narodzenia Najświętszej Maryi Panny (Borzęcin)",
+ "source": "http://parafia-borzecin.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Borzęcin",
+   "locality": "",
+   "city": "Borzęcin",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "from": 585,
+     "to": 589
+    },
+    {
+     "date": "2026-12-28",
+     "from": 716,
+     "to": 717
+    },
+    {
+     "date": "2026-12-30",
+     "from": 412,
+     "to": 458
+    },
+    {
+     "date": "2027-01-01",
+     "from": 459,
+     "to": 498
+    },
+    {
+     "date": "2027-01-02",
+     "from": 499,
+     "to": 562
+    },
+    {
+     "date": "2027-01-03",
+     "from": 510,
+     "to": 583
+    },
+    {
+     "date": "2027-01-04",
+     "from": 191,
+     "to": 238
+    },
+    {
+     "date": "2027-01-05",
+     "from": 126,
+     "to": 189
+    }
+   ]
+  },
+  {
+   "name": "Waryś",
+   "locality": "",
+   "city": "Waryś",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 294,
+     "to": 330
+    },
+    {
+     "date": "2026-12-29",
+     "from": 331,
+     "to": 351
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje rejony wg numerów domów całej wsi; pominięto rejony bez dopasowania do wierszy: Granice (29.12, numery od 366), Czarnawa (4.01), Borek cz. I i II (30.12, 2.01).",
+  "Rejony 2.01 (od 499) i 3.01 (od 510, od strony rzeki) nakładają się numerami."
+ ]
+}

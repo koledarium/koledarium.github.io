@@ -1,0 +1,40 @@
+{
+ "id": "05698",
+ "parish": "Parafia pw. Matki Bożej Królowej Polski (Ostrów)",
+ "source": "https://parafiaostrow.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Ostrów",
+   "locality": "",
+   "city": "Ostrów (gm. Radymno)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery malejąco od „dawnej czwórki” (poniedziałek do nr 270); początek zakresu poniedziałkowego i wtorkowego (z Ostrówkiem) jest szacunkowy.",
+  "Sobota 2.01: od nr 199 do 162 bez ul. Kolejowej.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

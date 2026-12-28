@@ -2,7 +2,7 @@
  "id": "01315",
  "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny w Woli Radziszowskiej",
  "source": "https://parafiawolaradziszowska.pl/ogloszenia-parafialne/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-04"
@@ -25,7 +25,7 @@
    "city": "Wola Radziszowska",
    "visits": [
     {
-     "date": "2026-12-30",
+     "date": "2026-12-29",
      "whole": true
     }
    ],
@@ -96,8 +96,8 @@
   }
  ],
  "uncertain": [
-  "30.12 'Od Podchybia' – przysiółek bez odpowiednika w nazwach ulic, zakres domów nieznany (wcześniej podany termin 29.12)",
-  "30.12 Ostra Góra – z wcześniejszego planu, w ostatnich ogłoszeniach nie powtórzone",
+  "29.12 'Od Podchybia' – przysiółek bez odpowiednika w nazwach ulic, zakres domów nieznany",
+  "30.12 Ostra Góra – zakres domów nieznany",
   "02.01 'Od Liszki do mostu' – przypisano do ul. Lipki, zakres nieznany",
   "04.01 'Rokicie I' – tylko część ul. Rokicie, zakres domów nieznany"
  ]

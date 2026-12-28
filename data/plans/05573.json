@@ -1,0 +1,72 @@
+{
+ "id": "05573",
+ "parish": "Parafia pw. Matki Bożej Częstochowskiej (Żeglce)",
+ "source": "https://parafiazeglce.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Chorkówka",
+   "locality": "",
+   "city": "Chorkówka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chorkowka",
+   "locality": "",
+   "city": "Podlas (gm. Chorkówka)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zeglce",
+   "locality": "",
+   "city": "Debrza (gm. Chorkówka)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśniówka",
+   "locality": "",
+   "city": "Leśniówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lesniowka",
+   "locality": "",
+   "city": "Leśniówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Chorkówka: 28.12 „Osiedle” od Zręcina i 29.12 w stronę Kobylan – bez numerów domów, nie przypisano; 2.01 „wieś” podano dla całej miejscowości.",
+  "Żeglce: 2.01 tylko „Debrza” i „Wygoda” (bez numerów domów).",
+  "Leśniówka: 28.12 drugi ksiądz, początek od godz. 9.00 od państwa Zająców."
+ ]
+}

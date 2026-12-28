@@ -1,0 +1,65 @@
+{
+ "id": "so-narodzenia-nmp-szreniawa",
+ "parish": "Parafia pw. Narodzenia NMP (Szreniawa)",
+ "source": "https://parafiaszreniawa.pl/2026/12/27/koleda-2/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Dąbrowiec",
+   "locality": "",
+   "city": "Dąbrowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witowice",
+   "locality": "",
+   "city": "Witowice",
+   "aliases": [
+    "Olszówka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adamowice",
+   "locality": "",
+   "city": "Adamowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlesice Drugie",
+   "locality": "",
+   "city": "Podlesice Drugie",
+   "aliases": [
+    "Kopanina"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Dwóch księży odwiedza tę samą miejscowość tego samego dnia; podział wg numerów pominięty (cała miejscowość)."
+ ]
+}

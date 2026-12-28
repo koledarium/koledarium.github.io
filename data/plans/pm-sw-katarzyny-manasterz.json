@@ -1,0 +1,43 @@
+{
+ "id": "pm-sw-katarzyny-manasterz",
+ "parish": "Parafia pw. św. Katarzyny (Manasterz)",
+ "source": "https://manasterz.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Czerwona Wola",
+   "locality": "",
+   "city": "Czerwona Wola",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 73,
+     "to": 114
+    },
+    {
+     "date": "2026-12-29",
+     "from": 129,
+     "to": 135
+    },
+    {
+     "date": "2026-12-30",
+     "from": 25,
+     "to": 58
+    },
+    {
+     "date": "2027-01-02",
+     "from": 6,
+     "to": 22
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano na razie tylko Czerwoną Wolę (28.12–02.01); Manasterz – plan jeszcze niepodany.",
+  "Zakresy numerów domów wg zapisu w ogłoszeniu („od nr 114 do nr 73” itd.)."
+ ]
+}

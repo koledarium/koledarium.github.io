@@ -1,11 +1,11 @@
 {
  "id": "01241",
  "parish": "Parafia Świętego Wojciecha Biskupa Męczennika w Osieczanach",
- "source": "https://parafiaosieczany.pl/wizyta-duszpasterska/",
- "retrieved": "2026-12-26",
+ "source": "https://parafiaosieczany.pl/ogloszenia-parafialne-27-grudnia-2026/",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-30"
+  "to": "2027-01-09"
  },
  "streets": [
   {
@@ -90,6 +90,138 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Kmiecie od nr 336",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banowice Wschodnie - od P. Żaków do P. Maślerzów",
+   "locality": "",
+   "city": "Droginia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banowice Zachodnie - od P. Hanusiaków do przedszkola",
+   "locality": "",
+   "city": "Droginia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banowice Wschodnie II - od p. Gogól do nr 252",
+   "locality": "",
+   "city": "Droginia",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzyzek - od P. Galas do P. Hara",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa I cz. 1 - od P. Walas do P. Jaworskich",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa II - od P. Litewka do P. Szczepkowskich",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbrowa I cz. 2 - od Skałków do Gubałów",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Domy koło Kościoła - od P. Batków do P. Wójcików",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banowice Zachodnie - od P. Mleczków do P. Opalińskich",
+   "locality": "",
+   "city": "Droginia",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zachód - od Euro nr 489 do P. Litwa",
+   "locality": "",
+   "city": "Osieczany",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Banowice Wschodnie II - od nr 131 do EkoGarden",
+   "locality": "",
+   "city": "Droginia",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
@@ -97,6 +229,7 @@
   "28.12 Droginia (Nad Jeziorem, Zalas, Brzyski, Ratanica): od P. Genowefy Banaś do P. Batko.",
   "29.12 Osieczany: Pod Buliną - od domów nad cmentarzem w stronę Buliny; Od Zarabia - od P. Dąbrowskich do P. Janus; Centrum Wschód - od P. Nosal do P. Jaśkowiec. Leśne Miasteczko - na zgłoszenie.",
   "30.12: Banowice Wschodnie I (Droginia) - od P. Urbanik, domy po jednej stronie do remizy; Centrum Zachód (Osieczany) - od P. Łetocha, domy po jednej stronie drogi do P. Klubów.",
-  "Dalsze dni kolędy będą podawane w kolejnych ogłoszeniach."
+  "2.01: Kmiecie od nr 336; Banowice Wschodnie od P. Żaków do P. Maślerzów; Banowice Zachodnie od P. Hanusiaków do przedszkola.",
+  "4-9.01: rejony opisane nazwiskami rodzin i numerami orientacyjnymi, bez przypisania numerów domów; Kmiecie przypisano do Osieczan."
  ]
 }

@@ -1,0 +1,59 @@
+{
+ "id": "441",
+ "parish": "Parafia pw. Matki Bożej Anielskiej (Zakliczyn)",
+ "source": "http://franciszkaniezakliczyn.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Faściszowa",
+   "locality": "",
+   "city": "Faściszowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kończyska",
+   "locality": "",
+   "city": "Kończyska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słona",
+   "locality": "",
+   "city": "Słona",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdonia",
+   "locality": "",
+   "city": "Zdonia",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parafia podaje zakresy rodzin (nazwiska), a nie numery domów; przyjęto całe wsie w podanym dniu. Rodziny z ul. Klasztornej (Soska, Chudyba, Rzeczowscy) odwiedzane są w Kończyskach 29.12."
+ ]
+}

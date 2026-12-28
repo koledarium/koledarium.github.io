@@ -1,0 +1,159 @@
+{
+ "id": "01190",
+ "parish": "Parafia Świętej Faustyny Kowalskiej w Ostrężnicy",
+ "source": "http://www.parafia-ostreznica-lany.pl/index.php?page=pod&s=37",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Króla Jana Kazimierza",
+   "locality": "",
+   "city": "Nowa Góra",
+   "aliases": [
+    "Jana Kazimierza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Filipowska",
+   "locality": "",
+   "city": "Nowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Nowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Nowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płocka",
+   "locality": "",
+   "city": "Nowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Nowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Ostrężnica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Ostrężnica",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Nowa Góra",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczotki",
+   "locality": "",
+   "city": "Ostrężnica",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Łachuta",
+   "locality": "",
+   "city": "Ostrężnica",
+   "aliases": [
+    "Łachuta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje odcinki ulic nazwiskami mieszkańców (od p. ... do p. ...), bez numerów domów; ulice przypisano w całości do wszystkich podanych dni – szczegóły w gablotce parafialnej.",
+  "Kolęda zaczyna się od Łanów; plan na kolejne dni nie jest jeszcze opublikowany."
+ ]
+}

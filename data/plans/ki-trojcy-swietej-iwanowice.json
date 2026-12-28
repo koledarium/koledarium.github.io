@@ -1,0 +1,58 @@
+{
+ "id": "ki-trojcy-swietej-iwanowice",
+ "parish": "Parafia pw. Trójcy Świętej (Iwanowice)",
+ "source": "https://www.parafiaiwanowice.pl/ogloszenia",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Poskwitów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Przestańsko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Zagaje",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podany według rodzin i kolejności odwiedzin, bez ulic; przyjęto całe miejscowości.",
+  "Poskwitów Nowy (28, 29.12 i 2.01 – część Kapkaz); Poskwitów Stary i Maszków od tygodnia 4-9.01 (jeszcze nie podane).",
+  "Zagaje (31.12) – brak pewności, o które Zagaje chodzi."
+ ]
+}

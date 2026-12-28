@@ -1,0 +1,252 @@
+{
+ "id": "06024",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Szkaplerznej (Dąbrowa Tarnowska)",
+ "source": "https://parafiadabrowatarnowska.pl/koleda-2026-27/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Szarwarska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagumnie",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "parity": "even",
+     "from": 1,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Na Beleryt",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "aliases": [
+    "Andersa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagiellońska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionistów",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "127b",
+      "129",
+      "131",
+      "131a",
+      "131B"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Brata Alberta Chmielowskiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "aliases": [
+    "Brata Alberta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ludwika Zakrzewskiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żabieńska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "parity": "even",
+     "from": 1,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Lotników Halifaxa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ulinów",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gruszowska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "parity": "even",
+     "from": 1,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Oleśnica (28.12, 29.12, 30.12, 02.01) i Gruszów Mały (29.12, 30.12) podane wg nazwisk rodzin – bez przypisania numerów, pominięte.",
+  "Ul. Piłsudskiego 30.12 podana opisowo (od Rynku, od mostu, od Gromskich) – cała ulica poza numerami 127b–131c z 29.12.",
+  "Jagiellońska 29.12 podana opisowo, cała ulica; Zagumnie 28.12 – numery parzyste (nieparzyste nie podano).",
+  "Ul. Różana i Sportowa 03.01 – cała ulica."
+ ]
+}

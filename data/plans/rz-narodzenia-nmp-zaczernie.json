@@ -1,0 +1,42 @@
+{
+ "id": "rz-narodzenia-nmp-zaczernie",
+ "parish": "Parafia pw. Narodzenia NMP (Zaczernie)",
+ "source": "https://parafia.zaczernie.pl/ogloszenia_duszpasterskie",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Zaczernie",
+   "locality": "",
+   "city": "Zaczernie",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 412,
+     "to": 437
+    },
+    {
+     "date": "2026-12-29",
+     "from": 387,
+     "to": 411
+    },
+    {
+     "date": "2026-12-29",
+     "from": 438,
+     "to": 455
+    },
+    {
+     "date": "2026-12-30",
+     "from": 456,
+     "to": 489
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko rejony na 28–30.12 (od końca wsi); dalsze terminy nie zostały jeszcze podane."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "191",
+ "parish": "Parafia pw. Matki Bożej Królowej Polski (Michalczowa)",
+ "source": "https://michalczowa.parafialnastrona.pl/ogloszenia",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Łęki",
+   "locality": "",
+   "city": "Łęki (gm. Łososina Dolna)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michalczowa",
+   "locality": "",
+   "city": "Michalczowa",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje nazwiska rodzin (np. „od p. Łagosz do p. Krężołka”), a nie numery domów – podział Łęk i Michalczowej na dni jest szacunkowy.",
+  "31.12 od kościoła w stronę lotniska, 2.01 Grabie-Kąty, 3.01 Dziół, 4.01 od Sechnej w stronę kościoła – przypisano do Michalczowej.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

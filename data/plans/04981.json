@@ -1,0 +1,86 @@
+{
+ "id": "04981",
+ "parish": "Parafia pw. Matki Bożej Częstochowskiej (Lutoryż)",
+ "source": "http://parafia.lutoryz.pl/wizyta-duszpasterska-20232024/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Lutoryż",
+   "locality": "",
+   "city": "Lutoryż",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "35/1",
+      "36",
+      "35e",
+      "35a",
+      "779C",
+      "11U",
+      "11o",
+      "11X",
+      "11W"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "3f",
+      "3c",
+      "3A",
+      "5a",
+      "8",
+      "7",
+      "9B",
+      "11g",
+      "11h",
+      "31a",
+      "34"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1j",
+      "14",
+      "16d",
+      "16C",
+      "17",
+      "19",
+      "22a",
+      "23",
+      "26",
+      "26b",
+      "40",
+      "50",
+      "67",
+      "71b"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "69",
+      "62",
+      "54",
+      "49a",
+      "79",
+      "81",
+      "86",
+      "91"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parafia podaje numery domów orientacyjnie („m.in.”) – wpisano tylko wymienione numery; pozostałe domy nie mają przypisanej daty.",
+  "31.12 i 01.01 kolęda się nie odbywa."
+ ]
+}

@@ -2,10 +2,10 @@
  "id": "09945",
  "parish": "Parafia Matki Bożej Nieustającej Pomocy w Kopance",
  "source": "http://www.kopanka.pl/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-02"
+  "to": "2027-01-05"
  },
  "streets": [
   {
@@ -99,11 +99,56 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Za Kanałem",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiślna",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Kopanka",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Ul. Skawińska: 28.12 od p. Waligórów do skrzyżowania z ul. Kasztanową, 29.12 dalsza część \"od najniższego numeru\" - granica bez numerów, podano oba terminy.",
   "Ochodza (31.12) - przyjęto całą miejscowość.",
-  "Plan z ogłoszeń z 20.12.2026 obejmuje dni 28.12-2.01; dalsze terminy będą podawane w kolejnych ogłoszeniach."
+  "Plan z ogłoszeń z 27.12.2026 obejmuje dni 28.12-5.01; dalsze terminy będą podawane w kolejnych ogłoszeniach.",
+  "Ul. Kasztanowa (4.01, od najwyższego numeru), ul. Wiślna (5.01, od wału) i ul. Prosta (5.01, od najniższego numeru) – podano całe ulice."
  ]
 }

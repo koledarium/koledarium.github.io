@@ -1,0 +1,265 @@
+{
+ "id": "05043",
+ "parish": "Parafia pw. Przemienienia Pańskiego (Cmolas)",
+ "source": "https://parafiacmolas.pl/ogloszenia-duszpasterskie/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Mechowiec",
+   "locality": "",
+   "city": "Mechowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 84,
+     "to": 105
+    },
+    {
+     "date": "2026-12-28",
+     "from": 106,
+     "to": 9999
+    },
+    {
+     "date": "2026-12-29",
+     "from": 18,
+     "to": 42
+    },
+    {
+     "date": "2026-12-28",
+     "from": 46,
+     "to": 83
+    },
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 17
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "17a"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pańska",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 48,
+     "to": 9999
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żytnia",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owsiana",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Porębska",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 4,
+     "to": 90
+    },
+    {
+     "date": "2026-12-30",
+     "from": 92,
+     "to": 9999
+    }
+   ]
+  },
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 2,
+     "to": 75
+    }
+   ]
+  },
+  {
+   "name": "Źródlana",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borek",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głęboka",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lasowiacka",
+   "locality": "",
+   "city": "Cmolas",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 6,
+     "to": 118,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 135,
+     "to": 217,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-31",
+     "from": 126,
+     "to": 200,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 73,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 202,
+     "to": 9999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 75,
+     "to": 129,
+     "parity": "odd"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje tydzień 28.12–02.01; kolejne terminy nie zostały jeszcze opublikowane.",
+  "Ulica Lasowiacka: numery 120–124, 131–133 oraz powyżej 217 (nieparzyste) nie są wymienione w planie.",
+  "Mechowiec 43–45 nie jest wymieniony w planie."
+ ]
+}

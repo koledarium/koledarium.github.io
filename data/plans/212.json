@@ -1,0 +1,113 @@
+{
+ "id": "212",
+ "parish": "Parafia pw. Świętego Marka Ewangelisty (Mielec)",
+ "source": "https://mielecrzochow.diecezjatarnow.pl/aktualnosci/najnowsze-wydarzenia.html",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Tuszyma",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 43,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Rzemień",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabiowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wandy",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "from": 18,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "name": "Rzochowska",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery i kierunki (np. „w kierunku Tuszymy”, „w kierunku kościoła”, strona lewa/prawa), a nie pełne zakresy – zakresy numerów Rzemienia i ul. Rzochowskiej są szacunkowe.",
+  "Rzemień, Tuszyma i ul. Bukowa nie występują w danych OSM.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

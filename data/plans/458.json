@@ -1,0 +1,44 @@
+{
+ "id": "458",
+ "parish": "Parafia pw. Świętego Jana Chrzciciela (Janowiec)",
+ "source": "http://parafia-janowiec.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Janowiec",
+   "locality": "",
+   "city": "Janowiec",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wieś bez nazw ulic – dla całej wsi podano wszystkie daty planu.",
+  "Plan podaje zakresy od rodziny do rodziny: 28.12 Nowa Wieś i Górka; 29.12 Pniaki i Podlesie; 30.12 Stary Janowiec; 2.01 i 3.01 Koniec i Podlasem.",
+  "W ogłoszeniu przy wtorku błędnie wpisano datę 29.01.2026 – przyjęto 29.12.2026."
+ ]
+}

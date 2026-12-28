@@ -1,0 +1,43 @@
+{
+ "id": "06045",
+ "parish": "Parafia pw. Świętego Andrzeja Boboli (Gawłów)",
+ "source": "https://www.parafiagawlow.pl/236-ogloszenia-parafialne-swieto-swietej-rodziny-jezusa-maryi-i-jozefa-27-12-2026.html",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Ostrów Królewski",
+   "locality": "",
+   "city": "Ostrów Królewski",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warszawska",
+   "locality": "",
+   "city": "Ostrów Królewski",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje trasy opisowo (29.12 od Borku do rodziny Mularzów, 30.12 od rodziny Kołodziejów, 2.01 ul. Warszawska od rodziny Bartoszków); numery domów w Ostrowie Królewskim podzielono orientacyjnie na dwie połowy między 29.12 a 30.12.",
+  "Plan obejmuje na razie tylko Ostrów Królewski; Gawłów i pozostałe terminy nie zostały jeszcze podane.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

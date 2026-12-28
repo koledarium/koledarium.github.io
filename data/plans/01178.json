@@ -2,10 +2,10 @@
  "id": "01178",
  "parish": "Parafia Świętych Apostołów Piotra i Pawła w Leńczach",
  "source": "http://www.parafia.lencze.eu/index.php/ogloszenia-parafialne/1418-ogloszenia-duszpasterskie-27-12-2026",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-30"
+  "to": "2027-01-02"
  },
  "streets": [
   {
@@ -22,11 +22,23 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Zadział",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Zarzyce Wielkie: 28.12 od sklepu do strażnicy, 30.12 góra do krzyża (od p. Zaporowskich) - numery domów nieznane, przypisano całą wieś.",
-  "Pominięto: 2.01 Zadział oraz 4.01 Leńcze (Koniec, Niwa i Wiśnicz od p. Skałka) - brak numerów domów.",
+  "Zadział: 2.01 – cała miejscowość.",
+  "Pominięto: 4.01 Leńcze (Koniec oraz Niwa i Wiśnicz od p. Skałka) - brak numerów domów.",
   "Kolęda ogłaszana co tydzień; kolejne dni w następnych ogłoszeniach."
  ]
 }

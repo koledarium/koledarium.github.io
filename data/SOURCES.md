@@ -167,6 +167,12 @@ w kościele nie są wpisywane jako wizyty w domach. Gdy strona parafii
 przestała wspominać kolędę (ogłoszenia zmieniają się co tydzień),
 zostaje wcześniejszy status.
 
+28.12.2026 kolejne sprawdzenie stron dodało 104 nowe plany i uzupełniło
+41 istniejących. Gdy parafia opisuje odcinki ulicy nazwiskami albo
+punktami orientacyjnymi („od sklepu”, „od rodziny …”) i ulica wypada
+w kilku dniach, ulica dostaje wszystkie te dni zamiast zgadywanego
+podziału numerów.
+
 Poza Krakowem wiele parafii planuje kolędę według przysiółków, części wsi
 albo kolejnych rodzin, bez numerów domów. Nazwy przysiółków zwykle nie
 występują w adresach OSM, dlatego wieś dostaje wszystkie dni kolędy w tej

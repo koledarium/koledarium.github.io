@@ -1,0 +1,97 @@
+{
+ "id": "04978",
+ "parish": "Parafia pw. Świętej Trójcy (Czudec)",
+ "source": "https://sanktuariumczudec.pl/wizyta-duszpasterska-2026-2027/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-30",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Strumykowa",
+   "locality": "",
+   "city": "Czudec",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Czudec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Czudec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wąwóz",
+   "locality": "",
+   "city": "Czudec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Przedmieście Małe",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedmieście Czudeckie",
+   "locality": "",
+   "city": "Przedmieście Czudeckie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Na stronie daty zapisano z rokiem 2024/2025, ale dni tygodnia odpowiadają latom 2026/2027.",
+  "Wola (28–29.12) i Wólka (09.01) podane opisowo, bez możliwości przypisania do adresów – pominięte.",
+  "Ul. Prosta, Przedmieście Małe i Przedmieście Czudeckie: podział na numery orientacyjny (plan opisuje trasę od rodzin).",
+  "Strumykowa: strona lewa i prawa tego samego dnia.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": "01009",
+ "parish": "Parafia Najświętszego Salwatora",
+ "source": "http://www.parafiasalwator.pl/index.php/ogloszenia/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Księcia Józefa",
+   "locality": "Przegorzały",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rotmistrza Zbigniewa Dunin-Wąsowicza",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "aliases": [
+    "Dunin-Wąsowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 3,
+     "to": 18
+    },
+    {
+     "date": "2026-12-29",
+     "from": 20,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "name": "Białe Wzgórze",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ukryta",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Emaus",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Vlastimila Hofmana",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaścianek",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jacka Malczewskiego",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przegon",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaskółcza",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "Zwierzyniec",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podział ulic 30.12 między dwóch księży zapisany niejednoznacznie; przyjęto wszystkie ulice na 30.12.",
+  "Poza wskazanymi terminami obowiązuje kolęda na zaproszenie."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "413",
+ "parish": "Parafia pw. Świętego Floriana (Uszew)",
+ "source": "https://parafia.uszew.pl/ogloszenia",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Uszew",
+   "locality": "",
+   "city": "Uszew",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-01",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawada Uszewska",
+   "locality": "",
+   "city": "Zawada Uszewska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje odcinki wsi nazwiskami mieszkańców (Kąty, 'tamta strona', Uszwica, okolice cmentarza i szkoły), bez numerów domów; dla Uszwi wpisano całą wieś na wszystkie dni wizyt (28.12–5.01), dla Zawady Uszewskiej na 30.12 i 5.01.",
+  "1.01 wizyta od godz. 17.30, 3.01 od godz. 17.00."
+ ]
+}

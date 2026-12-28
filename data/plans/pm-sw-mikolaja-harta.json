@@ -1,0 +1,34 @@
+{
+ "id": "pm-sw-mikolaja-harta",
+ "parish": "Parafia pw. św. Mikołaja (Harta)",
+ "source": "https://harta.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Harta",
+   "locality": "",
+   "city": "Harta",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dzieli wieś na części (28.12: Koszary, Bachórz, Pustki, część Lipnika, Miasteczko, Wysoka, Pasieka, Luzbarg; 29.12: Budy, Pniaki, Piekło, Lipnik; 30.12: dokończenie Lipnika w kierunku Harty Górnej) bez numerów domów – podano cały okres dla całej wsi."
+ ]
+}

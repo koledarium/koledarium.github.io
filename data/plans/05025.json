@@ -1,8 +1,8 @@
 {
  "id": "05025",
  "parish": "Parafia pw. NSPJ i Niep. Serca NMP (Jasło)",
- "source": "https://parafia2serc.pl",
- "retrieved": "2026-12-27",
+ "source": "https://parafia2serc.pl/ogloszenia/niedziela-swietej-rodziny-ogloszenia/",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-02"
@@ -15,6 +15,14 @@
    "visits": [
     {
      "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
      "whole": true
     }
    ]
@@ -63,12 +71,16 @@
     {
      "date": "2026-12-30",
      "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Żółków: 28-29.12 podział na strony drogi i części wsi (Podlas, Wądoły), dokończenie 30.12 – cała wieś przypisana do 28.12.",
-  "ul. Św. Jana z Dukli: 30.12 i 02.01 (strona prawa i lewa) – cała ulica przypisana do 30.12."
+  "Żółków: 28-30.12 podział na strony drogi i części wsi (Podlas, Wądoły) – cała wieś przypisana do każdego z tych dni.",
+  "ul. Św. Jana z Dukli: 30.12 (prawa strona) i 02.01 (lewa i prawa strona) – cała ulica przypisana do obu dni."
  ]
 }

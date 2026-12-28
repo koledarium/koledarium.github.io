@@ -2,10 +2,10 @@
  "id": "06263",
  "parish": "Parafia pw. Pana Jezusa Dobrego Pasterza",
  "source": "https://www.rudyrysie.diecezja.tarnow.pl/ogloszenia-duszpasterskie/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-29",
-  "to": "2027-01-03"
+  "to": "2027-01-08"
  },
  "streets": [
   {
@@ -31,6 +31,26 @@
     },
     {
      "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
      "whole": true
     }
    ]
@@ -103,6 +123,10 @@
     {
      "date": "2027-01-02",
      "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
     }
    ],
    "aliases": [
@@ -144,10 +168,59 @@
    "aliases": [
     "M.B. Śnieżnej"
    ]
+  },
+  {
+   "name": "Okulicka",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olszynowa",
+   "locality": "",
+   "city": "Rudy-Rysie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Adresy we wsi bez nazw ulic - dla całej wsi podano wszystkie daty planu",
-  "Plan podaje zakresy od rodziny do rodziny: 29.12 Spokojna (część), Sportowa i bł. Karoliny; 30.12 Rudy II i I; 31.12 Rudy III; 2.01 Św. Stanisława strona lewa, bł. Karoliny i Leśna; 3.01 Dobrego Pasterza i M.B. Śnieżnej"
+  "Plan podaje zakresy od rodziny do rodziny: 29.12 Spokojna (część), Sportowa i bł. Karoliny; 30.12 Rudy II i I; 31.12 Rudy III; 2.01 Św. Stanisława strona lewa, bł. Karoliny i Leśna; 3.01 Dobrego Pasterza i M.B. Śnieżnej",
+  "Plan 4-8.01 podaje zakresy od rodziny do rodziny: 4.01 Sołtysie; 5.01 Okulicka oraz św. Stanisława str. prawa i Krótka; 6.01 Jana Pawła II; 7.01 Jana Pawła II – Górka; 8.01 Olszynowa."
  ]
 }

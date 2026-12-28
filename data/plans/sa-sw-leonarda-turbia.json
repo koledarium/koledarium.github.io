@@ -1,0 +1,145 @@
+{
+ "id": "sa-sw-leonarda-turbia",
+ "parish": "Parafia pw. Św. Leonarda (Turbia)",
+ "source": "https://parafiaturbia.pl/ogloszenia-parafialne/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Wólka Turebska",
+   "locality": "",
+   "city": "Wólka Turebska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogodna",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Promienna",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urocza",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Staropolska",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "to": 99,
+     "from": 63
+    },
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 49
+    }
+   ]
+  },
+  {
+   "name": "Magnacka",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spiżowa",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mosiężna",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaściankowa",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smuga",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Glinik",
+   "locality": "",
+   "city": "Obojna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wólka Turebska: 29.12 strona kaplicy, 30.12 strona szkoły – podział nie wskazuje numerów, cała wieś pod pierwszą datą.",
+  "Kolonia Zbydniów 30.12 (cała miejscowość) – brak w danych, pominięto.",
+  "Ul. Spiżowa i Mosiężna – brak w danych OSM.",
+  "Obojna: 2.01 pierwsza część wizyty, dalsze terminy nie podane."
+ ]
+}

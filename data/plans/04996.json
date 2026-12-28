@@ -1,0 +1,42 @@
+{
+ "id": "04996",
+ "parish": "Parafia pw. św. Jana Kantego (Ustrobna)",
+ "source": "https://www.ustrobna.pl/index.php/component/content/article/koleda-2026-2027?catid=17&Itemid=101",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Ustrobna",
+   "locality": "",
+   "city": "Ustrobna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "316",
+      "314",
+      "302",
+      "332",
+      "183",
+      "44",
+      "51",
+      "335",
+      "269",
+      "299",
+      "429",
+      "430",
+      "431",
+      "432"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dotyczy Ustrobnej – części Gąsienice i Nowa Wieś; podano tylko nazwiska rodzin, numery domów wskazano wyłącznie dla Nowej Wsi 29.12.",
+  "Terminy 29.12 (rano), 30.12 i 2.01 dla Gąsienic i Nowej Wsi bez numerów domów – pominięto."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "05461",
+ "parish": "Parafia pw. św. Jana z Dukli (Dukla)",
+ "source": "https://dukla.bernardyni.pl/2026/12/wizyta-duszpasterska/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Teodorówka",
+   "locality": "",
+   "city": "Teodorówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 144,
+     "to": 170
+    },
+    {
+     "date": "2026-12-28",
+     "from": 177,
+     "to": 201
+    },
+    {
+     "date": "2026-12-28",
+     "from": 224,
+     "to": 289
+    },
+    {
+     "date": "2026-12-29",
+     "from": 146,
+     "to": 152
+    },
+    {
+     "date": "2026-12-29",
+     "from": 165,
+     "to": 184
+    },
+    {
+     "date": "2026-12-29",
+     "from": 203,
+     "to": 212
+    },
+    {
+     "date": "2026-12-30",
+     "from": 222,
+     "to": 301
+    }
+   ]
+  },
+  {
+   "name": "Nadole",
+   "locality": "",
+   "city": "Nadole",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 15,
+     "to": 138
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Teodorówka: parafia podaje zakresy numerów osobno dla lewej i prawej strony drogi od Dukli, więc zakresy z różnych stron częściowo się nakładają (28.12 i 29.12, 28.12 i 30.12).",
+  "Teodorówka 29.12: dodatkowo Góry Teodorowskie (bez numeracji).",
+  "Nadole 30.12: zakresy numerów 71-138 i 15-127 połączone w jeden (15-138); dalsza część kolędy od 04.01.2027, program ma być podany 03.01."
+ ]
+}

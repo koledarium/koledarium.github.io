@@ -245,13 +245,11 @@
    "visits": [
     {
      "date": "2027-01-22",
-     "from": 471,
-     "to": 639
+     "whole": true
     },
     {
      "date": "2027-01-23",
-     "from": 640,
-     "to": 1062
+     "whole": true
     }
    ]
   }
@@ -261,6 +259,7 @@
   "Rejony w wioskach opisane nazwiskami rodzin (od ... do ...), bez numerów domów - podano wszystkie dni kolędy we wsi.",
   "Grodkowice: ulice Żeleńskich, Wiejska, Stawowa, Ogrodowa, Wzory, Chmielna, Potrawek - wieś bez nazw ulic w danych adresowych.",
   "Łysokanie Działki: 22.01 trasa od nr 471, 23.01 od nr 640 - podział numerów przybliżony.",
-  "Surówki - Zabłocie (16.01, od Pani Mądrzywołek) i Grochotowiec (21.01, całe osiedle) - brak tych nazw w danych adresowych."
+  "Surówki - Zabłocie (16.01, od Pani Mądrzywołek) i Grochotowiec (21.01, całe osiedle) - brak tych nazw w danych adresowych.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
  ]
 }

@@ -1,0 +1,765 @@
+{
+ "id": "bz-przenajswietszej-trojcy-rajsko",
+ "parish": "Parafia Przenajświętszej Trójcy (Rajsko)",
+ "source": "https://rajsko-parafia.pl/wizyta-duszpasterska-202627",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-14"
+ },
+ "streets": [
+  {
+   "name": "Pogranicze",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlipie",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Maniska",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wypoczynkowa",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łowiecka",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rybitwy",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrody",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Obrocznia",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszczyńska",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "39"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "from": 44,
+     "to": 60
+    },
+    {
+     "date": "2027-01-04",
+     "from": 3,
+     "to": 29,
+     "except": [
+      "6",
+      "6a",
+      "8",
+      "10",
+      "12",
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 31,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "6",
+      "6a",
+      "8",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "36",
+      "38",
+      "40",
+      "41",
+      "42",
+      "43"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prosta",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "32a",
+      "38"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różany Potok",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solna",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słowiańska",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 10
+    },
+    {
+     "date": "2027-01-07",
+     "from": 23,
+     "to": 50
+    },
+    {
+     "date": "2027-01-08",
+     "from": 11,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "Cyklamenów",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przesmyk",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głogowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cegielniana",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolonia",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlaska",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młynarska",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagrodowa",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szeroka",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ofiar Oświęcimia",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 73,
+     "to": 200
+    },
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 72
+    }
+   ]
+  },
+  {
+   "name": "Budy",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tarninowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślepa",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oświęcimska",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Rączki",
+   "locality": "",
+   "city": "Wilczkowice (gm. Brzeszcze)",
+   "aliases": [
+    "Rączki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "aliases": [
+    "Korczaka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przemysłowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ukośna",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Edukacyjna",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bliska",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gospodarska",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakątek",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majer",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Partyzantów",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 76,
+     "to": 300
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Brzeszcze",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oświęcimska",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majowa",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 200,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Żołnierska",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Agrestowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dojazdowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piwna",
+   "locality": "",
+   "city": "Skidziń",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kawowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malwowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rabatkowa",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skautów",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "aliases": [
+    "Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wilamowicka",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Staroplebańska",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Pszczyńska: numery przypisane do dat na podstawie opisów (3-29, 31-35, 6-12, 22, od 44, 39); 14.01 'domy na Pszczyńskiej' – przyjęto pozostałe numery 36-43.",
+  "Słowiańska: podział 1-10 (31.12), 11-22 (08.01), od 23 (07.01) przyjęty z opisu.",
+  "Wypoczynkowa i Oświęcimska (Skidziń): granice numerów szacunkowe (od p. Waligóra = nr 38; od p. Jędrysek, nr parzyste).",
+  "Wioska Dziecięca (10.01, godz. 14.00) – bez adresu w danych, pominięto; Olszynik zaliczono do Skidzia.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

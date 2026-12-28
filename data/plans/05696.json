@@ -1,0 +1,42 @@
+{
+ "id": "05696",
+ "parish": "Parafia pw. św. Jana Chrzciciela i św. Marcina (Łowce)",
+ "source": "https://lowce.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Łowce",
+   "locality": "",
+   "city": "Łowce",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 40
+    },
+    {
+     "date": "2026-12-29",
+     "from": 41,
+     "to": 70
+    },
+    {
+     "date": "2026-12-30",
+     "from": 71,
+     "to": 110
+    },
+    {
+     "date": "2026-12-31",
+     "from": 111,
+     "to": 125
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają tylko numery domów w Łowcach (1–125); pozostałe miejscowości parafii nie są wymienione."
+ ]
+}

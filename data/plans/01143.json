@@ -2,10 +2,10 @@
  "id": "01143",
  "parish": "Parafia Świętego Brata Alberta w Mnikowie",
  "source": "https://mnikow.diecezja.pl/koleda-2026/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-02"
+  "to": "2027-01-09"
  },
  "streets": [
   {
@@ -58,6 +58,18 @@
    "visits": [
     {
      "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
      "whole": true
     }
    ]
@@ -130,11 +142,125 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Zarynnie",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Alpejska",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szlachecka",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana",
+   "locality": "",
+   "city": "Mników",
+   "aliases": [
+    "Św. Jana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamienica",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szafirowa",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśny Zakątek",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Półrzeczki",
+   "locality": "",
+   "city": "Mników",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
-  "W. Pruszkowskiego: 29.12 od P. Dukały do P. Cichonia, 2.01 dalej do P. Klimkowicz – nie wiadomo, które numery",
-  "Doliny Mnikowskiej 30.12 tylko od P. Dziedzic do P. Jaśkowiec; Pańska Góra do P. Kisiel; Pogodna 2.01 od P. Tarnowskich",
-  "Opublikowano tylko plan pierwszych dni (do 2.01.2027)"
+  "W. Pruszkowskiego: 29.12 od P. Dukały do P. Cichonia, 2.01 dalej do P. Klimkowicz – nie wiadomo, które numery.",
+  "Doliny Mnikowskiej: 30.12 od P. Dziedzic do P. Jaśkowiec; 4.01 od P. Majda do P. Suchan; 7.01 do P. Kotula; 9.01 do P. Bialik – odcinki wskazane nazwiskami, wpisano całą ulicę.",
+  "Pańska Góra do P. Kisiel; Pogodna 2.01 od P. Tarnowskich; Szlachecka 5.01 od P. Dobranowskich do P. Wójcik; Krótka 7.01 od P. Kaczor; Św. Jana 8.01 od P. Michalskich; Szafirowa do P. Pokrzywa; Leśny Zakątek od P. Gwiazdowskich – odcinki bliżej nieokreślone.",
+  "Ulica Zarynnie nie występuje w danych map."
  ]
 }

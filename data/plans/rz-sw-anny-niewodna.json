@@ -1,0 +1,27 @@
+{
+ "id": "rz-sw-anny-niewodna",
+ "parish": "Parafia pw. św. Anny (Niewodna)",
+ "source": "http://www.niewodna.parafia.info.pl/?p=main&what=91",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Różanka",
+   "locality": "",
+   "city": "Różanka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolęda w Niewodnej od Różanki do Kalembiny i na Wiśniowej od sklepu Skarbek; 29.12 rozpoczyna się od Różanki, 30.12 i 2.01 ciąg dalszy od miejsca zakończenia - dokładne podziały dat nieznane.",
+  "Do Różanki przypisano tylko 29.12."
+ ]
+}

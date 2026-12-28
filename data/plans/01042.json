@@ -1,0 +1,121 @@
+{
+ "id": "01042",
+ "parish": "Parafia Świętego Jakuba Apostoła w Więcławicach Starych",
+ "source": "http://www.swjakub.pl/ogloszenia-parafia-sw-jakuba",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Zagórzyce Stare",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Owocowa",
+   "locality": "",
+   "city": "Zagórzyce Stare",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "Władysława Zakrzeńskiego",
+   "locality": "",
+   "city": "Sieborowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 22,
+     "to": 74
+    }
+   ],
+   "aliases": [
+    "Zakrzeńskiego"
+   ]
+  },
+  {
+   "name": "Piwna",
+   "locality": "",
+   "city": "Sieborowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chabrowa",
+   "locality": "",
+   "city": "Sieborowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowiec",
+   "locality": "",
+   "city": "Sieborowice",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słotwiny",
+   "locality": "",
+   "city": "Sieborowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowiec",
+   "locality": "",
+   "city": "Sieborowice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Wiktorowice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zagórzyce Stare 28.12: kolęda od Państwa Banaś do nr 25 na ul. Owocowej – zakres przybliżony.",
+  "Sieborowice 29.12: ul. Zakrzeńskiego od nr 22 – koniec zakresu nieznany.",
+  "Wiktorowice 2.01: tylko od nr 30 do nr 64 – wpisano całą miejscowość."
+ ]
+}

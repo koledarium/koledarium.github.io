@@ -1,0 +1,272 @@
+{
+ "id": "sa-matki-bozej-krolowej-polski-stalowa-wola",
+ "parish": "Parafia pw. Matki Bożej Królowej Polski (Stalowa Wola)",
+ "source": "https://bazylikastw.pl/aktualnosci-i-wydarzenia/wizyta-duszpasterska-koleda-2026-2027/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-27"
+ },
+ "streets": [
+  {
+   "name": "Aleje Jana Pawła II",
+   "locality": "",
+   "city": "Stalowa Wola",
+   "aliases": [
+    "Al. Jana Pawła II"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "8",
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "14",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Stalowa Wola",
+   "aliases": [
+    "Czarnieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Józefa Poniatowskiego",
+   "locality": "",
+   "city": "Stalowa Wola",
+   "aliases": [
+    "Poniatowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "13",
+      "15",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "25",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "2",
+      "29"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "20",
+      "22",
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "19",
+      "19A",
+      "19B",
+      "19C",
+      "19D",
+      "19E",
+      "19F",
+      "19G",
+      "19H",
+      "19I",
+      "19J",
+      "21",
+      "23"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "26",
+      "28",
+      "34",
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "10",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Stalowa Wola",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "3",
+      "3A",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "15",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "numbers": [
+      "2A",
+      "2B",
+      "2C",
+      "2D",
+      "2E",
+      "2F",
+      "2G",
+      "4A",
+      "4B",
+      "4C",
+      "4D",
+      "4E",
+      "4F",
+      "4G"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podgórna",
+   "locality": "",
+   "city": "Stalowa Wola",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Stalowa Wola",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wałowa „domki” 27.01 – numery dobrane orientacyjnie (2A–2G, 4A–4G).",
+  "Ulice Staszica, Wolności, Mickiewicza, Narutowicza, Wyszyńskiego, Partyzantów, Żwirki i Wigury, Ossowskiego, Andersa i inne mają w planie tylko nabożeństwa w kościele o 18.00 (nie wizyty domowe) – pominięte.",
+  "28.01 – dodatkowy termin dla rodzin, które wcześniej nie mogły przyjąć księdza (bez adresów)."
+ ]
+}

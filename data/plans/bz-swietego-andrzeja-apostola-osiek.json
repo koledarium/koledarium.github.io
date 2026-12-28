@@ -1,0 +1,460 @@
+{
+ "id": "bz-swietego-andrzeja-apostola-osiek",
+ "parish": "Parafia Świętego Andrzeja Apostoła (Osiek)",
+ "source": "http://www.parafia-osiek.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Działkowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "5",
+      "7",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "168"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "from": 163,
+     "to": 231
+    },
+    {
+     "date": "2027-01-14",
+     "from": 172,
+     "to": 240
+    },
+    {
+     "date": "2027-01-18",
+     "from": 118,
+     "to": 166
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Browarna",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zaolszynie",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bielańska",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zabrzezinie",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Włosieńska",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karolina",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Talarówka",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sobótkowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świerkowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starowiejska",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 271,
+     "to": 361
+    },
+    {
+     "date": "2027-01-13",
+     "from": 244,
+     "to": 310
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "from": 6,
+     "to": 61
+    }
+   ]
+  },
+  {
+   "name": "Przecznica",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lanckorona",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grojecka",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ceglana",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Osiek (gm. Osiek)",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje wiele odcinków ulic nazwiskami gospodarzy (Starowiejska, Główna, Kościelna, Przecznica); tam, gdzie nie podano numerów, pominięto odcinek lub przybliżono zakres numerów.",
+  "Starowiejska: uwzględniono tylko odcinki z numerami (11.01 i 13.01); pozostałe dni (4.01, 5.01, 7.01, 9.01, 12.01, 14.01, 15.01) opisane bez numerów.",
+  "Główna: pominięto odcinki bez numerów (11.01, 20.01, 23.01). Karolina, Ogrodowa, Włosieńska i Przecznica - zakresy numerów przybliżone.",
+  "Ulica Jazowa nie występuje w danych mapy. Dodatkowa kolęda w niedzielę 24.01 bez podanych ulic.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

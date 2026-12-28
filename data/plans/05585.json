@@ -1,0 +1,169 @@
+{
+ "id": "05585",
+ "parish": "Parafia pw. św. Maksymiliana Kolbego (Wołkowyja)",
+ "source": "https://wolkowyja.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-05"
+ },
+ "streets": [
+  {
+   "name": "Terka",
+   "locality": "",
+   "city": "Terka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polanki",
+   "locality": "",
+   "city": "Polanki",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowiec",
+   "locality": "",
+   "city": "Bukowiec (gm. Solina)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Jawory",
+   "locality": "",
+   "city": "Wołkowyja",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Wołkowyja",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Holice",
+   "locality": "",
+   "city": "Wołkowyja",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Wołkowyja",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rybne",
+   "locality": "",
+   "city": "Rybne",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Wołkowyja",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Wołkowyja",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Wołkowyja",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawóz",
+   "locality": "",
+   "city": "Zawóz",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajskie",
+   "locality": "",
+   "city": "Rajskie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisowy (od kogo do kogo); przyjęto całe miejscowości i ulice.",
+  "Bukowiec: 28.12 po południu tylko Zielony Bukowiec i okolice, 29.12 cała wieś.",
+  "Słoneczna: 30.12 część od Holic, 2.01 od okolic Orłowskiej w stronę Rybnego.",
+  "Wołkowyja 4.01: ul. Cicha od Górzanki, Kościelna, Szkolna i w stronę Górzanki."
+ ]
+}

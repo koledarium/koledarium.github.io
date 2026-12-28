@@ -1,0 +1,34 @@
+{
+ "id": "161",
+ "parish": "Parafia pw. Nawiedzenia Najświętszej Maryi Panny (Lipnica Wielka)",
+ "source": "https://lipnica-wielka.pl/index.php/ogloszenia",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Lipnica Wielka",
+   "locality": "",
+   "city": "Lipnica Wielka (gm. Korzenna)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolęda w częściach wsi: 28.12 Zalesie Górne, 29.12 Zalesie Środkowe, 30.12 Zalesie Dolne; brak podziału numerów, cała wieś przypisana do trzech dat."
+ ]
+}

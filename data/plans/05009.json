@@ -1,0 +1,27 @@
+{
+ "id": "05009",
+ "parish": "Parafia pw. Narodzenia św. Jana Chrzciciela (Gładyszów)",
+ "source": "https://parafia-gladyszow.pl/plan-koledy/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Krzywa",
+   "locality": "",
+   "city": "Krzywa (gm. Sękowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje trasy nazwiskami gospodarzy, bez ulic i numerów domów: 28.12 Jasionka (od Wójcików do bloków), 4.01 od Kukuczków do plebanii, 5.01 Roman–Dobrzański, 7.01 Wiatr–Kruczek, 8.01 Zając–Matyjaszczuk, 9.01 bloki – nie przypisano do numerów.",
+  "Krzywa 29.12 „bloki leśników – Floryan” przyjęto jako całą wieś."
+ ]
+}

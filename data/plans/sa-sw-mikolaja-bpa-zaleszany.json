@@ -2,7 +2,7 @@
  "id": "sa-sw-mikolaja-bpa-zaleszany",
  "parish": "Parafia pw. Św. Mikołaja Bpa (Zaleszany)",
  "source": "http://www.zaleszany.parafia.info.pl",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "range": {
   "from": "2026-12-29",
   "to": "2027-01-16"
@@ -22,6 +22,16 @@
      "date": "2026-12-30",
      "from": 212,
      "to": 218
+    },
+    {
+     "date": "2026-12-31",
+     "from": 1,
+     "to": 36
+    },
+    {
+     "date": "2026-12-31",
+     "from": 266,
+     "to": 286
     },
     {
      "date": "2027-01-02",
@@ -637,11 +647,11 @@
  ],
  "uncertain": [
   "Plan kolędy podany w ogłoszeniach opisowo (wg numerów domów, część miejscowości: Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś bez ulic w danych) - przepisano tylko jednoznaczne zakresy.",
-  "Skowierzyn 31.12 (od ul. Akacjowej 266 i od nr 1 do Centrum) oraz 30.12 (58-38) pominięto jako niejednoznaczne.",
   "Ul. Kościuszki 2.01: zakres 43-116 przyjęty z opisu 'od nr 97 i 114 do Topolowej, do nr 43'.",
   "Pominięto miejscowości bez danych o ulicach (Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś, Motycze Szlacheckie, ul. Powstańców Styczniowych) oraz ul. Jana Pawła II w Kępiach Zaleszańskich (podział na odcinki bez numerów).",
   "Ul. Kościuszki 4.01 (od Spółdzielczej do Floriańskiej i od Łączek do Floriańskiej) bez numerów - nie przepisano; 5.01 przyjęto nr 1-42.",
   "Ul. Centralna (Kępie) 9.01: strona stadionu i Domu Ludowego do nr 36 - przyjęto nr 29 i wyżej; ul. Dąbrowa 15.01 'od strony Saskiej' pominięto.",
-  "Kępie Zaleszańskie 16.01 (Kolonia, Polna, Słoneczna, Brzozowa, Zaciszna) także na zgłoszenie w zakrystii."
+  "Kępie Zaleszańskie 16.01 (Kolonia, Polna, Słoneczna, Brzozowa, Zaciszna) także na zgłoszenie w zakrystii.",
+  "Skowierzyn 31.12: 'od ul. Akacjowej 266 i potem od nr 1 do Centrum' przyjęto jako nr 266-286 oraz 1-36; 30.12 (58-38) pominięto jako niejednoznaczne."
  ]
 }

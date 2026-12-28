@@ -1,0 +1,114 @@
+{
+ "id": "05099",
+ "parish": "Parafia pw. św. Józefa Kalasancjusza (Rzeszów)",
+ "source": "https://rzeszow.pijarzy.pl/ogloszenia/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Lwowska blok 96 A"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "96a"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "96a"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "98",
+      "98a",
+      "98b",
+      "98c",
+      "98d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Morgowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Saska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Leszka Czarnego",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zygmunta I Starego",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Anny Jagiellonki",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Lwowska 96 A: klatki I-III 29.12, klatki IV-V 30.12 (podano numer bloku, nie klatki).",
+  "Lwowska 98 'od nr. 1' (blok 98) i ulice 'od nr.' z wieloma przedziałami przyjęto jako całe ulice/całe numeracje parzyste lub nieparzyste.",
+  "Dalszy porządek kolędy zostanie podany w kolejnych ogłoszeniach."
+ ]
+}

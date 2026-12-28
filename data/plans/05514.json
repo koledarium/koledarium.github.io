@@ -1,0 +1,155 @@
+{
+ "id": "05514",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Pełkinie)",
+ "source": "https://wygarki.przemyska.pl/2026/12/27/wizyta-koledowa-2026/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kruhel Pawłosiowski",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "2A",
+      "2",
+      "1",
+      "3A",
+      "3",
+      "5",
+      "9",
+      "11",
+      "13",
+      "12",
+      "12F",
+      "14C",
+      "14",
+      "16A",
+      "16B",
+      "16"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "18",
+      "18A",
+      "20",
+      "22",
+      "24",
+      "32",
+      "34",
+      "555L",
+      "555K",
+      "555I",
+      "555E",
+      "555D",
+      "555C",
+      "555A",
+      "555",
+      "555Z"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "75",
+      "71",
+      "67",
+      "67A",
+      "65",
+      "57",
+      "61",
+      "51",
+      "49",
+      "43",
+      "41",
+      "39",
+      "33",
+      "31A",
+      "31",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "21",
+      "23",
+      "33A"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "8",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pełkinie",
+   "locality": "",
+   "city": "Pełkinie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "308A",
+      "308E",
+      "308F",
+      "308G",
+      "308H",
+      "302",
+      "303",
+      "298",
+      "299",
+      "300",
+      "300C",
+      "300D",
+      "300E",
+      "300F",
+      "300H",
+      "300K",
+      "300L",
+      "300M",
+      "306",
+      "296",
+      "297A",
+      "301",
+      "301D",
+      "301E",
+      "301F",
+      "300R",
+      "300N",
+      "300A",
+      "299D",
+      "299A",
+      "296A",
+      "299B",
+      "310A",
+      "309",
+      "310B"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podana numeracja domów jest orientacyjna (kolejność odwiedzin może się zmienić).",
+  "Pełkinie 02.01: numery z osiedla i „Rodzin w Parku” (m.in. 310A, 309 i 1/3, 310B)."
+ ]
+}

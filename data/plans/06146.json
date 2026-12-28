@@ -1,0 +1,55 @@
+{
+ "id": "06146",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Łężkowice)",
+ "source": "https://www.parafialezkowice.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Targowisko",
+   "locality": "",
+   "city": "Targowisko",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Targowisko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje trasy księży od rodziny do rodziny (np. „od nr 295 do nr 394”); numery przypisano do dni orientacyjnie, część numerów może należeć do innego dnia.",
+  "Program obejmuje tylko Targowisko (28.12–03.01); pozostałe miejscowości parafii nie zostały jeszcze opublikowane.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

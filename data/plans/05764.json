@@ -1,0 +1,87 @@
+{
+ "id": "05764",
+ "parish": "Parafia pw. Wniebowzięcia NMP (Sieniawa)",
+ "source": "https://sieniawa.przemyska.pl/2026/12/27/ogloszenia-duszpasterskie-niedziela-swietej-rodziny-27-12-2026r/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Sieniawa (gm. Sieniawa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "osiedle K. Wielkiego"
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Sieniawa (gm. Sieniawa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Sieniawa (gm. Sieniawa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ul. Reja"
+   ]
+  },
+  {
+   "name": "Jana III Sobieskiego",
+   "locality": "",
+   "city": "Sieniawa (gm. Sieniawa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ul. Sobieskiego"
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Sieniawa (gm. Sieniawa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "ul. JPII"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rynek: oprócz bloków 5 i 7 kolęda obejmuje blok ABC i mieszkania na Manhatanie (numery nieustalone).",
+  "ul. Jana Pawła II: od Wylewy i od Rynku w stronę Wylewy po obu stronach - przyjęto całą ulicę.",
+  "Podane tylko dni 29.12, 30.12 i 2.01; dalszy plan nie jest jeszcze ogłoszony."
+ ]
+}

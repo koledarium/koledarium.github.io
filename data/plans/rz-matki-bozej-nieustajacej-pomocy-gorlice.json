@@ -1,0 +1,367 @@
+{
+ "id": "rz-matki-bozej-nieustajacej-pomocy-gorlice",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Gorlice)",
+ "source": "https://nieustajacejpomocy.gorlice.pl/harmonogram-wizyty-duszpasterskiej-a-d-2026-2027",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-22"
+ },
+ "streets": [
+  {
+   "name": "Władysława Sikorskiego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 2,
+     "to": 74,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 75,
+     "parity": "odd",
+     "except": [
+      "1",
+      "3",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1",
+      "3",
+      "6",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Janusza Korczaka",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Korczaka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 58,
+     "except": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "from": 1,
+     "to": 58,
+     "except": [
+      "22"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Pola",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "W. Pola"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Robotnicza",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagórzańska",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "31",
+      "29",
+      "25",
+      "23",
+      "33",
+      "35",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "19",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "7",
+      "9",
+      "11",
+      "13",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "11 Listopada",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kombatantów",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Michalusa",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Michalusa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "9",
+      "7",
+      "11",
+      "13",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "15",
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "19",
+      "21",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "35"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Romana Dmowskiego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Dmowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Andersa",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Andersa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Jana Paderewskiego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Paderewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotra Ściegiennego",
+   "locality": "",
+   "city": "Gorlice",
+   "aliases": [
+    "Ściegiennego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "17",
+      "15",
+      "13",
+      "11",
+      "9",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Biecka",
+   "locality": "",
+   "city": "Gorlice",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Sikorskiego: strona parzysta od bazy PKS, nieparzysta – lewa strona; bloki 1, 3, 6, 7 dopiero 5.01.",
+  "Korczaka: domy prywatne – góra (29.12) i dół (8.01) – nie wiadomo, które numery; blok 22 – 22.01.",
+  "Graniczna: odcinki wskazane nazwiskami mieszkańców (30.12, 9.01 i z ul. Kombatantów 9.01).",
+  "Wyszyńskiego: 'numery za sklepem Żabka' (8.01) – bliżej nieokreślone.",
+  "Chopina 19.01: bloki 35 i 35a oraz domy prywatne i osoby nieobecne podczas kolędy (zgłoszenia w zakrystii).",
+  "Ściegiennego 21.01 – 'nowy blok' – numer nieznany."
+ ]
+}

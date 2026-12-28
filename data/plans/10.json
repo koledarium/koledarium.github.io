@@ -1,0 +1,933 @@
+{
+ "id": "10",
+ "parish": "Parafia pw. Wszystkich Świętych (Bobowa)",
+ "source": "https://bobowa.diecezjatarnow.pl/ogloszenia/przewidywany-program-koledy/78",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Brzana",
+   "locality": "",
+   "city": "Brzana",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "317",
+      "299",
+      "300",
+      "94",
+      "95",
+      "96",
+      "331",
+      "342",
+      "89",
+      "90",
+      "81",
+      "91",
+      "111",
+      "324",
+      "285",
+      "113",
+      "283",
+      "269",
+      "263",
+      "114",
+      "115",
+      "64",
+      "307",
+      "280",
+      "65",
+      "294",
+      "319",
+      "297",
+      "67",
+      "315",
+      "97",
+      "98",
+      "99",
+      "293",
+      "104",
+      "105",
+      "102",
+      "347",
+      "100",
+      "101",
+      "66",
+      "326",
+      "338",
+      "50",
+      "44",
+      "322",
+      "54",
+      "53",
+      "55",
+      "110",
+      "58",
+      "63",
+      "61",
+      "62",
+      "60",
+      "312",
+      "10",
+      "108",
+      "107",
+      "106",
+      "42",
+      "43",
+      "41",
+      "37",
+      "38",
+      "36",
+      "35",
+      "34",
+      "33",
+      "32",
+      "31",
+      "29",
+      "28",
+      "27",
+      "26",
+      "25",
+      "24",
+      "23",
+      "22",
+      "21",
+      "20",
+      "19",
+      "18",
+      "16",
+      "15",
+      "14",
+      "12",
+      "8",
+      "6",
+      "4",
+      "5",
+      "2",
+      "316",
+      "1a",
+      "1"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "141",
+      "140",
+      "139",
+      "138",
+      "137",
+      "133",
+      "131",
+      "130",
+      "129",
+      "128",
+      "127",
+      "126",
+      "124",
+      "125",
+      "145",
+      "147",
+      "148",
+      "149",
+      "150",
+      "123",
+      "122",
+      "287",
+      "286",
+      "151",
+      "152",
+      "121",
+      "120",
+      "119",
+      "116",
+      "265",
+      "160",
+      "308",
+      "161",
+      "162",
+      "163",
+      "165",
+      "166",
+      "167",
+      "292",
+      "168",
+      "171",
+      "172",
+      "170",
+      "173",
+      "174",
+      "175",
+      "176",
+      "179",
+      "178",
+      "180",
+      "181",
+      "158",
+      "159",
+      "290",
+      "309",
+      "156",
+      "275",
+      "153",
+      "303",
+      "267",
+      "155",
+      "154",
+      "188",
+      "187",
+      "282",
+      "186",
+      "183",
+      "182"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "7",
+      "7a",
+      "9",
+      "271",
+      "270",
+      "284",
+      "203",
+      "323",
+      "306",
+      "204",
+      "205",
+      "205a",
+      "304",
+      "333",
+      "327",
+      "262",
+      "207",
+      "208",
+      "209",
+      "210",
+      "211",
+      "268",
+      "212",
+      "266",
+      "272",
+      "213",
+      "214",
+      "320",
+      "87",
+      "88",
+      "318",
+      "276",
+      "86",
+      "82",
+      "80",
+      "78",
+      "77",
+      "76",
+      "253",
+      "254",
+      "75",
+      "74",
+      "73",
+      "255",
+      "256",
+      "71",
+      "257",
+      "258",
+      "321",
+      "70",
+      "335",
+      "305",
+      "302",
+      "69",
+      "274",
+      "68",
+      "259",
+      "277",
+      "260",
+      "329",
+      "310",
+      "215",
+      "295",
+      "216/1",
+      "216/2",
+      "296",
+      "217",
+      "218",
+      "219",
+      "220",
+      "261",
+      "279",
+      "221",
+      "325",
+      "222",
+      "223",
+      "225",
+      "273",
+      "226",
+      "227",
+      "228/1",
+      "228/2",
+      "229",
+      "230",
+      "231",
+      "231a"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "278",
+      "232",
+      "288",
+      "337",
+      "298",
+      "233",
+      "264",
+      "234",
+      "235",
+      "289",
+      "247",
+      "249",
+      "252",
+      "251",
+      "246",
+      "340",
+      "245",
+      "244",
+      "243",
+      "242",
+      "241",
+      "239",
+      "238",
+      "313",
+      "201",
+      "200",
+      "199",
+      "301",
+      "198",
+      "197",
+      "196",
+      "195",
+      "194",
+      "192",
+      "191"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "190",
+      "189"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zamczysko",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "1",
+      "1a",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Długoszowskich",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pławienka",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "2",
+      "12",
+      "6",
+      "8",
+      "10",
+      "14",
+      "14a",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30b",
+      "30c",
+      "1",
+      "38",
+      "3",
+      "5",
+      "5a",
+      "5b",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Słonecznikowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berdechowska",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "13",
+      "8",
+      "6a",
+      "6",
+      "11",
+      "4",
+      "2",
+      "9",
+      "7",
+      "5",
+      "3",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Boczna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "4",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Bobowej",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 19,
+     "to": 44
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Wawrzyńca",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piekarska",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widok",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Węgierska",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gryfitów",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiadukt",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Kurka",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pocztowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "name": "Półanki",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Krzyża",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "name": "Księdza Jana Czuby",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "from": 12,
+     "to": 52,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 7,
+     "to": 35,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-11",
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sporna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skarpa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Zofii",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wichrowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grochowska",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "from": 2,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 6,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "from": 6,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Raj",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "from": 16,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "name": "Okrężna",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stawowa",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Bobowa",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Program na każdy dzień prowadzi dwóch lub trzech księży; zapis „od P. … do P. …” przełożono na numery domów w miarę możliwości.",
+  "W Brzanie numery domów podano wg planu (Podlesie, Zagórze, Wymysłów, Katanówki, Piekło, Berdechów).",
+  "Koczanka I–IV (5.01) przypisano do ul. Armii Krajowej; Grochowa (12.01, 14.01, 16.01) przypisano do ul. Akacjowej, Grochowskiej, Widok i Zielonej.",
+  "Program może ulec zmianie – aktualny podawany co tydzień w ogłoszeniach.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

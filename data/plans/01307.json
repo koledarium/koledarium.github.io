@@ -1,0 +1,63 @@
+{
+ "id": "01307",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa w Brzeźnicy",
+ "source": "https://www.parafiabrzeznica.com/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Brzezinka (gm. Brzeźnica)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Brzeźnica (gm. Brzeźnica)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Brzeźnica (gm. Brzeźnica)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Brzezinka: plan podaje domy według nazwisk (28.12, 29.12, 30.12); cała wieś przypisana do trzech dat.",
+  "31.12: 'domy koło Dworu od p. Koczur' - lokalizacja niejasna, pominięto.",
+  "Krakowska: 2.01 od p. Żmuda do p. Milowskich (nieparzyste), 4.01 od p. Kica po obu stronach; zakres numerów orientacyjny.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

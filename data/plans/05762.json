@@ -1,0 +1,31 @@
+{
+ "id": "05762",
+ "parish": "Parafia pw. św. Stanisława (Kolonia Polska)",
+ "source": "https://koloniapolska.przemyska.pl/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-29"
+ },
+ "streets": [
+  {
+   "name": "Cieplice",
+   "locality": "",
+   "city": "Cieplice (gm. Adamówka)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Cieplice: 28.12 od p. Malinowskich do krzyżówki, 29.12 od krzyżówki do końca Cieplic; cała wieś przypisana do obu dat.",
+  "Środa 30.12 (PGR i Wołczaste) oraz sobota 2.01 (Szegdy, Zapólek i Biele): miejscowości nieznane w danych adresowych, pominięte."
+ ]
+}

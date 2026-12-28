@@ -1,0 +1,39 @@
+{
+ "id": "05003",
+ "parish": "Parafia pw. św. Antoniego Padewskiego (Przewrotne)",
+ "source": "https://parafiaprzewrotne.wordpress.com/",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Przewrotne",
+   "locality": "",
+   "city": "Przewrotne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają części Przewrotnego: Smoleń i okolice Ośrodka Zdrowia/Północkowa (28.12, Północkowa także 29.12), Studzieniec (29–30.12), Młyn i Borek z nowymi domami w stronę Widełki oraz Florian (2.01); numery domów nie są podane, więc wpisano całą wieś na wszystkie te dni.",
+  "Terminy kolędy w Pogwizdowie Starym i Hucisku nie zostały jeszcze ogłoszone."
+ ]
+}

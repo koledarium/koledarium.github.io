@@ -1,0 +1,108 @@
+{
+ "id": "154",
+ "parish": "Parafia pw. Świętego Józefa Rzemieślnika (Stara Wieś)",
+ "source": "https://parafiastarawies.pl/odwiedziny-duszpasterskie",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Podlas",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakopane",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kąty",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyręby",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Golców",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśniówka",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sajdakówka",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rola",
+   "locality": "",
+   "city": "Stara Wieś (gm. Limanowa)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (Podlas, Zakopane, Kąty, Wyręby, Golców, Leśniówka, Sajdakówka, Rola); kolejność domów dostępna w zakrystii.",
+  "Golców: część I 30.12, część II 2.01."
+ ]
+}

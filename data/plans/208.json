@@ -1,0 +1,480 @@
+{
+ "id": "208",
+ "parish": "Parafia pw. Ducha Świętego (Mielec)",
+ "source": "https://www.duch.mielec.pl/?p=32720",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-08"
+ },
+ "streets": [
+  {
+   "name": "Jana Kilińskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Kilińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "82"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "from": 74,
+     "to": 118
+    },
+    {
+     "date": "2027-01-06",
+     "from": 26,
+     "to": 89
+    }
+   ]
+  },
+  {
+   "name": "Jerzego Bajana",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Bajana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 17,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Złotniki (gm. Mielec)",
+   "aliases": [
+    "Złotniki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Chełmońskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Chełmońskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Grzybowskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Grzybowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Dąbrowskiej",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Dąbrowskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Heleny Modrzejewskiej",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Modrzejewskiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Karola Chodkiewicza",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Chodkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żółkiewskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Żółkiewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów Września",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Mieleckiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Mieleckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marcina Mielczewskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Mielczewskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Franciszka Żwirki i Stanisława Wigury",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Żwirki i Wigury"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warszawska",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true,
+     "except": [
+      "6",
+      "6a",
+      "6b"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "6b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Konfederacka",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Osterwy",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Osterwy"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Matejki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leonida Teligi",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Teligi"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Limanowskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Limanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Sękowskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Sękowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "numbers": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mikołaja Reja",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Reja"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Wysockiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Wysockiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Daszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Związku Strzeleckiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Józefa Wybickiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Wybickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jędrzeja Śniadeckiego",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Śniadeckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliana Przybosia",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Przybosia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mariana Pisarka",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "aliases": [
+    "Pisarka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "numbers": [
+      "1A"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "3",
+      "3A",
+      "3A/1",
+      "3A/2",
+      "3A/3",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "5a",
+      "15",
+      "17"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje numery bloków i zakresy mieszkań (np. Warszawska 6 – mieszkania 1-30 i 31-65); przypisano je do numeru budynku.",
+  "Warszawska 30.12 – przyjęto całą ulicę poza numerami 6 i 6B, które mają osobne terminy.",
+  "Złotniki – 28.12 wszystkie wymienione odcinki, przyjęto całą wieś.",
+  "Pisarka 1 – 5.01, 1A – 6.01; pozostałe numery 1B-1D nieprzypisane."
+ ]
+}

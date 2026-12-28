@@ -1,0 +1,108 @@
+{
+ "id": "pm-sw-marii-magdaleny-dukla",
+ "parish": "Parafia pw. św. Marii Magdaleny (Dukla)",
+ "source": "https://dukla.przemyska.pl",
+ "retrieved": "2026-12-28",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Dukla",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana z Dukli",
+   "locality": "",
+   "city": "Dukla",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "św. Jana z Dukli"
+   ]
+  },
+  {
+   "name": "Trakt Węgierski",
+   "locality": "",
+   "city": "Dukla",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Dukla",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Dukla",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Słowackiego"
+   ]
+  },
+  {
+   "name": "Jana Pawła II",
+   "locality": "",
+   "city": "Dukla",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Teodorówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Trakt Węgierski 29.12: od strony kościoła – wpisano całą ulicę.",
+  "Jana Pawła II 2.01: od strony ul. Mickiewicza – wpisano całą ulicę.",
+  "Teodorówka: kolęda trwa trzy dni (od strony Iwli), podział na dni nieznany."
+ ]
+}
