@@ -1,0 +1,56 @@
+{
+ "id": "03768",
+ "parish": "Parafia pw. Św. Katarzyny dz. m. (Przemyków)",
+ "source": "http://www.parafiaprzemykow.ns48.pl/index.php/z-zycia-parafii/48-ogloszenia-duszpasterskie/187-ogloszenia-duszpasterskie-22-07-28-07-19",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-31",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Ławy",
+   "locality": "",
+   "city": "Ławy",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piotrowice",
+   "locality": "",
+   "city": "Piotrowice (gm. Koszyce)",
+   "aliases": [
+    "Piotrowice Kijańskie"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kijany",
+   "locality": "",
+   "city": "Kijany",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje trasy wg nazwisk rodzin (Ławy: od p. Sachy do p. Grudnia; Kijany: 2.01 od p. Grucy do p. Kasperka, 3.01 pozostała część), więc wsie wpisano w całości",
+  "Kolęda w pozostałych miejscowościach parafii (np. Przemyków, Malkowice, Siedliska) nie jest jeszcze opublikowana"
+ ]
+}

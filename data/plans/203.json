@@ -1,0 +1,209 @@
+{
+ "id": "203",
+ "parish": "Parafia pw. Świętego Antoniego Opata (Męcina)",
+ "source": "https://www.parafiamecina.pl/wizyta-koledowa/",
+ "retrieved": "2026-12-30",
+ "streets": [
+  {
+   "name": "Łęgi Wschodnie",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórze",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgi Zachodnie",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wieś Północna",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowiec",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miczaki Dolne",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Paszkowiec",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakrętek",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczepieniec",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dom Nauczyciela",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łęgi koło stacji Bobrówka",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zadziele",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miczaki Górne",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widanki",
+   "locality": "",
+   "city": "Męcina",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-09"
+ },
+ "uncertain": [
+  "Plan podany wg rejonów i nazwisk rodzin (od–do) – części wsi Męcina wpisano jako całe rejony w każdym z dni; nazwy rejonów nie występują w danych OSM.",
+  "Rejon „Łęgi koło stacji Bobrówka” (08.01) – jako osobna pozycja."
+ ]
+}

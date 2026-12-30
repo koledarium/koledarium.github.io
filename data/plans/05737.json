@@ -1,0 +1,327 @@
+{
+ "id": "05737",
+ "parish": "Parafia pw. Przemienienia Pańskiego (Sanok)",
+ "source": "https://fara.sanok.pl",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "1000-lecia",
+   "locality": "",
+   "city": "Sanok",
+   "aliases": [
+    "1000-lecia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śląska",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kalinowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płowiecka",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Za Potokiem",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jarzębinowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczudliki",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krucza",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żurawia",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gołębia",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sielska",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jasna",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rymanowska",
+   "locality": "",
+   "city": "Sanok",
+   "aliases": [
+    "Rymanowska nieparzyste"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Sanok",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Witolda Pileckiego",
+   "locality": "",
+   "city": "Sanok",
+   "aliases": [
+    "Pileckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poziomkowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warzywna",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Sanok",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolna",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedle",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Środkowa",
+   "locality": "",
+   "city": "Sanok",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rymanowska: wpisano numery nieparzyste od początku numerów; strona parzysta i „Okołowiczówka” nie są w tegorocznym planie.",
+  "Jasna: 29.12 odcinek przy ul. Płowieckiej, 2.01 odcinek przed torami - wpisano całą ulicę w obu dniach."
+ ]
+}

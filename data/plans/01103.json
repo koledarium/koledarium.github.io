@@ -2,7 +2,7 @@
  "id": "01103",
  "parish": "Parafia Świętego Andrzeja Apostoła w Szaflarach",
  "source": "https://www.parafia.szaflary.info/2026/12/26/ogloszenia-duszpasterskie-27-12-2026r/",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-02"
@@ -124,13 +124,24 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Bór (gm. Szaflary)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "28.12: domy obok Urzędu Gminy i „za Torem” nie zostały wskazane dokładnie.",
-  "30.12: Bór od Gronkowa do Remizy OSP – brak konkretnych ulic, pominięto.",
   "Zakopiańska 2.01: tylko odcinek od Nowego Targu do sklepu „Żabka” – wpisano całą ulicę.",
   "Nadwodnia 2.01: od P. Lańda – wpisano całą ulicę.",
+  "30.12: Bór od Gronkowa do Remizy OSP – brak dokładnych numerów, wpisano całą wieś Bór.",
   "29.12: Hodówka (ks. Roman) – brak miejscowości w danych, pominięto."
  ]
 }

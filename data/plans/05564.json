@@ -2,10 +2,10 @@
  "id": "05564",
  "parish": "Parafia pw. św. Maksymiliana Kolbego (Głowienka)",
  "source": "https://glowienka.franciszkanie.pl/aktualnosci/ogloszenia/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2026-12-29"
+  "to": "2027-01-02"
  },
  "streets": [
   {
@@ -36,9 +36,79 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Głowienka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 51,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 20,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 55,
+     "to": 77,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 22,
+     "to": 40,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Głowienka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "Podmiejska",
+   "locality": "",
+   "city": "Głowienka",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 3,
+     "to": 47,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 55,
+     "to": 117,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 119,
+     "to": 143,
+     "parity": "odd"
+    }
+   ]
   }
  ],
  "uncertain": [
-  "Opublikowano tylko początek kolędy (28-29.12); szczegółowy program wywieszony przy wejściu do kościoła."
+  "Przy ul. o. A. Kubita i Podmiejskiej podane zakresy numerów przyjęto jako strony nieparzyste (numery parzyste podano osobno tylko tam, gdzie wymieniono je w ogłoszeniu).",
+  "Nadbrzeżna wpisana w całości (\"od numeru 21 do 2\").",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
  ]
 }

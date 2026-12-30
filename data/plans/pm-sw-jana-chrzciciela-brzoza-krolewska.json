@@ -1,0 +1,38 @@
+{
+ "id": "pm-sw-jana-chrzciciela-brzoza-krolewska",
+ "parish": "Parafia pw. św. Jana Chrzciciela (Brzóza Królewska)",
+ "source": "https://brzozakrolewska.przemyska.pl/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Brzóza Królewska",
+   "locality": "",
+   "city": "Brzóza Królewska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (Flisy, Sypy, Góra, Sroki, kierunek ul. Sokołowskiej i Julińskiej) bez numerów - wpisano całą wieś we wszystkich dniach."
+ ]
+}

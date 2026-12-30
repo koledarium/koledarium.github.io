@@ -173,6 +173,11 @@ punktami orientacyjnymi („od sklepu”, „od rodziny …”) i ulica wypada
 w kilku dniach, ulica dostaje wszystkie te dni zamiast zgadywanego
 podziału numerów.
 
+30.12.2026 kolejne sprawdzenie stron dodało 64 nowe plany i uzupełniło
+53 istniejące. Plany podane tylko jako obrazek lub PDF zostały odczytane
+z tych plików. Ta sama zasada obowiązuje dla numerów: gdy parafia nie
+podaje parzystości ani granic numerów, ulica dostaje wszystkie swoje dni.
+
 Poza Krakowem wiele parafii planuje kolędę według przysiółków, części wsi
 albo kolejnych rodzin, bez numerów domów. Nazwy przysiółków zwykle nie
 występują w adresach OSM, dlatego wieś dostaje wszystkie dni kolędy w tej

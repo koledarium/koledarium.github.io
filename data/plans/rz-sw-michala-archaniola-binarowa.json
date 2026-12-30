@@ -2,7 +2,7 @@
  "id": "rz-sw-michala-archaniola-binarowa",
  "parish": "Parafia pw. św. Michała Archanioła (Binarowa)",
  "source": "https://www.parafiabinarowa.pl/ogloszenia/dodatkowe-informacje?wpis=342",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-07"
@@ -14,14 +14,20 @@
    "city": "Binarowa",
    "visits": [
     {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
      "date": "2026-12-29",
-     "from": 146,
-     "to": 167
+     "whole": true
     },
     {
      "date": "2026-12-30",
-     "from": 120,
-     "to": 142
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
     },
     {
      "date": "2027-01-04",
@@ -30,15 +36,19 @@
     },
     {
      "date": "2027-01-05",
-     "from": 65,
-     "to": 81
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Plan dzieli wieś na części (Kamieniec, Wygon, Zielona Ulica, Potoki, Nagórze, Nadole, Lechowe Potoki, Kurpiel, Szarowicza Pola, Maślakowice, Wanatówka, Rynek); numery podano tylko dla Nadola i Nagórza, więc pozostałe części nie mają przypisanych numerów.",
-  "Pominięte terminy (części wsi bez numerów domów): 28.12 (Kamieniec, Wygon, Zielona Ulica), 29.12 (Potoki i Nagórze Północ), 30.12 (Nagórze Północ nr 43–489), 2.01 (Lechowe Potoki, Kurpiel, Szarowicza Pola), 5.01 (Maślakowice), 7.01 (Wanatówka, Rynek).",
+  "Plan dzieli wieś na części (Kamieniec, Wygon, Zielona Ulica, Potoki, Nagórze, Nadole, Lechowe Potoki, Kurpiel, Szarowicza Pola, Maślakowice, Wanatówka, Rynek); numery podano tylko dla części Nadola i Nagórza.",
+  "W dniach, w których są też części wsi bez numerów (28.12, 29.12, 30.12, 2.01, 5.01, 7.01), wpisano całą wieś.",
+  "4.01: Nadole Południe nr 393–414 i Nagórze Południe nr 261–426 – wpisano zakres 261–426.",
   "Numeracja Nadola i Nagórza traktowana jako część wspólnej numeracji Binarowej."
  ]
 }

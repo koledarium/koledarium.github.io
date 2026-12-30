@@ -2,7 +2,7 @@
  "id": "160",
  "parish": "Parafia pw. Świętego Andrzeja Apostoła",
  "source": "https://lipnica.diecezjatarnow.pl/wizyta-duszpasterska",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-04"
@@ -67,6 +67,6 @@
  "uncertain": [
   "Rejony opisane nazwiskami rodzin – nie da się przypisać numerów, podano wszystkie terminy danej miejscowości.",
   "Lipnica Górna: 29.12 Bukowiec i Wymyślna oraz od Połomia; 1.01 od M. Fasugi do A. Krzywdy; 2.01 Działy; 4.01 dwa rejony.",
-  "30.12 Porzecze i Podlas (dwa rejony) – nie ustalono, do której miejscowości należą; nie przypisano."
+  "30.12 Porzecze i Podlas (dwa rejony) – nazwy występują w kilku miejscowościach parafii, nie przypisano do konkretnej wsi."
  ]
 }

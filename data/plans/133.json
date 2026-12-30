@@ -1,0 +1,761 @@
+{
+ "id": "133",
+ "parish": "Parafia pw. Przemienienia Pańskiego (Koszyce Wielkie)",
+ "source": "https://parafiakoszycewielkie.pl/2024/01/08/wizyta-duszpasterska",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-28"
+ },
+ "streets": [
+  {
+   "name": "Tarnowska",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 40,
+     "to": 152,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-03",
+     "from": 2,
+     "to": 38,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Szklarniowa",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Złota",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sanguszków",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Irmy Falińskiej",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Falińskiej"
+   ]
+  },
+  {
+   "name": "Henryka Dobrzańskiego-Hubala",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "from": 2,
+     "to": 56,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-31",
+     "from": 43,
+     "to": 999,
+     "parity": "odd"
+    }
+   ],
+   "aliases": [
+    "Dobrzańskiego"
+   ]
+  },
+  {
+   "name": "Majora Henryka Hubala-Dobrzańskiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "38"
+     ]
+    }
+   ],
+   "aliases": [
+    "Dobrzańskiego"
+   ]
+  },
+  {
+   "name": "Ignacego Daszyńskiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Daszyńskiego"
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Stefana Roweckiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Grota-Roweckiego"
+   ]
+  },
+  {
+   "name": "Okulickiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dobrowolskiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Stanisława Maczka",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Gen. Maczka"
+   ]
+  },
+  {
+   "name": "Borki",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "from": 3,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księżycowa",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Arcybiskupa Jerzego Ablewicza",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Abp. Ablewicza"
+   ]
+  },
+  {
+   "name": "Bożka",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baczyńskiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Stanisława Kędronia",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kędronia"
+   ]
+  },
+  {
+   "name": "Na Ścieżki",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pocztowa",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bronisława Czecha",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Czecha"
+   ]
+  },
+  {
+   "name": "Mieszka I",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Koszycka",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-10",
+     "from": 4,
+     "to": 52,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Śmietany",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. Śmietany"
+   ]
+  },
+  {
+   "name": "Wąska",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Stasika",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Stasika"
+   ]
+  },
+  {
+   "name": "Północna",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dąbka",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sucharskiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kuzdrzała",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pawłowskiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mąsiora",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kleeberga",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barwna",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bajana",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bytnara",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majchrzyka",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skalskiego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-17",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "from": 230,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Żółta",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niebieska",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modra",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czerwona",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "from": 7,
+     "to": 45,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-20",
+     "from": 6,
+     "to": 40,
+     "parity": "even"
+    }
+   ]
+  },
+  {
+   "name": "Nad Białą",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tęczowa",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Warneńczyka",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bolesława Śmiałego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagiełły",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "from": 7,
+     "to": 67,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-24",
+     "from": 4,
+     "to": 58,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-25",
+     "from": 69,
+     "to": 155,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-26",
+     "from": 198,
+     "to": 242,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-27",
+     "from": 62,
+     "to": 180,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-28",
+     "from": 184,
+     "to": 194,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-28",
+     "from": 177,
+     "to": 187,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "from": 12,
+     "to": 78,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-22",
+     "from": 13,
+     "to": 75,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Chrobrego",
+   "locality": "",
+   "city": "Koszyce Wielkie",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "from": 64,
+     "to": 999,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-23",
+     "from": 77,
+     "to": 999,
+     "parity": "odd"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zakresy numerów (parzyste/nieparzyste) przy ul. Tarnowskiej, Jagiełły i Czerwonej wynikają z zapisu planu; górne granice 'od numeru' ustawiono na koniec ulicy.",
+  "Ulice bez danych OSM (m.in. Bożka, Mieszka I, Koszycka, Dąbka, Krakowska) zapisano wg planu."
+ ]
+}

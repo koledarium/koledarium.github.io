@@ -1,0 +1,30 @@
+{
+ "id": "419",
+ "parish": "Parafia pw. Świętego Franciszka z Asyżu (Wadowice Dolne)",
+ "source": "https://wadowicedolne.diecezjatarnow.pl/files/images/plan-wizyty-duszpasterskiej-.png",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Wadowice Dolne",
+   "locality": "",
+   "city": "Wadowice Dolne",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje trasę słownie (od granicy parafii do szkoły; Wampierzów, Budzyń od p. Wachta do p. Bury) - wpisano całą wieś w obu dniach."
+ ]
+}

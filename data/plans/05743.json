@@ -1,0 +1,39 @@
+{
+ "id": "05743",
+ "parish": "Parafia pw. Matki Bożej Wspomożenia Wiernych (Wierzawice)",
+ "source": "https://wierzawice.przemyska.pl/?page_id=55",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Wierzawice",
+   "locality": "",
+   "city": "Wierzawice",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia opisują rejony Wierzawic nazwiskami rodzin i nazwami części wsi (Dół, Pułanki, Lizaki, Lipy), więc wieś wpisano w całości w każdym dniu.",
+  "Część rodzin z 30.12 ma być odwiedzona po niedzieli – termin nie jest jeszcze podany."
+ ]
+}

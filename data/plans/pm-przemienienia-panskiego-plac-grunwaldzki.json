@@ -1,0 +1,496 @@
+{
+ "id": "pm-przemienienia-panskiego-plac-grunwaldzki",
+ "parish": "Parafia pw. Przemienienia Pańskiego (Brzozów)",
+ "source": "https://brzozow.przemyska.pl/wizyta-duszpasterska-w-parafii-brzozow-2026-2027/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Jakla Wielka",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jakla Mała",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Romualda Traugutta",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Traugutta"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bohaterów II Wojny Światowej",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeszowska",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Witosa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "5",
+      "10",
+      "12",
+      "15",
+      "16",
+      "17",
+      "35"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "5",
+      "10",
+      "12",
+      "15",
+      "16",
+      "17",
+      "35"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wiosenna",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bartosza Głowackiego",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Głowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Anny Kajtochowej",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Kajtochowej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 999,
+     "except": [
+      "48",
+      "48a",
+      "48b",
+      "52",
+      "56"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "48",
+      "48a",
+      "48b",
+      "52",
+      "56"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Okulickiego",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harcerska",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Elizy Orzeszkowej",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Orzeszkowa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kręta",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prohaski",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mała",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Moniuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "1000-lecia",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Tysiąclecia"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Legionistów",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielona",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stara",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piękna",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołowa",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Cegłowskiego",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Cegłowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Skałą",
+   "locality": "",
+   "city": "Brzozów",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Brzozów",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Witosa: 28.12 domy prywatne, 29.12 bloki 5, 10, 12, 15, 16, 17, 35 – domy wpisano jako pozostałe numery.",
+  "Zdrojowa: 04.01 domy i bloki po lewej stronie, 05.01 bloki 48, 48a, 48b, 52, 56 – numery po lewej stronie wpisano jako pozostałe.",
+  "Chopina: 16.01 domy prywatne oraz nowe bloki (Apartamenty Chopina 8c, 8d, 8e, Oliwkowe Osiedle).",
+  "23.01.2027 (sobota): nowe domy i mieszkania zgłoszone do poświęcenia – pominięto.",
+  "W planie przy 12.01 jest rok 2025 – przyjęto 2027."
+ ]
+}

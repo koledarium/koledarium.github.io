@@ -2,12 +2,27 @@
  "id": "sa-sw-mikolaja-bpa-zaleszany",
  "parish": "Parafia pw. Św. Mikołaja Bpa (Zaleszany)",
  "source": "http://www.zaleszany.parafia.info.pl",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
-  "from": "2026-12-29",
+  "from": "2026-12-28",
   "to": "2027-01-16"
  },
  "streets": [
+  {
+   "name": "Majdan Zbydniowski",
+   "locality": "",
+   "city": "Majdan Zbydniowski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
   {
    "name": "Skowierzyn",
    "locality": "",
@@ -646,6 +661,7 @@
   }
  ],
  "uncertain": [
+  "Majdan Zbydniowski: wizyty 28.12 i 29.12 opisane wg numerów domów (strona prawa/lewa/środek) - wpisano całą wieś w obu dniach.",
   "Plan kolędy podany w ogłoszeniach opisowo (wg numerów domów, część miejscowości: Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś bez ulic w danych) - przepisano tylko jednoznaczne zakresy.",
   "Ul. Kościuszki 2.01: zakres 43-116 przyjęty z opisu 'od nr 97 i 114 do Topolowej, do nr 43'.",
   "Pominięto miejscowości bez danych o ulicach (Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś, Motycze Szlacheckie, ul. Powstańców Styczniowych) oraz ul. Jana Pawła II w Kępiach Zaleszańskich (podział na odcinki bez numerów).",

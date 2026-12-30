@@ -1,0 +1,35 @@
+{
+ "id": "186",
+ "parish": "Parafia pw. Matki Boskiej Częstochowskiej (Łękawka)",
+ "source": "https://lekawka.diecezjatarnow.pl/files/images/wizyta-2.jpeg",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2027-01-01",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Łękawka",
+   "locality": "",
+   "city": "Łękawka",
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan (grafika) podaje rejony wsi wg nazwisk parafian (Ostra Góra, Łękawka Górna, Tyrkówki) bez numerów domów - wpisano całą wieś w każdym dniu.",
+  "Opublikowano tylko 1-4 stycznia; dalsze terminy mogą pojawić się później."
+ ]
+}

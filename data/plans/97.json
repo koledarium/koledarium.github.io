@@ -1,0 +1,47 @@
+{
+ "id": "97",
+ "parish": "Parafia pw. Matki Bożej Różańcowej (Przydonica)",
+ "source": "https://parafiaprzydonica.pl/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Przydonica",
+   "locality": "",
+   "city": "Przydonica",
+   "aliases": [
+    "Zbęk",
+    "Dołki",
+    "Kobylnice",
+    "Dolna Wieś",
+    "Gawroniec"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają trasy wg nazwisk rodzin i części wsi (28.12 Zbęk, 30.12 Dołki Dział Bobowa, 31.12 Kobylnice, 2.01 Dolna Wieś i Gawroniec); przyjęto całą Przydonicę na każdy z tych dni",
+  "Nie wiadomo, czy któryś z tych przysiółków leży poza Przydonicą (np. w Jasiennej)",
+  "Brak wizyty we wtorek 29.12 w ogłoszeniach"
+ ]
+}

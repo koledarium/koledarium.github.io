@@ -2,7 +2,7 @@
  "id": "05996",
  "parish": "Parafia pw. Miłosierdzia Bożego",
  "source": "https://milosierdzie.brzesko.net.pl/parafia/ogloszenia",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-04"
@@ -96,78 +96,6 @@
    ]
   },
   {
-   "name": "Zacisze",
-   "locality": "",
-   "city": "Brzesko",
-   "visits": [
-    {
-     "date": "2026-12-30",
-     "whole": true
-    }
-   ]
-  },
-  {
-   "name": "Elektryczna",
-   "locality": "",
-   "city": "Brzesko",
-   "visits": [
-    {
-     "date": "2026-12-30",
-     "whole": true
-    }
-   ]
-  },
-  {
-   "name": "Mikołaja Reja",
-   "locality": "",
-   "city": "Brzesko",
-   "visits": [
-    {
-     "date": "2026-12-30",
-     "whole": true
-    }
-   ],
-   "aliases": [
-    "Reja"
-   ]
-  },
-  {
-   "name": "Jana Kochanowskiego",
-   "locality": "",
-   "city": "Brzesko",
-   "visits": [
-    {
-     "date": "2026-12-30",
-     "whole": true
-    }
-   ],
-   "aliases": [
-    "Kochanowskiego"
-   ]
-  },
-  {
-   "name": "Topolowa",
-   "locality": "",
-   "city": "Brzesko",
-   "visits": [
-    {
-     "date": "2027-01-02",
-     "whole": true
-    }
-   ]
-  },
-  {
-   "name": "Poprzeczna",
-   "locality": "",
-   "city": "Brzesko",
-   "visits": [
-    {
-     "date": "2027-01-02",
-     "whole": true
-    }
-   ]
-  },
-  {
    "name": "Wiejska",
    "locality": "",
    "city": "Brzesko",
@@ -210,6 +138,7 @@
  "uncertain": [
   "Harmonogram tylko na najbliższe dni (do 4.01.2027); w tym roku kolęda w rejonach 3, 4, 7, 8, 9, 10 (na zachód od ul. Czarnowiejskiej i Jasnej), pozostali na Msze kolędowe.",
   "Wiejska: od basenu do skrzyżowania (lewa strona) - numery nieznane.",
-  "Królowej Jadwigi: bloki 3A i 5A 28.12, domy prywatne 29.12."
+  "Królowej Jadwigi: bloki 3A i 5A 28.12, domy prywatne 29.12.",
+  "Terminy 30.12 (Zacisze, Elektryczna, Reja, Kochanowskiego) i 02.01 (Topolowa, Poprzeczna) odwołane – pominięto."
  ]
 }

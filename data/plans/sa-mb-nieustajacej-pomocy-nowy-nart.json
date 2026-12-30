@@ -1,0 +1,78 @@
+{
+ "id": "sa-mb-nieustajacej-pomocy-nowy-nart",
+ "parish": "Parafia pw. MB Nieustającej Pomocy (Nowy Nart)",
+ "source": "https://parafia.nowynart.pl/plan-wizyty-duszpasterskiej-2/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-11"
+ },
+ "streets": [
+  {
+   "name": "Stary Nart",
+   "locality": "",
+   "city": "Stary Nart",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowy Nart",
+   "locality": "",
+   "city": "Nowy Nart",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gwoździec",
+   "locality": "",
+   "city": "Gwoździec (gm. Bojanów)",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Części wsi opisane nazwiskami rodzin (Stary Nart, Nowy Nart, Gwoździec) - przypisano całą wieś na każdy z dni.",
+  "30.12: Łąkieć i Pniaki - brak w danych; Stary Nart-Podbór przypisano do Starego Nartu.",
+  "31.12: Nowy Nart - Kolonia przypisano do całego Nowego Nartu."
+ ]
+}

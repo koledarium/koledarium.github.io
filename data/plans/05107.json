@@ -1,0 +1,79 @@
+{
+ "id": "05107",
+ "parish": "Parafia pw. św. Józefa Oblubieńca NMP (Rzeszów)",
+ "source": "http://parafiazwieczyca.rzeszow.pl/ogloszenia/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Podkarpacka",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 65,
+     "to": 183
+    }
+   ]
+  },
+  {
+   "name": "Jarowa",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 81,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-29",
+     "from": 89,
+     "to": 149,
+     "parity": "odd"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 2,
+     "to": 62,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "from": 64,
+     "to": 120,
+     "parity": "even"
+    },
+    {
+     "date": "2027-01-02",
+     "from": 126,
+     "to": 219
+    }
+   ]
+  },
+  {
+   "name": "Plac Świętego Józefa",
+   "locality": "",
+   "city": "Rzeszów",
+   "aliases": [
+    "Plac św. Józefa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano dopiero pierwszy tydzień wizyty (28.12-2.01); dalsze terminy nie są jeszcze znane."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "369",
+ "parish": "Parafia pw. Matki Bożej Szkaplerznej (Szerzyny)",
+ "source": "https://parafiaszerzyny.diecezjatarnow.pl/2026/12/28/duszpasterskie-odwiedziny-koledowe-2026-2027/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Szerzyny",
+   "locality": "",
+   "city": "Szerzyny",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parafia opisuje porządek przysiółkami i zakresem nazwisk (Folwark, Centrum, Podlesie, Radoszyce, Betlejem, Nagórze Północne, Średnie, Skarpięta) – przyjęto całą wieś w każdym z dni.",
+  "Plan obejmuje 27–31.12; dalszy plan nie został jeszcze opublikowany."
+ ]
+}

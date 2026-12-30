@@ -1,0 +1,39 @@
+{
+ "id": "201",
+ "parish": "Parafia pw. Niepokalanego Serca Najświętszej Maryi Panny (Przybysławice)",
+ "source": "https://przybyslawice.diecezja.tarnow.pl/ogloszenia",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Przybysławice",
+   "locality": "",
+   "city": "Przybysławice (gm. Radłów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisano nazwiskami mieszkańców wzdłuż Wielkiej Drogi i Małej Drogi (od p. ... do p. ...); wieś wpisano jako całą w każdym dniu.",
+  "W ogłoszeniu data środy podana omyłkowo jako 30.01.2026; przyjęto 30.12.2026."
+ ]
+}

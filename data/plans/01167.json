@@ -1,0 +1,42 @@
+{
+ "id": "01167",
+ "parish": "Parafia Świętego Marcina w Bystrej Podhalańskiej",
+ "source": "http://www.bystraparafia.eu/ogloszenia-parafialne/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Bystra Podhalańska",
+   "locality": "",
+   "city": "Bystra Podhalańska",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi nazwami przysiółków (np. Talapkowa Górna, Heretykowa, Ziętkowa Górna) bez numerów domów; wieś wpisano jako całą w każdym dniu wizyt."
+ ]
+}

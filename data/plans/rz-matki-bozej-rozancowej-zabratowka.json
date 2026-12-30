@@ -1,0 +1,54 @@
+{
+ "id": "rz-matki-bozej-rozancowej-zabratowka",
+ "parish": "Parafia pw. Matki Bożej Różańcowej (Zabratówka)",
+ "source": "http://parafiazabratowka.pl",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Zabratówka",
+   "locality": "",
+   "city": "Zabratówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pułanki",
+   "locality": "",
+   "city": "Pułanki",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia podają przysiółki: 28.12 Markówki; 29.12 Potoki i Pułanki; 30.12 Krzywa i Górna Wieś; 2.01 Podlas i Skalnica; 3.01 Kłapy Dolne i reszta Skalnicy - dane adresowe nie rozróżniają tych części, więc wpisano całą wieś Zabratówka na każdy z dni.",
+  "Pułanki wpisano jako osobną miejscowość (29.12)."
+ ]
+}

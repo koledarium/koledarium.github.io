@@ -1,0 +1,103 @@
+{
+ "id": "rz-najswietszej-maryi-panny-czestochowskiej-sedziszow-malopolski",
+ "parish": "Parafia pw. Najświętszej Maryi Panny Częstochowskiej (Sędziszów Małopolski)",
+ "source": "https://www.parafianmpczestochowskiej.pl/informacje/ogloszenia",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-31"
+ },
+ "streets": [
+  {
+   "name": "Boreczek",
+   "locality": "",
+   "city": "Boreczek (gm. Sędziszów Małopolski)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poręby",
+   "locality": "",
+   "city": "Sędziszów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ruda",
+   "locality": "",
+   "city": "Ruda (gm. Sędziszów Małopolski)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borek Mały",
+   "locality": "",
+   "city": "Borek Mały",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenie podaje tylko dni (pon.–śr. i czwartek do 13.00), bez podziału na dni między Boreczek, Poręby i Rudę; wpisano wszystkie dni. Dalsze terminy zapowiedziano na Nowy Rok."
+ ]
+}

@@ -64,7 +64,7 @@ test('statuses of parishes without a plan and addresses outside the data', () =>
   assert.equal(dates('Adama Bochenka 6, Piaski Wielkie, Kraków'), 'no_website');
   assert.equal(dates('Adolfa Aleksandrowicza 2, Wróblowice, Kraków'), 'no_plan'); // visit window announced, no address plan
   assert.equal(dates('Adama Chmiela 1, Łobzów, Kraków'), 'no_plan');
-  assert.equal(dates('Adama Prażmowskiego 3, Olszyny, Kraków'), 'no_visit_info'); // kolęda Masses, visits on invitation
+  assert.equal(dates('Adama Staszczyka 1, Bronowice, Kraków'), 'no_visit_info');
   assert.equal(dates('Papierni Prądnickich 48B'), 'no_plan'); // the Gotyk plan does not list this street yet
   assert.equal(dates('Krakowska 1000, Dojazdów'), 'none');
   assert.deepEqual(dates('Bankowa 3, Dojazdów'), ['2026-12-30']); // not in OSM, the only Bankowa 3 is in Zielonki
@@ -119,7 +119,7 @@ test('region: Małopolska addresses of the Kielce diocese get dates from parish 
 });
 
 test('region: an address shared by several parishes without a plan lists them all', () => {
-  const r = regionCheck('Architektów 3, Bielsko-Biała');
+  const r = regionCheck('Architektów 10, Bielsko-Biała');
   assert.equal(r.kind, 'several_parishes');
   assert.deepEqual(r.parishes.map((p) => p.name).sort(), [
     'Parafia Matki Bożej Fatimskiej (Bielsko-Biała)', 'Parafia Nawiedzenia Najświętszej Maryi Panny (Bielsko-Biała)']);

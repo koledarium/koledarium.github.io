@@ -1,11 +1,11 @@
 {
  "id": "bz-swietego-antoniego-kalna",
  "parish": "Parafia Świętego Antoniego – Kalna",
- "source": "https://antoni-kalna.pl/aktualnosci/ogloszenia-duszpasterskie-1.html",
- "retrieved": "2026-12-26",
+ "source": "https://antoni-kalna.pl/aktualnosci/koleda-2027.html",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-04"
+  "to": "2027-01-21"
  },
  "streets": [
   {
@@ -62,11 +62,79 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poza Dział",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łodygowska",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Kalna",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
-  "Ogłoszenia podają tylko pierwsze dni kolędy (28.12-4.01); dalsze terminy niepodane",
-  "Wspólna - od Widokowej; Mroźna - od p. Prochownik (Lipowskie); Kasztanowa i Łączna - od p. Nosalik do Cierniak; Graniczna - od p. Kielak do Zarębski oraz p. Marcisz, Mika, Kowalczyk i nowe domy",
-  "Data 4.01 podana na stronie z rokiem 2026 - przyjęto 2027 (poniedziałek)"
+  "Strona podaje terminy do 21.01; część ulic opisana nazwiskami (od ... do ...) - wpisano całe ulice na każdy dzień.",
+  "Wspólna - od Widokowej; Mroźna - od p. Prochownik (Lipowskie); Kasztanowa i Łączna - od p. Nosalik do Cierniak",
+  "Poza Dział (12 i 14.01) - brak takiej nazwy w danych adresowych; 15.01 \"od p. Sewera (Łodygowskie) do Górny, p. Dobija i Kubica\" - przyjęto ul. Łodygowską."
  ]
 }

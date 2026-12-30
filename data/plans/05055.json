@@ -1,0 +1,35 @@
+{
+ "id": "05055",
+ "parish": "Parafia pw. św. Maksymiliana Kolbe (Werynia)",
+ "source": "https://www.parafiawerynia.webd.pl/ogloszenia/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Werynia",
+   "locality": "",
+   "city": "Werynia",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (Pola Weryńskie, Rejowiec, domy koło technikum, Kolonia, blok) wg nazwisk rodzin – wpisano całą wieś na dni 28–30.12.",
+  "Opublikowano tylko 28–30.12; dalsze dni nie zostały jeszcze podane."
+ ]
+}

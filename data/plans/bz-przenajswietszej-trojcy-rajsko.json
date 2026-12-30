@@ -2,7 +2,7 @@
  "id": "bz-przenajswietszej-trojcy-rajsko",
  "parish": "Parafia Przenajświętszej Trójcy (Rajsko)",
  "source": "https://rajsko-parafia.pl/wizyta-duszpasterska-202627",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-14"
@@ -753,13 +753,24 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Wioska Dziecięca",
+   "locality": "",
+   "city": "Rajsko (gm. Oświęcim)",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Pszczyńska: numery przypisane do dat na podstawie opisów (3-29, 31-35, 6-12, 22, od 44, 39); 14.01 'domy na Pszczyńskiej' – przyjęto pozostałe numery 36-43.",
   "Słowiańska: podział 1-10 (31.12), 11-22 (08.01), od 23 (07.01) przyjęty z opisu.",
   "Wypoczynkowa i Oświęcimska (Skidziń): granice numerów szacunkowe (od p. Waligóra = nr 38; od p. Jędrysek, nr parzyste).",
-  "Wioska Dziecięca (10.01, godz. 14.00) – bez adresu w danych, pominięto; Olszynik zaliczono do Skidzia.",
-  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty.",
+  "Wioska Dziecięca (10.01) – brak w danych OSM, przyjęto jako ulicę w Rajsku; Olszynik zaliczono do Skidzia."
  ]
 }

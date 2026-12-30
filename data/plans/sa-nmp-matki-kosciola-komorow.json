@@ -1,0 +1,41 @@
+{
+ "id": "sa-nmp-matki-kosciola-komorow",
+ "parish": "Parafia pw. NMP Matki Kościoła (Komorów)",
+ "source": "https://www.parafiakomorow.pl/component/k2/item/36-ogloszenia-duszpasterskie124",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-30",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Zagórze",
+   "locality": "",
+   "city": "Komorów (gm. Majdan Królewski)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamionka",
+   "locality": "",
+   "city": "Komorów (gm. Majdan Królewski)",
+   "aliases": [
+    "Kamionka od Huty Komorowskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Zagórze i Kamionka to części Komorowa - w danych brak osobnych wierszy, numerów domów nie podano (Zagórze 'całość od p. Żyła', Kamionka 'od Huty Komorowskiej').",
+  "Kolęda ogłaszana co tydzień; kolejne dni w następnych ogłoszeniach."
+ ]
+}

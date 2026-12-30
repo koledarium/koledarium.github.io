@@ -1,0 +1,50 @@
+{
+ "id": "10099",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Niziny)",
+ "source": "https://niziny.przemyska.pl/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Orły",
+   "locality": "",
+   "city": "Orły",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niziny",
+   "locality": "",
+   "city": "Niziny",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenia opisują trasę wizyty orientacyjnie (od strony Orłów, do p. Łakomskiej, do p. Kuźniara, do torów, strona kościoła do p. Sobek) - Niziny wpisano w całości na każdy z dni 28-30.12 i 2.01; Orły - 28.12.",
+  "Dalszy porządek kolędy ma być podany później."
+ ]
+}

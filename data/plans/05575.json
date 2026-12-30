@@ -1,0 +1,63 @@
+{
+ "id": "05575",
+ "parish": "Parafia pw. Narodzenia NMP (Bezmiechowa Górna)",
+ "source": "https://bezmiechowa.przemyska.pl/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Bezmiechowa Górna",
+   "locality": "",
+   "city": "Bezmiechowa Górna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bezmiechowa Dolna",
+   "locality": "",
+   "city": "Bezmiechowa Dolna",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 198
+    }
+   ]
+  },
+  {
+   "name": "Manasterzec",
+   "locality": "",
+   "city": "Manasterzec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisano nazwiskami mieszkańców (od p. ... do p. ...); wsie odwiedzane w kilku dniach wpisano jako całe w każdym z nich.",
+  "Bezmiechowa Dolna 2.01: do nr 198, początek zakresu nieznany.",
+  "Daty ustalono z dni tygodnia podanych w ogłoszeniach z 27.12.2026 (wtorek 29.12, środa 30.12, sobota 2.01)."
+ ]
+}

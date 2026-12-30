@@ -1,0 +1,76 @@
+{
+ "id": "rz-niepokalanego-poczecia-nmp-i-bozego-cial-strzyzow",
+ "parish": "Parafia pw. Niepokalanego Poczęcia NMP i Bożego Ciała (Strzyżów)",
+ "source": "http://www.strzyzowfara.parafia.info.pl/?p=main&what=61",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Bieszczadzka",
+   "locality": "",
+   "city": "Strzyżów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Brzeżanka",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sadowa",
+   "locality": "",
+   "city": "Strzyżów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pustki",
+   "locality": "",
+   "city": "Godowa",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Godowa Pustki"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Bieszczadzka: każdego dnia połowa ulicy (4.01 od strony Brzeżanki, 5.01 od strony Żarnowej) - wpisano całą ulicę w obu dniach.",
+  "Brzeżanka podzielona na części wg krzyży i domów - wpisano całą wieś w trzech dniach.",
+  "Godowa Pustki: plan podaje je łącznie z Brzeżanką 8.01 bez numerów."
+ ]
+}

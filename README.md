@@ -4,7 +4,7 @@ Prosta strona: wpisujesz adres (z podpowiedziami z listy) i widzisz, kiedy
 dotrze do Ciebie wizyta duszpasterska (kolęda). Strona obejmuje adresy
 Archidiecezji Krakowskiej, diecezji tarnowskiej i bielsko-żywieckiej
 oraz pozostałych parafii województw małopolskiego i podkarpackiego
-(1986 parafii). Plany kolędy są przepisane dla 719 parafii; dla pozostałych
+(1986 parafii). Plany kolędy są przepisane dla 783 parafii; dla pozostałych
 strona mówi, czy parafia ma stronę WWW i czy opublikowała plan na sezon
 2026/2027. Gdy adres może należeć do kilku parafii, a żadna nie ma go
 w planie, strona wymienia te parafie z odnośnikami do ich stron.

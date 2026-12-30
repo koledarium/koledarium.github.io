@@ -1,0 +1,38 @@
+{
+ "id": "09940",
+ "parish": "Parafia Świętego Stanisława Biskupa Męczennika w Koninie",
+ "source": "https://www.parafiakonina.pl/ogloszenia-i-intencje-27-12-2026/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Konina",
+   "locality": "",
+   "city": "Konina",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan tygodniowy wg osiedli: 28.12 os. Działek Pazyrówka, 29.12 Leśniczówka–Halamy–Natanki–Zagrody, 30.12 Napory–Bekacze, 02.01 Frączki cz. 1 i 2 – bez numerów domów; wieś wpisano jako całość na każdy z dni. Dalsze terminy nie zostały jeszcze podane."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "226",
+ "parish": "Parafia pw. Świętych Kosmy i Damiana Męczenników (Milik)",
+ "source": "https://parafiamilik.blogspot.com",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Andrzejówka",
+   "locality": "",
+   "city": "Andrzejówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje na razie tylko Andrzejówkę; części wsi opisane nazwiskami rodzin i miejscami (Ługi, Ośrodek), więc przypisano całą wieś na każdy dzień.",
+  "Plan na 30.12 błędnie opisany w ogłoszeniu datą 30.01.2026 - przyjęto 30.12.2026.",
+  "Milik: brak planu kolędy w ogłoszeniach."
+ ]
+}

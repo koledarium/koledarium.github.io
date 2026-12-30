@@ -2,10 +2,10 @@
  "id": "05666",
  "parish": "Parafia pw. św. Piotra i Pawła (Medyka)",
  "source": "https://medyka.przemyska.pl/ogloszenia/",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-15"
+  "to": "2027-01-13"
  },
  "streets": [
   {
@@ -62,67 +62,67 @@
      "to": 75
     },
     {
-     "date": "2027-01-09",
+     "date": "2027-01-08",
      "from": 121,
      "to": 141
     },
     {
-     "date": "2027-01-09",
+     "date": "2027-01-08",
      "from": 101,
      "to": 120
     },
     {
-     "date": "2027-01-11",
-     "from": 183,
-     "to": 213
-    },
-    {
-     "date": "2027-01-11",
-     "from": 142,
-     "to": 161
-    },
-    {
-     "date": "2027-01-12",
-     "from": 245,
-     "to": 275
-    },
-    {
-     "date": "2027-01-12",
+     "date": "2027-01-09",
      "from": 162,
      "to": 181
     },
     {
-     "date": "2027-01-13",
-     "from": 276,
-     "to": 296
+     "date": "2027-01-09",
+     "from": 183,
+     "to": 213
     },
     {
-     "date": "2027-01-13",
+     "date": "2027-01-09",
+     "from": 142,
+     "to": 161
+    },
+    {
+     "date": "2027-01-09",
      "from": 214,
      "to": 244
     },
     {
-     "date": "2027-01-14",
+     "date": "2027-01-11",
+     "from": 245,
+     "to": 275
+    },
+    {
+     "date": "2027-01-11",
+     "from": 276,
+     "to": 296
+    },
+    {
+     "date": "2027-01-12",
      "from": 321,
      "to": 346
     },
     {
-     "date": "2027-01-14",
+     "date": "2027-01-12",
      "from": 297,
      "to": 320
     },
     {
-     "date": "2027-01-15",
+     "date": "2027-01-13",
      "from": 347,
      "to": 372
     },
     {
-     "date": "2027-01-15",
+     "date": "2027-01-13",
      "from": 373,
      "to": 399
     },
     {
-     "date": "2027-01-15",
+     "date": "2027-01-13",
      "numbers": [
       "399a"
      ]
@@ -131,7 +131,7 @@
   }
  ],
  "uncertain": [
-  "Podano też kolędę w Chałupkach (28-29.12) i Kukurówce (30.12 i 2.01) oraz 4.01 (domy za stadionem, domy od Biblioteki) bez zakresów numerów – nie ujęto.",
+  "Plan podaje też Chałupki (28-29.12), Kukurówkę (30.12 i 2.01) oraz 4.01 (domy za stadionem, domy od Biblioteki) bez zakresów numerów – nie ujęto.",
   "Numery 485, 486, 491-496 podane jako „Osiedle”."
  ]
 }

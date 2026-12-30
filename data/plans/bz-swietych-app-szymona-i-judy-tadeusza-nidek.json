@@ -1,0 +1,42 @@
+{
+ "id": "bz-swietych-app-szymona-i-judy-tadeusza-nidek",
+ "parish": "Parafia Świętych App. Szymona i Judy Tadeusza (Nidek)",
+ "source": "https://parafianidek.pl/koleda/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2027-01-04",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Biała Droga",
+   "locality": "",
+   "city": "Nidek",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berno",
+   "locality": "",
+   "city": "Nidek",
+   "aliases": [
+    "Berno duże"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Kolęda 28.12-02.01 odwołana (skreślone: Kwiczale, Podlas, Nidek Dolny, Nidek Górny - prawa strona, Berno małe).",
+  "Bez ulic w danych: Bloki (5.01, od 15:00) i Aleja (9.01); 11-13.01 bez przypisania dat do miejscowości (Nidek Dolny - górka, Nidek Górny - lewa strona, Buk).",
+  "Berno duże (8.01) przypisano do całej ul. Berno."
+ ]
+}

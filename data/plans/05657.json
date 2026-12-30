@@ -1,0 +1,38 @@
+{
+ "id": "05657",
+ "parish": "Parafia pw. św. Józefa (Przemyśl)",
+ "source": "https://przemysl.sdb.org.pl/ogloszenia-parafialne/wpis-521",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Salezjańska",
+   "locality": "",
+   "city": "Przemyśl",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plac Konstytucji (bloki Warneńczyka) w kolędzie 2.01.2027 - brak w danych adresowych, nie ujęto.",
+  "Ogłoszono tylko jeden dzień kolędy; dalsze terminy nie są jeszcze podane."
+ ]
+}

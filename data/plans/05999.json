@@ -1,0 +1,61 @@
+{
+ "id": "05999",
+ "parish": "Parafia pw. Świętego Stanisława Biskupa i Męczennika (Brzeźnica)",
+ "source": "https://www.parafiabrzeznica.pl/koleda/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Brzeźnica",
+   "locality": "",
+   "city": "Brzeźnica (gm. Bochnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazy",
+   "locality": "",
+   "city": "Łazy (gm. Rzezawa)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje kolejność rodzin (np. 'od Damiana Zielińskiego do Andrzeja Lesiewicza'), bez numerów domów; Brzeźnica i Łazy wpisane jako całe wsie na każdy dzień"
+ ]
+}

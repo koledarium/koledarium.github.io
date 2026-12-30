@@ -1,0 +1,132 @@
+{
+ "id": "01257",
+ "parish": "Parafia Świętej Katarzyny Aleksandryjskiej w Nowej Białej",
+ "source": "https://nowabiala24.pl/2026/12/harmonogram-wizyt-duszpasterskich-2026/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-09"
+ },
+ "streets": [
+  {
+   "name": "Główna",
+   "locality": "",
+   "city": "Nowa Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Nowa Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Nowa Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Nowa Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Nowa Biała",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Obłazowa",
+   "locality": "",
+   "city": "Nowa Biała",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stolarska",
+   "locality": "",
+   "city": "Nowa Biała",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętej Katarzyny",
+   "locality": "",
+   "city": "Nowa Biała",
+   "aliases": [
+    "św. Katarzyny"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Nowa Biała",
+   "aliases": [
+    "św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Harmonogram opisuje odcinki ulic nazwiskami rodzin (od ... do ...), bez numerów domów; ulice wpisano w całości w dniach kolędy."
+ ]
+}

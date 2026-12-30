@@ -2,10 +2,10 @@
  "id": "01391",
  "parish": "Parafia Świętego Jana Apostoła i Ewangelisty w Zakopanem",
  "source": "https://parafiaharenda.pl/ogloszenia",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-02"
+  "to": "2027-01-18"
  },
  "streets": [
   {
@@ -52,12 +52,77 @@
     {
      "date": "2027-01-02",
      "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bachledy",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Harenda",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ustup",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spyrkówka",
+   "locality": "",
+   "city": "Zakopane",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Króle: plan podaje tylko 'od Piłata' (początek wizyty), reszta przysiółka wpisana z tą samą datą.",
+  "Króle, Bachledy, Harenda: plan podaje tylko punkt początkowy (np. 'od Piłata', 'od Baca', 'od Klusia'), więc cały przysiółek wpisano w każdym z dni.",
+  "Harenda Dolna (11.01) wpisana jako Harenda.",
   "Wizyty w Rafaczówkach wpisano przy jedynej pozycji tej wsi w danych."
  ]
 }

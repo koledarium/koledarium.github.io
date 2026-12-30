@@ -1,0 +1,46 @@
+{
+ "id": "05006",
+ "parish": "Parafia pw. Matki Bożej Królowej Polski (Widełka)",
+ "source": "https://www.parafia.widelka.pl/ogloszenia.html",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Kłapówka",
+   "locality": "",
+   "city": "Kłapówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widełka",
+   "locality": "",
+   "city": "Widełka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan tygodniowy opisuje Widełkę częściami (Mała Widełka, Podgórze, w stronę szosy) wg nazwisk i miejsc - wpisano całą wieś na każdy z dni 28-30.12.",
+  "28.12: 'osiedle pod Kłapówką' - nie przypisano do konkretnych adresów. Kolejne tygodnie planu nie są jeszcze opublikowane."
+ ]
+}

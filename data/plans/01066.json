@@ -1,0 +1,388 @@
+{
+ "id": "01066",
+ "parish": "Parafia św. Bartłomieja Apostoła",
+ "source": "https://mogila.cystersi.pl/index.php?option=com_content&view=article&id=1689:wizyta-duszpasterska-20262027&catid=52:ogoszenia-parafialne&Itemid=153",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-31"
+ },
+ "streets": [
+  {
+   "name": "Tadeusza Ptaszyckiego",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "aliases": [
+    "Ptaszyckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Odmętowa",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ziarkowa",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jutrzyńska",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbyszka z Bogdańca",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michała Hutnika",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niepokalanej Panny Marii",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Longinusa Podbipięty",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "aliases": [
+    "Podbipięty"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grąby",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Opata Salwińskiego",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Michała Wołodyjowskiego",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "aliases": [
+    "Wołodyjowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagienki",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kmicica",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojenna",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeremiego Wiśniowieckiego",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "aliases": [
+    "Wiśniowieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marka Kublińskiego",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "aliases": [
+    "Kublińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagłoby",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bardosa",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kępska",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powiatowa",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kopaniec",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jeżynowa",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Niwach",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Giedroycia",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żaglowa",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakarnie",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podbagnie",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Samostrzelnika",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Syrachowska",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stare Wiślisko",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-31",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje na razie tylko Mogiłę i Lesisko (o. Krzysztof Jankosz); terminy dla ul. Klasztornej, os. Młodości, os. Wandy, os. Centrum E, os. Ogrodowych, os. Na Skarpie i os. Willowych podano wg bloków lub nie opublikowano, więc ich nie wpisano.",
+  "Ulice na Mogile występujące w kilku terminach wpisano w całości w każdym z nich."
+ ]
+}

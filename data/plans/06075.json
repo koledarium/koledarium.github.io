@@ -2,38 +2,32 @@
  "id": "06075",
  "parish": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej",
  "source": "https://parafiajasien.pl/planowany-porzadek-wizyty-duszpasterskiej-2026-2027/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-30"
+  "to": "2027-02-01"
  },
  "streets": [
   {
    "name": "Marii Konopnickiej",
    "locality": "",
    "city": "Jasień",
+   "aliases": [
+    "M. Konopnickiej"
+   ],
    "visits": [
     {
      "date": "2026-12-28",
-     "from": 108,
-     "to": 999,
-     "parity": "even"
+     "whole": true
     },
     {
      "date": "2026-12-29",
-     "from": 28,
-     "to": 106,
-     "parity": "even"
+     "whole": true
     },
     {
      "date": "2027-01-29",
-     "from": 25,
-     "to": 999,
-     "parity": "odd"
+     "whole": true
     }
-   ],
-   "aliases": [
-    "M. Konopnickiej"
    ]
   },
   {
@@ -43,13 +37,11 @@
    "visits": [
     {
      "date": "2026-12-30",
-     "from": 22,
-     "to": 999
+     "whole": true
     },
     {
      "date": "2027-01-13",
-     "from": 1,
-     "to": 21
+     "whole": true
     }
    ]
   },
@@ -60,21 +52,15 @@
    "visits": [
     {
      "date": "2026-12-30",
-     "from": 2,
-     "to": 14,
-     "parity": "even"
+     "whole": true
     },
     {
      "date": "2027-01-16",
-     "from": 1,
-     "to": 77,
-     "parity": "odd"
+     "whole": true
     },
     {
-     "date": "2027-01-20",
-     "from": 79,
-     "to": 97,
-     "parity": "odd"
+     "date": "2027-02-01",
+     "whole": true
     }
    ]
   },
@@ -108,28 +94,22 @@
    "name": "Księdza Piotra Mazurkiewicza",
    "locality": "",
    "city": "Jasień",
+   "aliases": [
+    "ks. Mazurkiewicza"
+   ],
    "visits": [
     {
      "date": "2027-01-07",
-     "from": 11,
-     "to": 51,
-     "parity": "odd"
+     "whole": true
     },
     {
      "date": "2027-01-08",
-     "from": 89,
-     "to": 157,
-     "parity": "odd"
+     "whole": true
     },
     {
      "date": "2027-01-27",
-     "from": 2,
-     "to": 30,
-     "parity": "even"
+     "whole": true
     }
-   ],
-   "aliases": [
-    "ks. Mazurkiewicza"
    ]
   },
   {
@@ -139,15 +119,11 @@
    "visits": [
     {
      "date": "2027-01-09",
-     "from": 20,
-     "to": 110,
-     "parity": "even"
+     "whole": true
     },
     {
      "date": "2027-01-25",
-     "from": 112,
-     "to": 150,
-     "parity": "even"
+     "whole": true
     }
    ]
   },
@@ -194,18 +170,15 @@
    "visits": [
     {
      "date": "2027-01-14",
-     "from": 64,
-     "to": 82
+     "whole": true
     },
     {
      "date": "2027-01-15",
-     "from": 65,
-     "to": 91
+     "whole": true
     },
     {
      "date": "2027-01-18",
-     "from": 35,
-     "to": 46
+     "whole": true
     }
    ]
   },
@@ -216,13 +189,11 @@
    "visits": [
     {
      "date": "2027-01-22",
-     "from": 79,
-     "to": 111
+     "whole": true
     },
     {
      "date": "2027-01-23",
-     "from": 1,
-     "to": 78
+     "whole": true
     }
    ]
   },
@@ -233,13 +204,11 @@
    "visits": [
     {
      "date": "2027-01-29",
-     "from": 1,
-     "to": 21
+     "whole": true
     },
     {
      "date": "2027-01-30",
-     "from": 10,
-     "to": 44
+     "whole": true
     }
    ]
   }
@@ -250,6 +219,8 @@
   "Pomianowa 30.12: Górna od nr 25, kilka domów na Floriańskiej (numery nieznane), Sądecka parzyste do nr 14a.",
   "Wiedeńska 23.01 (od rodziny Nawrocki do rodziny Rydz) - przyjęto numery do 78.",
   "Warszawska: 29.01 do nr 21, 30.01 od nr 10 do 44.",
-  "Nowy Świat 2.01 nie dotyczy nowych bloków."
+  "Nowy Świat 2.01 nie dotyczy nowych bloków.",
+  "Sądecka 79–97 (nieparzyste): termin 1.02 (wcześniej podawano 20.01); Floriańska 30.12 – kilka domów, bez numerów, nie ujęto.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
  ]
 }

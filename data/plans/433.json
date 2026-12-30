@@ -1,0 +1,54 @@
+{
+ "id": "433",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Wola Rzędzińska)",
+ "source": "https://mbnp-wolarzedzinska.pl/ogloszenia-parafialne-27-grudnia-2026-roku/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Wola Rzędzińska",
+   "locality": "",
+   "city": "Wola Rzędzińska",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 1,
+     "to": 7
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "12a",
+      "12b",
+      "12c"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 8,
+     "to": 23
+    },
+    {
+     "date": "2027-01-02",
+     "from": 24,
+     "to": 33
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "47i",
+      "47k",
+      "47m"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko pierwszy tydzień kolędy (29.12, 30.12, 2.01); dalsze terminy pojawią się w kolejnych ogłoszeniach.",
+  "Zakresy numerów domów podane z literami (np. 1-7c, 8-23a, 24-33a, 47 ikm) - przyjęto zakresy liczbowe obejmujące warianty literowe."
+ ]
+}

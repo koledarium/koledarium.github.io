@@ -1,11 +1,11 @@
 {
  "id": "bz-milosierdzia-bozego-zywiec-moszczanica",
- "parish": "Parafia Miłosierdzia Bożego w Żywcu-Moszczanicy",
+ "parish": "Parafia Miłosierdzia Bożego (Żywiec)",
  "source": "https://28021957jozef.wixsite.com/parafia-moszczanica/ogloszenia",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-07"
+  "to": "2027-01-10"
  },
  "streets": [
   {
@@ -13,7 +13,7 @@
    "locality": "",
    "city": "Żywiec",
    "aliases": [
-    "Bohaterów Września"
+    "Boh. Września"
    ],
    "visits": [
     {
@@ -24,7 +24,7 @@
       "20",
       "16",
       "45",
-      "43a",
+      "43",
       "12",
       "10",
       "8",
@@ -52,6 +52,20 @@
      ]
     },
     {
+     "date": "2026-12-29",
+     "numbers": [
+      "64",
+      "56",
+      "53"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
      "date": "2027-01-02",
      "numbers": [
       "83",
@@ -64,13 +78,26 @@
      ]
     },
     {
+     "date": "2027-01-04",
+     "numbers": [
+      "17",
+      "19"
+     ]
+    },
+    {
      "date": "2027-01-05",
      "numbers": [
       "63",
       "70",
       "78",
       "74",
-      "72"
+      "72",
+      "75",
+      "73",
+      "69",
+      "67",
+      "80",
+      "65"
      ]
     },
     {
@@ -152,14 +179,33 @@
       "11",
       "7",
       "8",
-      "14",
-      "28"
+      "28",
+      "14"
      ]
     },
     {
      "date": "2027-01-04",
      "numbers": [
-      "25"
+      "25",
+      "Orląt Lwowskich 18",
+      "23",
+      "16",
+      "18",
+      "19a",
+      "19b",
+      "19c",
+      "11c",
+      "11",
+      "11a",
+      "9",
+      "10",
+      "8",
+      "5",
+      "8a",
+      "3",
+      "4",
+      "1",
+      "2"
      ]
     }
    ]
@@ -212,6 +258,52 @@
      ]
     },
     {
+     "date": "2026-12-30",
+     "numbers": [
+      "105",
+      "101",
+      "99",
+      "97",
+      "90",
+      "88",
+      "84",
+      "95",
+      "93a",
+      "89",
+      "83",
+      "81",
+      "82",
+      "79",
+      "77",
+      "73",
+      "67",
+      "61",
+      "57",
+      "53",
+      "51",
+      "51a",
+      "47",
+      "34",
+      "45"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "22",
+      "25",
+      "24",
+      "41",
+      "9",
+      "7",
+      "5",
+      "1",
+      "11",
+      "12",
+      "52"
+     ]
+    },
+    {
      "date": "2027-01-04",
      "numbers": [
       "46"
@@ -220,9 +312,12 @@
    ]
   },
   {
-   "name": "Kleberga",
+   "name": "Franciszka Kleeberga",
    "locality": "",
    "city": "Żywiec",
+   "aliases": [
+    "Kleeberga"
+   ],
    "visits": [
     {
      "date": "2026-12-29",
@@ -230,7 +325,6 @@
       "1",
       "2",
       "4",
-      "5",
       "6",
       "8",
       "14",
@@ -266,6 +360,128 @@
    ]
   },
   {
+   "name": "Stefana Czarnieckiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Czarnieckiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Kasprowicza",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Kasprowicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "9",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Karola Chodkiewicza",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Chodkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3",
+      "7",
+      "9",
+      "4",
+      "2",
+      "6",
+      "20",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ernesta Malinowskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Malinowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "3",
+      "1",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krzysztofa Kamila Baczyńskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Baczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "48",
+      "43",
+      "38",
+      "34",
+      "32",
+      "30",
+      "29",
+      "27",
+      "24",
+      "23",
+      "18",
+      "16",
+      "15",
+      "12",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Marii Dąbrowskiej",
    "locality": "",
    "city": "Żywiec",
@@ -295,6 +511,91 @@
    ]
   },
   {
+   "name": "Stanisława Maczka",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Maczka"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Bora-Komorowskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Bora Komorowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "2",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Feliksa Kazimierza Potockiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Potockiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "1",
+      "5",
+      "9",
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nad Dworem",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Nad dworem"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "numbers": [
+      "3",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Szkolne",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "osiedle szkolne"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
    "name": "Kazimierza Wielkiego",
    "locality": "",
    "city": "Żywiec",
@@ -320,32 +621,186 @@
    ]
   },
   {
-   "name": "Orląt Lwowskich",
+   "name": "Jana Sowińskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Sowińskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "4",
+      "6",
+      "16",
+      "12",
+      "10",
+      "1",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Strzelców Karpackich",
    "locality": "",
    "city": "Żywiec",
    "visits": [
     {
-     "date": "2027-01-04",
+     "date": "2027-01-02",
      "numbers": [
-      "18",
-      "23",
-      "16",
-      "17",
-      "19A",
-      "19B",
-      "19C",
-      "11C",
-      "11",
-      "11a",
-      "9",
-      "10",
+      "4",
+      "14",
+      "15",
+      "13",
+      "21",
+      "33",
       "8",
+      "19",
+      "17a",
+      "17b",
+      "2",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Andersa",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Andersa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "12",
+      "2",
+      "4",
+      "6",
       "5",
-      "8a",
-      "3",
+      "7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Sosabowskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Sosabowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "8",
+      "10",
       "4",
       "1",
+      "14",
+      "3",
+      "5",
+      "7",
+      "15",
+      "22",
+      "19",
+      "37",
+      "23",
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cypriana Kamila Norwida",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Norwida"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "7a",
+      "7b",
+      "9",
+      "17",
+      "21",
+      "23",
+      "15",
+      "13",
+      "14",
+      "27",
+      "25",
+      "35",
+      "31",
+      "29",
+      "37",
+      "39"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aleksandra Fredry",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Fredry"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "7",
+      "9",
+      "8",
+      "6",
       "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leopolda Staffa",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Staffa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "12",
+      "4",
+      "3",
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adama Asnyka",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Asnyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "7",
+      "3"
      ]
     }
    ]
@@ -405,7 +860,23 @@
     {
      "date": "2027-01-05",
      "numbers": [
-      "13"
+      "13",
+      "18",
+      "16",
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "10",
+      "11",
+      "12",
+      "14"
      ]
     }
    ]
@@ -429,8 +900,69 @@
       "30",
       "31",
       "34",
-      "39",
-      "47"
+      "47",
+      "39"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jana Zamoyskiego",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Zamoyskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "1",
+      "2",
+      "8",
+      "6",
+      "5",
+      "10",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Piastowska",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "2",
+      "1",
+      "6",
+      "8",
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Łokietka",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Łokietka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "8a",
+      "8",
+      "18",
+      "10",
+      "1",
+      "4",
+      "2"
      ]
     }
    ]
@@ -469,7 +1001,72 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Lucjana Rydla",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Rydla"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "7",
+      "5",
+      "6",
+      "6a",
+      "4",
+      "3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Królowej Jadwigi",
+   "locality": "",
+   "city": "Żywiec",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "18",
+      "14",
+      "5",
+      "5a",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Warneńczyka",
+   "locality": "",
+   "city": "Żywiec",
+   "aliases": [
+    "Warneńczyka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "numbers": [
+      "30",
+      "15",
+      "12",
+      "10",
+      "8",
+      "6b",
+      "6a",
+      "4"
+     ]
+    }
+   ]
   }
  ],
- "uncertain": "Plan podaje numery domów w kolejności odwiedzin; numery mieszkań (np. 8/2, 19a/1) zapisano jako numery domów. Ul. Strażacka 2.01 bez numerów (zakończenie przy nr 7) – przyjęto całą ulicę. 29.12 „Zakończenie u p. Jędrzejak – Sanecki 14” – nie wiadomo, której ulicy dotyczy numer 14, pominięto. 7.01 „Zakończenie u p. Waligóra 22” przypisano do ul. Moszczanickiej. Ul. Kleberga (29.12 i 4.01) nie występuje w danych adresowych. Opublikowano plan do 7.01.2027; dalsze terminy mogą zostać ogłoszone później. Wizyty od godz. 9.00."
+ "uncertain": [
+  "Plan podaje numery domów w kolejności odwiedzin; numery mieszkań (np. 8/2, 19a/1, 47/13) zapisano jako numery domów.",
+  "Ul. Strażacka (2.01) i Osiedle Szkolne (31.12) podane bez numerów – przyjęto całe ulice.",
+  "Wizyty od godz. 9.00 (10.01 od 13.00); w niektóre dni równolegle chodzą dwaj księża."
+ ]
 }

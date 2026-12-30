@@ -1,0 +1,50 @@
+{
+ "id": "330",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Stróża)",
+ "source": "https://stroza.diecezjatarnow.pl/aktualnosci/koleda-2026-2027/68",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Stróża",
+   "locality": "",
+   "city": "Stróża (gm. Dobra)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje przysiółki i nazwiska, bez numerów - cała wieś w każdym dniu."
+ ]
+}

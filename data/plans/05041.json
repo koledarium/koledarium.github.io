@@ -1,0 +1,28 @@
+{
+ "id": "05041",
+ "parish": "Parafia pw. św. Anny (Święcany)",
+ "source": "http://www.swiecany.parafia.info.pl/ogoszenia/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Szerzyny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje głównie Czermiankę i Granice (brak w danych miejscowości) – pominięto.",
+  "Szerzyny 30.12: od nr 351 i przy drodze w kierunku Święcan do nr 29 – wpisano całą wieś.",
+  "2.01: odcinki bez nazwy miejscowości (nr 127–33 i 532–44) – pominięto."
+ ]
+}

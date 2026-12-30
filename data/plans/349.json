@@ -1,0 +1,40 @@
+{
+ "id": "349",
+ "parish": "Parafia pw. Świętego Andrzeja Apostoła (Polna)",
+ "source": "https://polna.diecezja.tarnow.pl",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Polna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki wg nazwisk – Polna Dolna/Górna (29.12, 2.01, 5.01, 16.01) wpisano jako całą wieś Polna.",
+  "Wyskitna, Wygony, Spisak, Szerokie i Zadziele (30.12, 1.01, 3–4.01, 6–7.01, 9–12.01, 14.01, 17–23.01) – brak w danych, pominięto.",
+  "W ogłoszeniu przy 7, 9 i 11 stycznia błędnie podano rok 2026 (chodzi o 2027)."
+ ]
+}

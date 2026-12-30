@@ -2,7 +2,7 @@
  "id": "bz-wniebowziecia-nmp-wisla",
  "parish": "Parafia Wniebowzięcia Najświętszej Maryi Panny (Wisła)",
  "source": "https://parafiawisla.pl/parafia/wiadomosci/odwiedziny-duszpasterskie",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-05",
   "to": "2027-01-16"
@@ -447,6 +447,11 @@
    "city": "Wisła",
    "visits": [
     {
+     "date": "2026-12-06",
+     "from": 6,
+     "to": 16
+    },
+    {
      "date": "2027-01-04",
      "from": 17,
      "to": 20
@@ -742,9 +747,9 @@
   }
  ],
  "uncertain": [
-  "1 Maja od nr 5 do stacji benzynowej (08.01): zakres numerów 5–44 przybliżony.",
   "Bukowa (28.12) i Świerkowa (29.12) wpisano jako całe; numery 1a (Bukowa, 05.01) i 19 (Świerkowa, 09.01) mają osobne terminy.",
   "13.01 – kolęda dodatkowa dla rodzin, które nie mogły przyjąć kapłana (bez ulic).",
-  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty.",
+  "1 Maja 08.01: „od nr 5 do stacji benzynowej” – zakres 5–44 przybliżony."
  ]
 }

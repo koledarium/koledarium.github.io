@@ -1,0 +1,107 @@
+{
+ "id": "rz-sw-jozefa-rzemieslnika-przedborz",
+ "parish": "Parafia pw. św. Józefa Rzemieślnika (Przedbórz)",
+ "source": "https://parafiaprzedborz.pl/2026/12/28/jaki-jest-sens-wizyty-duszpasterskiej-plan-koledy/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-18"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Leszcze",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Zagacie",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Huta Przedborska",
+   "locality": "",
+   "city": "Huta Przedborska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przedbórz",
+   "locality": "",
+   "city": "Przedbórz",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odcinki wg nazwisk (np. od Mieczysława Mycek do Zbigniewa Saramy) – wpisano całe miejscowości.",
+  "29.12: Ruda i Kąty – brak jednoznacznej miejscowości w danych, pominięto.",
+  "30.12: w ogłoszeniu 'środa 12.br.' – przyjęto 30.12.",
+  "2.01: Zalas-Kmiecie – brak w danych, pominięto.",
+  "Od 4.01 odcinki (Za Górami, Pod las, Malców, Łąki, Osiedle, Brzeziny, Dworskie Pola, Ośrodek Zdrowia itd.) przyjęto jako części Przedborza."
+ ]
+}

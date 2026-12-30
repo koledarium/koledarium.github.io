@@ -2,7 +2,7 @@
  "id": "06096",
  "parish": "Parafia pw. Świętego Józefa Oblubieńca Najświętszej Maryi Panny",
  "source": "https://parafiakaty.diecezjatarnow.pl/aktualnosci/porzadek-wizyty-duszpasterskiej-2026-27/5",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-17"
@@ -15,10 +15,6 @@
    "visits": [
     {
      "date": "2026-12-28",
-     "whole": true
-    },
-    {
-     "date": "2026-12-29",
      "whole": true
     },
     {
@@ -56,14 +52,6 @@
    "locality": "",
    "city": "Połom Mały",
    "visits": [
-    {
-     "date": "2026-12-30",
-     "whole": true
-    },
-    {
-     "date": "2026-12-31",
-     "whole": true
-    },
     {
      "date": "2027-01-04",
      "whole": true
@@ -121,6 +109,7 @@
   "Plan podzielony na rejony wsi bez ulic i numerów - przy każdej miejscowości podano wszystkie terminy jej rejonów",
   "Kąty: Góry, Grabie, Wieś, okolice kościoła, Ptaszkowa, wzdłuż rzeki i Łęki, Zatoki, Pasterniki, Za Jedle, Drużków-Kąty; ostatni termin 9.01 (godz. 15.00) dla rejonu Kąty Drużków Kąty",
   "Połom Mały: 30.12 razem z Łękami i Wytrzyszczką",
-  "Drużków Pusty: 16.01 dotyczy rejonu Drużków - Kąty Za Jedle"
+  "Drużków Pusty: 16.01 dotyczy rejonu Drużków - Kąty Za Jedle",
+  "Ogłoszono odwołanie kolędy w dniach 29-31.12.2026 (Kąty Ptaszkowa 29.12, Połom Mały cz. III a i b 30-31.12) - terminów zastępczych nie podano, wpisy usunięto."
  ]
 }

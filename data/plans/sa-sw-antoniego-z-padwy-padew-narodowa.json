@@ -2,7 +2,7 @@
  "id": "sa-sw-antoniego-z-padwy-padew-narodowa",
  "parish": "Parafia pw. Św. Antoniego z Padwy (Padew Narodowa)",
  "source": "http://www.sanktuariumpadew.pl/index.php/ogloszenia",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-13"
@@ -27,40 +27,30 @@
    "name": "Ludwiki Uzar-Krysiakowej",
    "locality": "",
    "city": "Padew Narodowa",
+   "aliases": [
+    "Łuk"
+   ],
    "visits": [
     {
-     "date": "2027-01-02",
-     "from": 100,
-     "to": 140
+     "date": "2026-12-30",
+     "whole": true
     },
     {
      "date": "2027-01-02",
-     "from": 68,
-     "to": 96
+     "whole": true
     },
     {
      "date": "2027-01-04",
-     "from": 125,
-     "to": 152
-    },
-    {
-     "date": "2027-01-04",
-     "from": 160,
-     "to": 192
+     "whole": true
     },
     {
      "date": "2027-01-05",
-     "from": 63,
-     "to": 117
+     "whole": true
     },
     {
      "date": "2027-01-07",
-     "from": 193,
-     "to": 238
+     "whole": true
     }
-   ],
-   "aliases": [
-    "Łuk"
    ]
   },
   {
@@ -164,6 +154,10 @@
    "city": "Kębłów",
    "visits": [
     {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
      "date": "2027-01-11",
      "whole": true
     },
@@ -180,10 +174,10 @@
  ],
  "uncertain": [
   "Spotkania kolędowe w sanktuarium (godz. 18.00, m.in. 2, 4, 5 i 7 stycznia) nie są wizytami w domach – nie wpisano.",
-  "Wojków 28–29.12 – podano fragmenty wsi, wpisano całą wieś; 31.12 (Tarnówek) pominięto.",
-  "Ludwiki Uzar-Krysiakowej (Łuk): 30.12 plan podaje tylko nazwiska (bez numerów) – nie wpisano; pozostałe dni wg numerów z planu, zakresy mogą się nakładać (strony ulicy).",
   "Kościuszki i Rzeczna 8.01 oraz 9.01 – podział numerów szacunkowy (plan podaje nazwiska).",
   "Kębłów Kolonia 11–13.01 – numery wg nazwisk w planie, zakresy przybliżone.",
-  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty.",
+  "Wojków 28–29.12 – podano fragmenty wsi, wpisano całą wieś. Tarnówek 31.12 – wpisano całą wieś Kębłów.",
+  "Ludwiki Uzar-Krysiakowej (Łuk) 30.12: od Tenczyńskich (prawa strona) do Serwan oraz od Burghardt do Konieczny (w stronę kościoła) – numery 1–62 przyjęte szacunkowo; zakresy w pozostałe dni mogą się nakładać (strony ulicy)."
  ]
 }

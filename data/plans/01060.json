@@ -2,16 +2,19 @@
  "id": "01060",
  "parish": "Parafia Miłosierdzia Bożego",
  "source": "http://www.parafianprokocim.parafia.info.pl/?p=main&what=74",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-04"
+  "to": "2027-01-26"
  },
  "streets": [
   {
    "name": "Konrada Wallenroda",
    "locality": "Prokocim",
    "city": "Kraków",
+   "aliases": [
+    "Wallenroda"
+   ],
    "visits": [
     {
      "date": "2026-12-28",
@@ -43,15 +46,15 @@
       "51C"
      ]
     }
-   ],
-   "aliases": [
-    "Wallenroda"
    ]
   },
   {
    "name": "Księdza Piotra Ściegiennego",
    "locality": "Prokocim",
    "city": "Kraków",
+   "aliases": [
+    "Ściegiennego"
+   ],
    "visits": [
     {
      "date": "2026-12-28",
@@ -79,15 +82,15 @@
       "57"
      ]
     }
-   ],
-   "aliases": [
-    "Ściegiennego"
    ]
   },
   {
    "name": "Erazma Jerzmanowskiego",
    "locality": "Prokocim",
    "city": "Kraków",
+   "aliases": [
+    "Jerzmanowskiego"
+   ],
    "visits": [
     {
      "date": "2026-12-29",
@@ -112,16 +115,78 @@
      "numbers": [
       "8"
      ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "24"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "36"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "28"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "32B",
+      "34A",
+      "37"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "34"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "20"
+     ]
     }
-   ],
-   "aliases": [
-    "Jerzmanowskiego"
    ]
   },
   {
    "name": "Jana Kurczaba",
    "locality": "Prokocim",
    "city": "Kraków",
+   "aliases": [
+    "Kurczaba"
+   ],
    "visits": [
     {
      "date": "2026-12-30",
@@ -152,16 +217,44 @@
       "9",
       "17"
      ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4",
+      "8",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "18",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "13",
+      "31"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "35"
+     ]
     }
-   ],
-   "aliases": [
-    "Kurczaba"
    ]
   },
   {
    "name": "Leonida Teligi",
    "locality": "Prokocim",
    "city": "Kraków",
+   "aliases": [
+    "Teligi"
+   ],
    "visits": [
     {
      "date": "2027-01-02",
@@ -174,15 +267,149 @@
      "numbers": [
       "3"
      ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "17"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "20"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "16"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "6"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "15"
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "26A"
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "numbers": [
+      "26B"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "numbers": [
+      "30"
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "numbers": [
+      "32"
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "numbers": [
+      "3a"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "numbers": [
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "12"
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "numbers": [
+      "14"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "18"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "numbers": [
+      "22"
+     ]
     }
-   ],
+   ]
+  },
+  {
+   "name": "Jana Kozietulskiego",
+   "locality": "Prokocim",
+   "city": "Kraków",
    "aliases": [
-    "Teligi"
+    "Kozietulskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "1",
+      "5"
+     ]
+    }
    ]
   }
  ],
  "uncertain": [
-  "Plan podaje wizyty w poszczególnych budynkach (numer domu/bloku) i klatkach schodowych; klatki (kl.) pominięto, więc dla ul. Ściegiennego 55 i 57 podano całe numery (55 – 2.01 kl. I–III i 4.01 kl. IV; 57 – 4.01 kl. I).",
-  "Ul. Ściegiennego 89 i 93 (28.12) oraz 70 (30.12) – tylko wskazane klatki. Pozostałe budynki parafii nie są w tym tygodniu wymienione."
+  "Plan podaje wizyty w poszczególnych budynkach (numer domu/bloku); klatki schodowe (kl.) pominięto, więc dla ul. Ściegiennego 55 i 57 podano całe numery (55 – 2.01 kl. I–III i 4.01 kl. IV; 57 – 4.01 kl. I).",
+  "Ul. Ściegiennego 89 i 93 (28.12) oraz 70 (30.12) – tylko wskazane klatki."
  ]
 }

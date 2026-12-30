@@ -1,0 +1,265 @@
+{
+ "id": "10084",
+ "parish": "Parafia pw. bł. Jerzego Popiełuszki (Rzeszów)",
+ "source": "https://www.popieluszko.rzeszow.pl/sites/default/files/pliki/ogloszenia/1798308002-wizytwa_duszpasterska_2027.pdf",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-15"
+ },
+ "streets": [
+  {
+   "name": "Adama Matuszczaka",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Architektów",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "4",
+      "5"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "6",
+      "7",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "8",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "11",
+      "13"
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "numbers": [
+      "12",
+      "14",
+      "16",
+      "18",
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bieszczadzka",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podgórska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "14",
+      "27"
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "16",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "7",
+      "8",
+      "8a",
+      "9",
+      "11",
+      "15",
+      "15a",
+      "17",
+      "17a",
+      "17b",
+      "19",
+      "20",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Podkarpacka",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Połonińska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rymanowska",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "numbers": [
+      "11",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23",
+      "8",
+      "10",
+      "16",
+      "38"
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "numbers": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "6",
+      "9",
+      "12",
+      "14",
+      "15a",
+      "20",
+      "22",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "35",
+      "37",
+      "40",
+      "42",
+      "44",
+      "46"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Solidarności",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "3",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zawiszy Czarnego",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Żołnierzy 9 Dywizji Piechoty",
+   "locality": "",
+   "city": "Rzeszów",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "30",
+      "32"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wizyta dotyczy rodzin, które zgłosiły wolę przyjęcia kapłana.",
+  "Domy na Podgórskiej i Rymanowskiej (13.01 i 15.01) wpisane jako numery pozostałe poza wymienionymi blokami.",
+  "Bieszczadzka: domy i bloki 3, 5a, 11b - cała ulica 13.01.",
+  "Plan obejmuje terminy do 15.01.2027."
+ ]
+}

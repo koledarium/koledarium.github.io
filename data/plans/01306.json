@@ -2,7 +2,7 @@
  "id": "01306",
  "parish": "Parafia Zwiastowania Pańskiego w Borku Szlacheckim",
  "source": "https://parafiaborekszlachecki.pl/plan-wizyty-duszpasterskiej/",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-16"
@@ -99,7 +99,7 @@
    "city": "Borek Szlachecki",
    "visits": [
     {
-     "date": "2027-01-04",
+     "date": "2027-01-05",
      "whole": true
     }
    ]
@@ -237,7 +237,7 @@
  ],
  "uncertain": [
   "Spacerowa: plan podaje początek odcinka (od rodz. Nowak 14.01, od rodz. Morawa 15.01) – podział numerów jest przybliżony.",
-  "Długa i Szkolna: odcinki podane od rodzin/skrzyżowań, przyjęto całe strony ulicy wg parzystości.",
-  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+  "Długa i Szkolna: odcinki podane od rodzin/skrzyżowań/kapliczki, przyjęto całe strony ulicy wg parzystości.",
+  "Ulice z odcinkami opisanymi od rodzin lub ulic (np. Zawiła, Słoneczna, Dworska, Leśna) wpisano w całości."
  ]
 }

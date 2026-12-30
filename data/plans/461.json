@@ -2,7 +2,7 @@
  "id": "461",
  "parish": "Parafia pw. Świętego Mikołaja Biskupa (Żegocina)",
  "source": "https://parafiazegocina.pl/category/ogloszenia/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-03"
@@ -52,12 +52,27 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Żegocina",
+   "locality": "",
+   "city": "Żegocina",
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Parafia podaje porządek kolędy tylko na bieżący tydzień (28.12–03.01), opisany nazwiskami rodzin, bez numerów domów.",
   "Rozdziele: wizyty w częściach wsi w dniach 28.12, 29.12, 30.12 i 02.01 (Rozdziele-Dział) – podział na domy nieznany, przyjęto całą wieś w każdym z dni.",
   "Bytomsko 02.01 – tylko część wsi (od rodz. Rożnowskich do rodz. Korabików i dalej), przyjęto całą wieś.",
-  "Żegocina: 01.01 (Mieszkaniowiec, Leśniczówka, osiedle nad Parkingiem) i 03.01 (osiedle nad Parkingiem) – pominięto, brak możliwości przypisania numerów."
+  "Żegocina: 01.01 (Mieszkaniowiec, Leśniczówka, osiedle nad Parkingiem) i 03.01 (osiedle nad Parkingiem) – to tylko części wsi, podział na domy nieznany, przyjęto całą wieś w obu dniach."
  ]
 }

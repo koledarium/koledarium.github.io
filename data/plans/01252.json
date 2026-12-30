@@ -1,0 +1,139 @@
+{
+ "id": "01252",
+ "parish": "Parafia Świętego Kwiryna w Łapszach Niżnych",
+ "source": "https://lapsze.pijarzy.pl/koleda-2026",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Potok",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiejska",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadwodnia",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Józefa Stanka",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Ks. J. Stanka"
+   ]
+  },
+  {
+   "name": "Józefa Wiśmierskiego",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "J. Wiśmierskiego"
+   ]
+  },
+  {
+   "name": "Jana Kasprzyckiego",
+   "locality": "",
+   "city": "Łapsze Niżne",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Kasprzyckiego"
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opisy części ulic (np. 'od rodziny Bylina', 'od nr 193 za mostem') wpisano jako całe ulice",
+  "Plan obejmuje na razie dni 28-30.12"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "01028",
+ "parish": "Parafia Narodzenia Świętego Jana Chrzciciela w Korzkwi",
+ "source": "https://parafiakorzkiew.pl/ogloszenia",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Biała Góra",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna Polana",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sarni Stok",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Papiernia",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Wzgórzu",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Modrzewiowa",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolorowe Wzgórze",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakole",
+   "locality": "",
+   "city": "Januszowice (gm. Zielonki)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko Januszowice (28–30.12); pozostałe miejscowości jeszcze bez terminów.",
+  "Ulice Leśna Polana i Sarni Stok: kolęda na telefon 28.12.",
+  "Części ulic opisane nazwiskami rodzin wpisane jako cała ulica."
+ ]
+}

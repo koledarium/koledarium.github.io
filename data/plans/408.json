@@ -1,0 +1,116 @@
+{
+ "id": "408",
+ "parish": "Parafia pw. Narodzenia Najświętszej Maryi Panny (Tymbark)",
+ "source": "https://tymbark.diecezjatarnow.pl/porzadek-koledy/",
+ "retrieved": "2026-12-30",
+ "streets": [
+  {
+   "name": "Kazimierza Wielkiego",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rakówka",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowosądecka",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podwisiołki",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowy Dwór",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Tymbark",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "uncertain": [
+  "Plan podany wg nazwisk rodzin (część ulic i przysiółków Tymbarku bez danych adresowych w OSM) – wpisano całe ulice/przysiółki.",
+  "Ul. Kazimierza Wielkiego 29.12 w dwóch częściach – cała ulica.",
+  "02.01: bloki koło KEN (nr 261, 255, 319, 408) i rejon „Nad Przedszkolem Cioci Agatki” pominięte – brak nazw ulic."
+ ]
+}

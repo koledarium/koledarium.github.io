@@ -1,0 +1,302 @@
+{
+ "id": "247",
+ "parish": "Parafia pw. Świętej Małgorzaty (Nowy Sącz)",
+ "source": "https://bazylika.org.pl/parafia/koleda/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Jaśminowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ziołowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Sikorskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "31D",
+      "33"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "2",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lwowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 184,
+     "to": 216,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "87",
+      "87A",
+      "87B",
+      "87C"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "from": 150,
+     "to": 182,
+     "parity": "even"
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "87D",
+      "87E",
+      "87F"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Halna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "22",
+      "22A",
+      "22B"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Barska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generała Bolesława Wieniawy-Długoszowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Długoszowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podwale",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zdrojowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brodowska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Kochanowskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Kochanowskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "name": "Gwardyjska",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Konstantego Ildefonsa Gałczyńskiego",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Gałczyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Emila Fieldorfa \"Nila\"",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Fieldorfa"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Łubinką",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Heleny Modrzejewskiej",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "aliases": [
+    "Modrzejewskiej"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolorowa",
+   "locality": "",
+   "city": "Nowy Sącz",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "31.12: domy wokół kaplicy (nazwiska, bez ulicy) pominięte",
+  "Kolorowa 4.01 razem z ulicą na Kunowie od nr 163 – wpisana cała Kolorowa",
+  "Kochanowskiego od Łubinki do nr 39 – przyjęto numery 1–39",
+  "Podwale 1.01 'bez bloku' – wpisana cała ulica",
+  "Barska 31.12 'domy' – wpisana cała ulica; Lwowska 87 litery A–F wg planu"
+ ]
+}

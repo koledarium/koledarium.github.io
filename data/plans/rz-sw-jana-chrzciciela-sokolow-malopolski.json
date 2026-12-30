@@ -2,7 +2,7 @@
  "id": "rz-sw-jana-chrzciciela-sokolow-malopolski",
  "parish": "Parafia pw. św. Jana Chrzciciela (Sokołów Małopolski)",
  "source": "http://www.parafia-sokolow.pl",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-29",
   "to": "2027-01-05"
@@ -88,10 +88,33 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Pod Lasem",
+   "locality": "",
+   "city": "Sokołów Małopolski",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Turza (gm. Sokołów Małopolski)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "30.12: bloki nr 1 i 2 oraz domy przy ul. Pileckich; 4.01: bloki nr 3 i 4 przy ul. Pileckich - przyjęto numery 3 i 4 jako bloki, resztę ulicy na 30.12.",
-  "31.12 (osiedle Pod Lasem) i 2.01 (Turza Nowa i Środkowa) - brak odpowiadających wierszy adresowych, nie ujęto."
+  "31.12: osiedle Pod Lasem - brak takiej nazwy w danych adresowych.",
+  "2.01: parafia podaje tylko Turzę Nową i Środkową; wpisano całą wieś Turza."
  ]
 }

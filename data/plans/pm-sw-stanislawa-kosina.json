@@ -1,0 +1,31 @@
+{
+ "id": "pm-sw-stanislawa-kosina",
+ "parish": "Parafia pw. św. Stanisława (Kosina)",
+ "source": "https://kosina.przemyska.pl/2026/12/27/ogloszenia/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Kosina",
+   "locality": "",
+   "city": "Kosina (gm. Łańcut)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Obchód obejmuje połowę parafii po stronie rzeki z kościołem (Klin, Górna Kosina, za torami od Białobrzeg), bez numerów - wpisano całą wieś w obu dniach.",
+  "Pozostałe domy po Nowym Roku (termin nie podany)."
+ ]
+}

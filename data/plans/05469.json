@@ -1,0 +1,59 @@
+{
+ "id": "05469",
+ "parish": "Parafia pw. Wniebowzięcia NMP (Tylawa)",
+ "source": "https://tylawa.przemyska.pl/ogloszenia/index.ogloszenia.html",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Mszana",
+   "locality": "",
+   "city": "Mszana",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Barwinek",
+   "locality": "",
+   "city": "Barwinek",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zyndranowa",
+   "locality": "",
+   "city": "Zyndranowa",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tylawa",
+   "locality": "",
+   "city": "Tylawa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Podano kolejność w obrębie wsi (np. od góry, od strony Tylawy), bez numerów - przyjęto całe wsie."
+ ]
+}

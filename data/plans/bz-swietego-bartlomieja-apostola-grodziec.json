@@ -1,0 +1,307 @@
+{
+ "id": "bz-swietego-bartlomieja-apostola-grodziec",
+ "parish": "Parafia Świętego Bartłomieja (Grodziec)",
+ "source": "http://www.parafiagrodziec.pl/aktualnosci/ogloszenia-parafialne/1345-odwiedziny-koledowe-2026-27",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Świętoszówka",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łazińska",
+   "locality": "",
+   "city": "Świętoszówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Siedlacza",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "from": 112,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Bielska",
+   "locality": "",
+   "city": "Świętoszówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 54,
+     "to": 999
+    }
+   ]
+  },
+  {
+   "name": "Pod Górką",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Solarska",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Chałupnicza",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Topolowa",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górna",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górecka",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Palarnia",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kajzara",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dworska",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zagóra",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Świętoszówka",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętosza",
+   "locality": "",
+   "city": "Świętoszówka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Świętoszówka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Świętoszówka",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Milówka",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice w Grodźcu i Świętoszówce opisane częściowo (np. 'prawa strona od nr 18', 'od Pogórza') wpisano jako całe ulice",
+  "Siedlacza: od nr 112 do ul. Cieszyńskiej - zakres do 999 przyjęty orientacyjnie",
+  "Grodziec 8.01: domy prywatne od nr 160 i bloki 170, 171, 145, 146 - bez nazwy ulicy, pominięto",
+  "17.01: kolęda dodatkowa - bez ulic"
+ ]
+}

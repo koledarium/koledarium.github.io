@@ -1,6 +1,6 @@
 {
  "description": "Parishes keyed by id from the diecezja.pl directory. status: plan_published | page_without_plan | no_visit_info | no_website. plan: file with visit dates, relative to data/.",
- "checked": "2026-12-28",
+ "checked": "2026-12-30",
  "parishes": {
   "00990": {
    "name": "Parafia archikatedralna św. Stanisława Biskupa Męczennika i św. Wacława",
@@ -196,7 +196,7 @@
   "01023": {
    "name": "Parafia św. Jana Kantego",
    "website": "https://www.jankanty.pl/",
-   "visit_url": null,
+   "visit_url": "https://www.jankanty.pl/",
    "status": "no_visit_info"
   },
   "01024": {
@@ -229,8 +229,9 @@
    "name": "Parafia Narodzenia Świętego Jana Chrzciciela w Korzkwi",
    "website": "https://parafiakorzkiew.pl/",
    "visit_url": "https://parafiakorzkiew.pl/ogloszenia",
-   "status": "page_without_plan",
-   "notes": "Brak planu kolędy w ogłoszeniach z 6, 13 i 20.12.2026; strona aktualna. Adres w OSM pusty, strona z katalogu diecezji."
+   "status": "plan_published",
+   "notes": "Brak planu kolędy w ogłoszeniach z 6, 13 i 20.12.2026; strona aktualna. Adres w OSM pusty, strona z katalogu diecezji.",
+   "plan": "plans/01028.json"
   },
   "01029": {
    "name": "Parafia św. Jadwigi Królowej",
@@ -491,7 +492,8 @@
    "name": "Parafia św. Bartłomieja Apostoła",
    "website": "https://mogila.cystersi.pl/",
    "visit_url": "https://mogila.cystersi.pl/index.php?option=com_content&view=article&id=1689:wizyta-duszpasterska-20262027&catid=52:ogoszenia-parafialne&Itemid=153",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/01066.json"
   },
   "01067": {
    "name": "Parafia św. Wincentego",
@@ -1128,8 +1130,9 @@
    "name": "Parafia Matki Bożej Nieustającej Pomocy w Węglówce",
    "website": "https://parafiaweglowka.pl/",
    "visit_url": "https://parafiaweglowka.pl/aktualnosci/plan-wizyty-duszpasterskiej-koleda-202627,656",
-   "status": "page_without_plan",
-   "notes": "ostatnie ogłoszenia z 13.12.2026, brak planu kolędy"
+   "status": "plan_published",
+   "notes": "ostatnie ogłoszenia z 13.12.2026, brak planu kolędy",
+   "plan": "plans/01155.json"
   },
   "01156": {
    "name": "Parafia Świętego Marcina w Wiśniowej",
@@ -1217,8 +1220,9 @@
    "name": "Parafia Świętego Marcina w Bystrej Podhalańskiej",
    "website": "http://www.bystraparafia.eu/",
    "visit_url": "http://www.bystraparafia.eu/ogloszenia-parafialne/",
-   "status": "page_without_plan",
-   "notes": "W ogłoszeniach z 20.12.2026 tylko info o indywidualnej kolędzie (wolne terminy), brak planu ulic/dat"
+   "status": "plan_published",
+   "notes": "W ogłoszeniach z 20.12.2026 tylko info o indywidualnej kolędzie (wolne terminy), brak planu ulic/dat",
+   "plan": "plans/01167.json"
   },
   "01168": {
    "name": "Parafia Przenajświętszej Trójcy w Jordanowie",
@@ -1844,8 +1848,9 @@
    "name": "Parafia Świętego Kwiryna w Łapszach Niżnych",
    "website": "https://lapsze.pijarzy.pl/",
    "visit_url": "https://lapsze.pijarzy.pl/koleda-2026",
-   "status": "page_without_plan",
-   "notes": "ogłoszenia 20.12.2026 bez informacji o kolędzie"
+   "status": "plan_published",
+   "notes": "ogłoszenia 20.12.2026 bez informacji o kolędzie",
+   "plan": "plans/01252.json"
   },
   "01253": {
    "name": "Parafia Świętych Apostołów Piotra i Pawła w Łapszach Wyżnych",
@@ -1881,9 +1886,10 @@
   "01257": {
    "name": "Parafia Świętej Katarzyny Aleksandryjskiej w Nowej Białej",
    "website": "https://nowabiala24.pl/parafia/",
-   "visit_url": "https://nowabiala24.pl/2025/12/harmonogram-wizyt-duszpasterskich-2025/",
-   "status": "page_without_plan",
-   "notes": "brak planu na sezon 2026/2027; harmonogram kolędy 2025/2026 z ulicami na portalu wsi nowabiala24.pl (strona podana w katalogu archidiecezji); planu 2026/2027 jeszcze brak"
+   "visit_url": "https://nowabiala24.pl/2026/12/harmonogram-wizyt-duszpasterskich-2026/",
+   "status": "plan_published",
+   "notes": "brak planu na sezon 2026/2027; harmonogram kolędy 2025/2026 z ulicami na portalu wsi nowabiala24.pl (strona podana w katalogu archidiecezji); planu 2026/2027 jeszcze brak",
+   "plan": "plans/01257.json"
   },
   "01258": {
    "name": "Parafia Świętego Stanisłxawa Biskupa Męczennika w Sromowcach Wyżnych",
@@ -2277,7 +2283,7 @@
    "name": "Parafia Podwyższenia Krzyża Świętego",
    "website": "https://krakow-sidzina.pl/",
    "visit_url": "https://krakow-sidzina.pl/spotkania-koledowe-w-kosciele/",
-   "status": "no_visit_info",
+   "status": "page_without_plan",
    "notes": "Z powodów zdrowotnych proboszcza zamiast wizyt w domach spotkania kolędowe w kościele (soboty 2, 9, 16, 23 i 30.01.2027, Msza o 18.00 z błogosławieństwem rodzin) wg grup ulic."
   },
   "01313": {
@@ -3091,8 +3097,9 @@
    "name": "Parafia Świętego Stanisława Biskupa Męczennika w Koninie",
    "website": "https://www.parafiakonina.pl/",
    "visit_url": "https://www.parafiakonina.pl/ogloszenia-i-intencje-27-12-2026/",
-   "status": "page_without_plan",
-   "notes": "strona znaleziona (parafiakonina.pl); w ogłoszeniach z 20.12.2026 brak planu kolędy"
+   "status": "plan_published",
+   "notes": "strona znaleziona (parafiakonina.pl); w ogłoszeniach z 20.12.2026 brak planu kolędy",
+   "plan": "plans/09940.json"
   },
   "09941": {
    "name": "Parafia Miłosierdzia Bożego w Mszanie Dolnej",
@@ -3378,8 +3385,9 @@
   "05999": {
    "name": "Parafia pw. Świętego Stanisława Biskupa i Męczennika (Brzeźnica)",
    "website": "https://www.parafiabrzeznica.pl",
-   "visit_url": "https://www.parafiabrzeznica.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://www.parafiabrzeznica.pl/koleda/",
+   "status": "plan_published",
+   "plan": "plans/05999.json"
   },
   "06045": {
    "name": "Parafia pw. Świętego Andrzeja Boboli (Gawłów)",
@@ -3416,7 +3424,8 @@
    "name": "Parafia pw. Matki Bożej Pięknej Miłości (Proszówki)",
    "website": "https://parafiaproszowki.pl",
    "visit_url": "https://parafiaproszowki.pl/wizyta-duszpasterska-2026-2027/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/10276.json"
   },
   "06269": {
    "name": "Parafia pw. Trójcy Przenajświętszej i Świętego Leopolda (Rzezawa)",
@@ -3472,7 +3481,7 @@
   "06146": {
    "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Łężkowice)",
    "website": "https://www.parafialezkowice.pl",
-   "visit_url": "https://www.parafialezkowice.pl",
+   "visit_url": "https://www.parafialezkowice.pl/index.php/1771-program-koledy-2026",
    "status": "plan_published",
    "plan": "plans/06146.json"
   },
@@ -3585,7 +3594,8 @@
    "name": "Parafia pw. Wniebowzięcia Najświętszej Maryi Panny (Rzepiennik Biskupi)",
    "website": "https://parafiarzepiennik.pl",
    "visit_url": "https://parafiarzepiennik.pl",
-   "status": "no_visit_info"
+   "status": "plan_published",
+   "plan": "plans/315.json"
   },
   "317": {
    "name": "Parafia pw. Miłosierdzia Bożego (Rzepiennik Strzyżewski)",
@@ -3603,7 +3613,7 @@
    "name": "Parafia pw. Świętej Marii Magdaleny (Zborowice)",
    "website": "https://zborowice.parafialnastrona.pl",
    "visit_url": "https://zborowice.parafialnastrona.pl",
-   "status": "no_visit_info"
+   "status": "page_without_plan"
   },
   "05974": {
    "name": "Parafia pw. Świętego Mateusza Apostoła i Ewangelisty oraz Świętej Rozalii (Biesiadki)",
@@ -3684,7 +3694,8 @@
    "name": "Parafia pw. Świętego Michała Archanioła (Złota)",
    "website": "https://zlota.diecezjatarnow.pl/",
    "visit_url": "https://zlota.diecezjatarnow.pl/aktualnosci/wizyta-duszpasterska/17",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/06398.json"
   },
   "06024": {
    "name": "Parafia pw. Najświętszej Maryi Panny Szkaplerznej (Dąbrowa Tarnowska)",
@@ -3806,12 +3817,13 @@
    "name": "Parafia pw. Świętego Andrzeja Apostoła (Polna)",
    "website": "https://polna.diecezja.tarnow.pl",
    "visit_url": "https://polna.diecezja.tarnow.pl",
-   "status": "no_visit_info"
+   "status": "plan_published",
+   "plan": "plans/349.json"
   },
   "295": {
    "name": "Parafia pw. Imienia Maryi Panny (Ptaszkowa)",
    "website": "https://www.ptaszkowa.pl/category/parafia/",
-   "visit_url": null,
+   "visit_url": "https://www.ptaszkowa.pl/category/parafia/",
    "status": "no_visit_info"
   },
   "348": {
@@ -3921,7 +3933,8 @@
    "name": "Parafia pw. Świętych Kosmy i Damiana Męczenników (Milik)",
    "website": "https://parafiamilik.blogspot.com",
    "visit_url": "https://parafiamilik.blogspot.com",
-   "status": "no_visit_info"
+   "status": "plan_published",
+   "plan": "plans/226.json"
   },
   "404": {
    "name": "Parafia pw. Najświętszej Maryi Panny Częstochowskiej (Mochnaczka Niżna)",
@@ -4002,7 +4015,8 @@
    "name": "Parafia pw. Świętego Antoniego Opata (Męcina)",
    "website": "http://www.parafiamecina.pl",
    "visit_url": "https://www.parafiamecina.pl/wizyta-koledowa/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/203.json"
   },
   "194": {
    "name": "Parafia pw. Świętego Stanisława Biskupa i Męczennika (Młyńczyska)",
@@ -4185,8 +4199,9 @@
   "247": {
    "name": "Parafia pw. Świętej Małgorzaty (Nowy Sącz)",
    "website": "http://www.bazylika.org.pl",
-   "visit_url": "https://bazylika.org.pl/porzadek-nabozenstw/",
-   "status": "page_without_plan"
+   "visit_url": "https://bazylika.org.pl/parafia/koleda/",
+   "status": "plan_published",
+   "plan": "plans/247.json"
   },
   "270": {
    "name": "Parafia pw. Matki Bożej Nieustającej Pomocy (Piątkowa)",
@@ -4198,8 +4213,8 @@
   "130": {
    "name": "Parafia pw. Świętego Andrzeja Apostoła (Siedlce)",
    "website": "https://siedlce.diecezjatarnow.pl",
-   "visit_url": "https://siedlce.diecezjatarnow.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://siedlce.diecezjatarnow.pl/ogloszenia/porzadek-koledy/59",
+   "status": "page_without_plan"
   },
   "329": {
    "name": "Parafia pw. Świętego Stanisława Biskupa i Męczennika (Sienna)",
@@ -4224,7 +4239,7 @@
   "123": {
    "name": "Parafia pw. Świętego Antoniego Padewskiego (Bogusza)",
    "website": "https://bogusza.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://bogusza.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "296": {
@@ -4420,8 +4435,9 @@
   "369": {
    "name": "Parafia pw. Matki Bożej Szkaplerznej (Szerzyny)",
    "website": "https://parafiaszerzyny.diecezjatarnow.pl/",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "https://parafiaszerzyny.diecezjatarnow.pl/2026/12/28/duszpasterskie-odwiedziny-koledowe-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/369.json"
   },
   "464": {
    "name": "Parafia pw. Świętej Małgorzaty Panny i Męczennicy (Żurowa)",
@@ -4488,7 +4504,7 @@
   "3": {
    "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Biadoliny Radłowskie)",
    "website": "https://nspjbiadoliny.pl",
-   "visit_url": null,
+   "visit_url": "https://nspjbiadoliny.pl",
    "status": "no_visit_info"
   },
   "77": {
@@ -4537,7 +4553,7 @@
   "198": {
    "name": "Parafia pw. Matki Bożej Nieustającej Pomocy (Łysa Góra)",
    "website": "https://lysagora.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://lysagora.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "7": {
@@ -4555,8 +4571,9 @@
   "201": {
    "name": "Parafia pw. Niepokalanego Serca Najświętszej Maryi Panny (Przybysławice)",
    "website": "https://przybyslawice.diecezja.tarnow.pl",
-   "visit_url": "https://przybyslawice.diecezja.tarnow.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://przybyslawice.diecezja.tarnow.pl/ogloszenia",
+   "status": "plan_published",
+   "plan": "plans/201.json"
   },
   "302": {
    "name": "Parafia pw. Świętego Jana Chrzciciela (Radłów)",
@@ -4624,13 +4641,13 @@
   "417": {
    "name": "Parafia pw. Świętych Kosmy i Damiana Męczenników (Banica)",
    "website": "http://www.parafiabanica.pl",
-   "visit_url": null,
+   "visit_url": "http://www.parafiabanica.pl",
    "status": "no_visit_info"
   },
   "415": {
    "name": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej (Brunary)",
    "website": "https://parafia.brunary.pl",
-   "visit_url": null,
+   "visit_url": "https://parafia.brunary.pl",
    "status": "no_visit_info"
   },
   "307": {
@@ -4741,7 +4758,7 @@
   "344": {
    "name": "Parafia pw. Świętej Elżbiety Węgierskiej (Stary Sącz)",
    "website": "https://elzbietastarysacz.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://elzbietastarysacz.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "463": {
@@ -4863,7 +4880,7 @@
    "name": "Parafia pw. Trójcy Przenajświętszej (Słupiec)",
    "website": "https://slupiec.parafialnastrona.pl/",
    "visit_url": "https://slupiec.parafialnastrona.pl/",
-   "status": "no_visit_info"
+   "status": "page_without_plan"
   },
   "206": {
    "name": "Parafia pw. Wniebowzięcia Najświętszej Maryi Panny (Wola Mędrzechowska)",
@@ -4939,7 +4956,7 @@
   "387": {
    "name": "Parafia pw. Świętego Maksymiliana Marii Kolbego (Tarnów)",
    "website": "https://maksymilian.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://maksymilian.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "389": {
@@ -4958,8 +4975,9 @@
   "186": {
    "name": "Parafia pw. Matki Boskiej Częstochowskiej (Łękawka)",
    "website": "https://lekawka.diecezjatarnow.pl",
-   "visit_url": "https://lekawka.diecezjatarnow.pl",
-   "status": "page_without_plan"
+   "visit_url": "https://lekawka.diecezjatarnow.pl/files/images/wizyta-2.jpeg",
+   "status": "plan_published",
+   "plan": "plans/186.json"
   },
   "374": {
    "name": "Parafia pw. Świętego Maksymiliana Marii Kolbego (Świebodzin)",
@@ -5009,7 +5027,8 @@
    "name": "Parafia pw. Najświętszej Maryi Panny Częstochowskiej (Stare Żukowice)",
    "website": "http://starezukowice.diecezja.tarnow.pl",
    "visit_url": "https://starezukowice.diecezja.tarnow.pl/pl/6877/18648/plan-koledy-cz-1.html",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/166.json"
   },
   "377": {
    "name": "Parafia pw. Chrystusa Dobrego Pasterza (Tarnów)",
@@ -5035,7 +5054,7 @@
   "163": {
    "name": "Parafia pw. Matki Boskiej Bolesnej (Zaczarnie)",
    "website": "http://parafiazaczarnie.pl/",
-   "visit_url": null,
+   "visit_url": "http://parafiazaczarnie.pl/",
    "status": "no_visit_info"
   },
   "164": {
@@ -5099,8 +5118,9 @@
   "433": {
    "name": "Parafia pw. Matki Bożej Nieustającej Pomocy (Wola Rzędzińska)",
    "website": "https://mbnp-wolarzedzinska.pl/",
-   "visit_url": "https://mbnp-wolarzedzinska.pl/",
-   "status": "no_visit_info"
+   "visit_url": "https://mbnp-wolarzedzinska.pl/ogloszenia-parafialne-27-grudnia-2026-roku/",
+   "status": "plan_published",
+   "plan": "plans/433.json"
   },
   "434": {
    "name": "Parafia pw. Miłosierdzia Bożego (Wola Rzędzińska)",
@@ -5136,8 +5156,9 @@
   "133": {
    "name": "Parafia pw. Przemienienia Pańskiego (Koszyce Wielkie)",
    "website": "https://parafiakoszycewielkie.pl/",
-   "visit_url": "https://parafiakoszycewielkie.pl/ogloszenia/",
-   "status": "no_visit_info"
+   "visit_url": "https://parafiakoszycewielkie.pl/2024/01/08/wizyta-duszpasterska",
+   "status": "plan_published",
+   "plan": "plans/133.json"
   },
   "279": {
    "name": "Parafia pw. Wniebowzięcia Najświętszej Maryi Panny (Pleśna)",
@@ -5174,14 +5195,15 @@
   "450": {
    "name": "Parafia pw. Podwyższenia Krzyża Świętego (Zbylitowska Góra)",
    "website": "https://parafiazg.pl",
-   "visit_url": "https://parafiazg.pl",
+   "visit_url": "https://parafiazg.pl/odwiedziny-duszpasterskie-2026-2027/",
    "status": "page_without_plan"
   },
   "453": {
    "name": "Parafia pw. Świętego Brata Alberta (Zgłobice)",
    "website": "https://www.parafiazglobice.pl",
-   "visit_url": "https://www.parafiazglobice.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://parafiazglobice.pl/koleda/",
+   "status": "plan_published",
+   "plan": "plans/453.json"
   },
   "400": {
    "name": "Parafia pw. Świętego Maksymiliana Marii Kolbego (Buchcice)",
@@ -5281,7 +5303,7 @@
   "114": {
    "name": "Parafia pw. Najświętszej Maryi Panny Królowej Polski (Krasne-Lasocice)",
    "website": "https://krasne-lasocice.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://krasne-lasocice.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "233": {
@@ -5307,7 +5329,8 @@
    "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Stróża)",
    "website": "https://stroza.diecezjatarnow.pl/",
    "visit_url": "https://stroza.diecezjatarnow.pl/aktualnosci/koleda-2026-2027/68",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/330.json"
   },
   "367": {
    "name": "Parafia pw. Najświętszej Maryi Panny Wniebowziętej i Świętego Stanisława Biskupa i Męczennika (Szczyrzyc)",
@@ -5326,8 +5349,9 @@
   "408": {
    "name": "Parafia pw. Narodzenia Najświętszej Maryi Panny (Tymbark)",
    "website": "https://tymbark.diecezjatarnow.pl/",
-   "visit_url": "https://tymbark.diecezjatarnow.pl/",
-   "status": "page_without_plan"
+   "visit_url": "https://tymbark.diecezjatarnow.pl/porzadek-koledy/",
+   "status": "plan_published",
+   "plan": "plans/408.json"
   },
   "429": {
    "name": "Parafia pw. Świętej Katarzyny Aleksandryjskiej (Wilkowisko)",
@@ -5357,7 +5381,7 @@
   "148": {
    "name": "Parafia pw. Najświętszego Imienia Maryi (Laskowa)",
    "website": "https://laskowa.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://laskowa.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "158": {
@@ -5409,7 +5433,7 @@
   "410": {
    "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Żmiąca)",
    "website": "https://parafiazmiaca.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://parafiazmiaca.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "06008": {
@@ -5563,7 +5587,8 @@
    "name": "Parafia pw. Matki Bożej Różańcowej (Przydonica)",
    "website": "https://parafiaprzydonica.pl/",
    "visit_url": "https://parafiaprzydonica.pl/",
-   "status": "no_visit_info"
+   "status": "plan_published",
+   "plan": "plans/97.json"
   },
   "328": {
    "name": "Parafia pw. Ofiarowania w Świątyni i Wniebowstąpienia Pana Jezusa (Siemiechów)",
@@ -5958,7 +5983,7 @@
   "292": {
    "name": "Parafia pw. Zmartwychwstania Pańskiego (Kiełków)",
    "website": "https://kielkow.diecezjatarnow.pl/",
-   "visit_url": null,
+   "visit_url": "https://kielkow.diecezjatarnow.pl/",
    "status": "no_visit_info"
   },
   "210": {
@@ -6016,14 +6041,16 @@
   "91": {
    "name": "Parafia pw. Świętego Grzegorza Papieża (Gorzejowa)",
    "website": "https://www.gorzejowa.diecezja.tarnow.pl",
-   "visit_url": "https://www.gorzejowa.diecezja.tarnow.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://www.gorzejowa.diecezja.tarnow.pl/ogloszenia",
+   "status": "plan_published",
+   "plan": "plans/91.json"
   },
   "100": {
    "name": "Parafia pw. Miłosierdzia Bożego (Grudna Górna)",
    "website": "https://grudnagorna.pl",
-   "visit_url": "https://grudnagorna.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://grudnagorna.pl/ogloszenia/",
+   "status": "plan_published",
+   "plan": "plans/100.json"
   },
   "112": {
    "name": "Parafia pw. Świętego Stanisława Biskupa i Męczennika (Jodłowa)",
@@ -6230,8 +6257,9 @@
   "419": {
    "name": "Parafia pw. Świętego Franciszka z Asyżu (Wadowice Dolne)",
    "website": "https://wadowicedolne.diecezjatarnow.pl/",
-   "visit_url": "https://wadowicedolne.diecezjatarnow.pl/",
-   "status": "no_visit_info"
+   "visit_url": "https://wadowicedolne.diecezjatarnow.pl/files/images/plan-wizyty-duszpasterskiej-.png",
+   "status": "plan_published",
+   "plan": "plans/419.json"
   },
   "421": {
    "name": "Parafia pw. Świętej Anny (Wadowice Górne)",
@@ -6256,7 +6284,7 @@
    "name": "Parafia pw. Świętego Mikołaja Biskupa (Zgórsko)",
    "website": "https://www.parafiazgorsko.pl/",
    "visit_url": "https://www.parafiazgorsko.pl/",
-   "status": "no_visit_info"
+   "status": "page_without_plan"
   },
   "bz-swietego-macieja-andrychow": {
    "name": "Parafia Świętego Macieja (Andrychów)",
@@ -6287,8 +6315,9 @@
   "bz-swietych-app-szymona-i-judy-tadeusza-nidek": {
    "name": "Parafia Świętych App. Szymona i Judy Tadeusza (Nidek)",
    "website": "https://parafianidek.pl/",
-   "visit_url": "https://parafianidek.pl/",
-   "status": "page_without_plan"
+   "visit_url": "https://parafianidek.pl/koleda/",
+   "status": "plan_published",
+   "plan": "plans/bz-swietych-app-szymona-i-judy-tadeusza-nidek.json"
   },
   "bz-swietego-urbana-roczyny": {
    "name": "Parafia Świętego Urbana (Roczyny)",
@@ -6430,8 +6459,9 @@
   "bz-nmp-krolowej-swiata-bielsko-biala-mikuszowice": {
    "name": "Parafia NMP Królowej Świata (Bielsko-Biała)",
    "website": "https://cyglasparafia.pl",
-   "visit_url": "https://cyglasparafia.pl/ogloszenia/",
-   "status": "page_without_plan"
+   "visit_url": "https://cyglasparafia.pl/wydarzenia/plan-koledy-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/bz-nmp-krolowej-swiata-bielsko-biala-mikuszowice.json"
   },
   "bz-jezusa-chrystusa-odkupiciela-czlowieka-bielsko-biala-os-karpackie": {
    "name": "Parafia Jezusa Chrystusa Odkupiciela Człowieka (Bielsko-Biała)",
@@ -6457,8 +6487,9 @@
   "bz-nawiedzenia-nmp-bielsko-biala-halcnow": {
    "name": "Parafia Nawiedzenia Najświętszej Maryi Panny (Bielsko-Biała)",
    "website": "https://www.parafiahalcnow.pl",
-   "visit_url": "https://www.parafiahalcnow.pl",
-   "status": "page_without_plan"
+   "visit_url": "https://www.parafiahalcnow.pl/aktualnosci/koleda-2026-2027",
+   "status": "plan_published",
+   "plan": "plans/bz-nawiedzenia-nmp-bielsko-biala-halcnow.json"
   },
   "bz-chrystusa-krola-bielsko-biala-leszczyny": {
    "name": "Parafia Chrystusa Króla (Bielsko-Biała)",
@@ -6489,8 +6520,9 @@
   "bz-matki-bozej-pocieszenia-bielsko-biala-straconka": {
    "name": "Parafia Matki Bożej Pocieszenia (Bielsko-Biała)",
    "website": "https://www.straconka.bielsko.opoka.org.pl",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "http://www.straconka.bielsko.opoka.org.pl/wordpress/wp-content/uploads/2026/12/Kolęda2027.pdf",
+   "status": "plan_published",
+   "plan": "plans/bz-matki-bozej-pocieszenia-bielsko-biala-straconka.json"
   },
   "bz-swietych-apostolow-szymona-i-judy-tadeusza-kozy": {
    "name": "Parafia Świętych Apostołów Szymona i Judy Tadeusza (Kozy)",
@@ -6722,7 +6754,8 @@
    "name": "Parafia Świętego Bartłomieja (Koniaków)",
    "website": "https://parafiakoniakow.pl",
    "visit_url": "https://parafiakoniakow.pl/odwiedziny-duszpasterskie-2026-2027/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/bz-swietego-bartlomieja-apostola-koniakow.json"
   },
   "bz-matki-bozej-fatimskiej-stecowka": {
    "name": "Parafia Matki Bożej Fatimskiej (Stecówka)",
@@ -6747,8 +6780,9 @@
   "bz-swietego-bartlomieja-apostola-grodziec": {
    "name": "Parafia Świętego Bartłomieja (Grodziec)",
    "website": "http://www.parafiagrodziec.pl",
-   "visit_url": "http://www.parafiagrodziec.pl",
-   "status": "page_without_plan"
+   "visit_url": "http://www.parafiagrodziec.pl/aktualnosci/ogloszenia-parafialne/1345-odwiedziny-koledowe-2026-27",
+   "status": "plan_published",
+   "plan": "plans/bz-swietego-bartlomieja-apostola-grodziec.json"
   },
   "bz-swietego-jerzego-jasienica": {
    "name": "Parafia Świętego Jerzego (Jasienica)",
@@ -6962,7 +6996,7 @@
   "bz-swietego-antoniego-kalna": {
    "name": "Parafia Świętego Antoniego (Kalna)",
    "website": "https://antoni-kalna.pl/",
-   "visit_url": "https://antoni-kalna.pl/",
+   "visit_url": "https://antoni-kalna.pl/aktualnosci/koleda-2027.html",
    "status": "plan_published",
    "plan": "plans/bz-swietego-antoniego-kalna.json"
   },
@@ -7219,7 +7253,7 @@
    "name": "Parafia Matki Bożej Królowej Polski (Oświęcim)",
    "website": "https://parafiabrzezinka.pl/",
    "visit_url": "https://parafiabrzezinka.pl/",
-   "status": "no_visit_info"
+   "status": "page_without_plan"
   },
   "bz-milosierdzia-bozego-oswiecim-zasole": {
    "name": "Parafia Miłosierdzia Bożego (Oświęcim)",
@@ -7748,8 +7782,9 @@
   "pm-przemienienia-panskiego-plac-grunwaldzki": {
    "name": "Parafia pw. Przemienienia Pańskiego (Brzozów)",
    "website": "https://brzozow.przemyska.pl",
-   "visit_url": "https://brzozow.przemyska.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://brzozow.przemyska.pl/wizyta-duszpasterska-w-parafii-brzozow-2026-2027/",
+   "status": "plan_published",
+   "plan": "plans/pm-przemienienia-panskiego-plac-grunwaldzki.json"
   },
   "pm-matki-bozej-wspomozycielki-wiernych-gorki": {
    "name": "Parafia pw. Matki Bożej Wspomożycielki Wiernych (Górki)",
@@ -7870,7 +7905,7 @@
   "pm-matki-bozej-nieustajacej-pomocy-nienadowa": {
    "name": "Parafia pw. Matki Bożej Nieustającej Pomocy (Nienadowa)",
    "website": "https://nienadowa.com.pl",
-   "visit_url": null,
+   "visit_url": "https://nienadowa.com.pl",
    "status": "no_visit_info"
   },
   "pm-najswietszego-serca-pana-jezusa-nienadowa": {
@@ -7941,8 +7976,9 @@
   "05469": {
    "name": "Parafia pw. Wniebowzięcia NMP (Tylawa)",
    "website": "https://tylawa.przemyska.pl",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "https://tylawa.przemyska.pl/ogloszenia/index.ogloszenia.html",
+   "status": "plan_published",
+   "plan": "plans/05469.json"
   },
   "05470": {
    "name": "Parafia pw. św. Michała Archanioła (Wietrzno)",
@@ -8129,7 +8165,7 @@
   "pm-sw-stanislawa-trzesniow": {
    "name": "Parafia pw. św. Stanisława (Trześniów)",
    "website": "https://trzesniow.przemyska.pl/",
-   "visit_url": null,
+   "visit_url": "https://trzesniow.przemyska.pl/",
    "status": "no_visit_info"
   },
   "pm-matki-bozej-rozancowej-wzdow": {
@@ -8217,8 +8253,9 @@
   "05518": {
    "name": "Parafia pw. Chrystusa Króla (Jarosław)",
    "website": "https://chrystuskrol.com/",
-   "visit_url": "https://chrystuskrol.com/",
-   "status": "page_without_plan"
+   "visit_url": "https://chrystuskrol.com/gazetka/",
+   "status": "plan_published",
+   "plan": "plans/05518.json"
   },
   "05517": {
    "name": "Parafia pw. Miłosierdzia Bożego (Jarosław)",
@@ -8229,7 +8266,7 @@
   "05515": {
    "name": "Parafia pw. NMP Królowej Polski (Jarosław)",
    "website": "https://krolowajaroslaw.pl",
-   "visit_url": null,
+   "visit_url": "https://krolowajaroslaw.pl",
    "status": "no_visit_info"
   },
   "05519": {
@@ -8497,7 +8534,7 @@
    "name": "Parafia pw. Matki Bozej Pocieszenia (Kombornia)",
    "website": "http://parafiakombornia.pl",
    "visit_url": "http://parafiakombornia.pl",
-   "status": "no_visit_info"
+   "status": "page_without_plan"
   },
   "pm-nmp-krolowej-polski-korczyna": {
    "name": "Parafia pw. NMP Królowej Polski (Korczyna)",
@@ -8600,25 +8637,29 @@
    "name": "Parafia pw. Wniebowstąpienia Pańskiego (Głuchów)",
    "website": "https://gluchow.przemyska.pl/",
    "visit_url": "https://gluchow.przemyska.pl/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/pm-wniebowstapienia-panskiego-gluchow.json"
   },
   "pm-sw-andrzeja-husow": {
    "name": "Parafia pw. św. Andrzeja (Husów)",
    "website": "https://husow.przemyska.pl/",
    "visit_url": "https://husow.przemyska.pl/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/pm-sw-andrzeja-husow.json"
   },
   "pm-sw-stanislawa-kosina": {
    "name": "Parafia pw. św. Stanisława (Kosina)",
    "website": "https://kosina.przemyska.pl/",
    "visit_url": "https://kosina.przemyska.pl/2026/12/27/ogloszenia/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/pm-sw-stanislawa-kosina.json"
   },
   "pm-matki-bozej-pocieszenia-krzemienica": {
    "name": "Parafia pw. Matki Bożej Pocieszenia (Krzemienica)",
    "website": "https://krzemienica.przemyska.pl/",
-   "visit_url": "https://krzemienica.przemyska.pl/",
-   "status": "page_without_plan"
+   "visit_url": "https://krzemienica.przemyska.pl/ogloszenia/",
+   "status": "plan_published",
+   "plan": "plans/pm-matki-bozej-pocieszenia-krzemienica.json"
   },
   "pm-sw-stanislawa-lancut": {
    "name": "Parafia pw. św. Stanisława (Łańcut)",
@@ -8735,7 +8776,8 @@
    "name": "Parafia pw. Narodzenia NMP (Bezmiechowa Górna)",
    "website": "https://bezmiechowa.przemyska.pl/",
    "visit_url": "https://bezmiechowa.przemyska.pl/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/05575.json"
   },
   "05729": {
    "name": "Parafia pw. św. Stanisława (Cisna)",
@@ -8764,8 +8806,8 @@
   "05733": {
    "name": "Parafia pw. Podwyższenia Krzyża Świętego (Mchawa)",
    "website": "https://parafiamchawa.pl/",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "https://parafiamchawa.pl/koleda-2026-2027/",
+   "status": "page_without_plan"
   },
   "pm-narodzenia-nmp-srednia-wies": {
    "name": "Parafia pw. Narodzenia NMP (Średnia Wieś)",
@@ -8812,7 +8854,7 @@
   "pm-sw-andrzeja-boboli-stare-miasto": {
    "name": "Parafia pw. św. Andrzeja Boboli (Stare Miasto)",
    "website": "https://staremiasto.przemyska.pl/",
-   "visit_url": null,
+   "visit_url": "https://staremiasto.przemyska.pl/",
    "status": "no_visit_info"
   },
   "pm-sw-jozefa-kurylowka": {
@@ -8824,14 +8866,16 @@
   "05743": {
    "name": "Parafia pw. Matki Bożej Wspomożenia Wiernych (Wierzawice)",
    "website": "https://wierzawice.przemyska.pl/",
-   "visit_url": "https://wierzawice.przemyska.pl/",
-   "status": "no_visit_info"
+   "visit_url": "https://wierzawice.przemyska.pl/?page_id=55",
+   "status": "plan_published",
+   "plan": "plans/05743.json"
   },
   "pm-sw-jana-chrzciciela-brzoza-krolewska": {
    "name": "Parafia pw. św. Jana Chrzciciela (Brzóza Królewska)",
    "website": "https://brzozakrolewska.przemyska.pl/",
    "visit_url": "https://brzozakrolewska.przemyska.pl/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/pm-sw-jana-chrzciciela-brzoza-krolewska.json"
   },
   "05591": {
    "name": "Parafia pw. św. Franciszka z Asyżu (Jelna)",
@@ -9081,7 +9125,7 @@
    "name": "Parafia pw. św. Marii Magdaleny (Przemyśl)",
    "website": "https://przemysl.franciszkanie.pl",
    "visit_url": "https://przemysl.franciszkanie.pl",
-   "status": "no_visit_info"
+   "status": "page_without_plan"
   },
   "05647": {
    "name": "Parafia pw. Najświętszego Serca Pana Jezusa (Przemyśl)",
@@ -9129,8 +9173,9 @@
   "05657": {
    "name": "Parafia pw. św. Józefa (Przemyśl)",
    "website": "https://przemysl.sdb.org.pl",
-   "visit_url": "https://przemysl.sdb.org.pl/",
-   "status": "page_without_plan"
+   "visit_url": "https://przemysl.sdb.org.pl/ogloszenia-parafialne/wpis-521",
+   "status": "plan_published",
+   "plan": "plans/05657.json"
   },
   "05654": {
    "name": "Parafia pw. św. Benedykta, Cyryla i Metodego (Przemyśl)",
@@ -9528,7 +9573,7 @@
   "05718": {
    "name": "Parafia pw. św. Katarzyny Aleksandryjskiej (Jaśliska)",
    "website": "https://jasliska.przemyska.pl",
-   "visit_url": null,
+   "visit_url": "https://jasliska.przemyska.pl",
    "status": "no_visit_info"
   },
   "05719": {
@@ -9578,8 +9623,8 @@
   "05731": {
    "name": "Parafia pw. św. Józefa (Komańcza)",
    "website": "https://komancza.przemyska.pl/",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "https://komancza.przemyska.pl/",
+   "status": "page_without_plan"
   },
   "05732": {
    "name": "Parafia pw. NMP Królowej Polski (Łukowe)",
@@ -9597,7 +9642,7 @@
   "05727": {
    "name": "Parafia pw. św. Maksymiliana Kolbego (Rzepedź)",
    "website": "https://rzepedz.przemyska.pl/",
-   "visit_url": null,
+   "visit_url": "https://rzepedz.przemyska.pl/",
    "status": "no_visit_info"
   },
   "05735": {
@@ -9653,8 +9698,8 @@
   "05744": {
    "name": "Parafia pw. NMP Królowej Polski (Pisarowce)",
    "website": "https://pisarowce.przemyska.pl/",
-   "visit_url": "https://pisarowce.przemyska.pl/",
-   "status": "no_visit_info"
+   "visit_url": "https://pisarowce.przemyska.pl/2026/12/28/koleda-czas-spotkan-rozmowy-i-wspolnej-modlitwy/",
+   "status": "page_without_plan"
   },
   "05745": {
    "name": "Parafia pw. Chrystusa Króla (Sanok)",
@@ -9673,7 +9718,8 @@
    "name": "Parafia pw. Przemienienia Pańskiego (Sanok)",
    "website": "https://fara.sanok.pl",
    "visit_url": "https://fara.sanok.pl",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/05737.json"
   },
   "05747": {
    "name": "Parafia pw. Podwyższenia Krzyża Świętego (Sanok)",
@@ -9828,7 +9874,7 @@
   "05577": {
    "name": "Parafia pw. Wniebowstąpienia Pańskiego (Górzanka)",
    "website": "https://www.parafia-gorzanka.pl",
-   "visit_url": null,
+   "visit_url": "https://www.parafia-gorzanka.pl",
    "status": "no_visit_info"
   },
   "05773": {
@@ -10023,8 +10069,9 @@
   "10099": {
    "name": "Parafia pw. Matki Bożej Nieustającej Pomocy (Niziny)",
    "website": "http://niziny.przemyska.pl",
-   "visit_url": "http://niziny.przemyska.pl",
-   "status": "page_without_plan"
+   "visit_url": "https://niziny.przemyska.pl/",
+   "status": "plan_published",
+   "plan": "plans/10099.json"
   },
   "05797": {
    "name": "Parafia pw. Matki Bożej Różańcowej (Orzechowce)",
@@ -10073,7 +10120,7 @@
   "08076": {
    "name": "Parafia pw. św. Urszuli Ledóchowskiej (Kielanówka)",
    "website": "http://www.parafia.kielanowka.pl",
-   "visit_url": null,
+   "visit_url": "http://www.parafia.kielanowka.pl",
    "status": "no_visit_info"
   },
   "04981": {
@@ -10101,7 +10148,8 @@
    "name": "Parafia pw. św. Józefa Oblubieńca NMP (Rzeszów)",
    "website": "http://parafiazwieczyca.rzeszow.pl",
    "visit_url": "http://parafiazwieczyca.rzeszow.pl/ogloszenia/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/05107.json"
   },
   "05108": {
    "name": "Parafia pw. Matki Bożej Królowej Polski (Wola Zgłobieńska)",
@@ -10254,7 +10302,7 @@
   "04985": {
    "name": "Parafia pw. św. Józefa Robotnika (Pstrągowa)",
    "website": "http://parafia.pstragowa.pl/",
-   "visit_url": null,
+   "visit_url": "http://parafia.pstragowa.pl/",
    "status": "no_visit_info"
   },
   "04986": {
@@ -10292,7 +10340,8 @@
    "name": "Parafia pw. Przemienienia Pańskiego (Osiek Jasielski)",
    "website": "http://www.parafiaosiekjasielski.pl",
    "visit_url": "https://www.parafiaosiekjasielski.pl/aktualnosci/ogloszenia-parafialne",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/05175.json"
   },
   "05038": {
    "name": "Parafia pw. św. Stanisława Biskupa i Męczennika (Osobnica)",
@@ -10421,8 +10470,9 @@
   "05006": {
    "name": "Parafia pw. Matki Bożej Królowej Polski (Widełka)",
    "website": "http://www.parafia.widelka.pl",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "https://www.parafia.widelka.pl/ogloszenia.html",
+   "status": "plan_published",
+   "plan": "plans/05006.json"
   },
   "rz-matki-bozej-rozancowej-wysoka-glogowska": {
    "name": "Parafia pw. Matki Bożej Różańcowej (Wysoka Głogowska)",
@@ -10563,8 +10613,9 @@
   "05041": {
    "name": "Parafia pw. św. Anny (Święcany)",
    "website": "http://www.swiecany.parafia.info.pl/",
-   "visit_url": "http://www.swiecany.parafia.info.pl/",
-   "status": "page_without_plan"
+   "visit_url": "http://www.swiecany.parafia.info.pl/ogoszenia/",
+   "status": "plan_published",
+   "plan": "plans/05041.json"
   },
   "05042": {
    "name": "Parafia pw. Przemienienia Pańskiego i św. Doroty (Trzcinica)",
@@ -10608,7 +10659,8 @@
    "name": "Parafia pw. św. Maksymiliana Kolbe (Werynia)",
    "website": "http://www.parafiawerynia.webd.pl",
    "visit_url": "https://www.parafiawerynia.webd.pl/ogloszenia/",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/05055.json"
   },
   "10083": {
    "name": "Parafia pw. NMP Matki Kościoła (Zarębki)",
@@ -10637,8 +10689,9 @@
   "rz-sw-mikolaja-niwiska": {
    "name": "Parafia pw. św. Mikołaja (Niwiska)",
    "website": "http://www.parafianiwiska.pl",
-   "visit_url": "http://www.parafianiwiska.pl",
-   "status": "page_without_plan"
+   "visit_url": "https://parafianiwiska.pl/ogloszenia_duszpasterskie",
+   "status": "plan_published",
+   "plan": "plans/rz-sw-mikolaja-niwiska.json"
   },
   "05051": {
    "name": "Parafia pw. Wniebowzięcia NMP (Ostrowy Tuszowskie)",
@@ -10649,8 +10702,9 @@
   "rz-sw-jozefa-rzemieslnika-przedborz": {
    "name": "Parafia pw. św. Józefa Rzemieślnika (Przedbórz)",
    "website": "http://www.parafiaprzedborz.pl",
-   "visit_url": "http://www.parafiaprzedborz.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://parafiaprzedborz.pl/2026/12/28/jaki-jest-sens-wizyty-duszpasterskiej-plan-koledy/",
+   "status": "plan_published",
+   "plan": "plans/rz-sw-jozefa-rzemieslnika-przedborz.json"
   },
   "rz-sw-anny-trzesowka": {
    "name": "Parafia pw. św. Anny (Trzęsówka)",
@@ -10970,8 +11024,9 @@
   "10084": {
    "name": "Parafia pw. bł. Jerzego Popiełuszki (Rzeszów)",
    "website": "http://www.popieluszko.rzeszow.pl",
-   "visit_url": "https://www.popieluszko.rzeszow.pl/node/4212",
-   "status": "page_without_plan"
+   "visit_url": "https://www.popieluszko.rzeszow.pl/sites/default/files/pliki/ogloszenia/1798308002-wizytwa_duszpasterska_2027.pdf",
+   "status": "plan_published",
+   "plan": "plans/10084.json"
   },
   "05083": {
    "name": "Parafia pw. Bł. Karoliny Kózka (Rzeszów)",
@@ -11021,8 +11076,8 @@
   "05082": {
    "name": "Parafia pw. Matki Bożej Nieustającej Pomocy i św. Floriana (Rzeszów)",
    "website": "http://www.parafia.rzeszow.pl",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "http://www.parafia.rzeszow.pl",
+   "status": "page_without_plan"
   },
   "10085": {
    "name": "Parafia pw. bł. Władysława Findysza (Rzeszów)",
@@ -11150,7 +11205,8 @@
    "name": "Parafia pw. św. Jakuba Starszego Apostoła (Góra Ropczycka)",
    "website": "http://www.goraropczycka.org",
    "visit_url": "http://www.goraropczycka.org/ogoszenia",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/rz-sw-jakuba-starszego-apostola-gora-ropczycka.json"
   },
   "rz-podwyzszenia-krzyza-swietego-kamionka": {
    "name": "Parafia pw. Podwyższenia Krzyża Świętego (Kamionka)",
@@ -11193,7 +11249,8 @@
    "name": "Parafia pw. Najświętszej Maryi Panny Częstochowskiej (Sędziszów Małopolski)",
    "website": "https://www.parafianmpczestochowskiej.pl",
    "visit_url": "https://www.parafianmpczestochowskiej.pl/informacje/ogloszenia",
-   "status": "page_without_plan"
+   "status": "plan_published",
+   "plan": "plans/rz-najswietszej-maryi-panny-czestochowskiej-sedziszow-malopolski.json"
   },
   "05116": {
    "name": "Parafia pw. Podwyższenia Krzyża Świętego (Sędziszów Małopolski)",
@@ -11293,13 +11350,13 @@
   "rz-matki-bozej-krolowej-polski-wolka-niedzwiedzka": {
    "name": "Parafia pw. Matki Bożej Królowej Polski (Wólka Niedźwiedzka)",
    "website": "http://www.wolkaniedzwiedzka.pl",
-   "visit_url": null,
+   "visit_url": "http://www.wolkaniedzwiedzka.pl",
    "status": "no_visit_info"
   },
   "rz-sw-stanislawa-biskupa-dobrzechow": {
    "name": "Parafia pw. św. Stanisława Biskupa (Dobrzechów)",
    "website": "http://www.dobrzechow.parafia.info.pl",
-   "visit_url": "http://www.dobrzechow.parafia.info.pl",
+   "visit_url": "http://www.dobrzechow.parafia.info.pl/",
    "status": "page_without_plan"
   },
   "rz-matki-bozej-czestochowskiej-glinik-zaborowski": {
@@ -11329,8 +11386,9 @@
   "rz-niepokalanego-poczecia-nmp-i-bozego-cial-strzyzow": {
    "name": "Parafia pw. Niepokalanego Poczęcia NMP i Bożego Ciała (Strzyżów)",
    "website": "http://www.strzyzowfara.parafia.info.pl",
-   "visit_url": "http://www.strzyzowfara.parafia.info.pl",
-   "status": "no_visit_info"
+   "visit_url": "http://www.strzyzowfara.parafia.info.pl/?p=main&what=61",
+   "status": "plan_published",
+   "plan": "plans/rz-niepokalanego-poczecia-nmp-i-bozego-cial-strzyzow.json"
   },
   "rz-sw-jozefa-sebastiana-pelczara-strzyzow": {
    "name": "Parafia pw. św. Józefa Sebastiana Pelczara (Strzyżów)",
@@ -11428,7 +11486,8 @@
    "name": "Parafia pw. Matki Bożej Różańcowej (Zabratówka)",
    "website": "http://parafiazabratowka.pl",
    "visit_url": "http://parafiazabratowka.pl",
-   "status": "no_visit_info"
+   "status": "plan_published",
+   "plan": "plans/rz-matki-bozej-rozancowej-zabratowka.json"
   },
   "rz-sw-mikolaja-brzeziny": {
    "name": "Parafia pw. św. Mikołaja (Brzeziny)",
@@ -11578,7 +11637,7 @@
   "sa-sw-jana-chrzciciela-radomysl-nad-sanem": {
    "name": "Parafia pw. Św. Jana Chrzciciela (Radomyśl nad Sanem)",
    "website": "http://www.sanktuariumradomysl.pl",
-   "visit_url": null,
+   "visit_url": "http://www.sanktuariumradomysl.pl",
    "status": "no_visit_info"
   },
   "sa-swietej-rodziny-trzesn": {
@@ -11751,7 +11810,7 @@
   "sa-podwyzszenia-krzyza-swietego-pysznica": {
    "name": "Parafia pw. Podwyższenia Krzyża Świętego (Pysznica)",
    "website": "http://www.parafiapysznica.pl",
-   "visit_url": null,
+   "visit_url": "http://www.parafiapysznica.pl",
    "status": "no_visit_info"
   },
   "sa-sw-wojciecha-bim-rzeczyca-dluga": {
@@ -11788,8 +11847,9 @@
   "sa-nmp-matki-kosciola-komorow": {
    "name": "Parafia pw. NMP Matki Kościoła (Komorów)",
    "website": "http://www.parafiakomorow.pl",
-   "visit_url": "http://www.parafiakomorow.pl",
-   "status": "no_visit_info"
+   "visit_url": "https://www.parafiakomorow.pl/component/k2/item/36-ogloszenia-duszpasterskie124",
+   "status": "plan_published",
+   "plan": "plans/sa-nmp-matki-kosciola-komorow.json"
   },
   "sa-niepokalanego-serca-nmp-kopcie": {
    "name": "Parafia pw. Niepokalanego Serca NMP (Kopcie)",
@@ -11890,8 +11950,9 @@
   "sa-mb-nieustajacej-pomocy-nowy-nart": {
    "name": "Parafia pw. MB Nieustającej Pomocy (Nowy Nart)",
    "website": "http://www.parafia.nowy-nart.pl",
-   "visit_url": "http://www.parafia.nowy-nart.pl",
-   "status": "page_without_plan"
+   "visit_url": "https://parafia.nowynart.pl/plan-wizyty-duszpasterskiej-2/",
+   "status": "plan_published",
+   "plan": "plans/sa-mb-nieustajacej-pomocy-nowy-nart.json"
   },
   "sa-matki-bozej-bolesnej-przedzel": {
    "name": "Parafia pw. Matki Bożej Bolesnej (Przędzel)",
@@ -11952,8 +12013,9 @@
   "sa-trojcy-przenajswietszej-stalowa-wola": {
    "name": "Parafia pw. Trójcy Przenajświętszej (Stalowa Wola)",
    "website": "http://www.stalowawola-michalici.pl",
-   "visit_url": "http://www.stalowawola-michalici.pl",
-   "status": "no_visit_info"
+   "visit_url": "http://www.stalowawola-michalici.pl/images/Plan_koledy_2027.jpg",
+   "status": "plan_published",
+   "plan": "plans/sa-trojcy-przenajswietszej-stalowa-wola.json"
   },
   "sa-zwiastowania-panskiego-stalowa-wola": {
    "name": "Parafia pw. Zwiastowania Pańskiego (Stalowa Wola)",
@@ -12033,7 +12095,7 @@
    "name": "Parafia pw. Św. Wojciecha BiM (Bieliny)",
    "website": "http://www.bieliny.parafia.info.pl",
    "visit_url": "http://www.bieliny.parafia.info.pl",
-   "status": "no_visit_info"
+   "status": "page_without_plan"
   },
   "sa-sw-onufrego-i-niepokalanego-serca-nmp-dabrowka": {
    "name": "Parafia pw. Św. Onufrego i Niepokalanego Serca NMP (Dąbrówka)",
@@ -12290,8 +12352,8 @@
   "so-sw-malgorzaty-bydlin": {
    "name": "Parafia pw. św. Małgorzaty (Bydlin)",
    "website": "https://parafia-bydlin.pl",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "https://parafia-bydlin.pl",
+   "status": "page_without_plan"
   },
   "so-narodzenia-nmp-chechlo": {
    "name": "Parafia pw. Narodzenia NMP (Chechło)",
@@ -12365,7 +12427,7 @@
   "so-nmp-krolowej-swiata-osiek": {
    "name": "Parafia pw. NMP Królowej Świata (Osiek)",
    "website": "https://osiekparafia.pl",
-   "visit_url": null,
+   "visit_url": "https://osiekparafia.pl",
    "status": "no_visit_info"
   },
   "so-podwyzszenia-krzyza-swietego-strzegowa": {
@@ -12571,8 +12633,8 @@
   "04964": {
    "name": "Parafia pw. św. Andrzeja Apostoła (Rożnowice)",
    "website": "http://parafiaroznowice.pl",
-   "visit_url": null,
-   "status": "no_visit_info"
+   "visit_url": "http://parafiaroznowice.pl",
+   "status": "page_without_plan"
   },
   "04965": {
    "name": "Parafia pw. św. Bartłomieja Apostoła (Wójtowa)",
@@ -12643,7 +12705,8 @@
    "name": "Parafia pw. św. Józefa Oblubieńca NMP (Sękowa)",
    "website": "http://www.sekowa.rzeszow.opoka.org.pl",
    "visit_url": "http://www.sekowa.rzeszow.opoka.org.pl",
-   "status": "no_visit_info"
+   "status": "plan_published",
+   "plan": "plans/05018.json"
   },
   "05019": {
    "name": "Parafia pw. św. Michała Archanioła (Smerekowiec)",
@@ -12927,8 +12990,9 @@
   "03768": {
    "name": "Parafia pw. Św. Katarzyny dz. m. (Przemyków)",
    "website": "http://www.parafiaprzemykow.ns48.pl",
-   "visit_url": "http://www.parafiaprzemykow.ns48.pl",
-   "status": "no_visit_info"
+   "visit_url": "http://www.parafiaprzemykow.ns48.pl/index.php/z-zycia-parafii/48-ogloszenia-duszpasterskie/187-ogloszenia-duszpasterskie-22-07-28-07-19",
+   "status": "plan_published",
+   "plan": "plans/03768.json"
   },
   "ki-narodzenia-nmp-rachwalowice": {
    "name": "Parafia pw. Narodzenia NMP (Rachwałowice)",

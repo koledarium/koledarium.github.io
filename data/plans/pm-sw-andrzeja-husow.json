@@ -1,0 +1,26 @@
+{
+ "id": "pm-sw-andrzeja-husow",
+ "parish": "Parafia pw. św. Andrzeja (Husów)",
+ "source": "https://husow.przemyska.pl/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-28"
+ },
+ "streets": [
+  {
+   "name": "Husów",
+   "locality": "",
+   "city": "Husów",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Opublikowano tylko 28.12 (9.00-17.00): Zdrój, Dubanikówka w kierunku Rzek, Kisałówka, Osiedle, droga główna od szkoły do przedszkola na Górnicy - wpisano jako cały Husów; dalsze terminy nieogłoszone."
+ ]
+}

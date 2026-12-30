@@ -1,0 +1,44 @@
+{
+ "id": "315",
+ "parish": "Parafia pw. Wniebowzięcia Najświętszej Maryi Panny (Rzepiennik Biskupi)",
+ "source": "https://parafiarzepiennik.pl",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Rzepiennik Biskupi",
+   "locality": "",
+   "city": "Rzepiennik Biskupi",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kołkówka",
+   "locality": "",
+   "city": "Kołkówka",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Rzepiennik Biskupi: 28.12 „Granice od Olszyn”, 2.01 „Gąsiory” – części wsi bez numerów, więc wieś wpisano w całości w obu dniach.",
+  "Kołkówka część I i II odwiedzane 29.12.",
+  "W ogłoszeniach daty 2.01 i 3.01 błędnie zapisano jako „02.12” i „03.12”; przyjęto 2.01.2027 (sobota) i 3.01.2027 (niedziela).",
+  "30.12 (Dąbry cz. I, Rzepiennik Strzyżewski od Mrozów do Gomułków) i 3.01 (Rzepiennik Strzyżewski – Dąbry cz. 2) dotyczą Rzepiennika Strzyżewskiego – nie wpisano."
+ ]
+}

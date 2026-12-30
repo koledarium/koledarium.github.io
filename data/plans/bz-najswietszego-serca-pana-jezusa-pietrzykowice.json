@@ -2,7 +2,7 @@
  "id": "bz-najswietszego-serca-pana-jezusa-pietrzykowice",
  "parish": "Parafia Najświętszego Serca Pana Jezusa – Pietrzykowice",
  "source": "https://parafiapietrzykowice.pl",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-29"
@@ -1331,11 +1331,11 @@
    ]
   },
   {
-   "name": "Stojałowskiego",
+   "name": "Księdza Stojałowskiego",
    "locality": "",
    "city": "Pietrzykowice",
    "aliases": [
-    "Ks. Stojałowskiego"
+    "ks. Stojałowskiego"
    ],
    "visits": [
     {
@@ -1859,8 +1859,7 @@
   }
  ],
  "uncertain": [
-  "Główne ulice odwiedzane w kilku dniach odcinkami opisanymi nazwiskami rodzin: Jana Pawła II (28.12 od Lipowej do krzyżówki, dalej 30.12, 8.01, 11.01, 12.01 do kościoła, 13.01 do strażnicy OSP, 25.01 od remizy do nr 77, 26.01 do Polnej, 27.01, 28.01 do Wesołej), Kościuszki (29.12 od krzyżówki, 2.01 do nr 129, 7.01 do nr 99, 14.01 do szkoły, 15.01 do nr 104, 16.01, 18.01, 19.01, 20.01 od boiska do Wesołej), Podlesie (4.01 prawa strona od szkoły i lewa nr 133-149; 5.01 lewa strona do nr 127), Pocztowa (14.01 od Kościuszki, 15.01 dalsza część), Stojałowskiego (23.01 do Przelotowej, 24.01 do Wesołej)",
-  "Wielodroga (10.01) - od ul. Kasztanowej do nr 141; Akacjowa, Szkolna, Zdrojowa, Osiedlowa - od góry; Objazdowa od p. Wolny; Wesoła (22.01) od p. Herzyk i Fijak w stronę Żywca; Przelotowa od ul. Stojałowskiego; Żwirowa od p. Wandzel; Bory od końca",
-  "Brak adresów Pietrzykowic w danych - nazwy ulic jak w planie"
+  "Plan opisuje fragmenty ulic nazwiskami rodzin (np. Jana Pawła II, Kościuszki, Podlesie), bez numerów domów; ulice wpisano w całości we wszystkich dniach, w których się pojawiają.",
+  "Wpis z 28.12 \"Od Lipowej do krzyżówki\" przypisano do ul. Jana Pawła II."
  ]
 }

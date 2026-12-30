@@ -2,10 +2,10 @@
  "id": "ki-matki-bozej-rozancowej-smardzowice",
  "parish": "Parafia pw. Matki Bożej Różańcowej (Smardzowice)",
  "source": "https://www.parafiasmardzowice.pl/n/63-Program-Koledy-20262027.html",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-14"
+  "to": "2027-01-16"
  },
  "streets": [
   {
@@ -299,12 +299,35 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Poręba",
+   "locality": "",
+   "city": "Cianowice",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąki",
+   "locality": "",
+   "city": "Cianowice",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Program podaje podział wg nazwisk rodzin – ulice i wsie przypisano w całości do podanych dni.",
   "Smardzowice 29–30.12: Miotełka, Warszawka, Wołówka (części wsi) pominięto; Maszyce 30.12 podane od rodz. Jabłońskich do Indyka.",
-  "Poręba (Cianowice, 9.01) bez odpowiednika w danych; Łąki (5.01) pominięto.",
-  "15 i 16.01 – dodatkowa wizyta duszpasterska bez wskazania ulic."
+  "Poręba i Łąki (Cianowice Dolne) oraz Dąbki, Zagarde i Łąki (Szczodrkowice) bez odpowiedników w danych OSM; Szczodrkowice wpisano w całości (13–14.01).",
+  "Marianów 11.01: numery 10–96 (prawa strona) i 1–99 (lewa strona) – wpisano całą miejscowość.",
+  "15.01 (15.00–18.00) i 16.01 (9.00–12.00) – dodatkowa wizyta duszpasterska bez wskazania ulic."
  ]
 }

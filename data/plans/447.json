@@ -2,7 +2,7 @@
  "id": "447",
  "parish": "Parafia pw. Świętego Stanisława Biskupa i Męczennika (Zasów)",
  "source": "https://www.zasow.pl/ogloszenia/koleda-2026-2027.html",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-27",
   "to": "2027-01-04"
@@ -27,6 +27,18 @@
     {
      "date": "2026-12-28",
      "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
     }
    ]
   },
@@ -38,12 +50,16 @@
     {
      "date": "2027-01-03",
      "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Program podaje rejony od-do według nazwisk mieszkańców (bez numerów domów): Przeryty Bór 27.12; Dąbie 28-30.12 i 02.01 (w tym Zagrody, Podlesie, Granice); Mokre 03-04.01. Cała miejscowość przypisana do pierwszego dnia wizyty.",
+  "Program podaje rejony od-do według nazwisk mieszkańców (bez numerów domów): Przeryty Bór 27.12; Dąbie 28-30.12 i 02.01 (w tym Zagrody, Podlesie, Granice); Mokre 03-04.01 - wpisano całe miejscowości na każdy dzień.",
   "31.12.2026 i 01.01.2027 – kolędy nie będzie."
  ]
 }

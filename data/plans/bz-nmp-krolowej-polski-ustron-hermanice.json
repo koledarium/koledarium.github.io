@@ -2,9 +2,9 @@
  "id": "bz-nmp-krolowej-polski-ustron-hermanice",
  "parish": "Parafia NMP Królowej Polski (Ustroń)",
  "source": "https://hermanice.dominikanie.pl/2026/12/11/plan-wizyty-duszpasterskiej-koledy/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
-  "from": "2026-12-30",
+  "from": "2026-12-28",
   "to": "2027-01-15"
  },
  "streets": [
@@ -420,10 +420,192 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Kozakowicka",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kozakowicka",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Kozakowice Dolne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Doktora Andrzeja Cinciały",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Cinciały"
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wałowa",
+   "locality": "",
+   "city": "Kozakowice Górne",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skrajna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pszenna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Przelotowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Orzechowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Osiedlowa",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cieszyńska",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Obrzeżna",
+   "locality": "",
+   "city": "Goleszów (gm. Goleszów)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "27"
+     ]
+    }
+   ]
   }
  ],
  "uncertain": [
-  "Plan obejmuje też ulice w Kozakowicach i Goleszowie (28-29.12) oraz Leśny Zakątek i Obrzeżną nr 27 - pominięto je, bo nie należą do ulic Ustronia w danych.",
-  "Kolęda uzupełniająca (po zgłoszeniu) dla parafian, którzy w dniu wizyty nie mogli przyjąć księdza."
+  "Pominięto Leśny Zakątek (02.01) – brak w danych adresowych.",
+  "Kolęda uzupełniająca (po zgłoszeniu) dla parafian, którzy w dniu wizyty nie mogli przyjąć księdza.",
+  "Kozakowicka i Rolnicza wpisano dla wszystkich miejscowości o tej nazwie ulicy (Kozakowice, Goleszów)."
  ]
 }

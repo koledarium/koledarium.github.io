@@ -1,0 +1,57 @@
+{
+ "id": "91",
+ "parish": "Parafia pw. Świętego Grzegorza Papieża (Gorzejowa)",
+ "source": "https://www.gorzejowa.diecezja.tarnow.pl/ogloszenia",
+ "retrieved": "2026-12-30",
+ "streets": [
+  {
+   "name": "Gębiczyna",
+   "locality": "",
+   "city": "Gębiczyna",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tamte Góry",
+   "locality": "",
+   "city": "Gorzejowa",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podlesie-Folwarczyska",
+   "locality": "",
+   "city": "Gorzejowa",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "uncertain": [
+  "Gębiczyna podana wg nazwisk rodzin (29.12, 30.12, 31.12) – wpisana cała wieś w każdym z dni.",
+  "Tamte Góry (28.12) i Podlesie-Folwarczyska (03.01) – części Gorzejowej, bez numerów domów."
+ ]
+}

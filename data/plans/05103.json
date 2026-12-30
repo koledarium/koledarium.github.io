@@ -2,7 +2,7 @@
  "id": "05103",
  "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Niechobrz)",
  "source": "https://parafia.niechobrz.pl/ogloszenia-parafialne/wizyta-duszpasterska-koleda-2026-2027/",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-09"
@@ -56,7 +56,7 @@
   }
  ],
  "uncertain": [
-  "Plan podaje rejony wg nazwisk gospodarzy, bez numerów domów; Niechobrz (główna wieś) pominięto, daty 28.12–09.01 (w tym 02.01, 04.01, 05.01) bez przypisania numerów.",
-  "Kąty: wizyty 07.01 i 08.01; Granice: wizyty 09.01 – podział na domy nieznany."
+  "Plan podaje rejony wg nazwisk gospodarzy; tylko Zimna Woda (28.12), Kąty (07–08.01) i Granice (09.01) są jednoznacznie nazwane.",
+  "Pozostałe terminy (28–30.12, 02.01, 04.01, 05.01) bez nazw miejscowości - nie wpisano."
  ]
 }

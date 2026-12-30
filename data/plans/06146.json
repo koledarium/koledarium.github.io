@@ -1,8 +1,8 @@
 {
  "id": "06146",
  "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Łężkowice)",
- "source": "https://www.parafialezkowice.pl",
- "retrieved": "2026-12-28",
+ "source": "https://www.parafialezkowice.pl/index.php/1771-program-koledy-2026",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-03"
@@ -48,8 +48,8 @@
   }
  ],
  "uncertain": [
-  "Plan podaje trasy księży od rodziny do rodziny (np. „od nr 295 do nr 394”); numery przypisano do dni orientacyjnie, część numerów może należeć do innego dnia.",
-  "Program obejmuje tylko Targowisko (28.12–03.01); pozostałe miejscowości parafii nie zostały jeszcze opublikowane.",
-  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+  "Plan podaje trasy od rodziny do rodziny (np. „od nr 295 do nr 394”) z nazwami części wsi (Nowohucka, Podrabie, Zatoki, Centralna, Wąska) – wpisano całe Targowisko we wszystkie dni.",
+  "Ulica Krakowska (Targowisko) – przypisano do 30.12 (strona północna, nr 511) szacunkowo.",
+  "Program obejmuje tylko Targowisko (28.12–03.01); pozostałe miejscowości parafii nie zostały opublikowane."
  ]
 }

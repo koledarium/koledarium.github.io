@@ -2,11 +2,7 @@
  "id": "06024",
  "parish": "Parafia pw. Najświętszej Maryi Panny Szkaplerznej (Dąbrowa Tarnowska)",
  "source": "https://parafiadabrowatarnowska.pl/koleda-2026-27/",
- "retrieved": "2026-12-28",
- "range": {
-  "from": "2026-12-28",
-  "to": "2027-01-03"
- },
+ "retrieved": "2026-12-30",
  "streets": [
   {
    "name": "Szarwarska",
@@ -27,6 +23,12 @@
     {
      "date": "2026-12-28",
      "parity": "even",
+     "from": 1,
+     "to": 999
+    },
+    {
+     "date": "2027-01-04",
+     "parity": "odd",
      "from": 1,
      "to": 999
     }
@@ -182,6 +184,12 @@
      "parity": "even",
      "from": 1,
      "to": 999
+    },
+    {
+     "date": "2027-01-07",
+     "parity": "odd",
+     "from": 1,
+     "to": 999
     }
    ]
   },
@@ -217,6 +225,12 @@
      "parity": "even",
      "from": 1,
      "to": 999
+    },
+    {
+     "date": "2027-01-08",
+     "parity": "odd",
+     "from": 1,
+     "to": 999
     }
    ]
   },
@@ -241,12 +255,501 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Oleśnica",
+   "locality": "",
+   "city": "Oleśnica",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gruszów Mały",
+   "locality": "",
+   "city": "Gruszów Mały",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rajska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stanisława Moniuszki",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Moniuszki"
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Chopina"
+   ]
+  },
+  {
+   "name": "Ignacego Paderewskiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Paderewskiego"
+   ]
+  },
+  {
+   "name": "Lawendowa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Wieniawskiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Wieniawskiego"
+   ]
+  },
+  {
+   "name": "Karola Szymanowskiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Szymanowskiego"
+   ]
+  },
+  {
+   "name": "Ofiar Katynia",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadbrzeżna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Oleśnicka",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Berka Joselewicza",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Joselewicza"
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Józefa Hallera",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Hallera"
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-06",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zamkowa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jana Matejki",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Matejki"
+   ]
+  },
+  {
+   "name": "Zaręby",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Garbarska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Konopnickiej"
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Krasickiego"
+   ]
+  },
+  {
+   "name": "Zazamcze",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Akacjowa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wincentego Witosa",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Witosa"
+   ]
+  },
+  {
+   "name": "Czernia",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krzysztofa Kamila Baczyńskiego",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Baczyńskiego"
+   ]
+  },
+  {
+   "name": "Warszawska",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Jana",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ],
+   "aliases": [
+    "Jana"
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Dąbrowa Tarnowska",
+   "visits": [
+    {
+     "date": "2027-01-10",
+     "whole": true
+    }
+   ]
   }
  ],
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-10"
+ },
  "uncertain": [
-  "Oleśnica (28.12, 29.12, 30.12, 02.01) i Gruszów Mały (29.12, 30.12) podane wg nazwisk rodzin – bez przypisania numerów, pominięte.",
+  "Oleśnica i Gruszów Mały podane wg nazwisk rodzin – wpisane jako cała wieś w każdym z dni.",
   "Ul. Piłsudskiego 30.12 podana opisowo (od Rynku, od mostu, od Gromskich) – cała ulica poza numerami 127b–131c z 29.12.",
-  "Jagiellońska 29.12 podana opisowo, cała ulica; Zagumnie 28.12 – numery parzyste (nieparzyste nie podano).",
-  "Ul. Różana i Sportowa 03.01 – cała ulica."
+  "Jagiellońska 29.12 podana opisowo, cała ulica; Zagumnie – numery parzyste 28.12, nieparzyste 04.01.",
+  "Ul. Różana i Sportowa 03.01 – cała ulica.",
+  "Ul. Oleśnicka i Nadbrzeżna (05.01, 06.01, 08.01) podane wg nazwisk – cała ulica w każdym z dni.",
+  "Ul. Szkolna 10.01 – numery parzyste i nieparzyste, cała ulica; ul. Rajska, Lawendowa nie występują w danych OSM.",
+  "Blok nad Delikatesami nr 8 (07.01) pominięty – brak ulicy."
  ]
 }

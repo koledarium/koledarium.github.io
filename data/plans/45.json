@@ -2,10 +2,10 @@
  "id": "45",
  "parish": "Parafia pw. Świętego Józefa Oblubieńca Najświętszej Maryi Panny",
  "source": "https://bystra-parafia.pl/2026/12/26/ogloszenia-duszpasterskie-niedziela-swietej-rodziny-jezusa-maryi-i-jozefa-27-12-2026-r/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-30",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-16"
+  "to": "2027-01-17"
  },
  "streets": [
   {
@@ -23,10 +23,6 @@
     },
     {
      "date": "2026-12-30",
-     "whole": true
-    },
-    {
-     "date": "2026-12-31",
      "whole": true
     },
     {
@@ -84,11 +80,16 @@
     {
      "date": "2027-01-16",
      "whole": true
+    },
+    {
+     "date": "2027-01-17",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Kolęda w Bystrej w 18 rejonach (28.12-16.01, bez 1.01 i 13.01) opisanych nazwiskami rodzin i częściami wsi (Domy za rzeką, Bucze, Pasternik, Podlesie, Granice, Taborówka itd.), bez numerów domów; dnia dla konkretnego domu nie da się ustalić po adresie"
+  "Kolęda w Bystrej w 18 rejonach (28.12-16.01, bez 1.01 i 13.01) opisanych nazwiskami rodzin i częściami wsi (Domy za rzeką, Bucze, Pasternik, Podlesie, Granice, Taborówka itd.), bez numerów domów; dnia dla konkretnego domu nie da się ustalić po adresie.",
+  "Wizyta z 31.12 (Domy od Kapliczki w kierunku Granic) odwołana i przeniesiona na 17.01.2027 od godz. 14:00."
  ]
 }

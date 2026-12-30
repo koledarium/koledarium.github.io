@@ -1,0 +1,47 @@
+{
+ "id": "rz-sw-jakuba-starszego-apostola-gora-ropczycka",
+ "parish": "Parafia pw. św. Jakuba Starszego Apostoła (Góra Ropczycka)",
+ "source": "http://www.goraropczycka.org/ogoszenia",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Góra Ropczycka",
+   "locality": "",
+   "city": "Góra Ropczycka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parafia opisuje porządek kolędy nazwiskami rodzin (i częścią wsi Nawsie, „od strony Zagorzyc”) – przyjęto całą wieś w każdym z dni.",
+  "Pominięto kolędę w Gnojnicy i Domaradzu (osobny porządek w ogłoszeniach)."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "pm-matki-bozej-pocieszenia-krzemienica",
+ "parish": "Parafia pw. Matki Bożej Pocieszenia (Krzemienica)",
+ "source": "https://krzemienica.przemyska.pl/ogloszenia/",
+ "retrieved": "2026-12-30",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Krzemienica",
+   "locality": "",
+   "city": "Krzemienica (gm. Czarna)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "28.12: Krzemienica Góra – prawa strona od E4 (ks. proboszcz) i lewa strona (ks. Krzysztof, od starej drogi nad potokiem, bloki i domy od Bruk-Betu); 29.12, 30.12 i 2.01 – kontynuacja bez podanych rejonów",
+  "Brak wizyty w czwartek 31.12 (tylko odwiedziny chorych)"
+ ]
+}
