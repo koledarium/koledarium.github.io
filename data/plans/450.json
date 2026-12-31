@@ -1,0 +1,189 @@
+{
+ "id": "450",
+ "parish": "Parafia pw. Podwyższenia Krzyża Świętego (Zbylitowska Góra)",
+ "source": "https://parafiazg.pl/wp-content/uploads/2026/12/Koleda_I-1086x1536.jpg",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Zbylitowskich",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kasztanowa",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Prymasa Stefana Wyszyńskiego",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "aliases": [
+    "Wyszyńskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Floriana",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "aliases": [
+    "Św. Floriana"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wątok",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościelna",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jaworowa",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dunajcowa",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zielna",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słona Woda",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skotnik",
+   "locality": "",
+   "city": "Zbylitowska Góra",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opisuje fragmenty ulic nazwiskami gospodarzy, więc ulice odwiedzane w kilku dniach wpisano w całości na każdy dzień.",
+  "Opublikowano tylko Kolędę I (28.12–03.01)."
+ ]
+}

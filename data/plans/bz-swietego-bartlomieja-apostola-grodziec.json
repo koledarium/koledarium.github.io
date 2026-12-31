@@ -2,7 +2,7 @@
  "id": "bz-swietego-bartlomieja-apostola-grodziec",
  "parish": "Parafia Świętego Bartłomieja (Grodziec)",
  "source": "http://www.parafiagrodziec.pl/aktualnosci/ogloszenia-parafialne/1345-odwiedziny-koledowe-2026-27",
- "retrieved": "2026-12-30",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-27",
   "to": "2027-01-16"
@@ -296,12 +296,31 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Grodziec",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "from": 160,
+     "to": 999
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "145",
+      "146"
+     ]
+    }
+   ]
   }
  ],
  "uncertain": [
   "Ulice w Grodźcu i Świętoszówce opisane częściowo (np. 'prawa strona od nr 18', 'od Pogórza') wpisano jako całe ulice",
   "Siedlacza: od nr 112 do ul. Cieszyńskiej - zakres do 999 przyjęty orientacyjnie",
-  "Grodziec 8.01: domy prywatne od nr 160 i bloki 170, 171, 145, 146 - bez nazwy ulicy, pominięto",
-  "17.01: kolęda dodatkowa - bez ulic"
+  "17.01: kolęda dodatkowa - bez ulic",
+  "Grodziec 8.01: domy prywatne od nr 160 i bloki nr 145, 146, 170, 171 - bez nazwy ulicy, wpisane jako numeracja całej wsi; ulice mają też własne terminy"
  ]
 }

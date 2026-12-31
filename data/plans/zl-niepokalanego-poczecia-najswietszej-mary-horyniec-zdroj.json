@@ -2,7 +2,7 @@
  "id": "zl-niepokalanego-poczecia-najswietszej-mary-horyniec-zdroj",
  "parish": "Parafia pw. Niepokalanego Poczęcia Najświętszej Maryi Panny (Horyniec Zdrój)",
  "source": "https://horyniec.franciszkanie.pl/wizyta-duszpasterska-koleda-w-naszej-parafii-2026-2027/",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-29",
   "to": "2027-01-09"
@@ -145,6 +145,17 @@
   },
   {
    "name": "Polna",
+   "locality": "",
+   "city": "Horyniec-Zdrój",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Hałanie",
    "locality": "",
    "city": "Horyniec-Zdrój",
    "visits": [
@@ -417,7 +428,7 @@
  "uncertain": [
   "Wojska Polskiego: 5.01 („Górka”) i 7.01 – podział numerów nieznany, wpisano całą ulicę na oba terminy",
   "Osiedle Sobieskiego: 9.01 rano nr 2–24, po południu bloki 26–36 oraz wizyty uzupełniające",
-  "Radruż: wpisano całą wieś razem z osiedlem; „Hałanie” (29.12) bez odpowiednika w danych",
+  "Radruż: wpisano całą wieś razem z osiedlem; „Hałanie” (29.12) wpisane jako osobna pozycja, bez odpowiednika w danych",
   "ul. Rzeczna, Ogrodowa i Sportowa (4, 8 i 9.01) bez odpowiednika w danych",
   "Dziewięcierz Osiedle – przyjęto termin Dziewięcierza",
   "06.01.2027 – kolęda w klasztorze (bez ulic)"

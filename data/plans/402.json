@@ -1,0 +1,38 @@
+{
+ "id": "402",
+ "parish": "Parafia pw. Świętej Katarzyny Panny i Męczennicy (Turza)",
+ "source": "https://parafiaturza.pl/ogloszenia-duszpasterskie-2/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Turza",
+   "locality": "",
+   "city": "Turza (gm. Rzepiennik Strzyżewski)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    },
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi (Młynek, Pańskie Pola, Brzezie, Folwark, Ostrusza, Górka, Sołtystwo, Wieś, domy koło kościoła) i nazwiska gospodarzy, bez numerów domów; dwóch księży odwiedza różne części w tych samych dniach – wpisano całą wieś na każdy dzień."
+ ]
+}

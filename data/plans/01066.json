@@ -2,7 +2,7 @@
  "id": "01066",
  "parish": "Parafia św. Bartłomieja Apostoła",
  "source": "https://mogila.cystersi.pl/index.php?option=com_content&view=article&id=1689:wizyta-duszpasterska-20262027&catid=52:ogoszenia-parafialne&Itemid=153",
- "retrieved": "2026-12-30",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2027-01-02",
   "to": "2027-01-31"
@@ -379,10 +379,30 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Klasztorna",
+   "locality": "Mogiła",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
+    },
+    {
+     "date": "2027-01-03",
+     "from": 2,
+     "to": 998,
+     "parity": "even"
+    }
+   ]
   }
  ],
  "uncertain": [
-  "Plan obejmuje na razie tylko Mogiłę i Lesisko (o. Krzysztof Jankosz); terminy dla ul. Klasztornej, os. Młodości, os. Wandy, os. Centrum E, os. Ogrodowych, os. Na Skarpie i os. Willowych podano wg bloków lub nie opublikowano, więc ich nie wpisano.",
+  "Klasztorna: 2.01 numery nieparzyste (domy), 3.01 parzyste (domy).",
+  "Osiedla blokowe (os. Ogrodowe, Na Skarpie, Willowe, Młodości, Wandy, Centrum E) podano wg numerów bloków – nie wpisano.",
   "Ulice na Mogile występujące w kilku terminach wpisano w całości w każdym z nich."
  ]
 }

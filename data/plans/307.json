@@ -2,10 +2,10 @@
  "id": "307",
  "parish": "Parafia pw. Świętego Michała Archanioła",
  "source": "https://parafiaropa.pl/koleda/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-27",
-  "to": "2027-01-03"
+  "to": "2027-01-10"
  },
  "streets": [
   {
@@ -40,12 +40,42 @@
     {
      "date": "2027-01-03",
      "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-06",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-10",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Plan podaje przysiółki i rodziny (numer domu tylko na początku i końcu odcinka) - podano wszystkie dni kolędy: 27.12 Cegielnia, Rokicie cz. II; 28.12 Zadziele, Nad Pociechą cz. I, Podchełmie cz. III; 29.12 Deciówka cz. II, Górska Rola, Wola; 30.12 Za Wodą cz. II, Podchełmie cz. II, Podchełmie i Rokicie; 31.12 Podchełmie cz. IV, Smołówka cz. II, Nowakówka, Bogaczówka cz. III, Drągówka, Garwaszówka; 2.01 Zagrody cz. I, Deciówka cz. I, Na Skale, Zalesie; 3.01 Potoki, Zagrody cz. II i III.",
-  "Opublikowano plan do 3.01.2027; Klimkówka jeszcze nie ujęta."
+  "Plan podaje przysiółki i rodziny (numer domu tylko na początku i końcu odcinka) - cała wieś Ropa wpisana na każdy dzień kolędy, bo w danych nie ma podziału na przysiółki.",
+  "27.12 Cegielnia, Rokicie cz. II; 28.12 Zadziele, Nad Pociechą cz. I, Podchełmie cz. III; 29.12 Deciówka cz. II, Górska Rola, Wola (wcześniej opublikowane).",
+  "30.12 Za Wodą cz. II, Podchełmie cz. II, Rokicie; 31.12 Podchełmie cz. IV, Smołówka cz. II, Nowakówka, Bogaczówka cz. III, Drągówka, Garwaszówka; 2.01 Zagrody cz. I, Deciówka cz. I, Na Skale, Zalesie; 3.01 Potoki, Zagrody cz. II i III; 4–10.01 m.in. Nowa Kolonia, Bogaczówka, Listówki, Księże, Równie, Kasprówka, Kusiówka, Smakówka, Górnikówka, Kustra, Upełź, Kawówka, Bukowa, Kącina, Pod Wawrzką, Za Wodą cz. I.",
+  "1.01 – w Nowy Rok nie będzie kolędy. Klimkówka nie ujęta w planie."
  ]
 }

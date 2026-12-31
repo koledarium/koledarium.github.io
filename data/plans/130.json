@@ -1,0 +1,73 @@
+{
+ "id": "130",
+ "parish": "Parafia pw. Świętego Andrzeja Apostoła (Siedlce)",
+ "source": "https://siedlce.diecezjatarnow.pl/ogloszenia/porzadek-koledy/59",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Siedlce",
+   "locality": "",
+   "city": "Siedlce",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Miłkowa",
+   "locality": "",
+   "city": "Miłkowa",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Trzycierz",
+   "locality": "",
+   "city": "Trzycierz",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan dzieli wsie według nazwisk i części (Góry, Dwór, Podlasie, Nakle); każdą wieś wpisano w całości na wszystkie trzy dni.",
+  "Słowikowa nie jest wymieniona w planie (tylko jako punkt orientacyjny w Siedlcach)."
+ ]
+}

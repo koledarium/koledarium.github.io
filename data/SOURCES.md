@@ -178,6 +178,9 @@ podziału numerów.
 z tych plików. Ta sama zasada obowiązuje dla numerów: gdy parafia nie
 podaje parzystości ani granic numerów, ulica dostaje wszystkie swoje dni.
 
+31.12.2026 kolejne sprawdzenie stron dodało 26 nowych planów i uzupełniło
+36 istniejących.
+
 Poza Krakowem wiele parafii planuje kolędę według przysiółków, części wsi
 albo kolejnych rodzin, bez numerów domów. Nazwy przysiółków zwykle nie
 występują w adresach OSM, dlatego wieś dostaje wszystkie dni kolędy w tej

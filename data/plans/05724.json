@@ -2,7 +2,7 @@
  "id": "05724",
  "parish": "Parafia pw. św. Bartłomieja (Bartkówka)",
  "source": "https://rogi.przemyska.pl",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-28",
   "to": "2026-12-30"
@@ -29,11 +29,33 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Rogi (gm. Miejsce Piastowe)",
+   "aliases": [
+    "Długa od Lubatówki"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
-  "Ogłoszenie: poniedziałek i wtorek Trakt Papieski od ulicy Polnej, numery nieparzyste; środa od rodziny Knap Bogusław numery parzyste. Podział numerów między poniedziałek i wtorek jest przybliżony.",
-  "Drugi kapłan: ulica Długa od Lubatówki (obie strony drogi) – dni nie są podane, pominięto.",
+  "Ogłoszenie: poniedziałek i wtorek Trakt Papieski od ulicy Polnej, numery nieparzyste; środa od rodziny Knap Bogusław numery parzyste. Podział numerów między dni jest przybliżony.",
+  "Drugi kapłan odwiedza ulicę Długą od Lubatówki (prawą stronę drogi, potem drugą stronę); ogłoszenie nie podaje osobnych dni, wpisano wszystkie trzy dni kolędy.",
   "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
  ]
 }

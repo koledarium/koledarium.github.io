@@ -1,0 +1,107 @@
+{
+ "id": "05733",
+ "parish": "Parafia pw. Podwyższenia Krzyża Świętego (Mchawa)",
+ "source": "https://parafiamchawa.pl/koleda-2026-2027/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-29"
+ },
+ "streets": [
+  {
+   "name": "Cisowiec",
+   "locality": "",
+   "city": "Cisowiec",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mchawa",
+   "locality": "",
+   "city": "Mchawa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-22",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    },
+    {
+     "date": "2027-01-27",
+     "whole": true
+    },
+    {
+     "date": "2027-01-28",
+     "whole": true
+    },
+    {
+     "date": "2027-01-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Roztoki Dolne",
+   "locality": "",
+   "city": "Roztoki Dolne",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kielczawa",
+   "locality": "",
+   "city": "Kielczawa",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje odwiedzane domy według nazwisk gospodarzy (od – do), więc wsie wpisano w całości na każdy dzień."
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "id": "05506",
+ "parish": "Parafia pw. Bożego Ciała (Jarosław)",
+ "source": "https://kolegiata.przemyska.pl/2026/12/30/koleda-2026-2027/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Podgórze",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górnoleżajska",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kruhel Pełkiński",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Kruchel Pełkiński"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Różana",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kornela Ujejskiego",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Ujejskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sandomierska",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pełkińska",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "from": 1,
+     "to": 35
+    },
+    {
+     "date": "2026-12-28",
+     "from": 60,
+     "to": 96
+    },
+    {
+     "date": "2026-12-29",
+     "from": 37,
+     "to": 55
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "55a"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "from": 97,
+     "to": 158
+    },
+    {
+     "date": "2026-12-30",
+     "from": 160,
+     "to": 186
+    }
+   ]
+  },
+  {
+   "name": "Klasztorna",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Benedyktyńska",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Żeromskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nartowskiej",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Piekarska",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Generała Władysława Eugeniusza Sikorskiego",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Sikorskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Konopnickiej"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "name": "Fryderyka Chopina",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Chopina"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasieka",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "from": 2,
+     "to": 27
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "27a",
+      "27b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Osiedle Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Os. Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "27"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "26"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "24",
+      "25"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grunwaldzka",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Ducha",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Świętego Ducha"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lubelska",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Plac Adama Mickiewicza",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Plac Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sanowa",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Sanem",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zduńska",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ustronie",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Flisacka",
+   "locality": "",
+   "city": "Jarosław",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiesława Kielara",
+   "locality": "",
+   "city": "Jarosław",
+   "aliases": [
+    "Kielara"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Strona podaje dni tygodnia (poniedziałek, wtorek, środa, sobota) bez dat; według ogłoszenia z 27.12 kolęda zaczyna się w poniedziałek 28.12, stąd daty 28.12, 29.12, 30.12 i 2.01.",
+  "Ul. Chopina (numeracja np. 1/1–2/18 i 2/19–15b) wpisana w całości na oba dni.",
+  "Ul. Żeromskiego i Flisacka odwiedzane są w dwa dni (środa i sobota) bez podziału numerów."
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "rz-matki-bozej-wspomozenia-wiernych-jawornik",
+ "parish": "Parafia pw. Matki Bożej Wspomożenia Wiernych (Jawornik)",
+ "source": "http://www.jawornik-niebylecki.rzeszow.opoka.org.pl",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Jawornik",
+   "locality": "",
+   "city": "Jawornik (gm. Niebylec)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ogłoszenie z 27.12: poniedziałek 28.12 od 9.00 Folwark w górę, wtorek i środa ciąg dalszy (bez podania miejsc); wpisano całą wieś na każdy z trzech dni. Dalszy ciąg kolędy ma być podany w Nowy Rok."
+ ]
+}

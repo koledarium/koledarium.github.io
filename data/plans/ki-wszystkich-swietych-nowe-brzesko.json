@@ -1,0 +1,375 @@
+{
+ "id": "ki-wszystkich-swietych-nowe-brzesko",
+ "parish": "Parafia pw. Wszystkich Świętych (Nowe Brzesko)",
+ "source": "https://nowebrzeskoparafia.pl/wp-content/uploads/2026/12/Koleda-2026.pdf",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-23"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Mniszów-Kolonia",
+   "aliases": [
+    "Mniszów Kolonia"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spółdzielcza",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Spokojna",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nadwiślańska",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Przybysławice (gm. Nowe Brzesko)",
+   "aliases": [
+    "Przybysławice"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mniszów",
+   "locality": "",
+   "city": "Mniszów",
+   "aliases": [
+    "Mniszów wieś"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lubelska",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wesoła",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nękanowice",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Armii Krajowej",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Stary Rynek",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Głowackiego",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Hebdów",
+   "aliases": [
+    "Hebdów"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowy Rynek",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Marszałka Józefa Piłsudskiego",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "aliases": [
+    "Piłsudskiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Rudno Dolne",
+   "aliases": [
+    "Rudno Dolne (Kluczówka)",
+    "Rudno Dolne (Józefów)"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Świętego Huberta",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "aliases": [
+    "św. Huberta"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tomasza",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "aliases": [
+    "św. Tomasza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Podwale",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cmentarna",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niecała",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szpitary",
+   "locality": "",
+   "city": "Szpitary",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krakowska",
+   "locality": "",
+   "city": "Nowe Brzesko",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice i wsie dzielone między dwóch księży lub na strony (Lubelska, Nękanowice, Szpitary, Rudno Dolne) wpisano w całości na każdy z podanych dni.",
+  "Mniszów-Kolonia 29.12 i Mniszów wieś 2.01 wpisano jako całe miejscowości."
+ ]
+}

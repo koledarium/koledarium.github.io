@@ -1,0 +1,34 @@
+{
+ "id": "pm-najswietszego-serca-pana-jezusa-bialobrzegi",
+ "parish": "Parafia pw. Najświętszego Serca Pana Jezusa (Białobrzegi)",
+ "source": "https://bialobrzegi.przemyska.pl/ogloszenia/ogloszenia-b/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Białobrzegi",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Parafia podaje tylko, że kolęda obejmuje lewą stronę Białobrzegów (od granicy z Budami, Mandela, Hanejko w kierunku szkoły, od p. Czecha przed wiaduktem, Podemłynie, Smolarzyny) w dniach 28–30.12 od 9.30; bez ulic i numerów, więc wpisano całą wieś. Prawa strona i Dębina – brak terminów."
+ ]
+}

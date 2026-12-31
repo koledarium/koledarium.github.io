@@ -1,0 +1,26 @@
+{
+ "id": "05429",
+ "parish": "Parafia pw. św. Marcina (Błażowa)",
+ "source": "https://blazowa.przemyska.pl/wp-content/uploads/2026/12/OGLOSZENIA-27.12.pdf",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-29",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "",
+   "locality": "",
+   "city": "Białka (gm. Błażowa)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "W sobotę 2.01.2027 (od 9.00) kolęda w Łęgu, Matulniku, Mokłuczce i Wilczaku – te części nie są wyodrębnione w danych adresowych, więc nie zostały wpisane; pełniejszy plan parafia zapowiada w Nowy Rok."
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "id": "so-sw-andrzeja-boboli-bukowno",
+ "parish": "Parafia pw. św. Andrzeja Boboli (Bukowno)",
+ "source": "https://bobolabukowno.pl/?p=47676",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-26"
+ },
+ "streets": [
+  {
+   "name": "1 Maja",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyzwolenia",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "5",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Niepodległości",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "3",
+      "4"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "numbers": [
+      "2"
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "numbers": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "numbers": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "numbers": [
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Młyńska",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Olchowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Grabowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzozowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojska Polskiego",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Władysława Stanisława Reymonta",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "numbers": [
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zwycięstwa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spacerowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Bukowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ignacego Krasickiego",
+   "locality": "",
+   "city": "Bukowno",
+   "aliases": [
+    "Krasickiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mostowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Księdza Bolesława Zelka",
+   "locality": "",
+   "city": "Bukowno",
+   "aliases": [
+    "ks. Zelka"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Karola Miarki",
+   "locality": "",
+   "city": "Bukowno",
+   "aliases": [
+    "Miarki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Skwer",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krótka",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-15",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Adama Mickiewicza",
+   "locality": "",
+   "city": "Bukowno",
+   "aliases": [
+    "Mickiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Poprzeczna",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cicha",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowska",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Powstańców Śląskich",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-19",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Henryka Sienkiewicza",
+   "locality": "",
+   "city": "Bukowno",
+   "aliases": [
+    "Sienkiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wiśniowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wygiełza",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "numbers": [
+      "5",
+      "7",
+      "9"
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sosnowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-23",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Starczynowska",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolejowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Urzędowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Lipowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Górnicza",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-25",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Juliusza Słowackiego",
+   "locality": "",
+   "city": "Bukowno",
+   "aliases": [
+    "Słowackiego"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pocztowa",
+   "locality": "",
+   "city": "Bukowno",
+   "visits": [
+    {
+     "date": "2027-01-26",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wyzwolenia, Niepodległości, Wojska Polskiego, Zwycięstwa, Nowa 1-7 i Szkolna 5-9: numery w planie to prawdopodobnie numery bloków (w nawiasach zakresy mieszkań), wpisano numery budynków.",
+  "1 Maja, Reymonta, Kościuszki, Powstańców Śląskich, Starczynowska: parzystość zakresów wywnioskowana z podziału między dwóch księży; Reymonta od 41 do końca wpisano do 200.",
+  "1 Maja 1-6 (14.01) może pokrywać się z zakresem 1-57 (7.01).",
+  "Nowa 21.01 (domy prywatne od cmentarza do stacji paliw) i Szkolna 26.01 (domy prywatne od SP 1 do Leśnej) – wpisano całą ulicę.",
+  "Leśna 23.01 – podział według kierunków i numerów (od 85 i 58 do końca), wpisano całą ulicę.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
+ ]
+}

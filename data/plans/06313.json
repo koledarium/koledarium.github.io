@@ -1,25 +1,29 @@
 {
  "id": "06313",
  "parish": "Parafia pw. Świętego Bartłomieja Apostoła",
- "source": "https://szczurowa.diecezja.tarnow.pl/?p=14156",
- "retrieved": "2026-12-26",
+ "source": "https://szczurowa.diecezja.tarnow.pl/?p=14160",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-29",
-  "to": "2026-12-29"
+  "to": "2027-01-04"
  },
  "streets": [
   {
    "name": "Górka",
    "locality": "",
    "city": "Górka (gm. Szczurowa)",
-   "aliases": [
-    "Sekułki"
-   ],
    "visits": [
     {
      "date": "2026-12-29",
      "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
     }
+   ],
+   "aliases": [
+    "Sekułki"
    ]
   },
   {
@@ -30,12 +34,106 @@
     {
      "date": "2026-12-29",
      "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Szczurowa",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzezinki",
+   "locality": "",
+   "city": "Szczurowa",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zakręcie",
+   "locality": "",
+   "city": "Szczurowa",
+   "visits": [
+    {
+     "date": "2026-12-31",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rylowa",
+   "locality": "",
+   "city": "Rylowa",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rynek",
+   "locality": "",
+   "city": "Szczurowa",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Włoszyn",
+   "locality": "",
+   "city": "Szczurowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Myślenice",
+   "locality": "",
+   "city": "Szczurowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wągroda",
+   "locality": "",
+   "city": "Szczurowa",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Ogłoszenia podają tylko pierwszy dzień (29.12): Sekułki /Górka/ w stronę kościoła do P. Kozik oraz Rajsko cz. 1 do kościoła - bez numerów domów; oznaczono całe miejscowości.",
-  "Dalsze terminy mają być podawane w kolejnych ogłoszeniach."
+  "Górka (Sekułki) i Rajsko podane bez numerów - 29.12 i 30.12 (cd.) wpisano jako całe miejscowości.",
+  "Słoneczna „od P. Solak i blok” (31.12) - wpisano całą ulicę.",
+  "Włoszyn „od Zaborowia do P. Garncarzów” (4.01) - wpisano całą miejscowość.",
+  "Brzezinki, Zakręcie, Myślenice, Wągroda - brak w danych adresowych, przypisano do Szczurowej."
  ]
 }

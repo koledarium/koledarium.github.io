@@ -2,10 +2,10 @@
  "id": "429",
  "parish": "Parafia pw. Świętej Katarzyny Aleksandryjskiej",
  "source": "https://parafiawilkowisko.pl/ogloszenia-parafialne/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-27",
-  "to": "2026-12-30"
+  "to": "2027-01-03"
  },
  "streets": [
   {
@@ -28,12 +28,25 @@
     {
      "date": "2026-12-30",
      "whole": true
+    },
+    {
+     "date": "2027-01-01",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Ogłoszenia z 20.12.2026 podają przewidywane terminy wg części wsi i nazwisk, bez numerów domów: 27.12 Zalesie (od Burdków do Dylągów), 28.12 Zalesie (od Łazarczyków do Ligasów), 29.12 Górki Wądoły, Szachty, część Gaika (od Kolarczyków do Janków), 30.12 Zagórze część I.",
+  "Plan podaje części wsi i nazwiska gospodarzy, bez numerów domów: 27.12 Zalesie (od Burdków do Dylągów), 28.12 Zalesie (od Łazarczyków do Ligasów), 29.12 Górki Wądoły, Szachty, część Gaika (od Kolarczyków do Janków), 30.12 Zagórze część I.",
+  "01.01 Centrum Góra (od Łyszczarzów do Zofii Frys), 02.01 Centrum Dół (od Marii Frys do Łukasza Kordeczki), 03.01 Centrum Góra część II (od Nowaków do Sarów) – wpisano całą wieś.",
   "Kolejne terminy mają być podawane w ogłoszeniach."
  ]
 }

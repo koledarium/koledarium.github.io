@@ -1,0 +1,492 @@
+{
+ "id": "bz-nmp-krolowej-aniolow-korbielow",
+ "parish": "Parafia NMP Królowej Aniołów (Korbielów)",
+ "source": "https://korbielow.dominikanie.pl/wp-content/uploads/sites/21/2026/12/Koleda-2026-.pdf",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-27",
+  "to": "2026-12-30"
+ },
+ "streets": [
+  {
+   "name": "Jałowieckiego",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rolnicza",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Rzeczna",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pastorowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-27",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Weską",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Szczyrbok",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sitki",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Narciarska",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Makuchówka",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Polna",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Mostach",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Smagula",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskid",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kolancorzowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "aliases": [
+    "Koloncarowa"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kormaniakowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Malinowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ogrodowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kwiatowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wojtyczkowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Gawlasia",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Graniczna",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pod Buczynką",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ślepa Dolina",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Cerla",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Majówki",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Brzegi",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Borowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wspólna",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Baców",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pasierbowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Basikowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Czarny Groń",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zbójnicka",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Widokowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Beskidzka",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Łazy",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Na Grapę",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Nad Potokiem",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mocków",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Łąkowa",
+   "locality": "",
+   "city": "Korbielów (gm. Jeleśnia)",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Ulice Pod Weską i Beskidzka są podzielone na odcinki między kilku księży tego samego dnia; wpisano całe ulice.",
+  "Rzeczna: tylko odcinek od ścieżek rowerowych do kościoła (27.12); wpisano całą ulicę."
+ ]
+}

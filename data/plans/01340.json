@@ -2,7 +2,7 @@
  "id": "01340",
  "parish": "Parafia Narodzenia Najświętszej Maryi Panny w Płokach",
  "source": "https://sanktuariumploki.pl/aktualnosci/wizyta-duszpasterska-2026-2027/",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-08"
@@ -47,10 +47,16 @@
    "city": "Czyżówka",
    "visits": [
     {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
      "date": "2026-12-30",
-     "from": 1,
-     "to": 999,
-     "parity": "odd"
+     "whole": true
     }
    ]
   },
@@ -67,6 +73,17 @@
   },
   {
    "name": "Podgórze",
+   "locality": "",
+   "city": "Czyżówka",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Studzienna",
    "locality": "",
    "city": "Czyżówka",
    "visits": [
@@ -179,6 +196,21 @@
    ]
   },
   {
+   "name": "Główna",
+   "locality": "",
+   "city": "Płoki",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
    "name": "Źródlana",
    "locality": "",
    "city": "Płoki",
@@ -207,9 +239,11 @@
    "visits": [
     {
      "date": "2027-01-04",
-     "from": 4,
-     "to": 40,
-     "parity": "even"
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
     }
    ]
   },
@@ -286,15 +320,11 @@
    "visits": [
     {
      "date": "2027-01-05",
-     "from": 2,
-     "to": 998,
-     "parity": "even"
+     "whole": true
     },
     {
      "date": "2027-01-08",
-     "from": 3,
-     "to": 11,
-     "parity": "odd"
+     "whole": true
     }
    ]
   },
@@ -305,15 +335,11 @@
    "visits": [
     {
      "date": "2027-01-05",
-     "from": 1,
-     "to": 998,
-     "parity": "even"
+     "whole": true
     },
     {
      "date": "2027-01-08",
-     "from": 1,
-     "to": 999,
-     "parity": "odd"
+     "whole": true
     }
    ]
   },
@@ -363,12 +389,8 @@
   }
  ],
  "uncertain": [
-  "Przyjęto, że prawa strona ulicy to numery parzyste, a lewa - nieparzyste.",
-  "Czyżówka, ul. Długa: lewa strona 30.12; prawa strona odwiedzana fragmentami 28.12 (do pp. Rząsów), 29.12 (od elektrowni do kaplicy) i 30.12 (od Płok do kaplicy) - bez numerów domów.",
-  "Czyżówka, ul. Studzienna: 30.12 (od pani Batóg) - podział nieznany, nie przypisano.",
-  "Płoki, ul. Główna: 2.01 (po obu stronach od pp. Żukowskich) i 5.01 - podział nieznany, nie przypisano.",
-  "Płoki, ul. Kasztanowa: lewa strona 4.01 od Leśniczówki do pp. Kasprzyków, pozostała część 5.01 od pp. Henców - podział nieznany; przypisano tylko prawą stronę nr 4-40 (4.01).",
-  "Płoki, ul. Pod Buczyną: 5.01 prawa strona od nr 2 i ponownie ul. Pod Buczyną; 8.01 lewa strona nr 3-11.",
-  "Czyżówka: termin 28.12 dla ul. Płockiej (od pani Jedynak), Studziennej, Lipowej i Olkuskiej odwołany – nowy termin zostanie podany później; ulice usunięte z planu."
+  "Ulice odwiedzane w różne dni częściami (Długa, Główna, Kasztanowa, Pod Buczyną, Olkuska w Płokach) wpisano jako całe ulice na każdy z dni.",
+  "Czyżówka: ul. Płocka, Lipowa i Olkuska - wizyta odwołana, nowy termin zostanie podany później (nie wpisano).",
+  "Płoki, ul. Główna 2.01 i 5.01 oraz Szkolna 7.01 - podano tylko fragmenty (od państwa Żukowskich, do państwa Jedynaków), wpisano całe ulice."
  ]
 }

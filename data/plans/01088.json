@@ -1,0 +1,249 @@
+{
+ "id": "01088",
+ "parish": "Parafia Najświętszego Serca Pana Jezusa w Bukowinie Tatrzańskiej",
+ "source": "http://parafia-bukowinatatrzanska.pl/2026/12/31/koleda-2027/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-16"
+ },
+ "streets": [
+  {
+   "name": "Wierch Rusiński",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierch Rusiński",
+   "locality": "",
+   "city": "Wierch Rusiński",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierch Kurucowy",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierch Buńdowy",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierch Buńdowy",
+   "locality": "",
+   "city": "Olczański Wierch",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierch Głodowski",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "",
+   "locality": "",
+   "city": "Wierch Głodowski",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierch Spiski",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tatrzańska",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Sportowa",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Leśna",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "name": "Długa",
+   "locality": "",
+   "city": "Wierch Głodowski",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wierch Olczański",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kościuszki",
+   "locality": "",
+   "city": "Bukowina Tatrzańska",
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "locality": "",
+   "city": "Klin",
+   "aliases": [
+    "Kościuszki"
+   ],
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Wierchy i ul. Kościuszki z podziałem na części (góra/dół, strony, od poczty do szkoły) wpisane w całości na każdy z terminów.",
+  "Kościuszki (1–4) i Długa (1–9) 16.01 wpisane jako numery 1–4 w ramach całej Kościuszki i 1–9 przy Długiej."
+ ]
+}

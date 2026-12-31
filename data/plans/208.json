@@ -228,7 +228,8 @@
     {
      "date": "2026-12-31",
      "numbers": [
-      "6"
+      "6",
+      "6a"
      ]
     },
     {
@@ -314,6 +315,13 @@
     "Sękowskiego"
    ],
    "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true,
+     "except": [
+      "11"
+     ]
+    },
     {
      "date": "2027-01-03",
      "numbers": [
@@ -469,12 +477,24 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Mielec (gm. Mielec)",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Plan podaje numery bloków i zakresy mieszkań (np. Warszawska 6 – mieszkania 1-30 i 31-65); przypisano je do numeru budynku.",
-  "Warszawska 30.12 – przyjęto całą ulicę poza numerami 6 i 6B, które mają osobne terminy.",
   "Złotniki – 28.12 wszystkie wymienione odcinki, przyjęto całą wieś.",
-  "Pisarka 1 – 5.01, 1A – 6.01; pozostałe numery 1B-1D nieprzypisane."
+  "Pisarka 1 – 5.01, 1A – 6.01; pozostałe numery 1B-1D nieprzypisane.",
+  "Warszawska 30.12 – cała ulica poza numerami 6, 6A i 6B, które mają osobne terminy.",
+  "Sękowskiego 30.12 podane jako „domy” – przyjęto wszystkie numery poza 11 (blok, 3.01)."
  ]
 }

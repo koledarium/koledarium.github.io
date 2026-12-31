@@ -2,7 +2,7 @@
  "id": "05103",
  "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Niechobrz)",
  "source": "https://parafia.niechobrz.pl/ogloszenia-parafialne/wizyta-duszpasterska-koleda-2026-2027/",
- "retrieved": "2026-12-30",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-09"
@@ -10,9 +10,6 @@
  "streets": [
   {
    "name": "Niechobrz",
-   "aliases": [
-    "Zimna Woda"
-   ],
    "locality": "",
    "city": "Zimna Woda (gm. Boguchwała)",
    "visits": [
@@ -20,13 +17,48 @@
      "date": "2026-12-28",
      "whole": true
     }
+   ],
+   "aliases": [
+    "Zimna Woda"
    ]
   },
   {
    "name": "Niechobrz",
-   "aliases": [
-    "Kąty"
-   ],
+   "locality": "",
+   "city": "Niechobrz",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niechobrz",
    "locality": "",
    "city": "Kąty (gm. Boguchwała)",
    "visits": [
@@ -38,13 +70,13 @@
      "date": "2027-01-08",
      "whole": true
     }
+   ],
+   "aliases": [
+    "Kąty"
    ]
   },
   {
    "name": "Niechobrz",
-   "aliases": [
-    "Granice"
-   ],
    "locality": "",
    "city": "Granice (gm. Boguchwała)",
    "visits": [
@@ -52,11 +84,14 @@
      "date": "2027-01-09",
      "whole": true
     }
+   ],
+   "aliases": [
+    "Granice"
    ]
   }
  ],
  "uncertain": [
-  "Plan podaje rejony wg nazwisk gospodarzy; tylko Zimna Woda (28.12), Kąty (07–08.01) i Granice (09.01) są jednoznacznie nazwane.",
-  "Pozostałe terminy (28–30.12, 02.01, 04.01, 05.01) bez nazw miejscowości - nie wpisano."
+  "Plan podaje rejony wg nazwisk gospodarzy; tylko Zimna Woda (28.12), Kąty (07–08.01) i Granice (09.01) są nazwane.",
+  "Pozostałe dni (28.12–05.01, początek 09.01) przypisano do wsi Niechobrz jako całej wsi – plan nie podaje nazw ulic ani miejscowości; Kamieniołom 28.12 przypisano do Niechobrza."
  ]
 }

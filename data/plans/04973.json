@@ -2,7 +2,7 @@
  "id": "04973",
  "parish": "Parafia pw. św. Anny (Kołaczyce)",
  "source": "http://www.parafiakolaczyce.pl",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-02"
@@ -50,7 +50,7 @@
     },
     {
      "date": "2027-01-02",
-     "from": 187,
+     "from": 190,
      "to": 213
     }
    ]

@@ -1,0 +1,59 @@
+{
+ "id": "zl-przemienienia-panskiego-krowica",
+ "parish": "Parafia pw. Przemienienia Pańskiego (Krowica)",
+ "source": "https://parafiakrowicasama.pl/plan-wizyty-koledowej/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Krowica Sama",
+   "locality": "",
+   "city": "Krowica Sama",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Krowica Hołodowska",
+   "locality": "",
+   "city": "Krowica Hołodowska",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "from": 3,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "name": "Budomierz",
+   "locality": "",
+   "city": "Budomierz",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Krowica Sama: 28.12 Lapatyna oraz od cmentarza do krzyżówki; 29.12 Osiedle Wolności (stare bloki) - wpisano całą miejscowość.",
+  "Krowica Hołodowska: 30.12 Mielniki do skrzyżowania (nr 18) - wpisano całą miejscowość; 31.12 numery 3-17 przy głównej drodze.",
+  "Budomierz: 2.01 tylko Mały Budomierz - wpisano całą miejscowość."
+ ]
+}

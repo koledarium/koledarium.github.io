@@ -2,7 +2,7 @@
  "id": "sa-sw-mikolaja-bpa-zaleszany",
  "parish": "Parafia pw. Św. Mikołaja Bpa (Zaleszany)",
  "source": "http://www.zaleszany.parafia.info.pl",
- "retrieved": "2026-12-30",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-16"
@@ -658,16 +658,32 @@
      "to": 99
     }
    ]
+  },
+  {
+   "name": "Motycze Szlacheckie",
+   "locality": "",
+   "city": "Motycze Szlacheckie",
+   "visits": [
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
   "Majdan Zbydniowski: wizyty 28.12 i 29.12 opisane wg numerów domów (strona prawa/lewa/środek) - wpisano całą wieś w obu dniach.",
   "Plan kolędy podany w ogłoszeniach opisowo (wg numerów domów, część miejscowości: Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś bez ulic w danych) - przepisano tylko jednoznaczne zakresy.",
   "Ul. Kościuszki 2.01: zakres 43-116 przyjęty z opisu 'od nr 97 i 114 do Topolowej, do nr 43'.",
-  "Pominięto miejscowości bez danych o ulicach (Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś, Motycze Szlacheckie, ul. Powstańców Styczniowych) oraz ul. Jana Pawła II w Kępiach Zaleszańskich (podział na odcinki bez numerów).",
+  "Pominięto miejscowości bez danych o ulicach (Majdan Z., Pasternik, Tarnowiec, Błonie, Sanik, Stara Wieś, ul. Powstańców Styczniowych) oraz ul. Jana Pawła II w Kępiach Zaleszańskich (podział na odcinki bez numerów).",
   "Ul. Kościuszki 4.01 (od Spółdzielczej do Floriańskiej i od Łączek do Floriańskiej) bez numerów - nie przepisano; 5.01 przyjęto nr 1-42.",
   "Ul. Centralna (Kępie) 9.01: strona stadionu i Domu Ludowego do nr 36 - przyjęto nr 29 i wyżej; ul. Dąbrowa 15.01 'od strony Saskiej' pominięto.",
   "Kępie Zaleszańskie 16.01 (Kolonia, Polna, Słoneczna, Brzozowa, Zaciszna) także na zgłoszenie w zakrystii.",
-  "Skowierzyn 31.12: 'od ul. Akacjowej 266 i potem od nr 1 do Centrum' przyjęto jako nr 266-286 oraz 1-36; 30.12 (58-38) pominięto jako niejednoznaczne."
+  "Skowierzyn 31.12: 'od ul. Akacjowej 266 i potem od nr 1 do Centrum' przyjęto jako nr 266-286 oraz 1-36; 30.12 (58-38) pominięto jako niejednoznaczne.",
+  "Motycze Szlacheckie 12.01 i 13.01: opis wg numerów domów (od końca, od środka) - wpisano całą wieś w obu dniach."
  ]
 }

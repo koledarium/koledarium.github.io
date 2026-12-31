@@ -1,0 +1,54 @@
+{
+ "id": "121",
+ "parish": "Parafia pw. Matki Bożej Nieustającej Pomocy (Kamionka Wielka)",
+ "source": "https://parafiakamionkawielka.pl/2026/12/27/program-wizyty-duszpasterskiej-2/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-03"
+ },
+ "streets": [
+  {
+   "name": "Kamionka Wielka",
+   "locality": "",
+   "city": "Kamionka Wielka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Kamionka Mała",
+   "locality": "",
+   "city": "Kamionka Mała (gm. Kamionka Wielka)",
+   "visits": [
+    {
+     "date": "2027-01-03",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Program z obrazka podaje przysiółki Kamionki Wielkiej (np. Żakówka, Kosówka, Głodówka) z zakresami nazwisk – wpisano całą wieś na każdy z dni.",
+  "Kamionka Mała – 3.01 „od Głodówki”; wpisano całą wieś."
+ ]
+}

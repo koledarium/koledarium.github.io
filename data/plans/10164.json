@@ -2,7 +2,7 @@
  "id": "10164",
  "parish": "Parafia Matki Boskiej Różańcowej w Niepołomicach",
  "source": "https://parafiambrniepolomice.pl/plan-wizyty-duszpasterskiej-2026-2027/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-28",
   "to": "2027-01-08"
@@ -218,8 +218,16 @@
    ],
    "visits": [
     {
+     "date": "2027-01-03",
+     "from": 1,
+     "to": 999,
+     "parity": "even"
+    },
+    {
      "date": "2027-01-04",
-     "whole": true
+     "from": 1,
+     "to": 999,
+     "parity": "odd"
     }
    ]
   },
@@ -320,6 +328,7 @@
  ],
  "uncertain": [
   "„Osiedle przy Okrężnej” (5.01.2027) - nie wiadomo, które numery; ul. Okrężna przypisana w całości do 30.12.2026.",
-  "Ulica Suszówka w Więcierzowie przypisana razem z ul. Suszówka (28.12.2026)."
+  "Ulica Suszówka w Więcierzowie przypisana razem z ul. Suszówka (28.12.2026).",
+  "Batorego: parzyste 3.01 (lewa strona w kierunku świateł), nieparzyste 4.01 (prawa strona)."
  ]
 }

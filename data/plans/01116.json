@@ -2,10 +2,10 @@
  "id": "01116",
  "parish": "Parafia Świętego Franciszka z Asyżu w Zabierzowie",
  "source": "https://www.franciszek-zabierzow.pl/wizyta-duszpasterska-koleda-2026-2027/",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-28",
-  "to": "2027-01-02"
+  "to": "2027-01-11"
  },
  "streets": [
   {
@@ -53,15 +53,7 @@
    "visits": [
     {
      "date": "2026-12-29",
-     "from": 6,
-     "to": 232,
-     "parity": "even"
-    },
-    {
-     "date": "2026-12-29",
-     "from": 1,
-     "to": 205,
-     "parity": "odd"
+     "whole": true
     }
    ]
   },
@@ -159,6 +151,13 @@
       "4",
       "5"
      ]
+    },
+    {
+     "date": "2027-01-05",
+     "numbers": [
+      "5",
+      "6"
+     ]
     }
    ]
   },
@@ -194,6 +193,12 @@
      "from": 2,
      "to": 9999,
      "parity": "even"
+    },
+    {
+     "date": "2027-01-07",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
     }
    ]
   },
@@ -221,11 +226,154 @@
      "whole": true
     }
    ]
+  },
+  {
+   "name": "Zacisze",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "from": 1,
+     "to": 9999,
+     "except": [
+      "68",
+      "70",
+      "68/70"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "numbers": [
+      "68",
+      "70",
+      "68/70"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Południowa",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jodłowa",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Ładna",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Słoneczna",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Śląska",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Pogorzany",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-07",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Willowa",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-08",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Dębowa",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "from": 1,
+     "to": 9999,
+     "parity": "odd"
+    }
+   ]
+  },
+  {
+   "name": "Szkolna",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-09",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Białych Brzóz",
+   "locality": "",
+   "city": "Zabierzów",
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "whole": true
+    }
+   ]
   }
  ],
  "uncertain": [
-  "Opublikowano dotąd plan tylko na 28.12.2026–2.01.2027.",
-  "Krakowska (29.12): od ul. Topolowej do nr 6 (parzyste) i do nr 1 (nieparzyste) – numer przy ul. Topolowej przyjęto w przybliżeniu (ok. 232 i 205).",
-  "Leśna (30.12): bez bloku 2a."
+  "Leśna (30.12): bez bloku 2a.",
+  "Śląska: 5.01 podano nr 52–4, 7.01 od ul. Poziomkowej do p. Maj; ulicę wpisano w całości na oba dni.",
+  "Zacisze: 4.01 numery nieparzyste i parzyste bez ODJ (nr 68/70, wizyta 11.01).",
+  "Osiedle Sienkiewicza 5.01: bloki 5 i 6.",
+  "Krakowska 29.12: parafia podaje odcinek od ul. Topolowej bez numerów – wpisano całą ulicę."
  ]
 }

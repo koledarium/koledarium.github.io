@@ -1,0 +1,54 @@
+{
+ "id": "rz-sw-anny-trzesowka",
+ "parish": "Parafia pw. św. Anny (Trzęsówka)",
+ "source": "https://www.parafia.trzesowka.org/?page_id=12",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Trzęsówka",
+   "locality": "",
+   "city": "Trzęsówka",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    },
+    {
+     "date": "2026-12-29",
+     "whole": true
+    },
+    {
+     "date": "2026-12-30",
+     "whole": true
+    },
+    {
+     "date": "2026-12-31",
+     "whole": true
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Jagodnik",
+   "locality": "",
+   "city": "Jagodnik",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części miejscowości po nazwach przysiółków i rodzin (Podpołudnie, Izdebnik, Koniec, Górka, Kapłonka, Podszkole, Chlistawy, Zastaw, Lasek) – przypisano do Trzęsówki i wpisano jako całą wieś w każdym dniu; tylko „Jagodnik” wymieniony wprost.",
+  "Ostrowy Baranowskie nie występują w planie."
+ ]
+}

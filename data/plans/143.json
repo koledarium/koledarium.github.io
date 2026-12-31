@@ -2,7 +2,7 @@
  "id": "143",
  "parish": "Parafia pw. Świętego Antoniego Padewskiego (Krynica-Zdrój)",
  "source": "https://antoni-krynica.opw.pl/aktualnosci/2026/12/26/porzadek-koledy-27-12-2026-3-01-2027/",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-26",
   "to": "2027-01-03"
@@ -35,6 +35,10 @@
      "numbers": [
       "35"
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "whole": true
     },
     {
      "date": "2027-01-03",
@@ -189,7 +193,7 @@
  ],
  "uncertain": [
   "27.12 ul. Kościuszki i św. Włodzimierza: „As i domy” – nie wiadomo, które numery; podano całe ulice.",
-  "Źródlana 2.01 (od Ogrodów do wiaduktu, „Lubicz”, „Nasze Zdrowie”) – brak numerów, pominięto; Polna 2.01 „od góry” – wpisano całą ulicę.",
-  "Ulica Ebersa i „Polonia” (1.01) – wpisano ulicę."
+  "Ulica Ebersa i „Polonia” (1.01) – wpisano ulicę.",
+  "Źródlana 2.01 (od Ogrodów do wiaduktu, „Lubicz”, „Nasze Zdrowie”) – brak numerów, wpisano całą ulicę; Polna 2.01 „od góry” – wpisano całą ulicę."
  ]
 }

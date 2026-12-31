@@ -1,0 +1,94 @@
+{
+ "id": "04986",
+ "parish": "Parafia pw. Matki Bożej Wspomożenia Wiernych (Wyżne)",
+ "source": "https://www.parafiawyzne.pl/aktualnosci-parafii/hej-koleda-koleda/",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2027-01-02",
+  "to": "2027-01-21"
+ },
+ "streets": [
+  {
+   "name": "Rędziny",
+   "locality": "",
+   "city": "Rędziny",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    },
+    {
+     "date": "2027-01-04",
+     "whole": true
+    },
+    {
+     "date": "2027-01-21",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Wyżne",
+   "locality": "",
+   "city": "Wyżne",
+   "visits": [
+    {
+     "date": "2027-01-05",
+     "whole": true
+    },
+    {
+     "date": "2027-01-07",
+     "whole": true
+    },
+    {
+     "date": "2027-01-08",
+     "whole": true
+    },
+    {
+     "date": "2027-01-09",
+     "whole": true
+    },
+    {
+     "date": "2027-01-11",
+     "whole": true
+    },
+    {
+     "date": "2027-01-12",
+     "whole": true
+    },
+    {
+     "date": "2027-01-13",
+     "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
+    },
+    {
+     "date": "2027-01-15",
+     "whole": true
+    },
+    {
+     "date": "2027-01-16",
+     "whole": true
+    },
+    {
+     "date": "2027-01-18",
+     "whole": true
+    },
+    {
+     "date": "2027-01-19",
+     "whole": true
+    },
+    {
+     "date": "2027-01-20",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan podaje części wsi i Rędzin według nazwisk mieszkańców (np. „od p. Pałka do p. Piękoś”) - wpisano całe miejscowości w każdym dniu odwiedzin.",
+  "Wyżne: Piekarówka, Wieś, Rzeki, Podwiszówka, Górka, Zawale, Bukowa Linia, droga na leśniczówkę i Kamieniec (5-20.01) wpisano łącznie jako całe Wyżne."
+ ]
+}

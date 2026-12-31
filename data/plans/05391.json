@@ -1,0 +1,81 @@
+{
+ "id": "05391",
+ "parish": "Parafia pw. Św. Wojciecha BiM (Bieliny)",
+ "source": "http://www.bieliny.parafia.info.pl",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-02"
+ },
+ "streets": [
+  {
+   "name": "Rędziny",
+   "locality": "",
+   "city": "Bieliny",
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Zawiejska",
+   "locality": "",
+   "city": "Bieliny",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Płończyska",
+   "locality": "",
+   "city": "Bieliny",
+   "visits": [
+    {
+     "date": "2026-12-30",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Mokradło",
+   "locality": "",
+   "city": "Bieliny",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Parkowa",
+   "locality": "",
+   "city": "Bieliny",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  },
+  {
+   "name": "Niwa",
+   "locality": "",
+   "city": "Bieliny",
+   "visits": [
+    {
+     "date": "2027-01-02",
+     "whole": true
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan obejmuje tylko pierwszy tydzień; 2.01 Mokradło (od strony Rędzin), Parkowa i Niwa (od końca) wpisano w całości."
+ ]
+}

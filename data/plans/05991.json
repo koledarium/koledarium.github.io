@@ -2,7 +2,7 @@
  "id": "05991",
  "parish": "Parafia pw. Narodzenia Najświętszej Maryi Panny (Borzęcin)",
  "source": "http://parafia-borzecin.pl",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-27",
   "to": "2027-01-05"
@@ -52,6 +52,11 @@
      "date": "2027-01-05",
      "from": 126,
      "to": 189
+    },
+    {
+     "date": "2027-01-02",
+     "from": 720,
+     "to": 731
     }
    ]
   },
@@ -62,19 +67,20 @@
    "visits": [
     {
      "date": "2026-12-28",
-     "from": 294,
-     "to": 330
+     "whole": true
     },
     {
      "date": "2026-12-29",
-     "from": 331,
-     "to": 351
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
-  "Plan podaje rejony wg numerów domów całej wsi; pominięto rejony bez dopasowania do wierszy: Granice (29.12, numery od 366), Czarnawa (4.01), Borek cz. I i II (30.12, 2.01).",
-  "Rejony 2.01 (od 499) i 3.01 (od 510, od strony rzeki) nakładają się numerami."
+  "Plan podaje rejony wg numerów domów całej wsi. Pominięto rejony bez dopasowania do numeracji: Czarnawa (4.01) i Borek cz. I (30.12, od 87D do 719 – zakres nakłada się na inne rejony).",
+  "Granice 29.12: od nr 366 do rodziny Mularz – koniec zakresu podany nazwiskiem, wpisano do ostatniego numeru Warysia (390).",
+  "Borek cz. II (2.01): od 720A do 731 – wpisano w numeracji Borzęcina.",
+  "Rejony 2.01 (od 499) i 3.01 (od 510, od strony rzeki) nakładają się numerami.",
+  "Tam, gdzie parafia nie podała numerów domów dla poszczególnych dni, ulica ma wszystkie swoje daty."
  ]
 }

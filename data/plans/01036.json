@@ -1,0 +1,126 @@
+{
+ "id": "01036",
+ "parish": "Parafia Pana Jezusa Dobrego Pasterza",
+ "source": "https://www.dobrypasterz.krakow.pl/index.php/ogloszenia-parafialne/aktualnosci-newsy.html",
+ "retrieved": "2026-12-31",
+ "range": {
+  "from": "2026-12-28",
+  "to": "2027-01-04"
+ },
+ "streets": [
+  {
+   "name": "Józefa Mackiewicza",
+   "locality": "Prądnik Biały",
+   "city": "Kraków",
+   "aliases": [
+    "Mackiewicza"
+   ],
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "numbers": [
+      "25",
+      "23",
+      "21",
+      "20"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Siewna",
+   "locality": "Prądnik Biały",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2026-12-29",
+     "numbers": [
+      "23B",
+      "30B",
+      "2A",
+      "2B",
+      "2C",
+      "2D"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "numbers": [
+      "23A",
+      "23",
+      "21D"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "numbers": [
+      "21C",
+      "30A",
+      "21B",
+      "21A",
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mozarta",
+   "locality": "",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "6",
+      "8",
+      "9",
+      "11",
+      "12",
+      "13",
+      "14",
+      "16",
+      "18",
+      "20",
+      "21",
+      "23",
+      "24",
+      "25",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Imbramowska",
+   "locality": "Prądnik Biały",
+   "city": "Kraków",
+   "visits": [
+    {
+     "date": "2027-01-04",
+     "numbers": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ]
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Plan opublikowany jako część 1; dalsze terminy będą podane później."
+ ]
+}

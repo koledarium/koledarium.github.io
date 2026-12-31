@@ -2,10 +2,10 @@
  "id": "137",
  "parish": "Parafia pw. Przemienienia Pańskiego",
  "source": "https://krolowka.diecezjatarnow.pl/ogloszenia/koleda-2026-27/99",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-31",
  "range": {
   "from": "2026-12-27",
-  "to": "2027-01-13"
+  "to": "2027-01-14"
  },
  "streets": [
   {
@@ -93,13 +93,17 @@
     {
      "date": "2027-01-13",
      "whole": true
+    },
+    {
+     "date": "2027-01-14",
+     "whole": true
     }
    ]
   }
  ],
  "uncertain": [
   "Królówka bez nazw ulic; plan według przysiółków i rodzin – nie da się przypisać numerów, podano wszystkie terminy.",
-  "27.12 Brodziński, Ogrody (od PP Tyndel do PP Wołek); 28.12 Działy i Skotnica, Nowy Świat (od PP Mączków); 29.12 Pagórki, Nadole II od Olchawy; 30.12 Uzbornia II i Uzbornia I (w górę); 31.12 Zagrody z Podlesiem, Pańska Rola; 2.01 Uzbornia I (w dół), Zakościela.",
+  "27.12 Brodziński, Ogrody (od PP Tyndel do PP Wołek); 28.12 Działy i Skotnica, Nowy Świat (od PP Mączków); 29.12 Pagórki, Nadole II od Olchawy; 30.12 Uzbornia II i Uzbornia I (w górę); 31.12 Zagrody z Podlesiem, Pańska Rola; 2.01 Uzbornia I (w dół), Zakościela; 14.01 Zakościele (dokończenie).",
   "3.01 Nadole I, Nowa Wieś; 4.01 Ogrody; 5.01 Nowa Wieś (dwie części); 7.01 Nowa Wieś; 8.01 Skotnica I, Nadole II; 9.01 Przyśnica i Opaka, Nadole II; 10.01 Nadole I (dwie części); 11.01 Skotnica I do końca; 12.01 Nadole I (dwie części); 13.01 Nowy Świat do końca."
  ]
 }
